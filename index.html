@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Denunciar ofertas sin salario en LinkedIn: cómo configurar Tampermonkey</title>
+<meta name="description" content="Guía para instalar Tampermonkey y el script que rellena la denuncia de ofertas de LinkedIn sin salario en España.">
+<style>
+  :root {
+    --bg: #f7f6f3; --card: #fff; --text: #1d1d1b; --muted: #5c5b57;
+    --accent: #0a66c2; --accent-soft: #e8f1fb; --border: #e3e1dc; --warn: #8a5a00; --warn-soft: #fff6e0;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #161615; --card: #1f1f1d; --text: #ecebe7; --muted: #a8a6a0;
+      --accent: #5aa6f0; --accent-soft: #1c2a38; --border: #33322f; --warn: #f0c060; --warn-soft: #2d2616;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+    font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 48px 20px 80px; }
+  h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 12px; }
+  h2 { font-size: 1.3rem; margin: 40px 0 12px; }
+  p.lead { color: var(--muted); font-size: 1.1rem; margin: 0 0 28px; }
+  a { color: var(--accent); }
+  code, kbd { font: 0.9em ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    background: var(--accent-soft); padding: 1px 6px; border-radius: 4px; }
+  kbd { border: 1px solid var(--border); background: var(--card); }
+  .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 20px 24px; }
+  ol.steps { list-style: none; counter-reset: s; padding: 0; margin: 0; display: grid; gap: 14px; }
+  ol.steps > li { counter-increment: s; position: relative; padding: 18px 20px 18px 64px;
+    background: var(--card); border: 1px solid var(--border); border-radius: 12px; }
+  ol.steps > li::before { content: counter(s); position: absolute; left: 18px; top: 16px;
+    width: 32px; height: 32px; border-radius: 50%; background: var(--accent); color: #fff;
+    display: grid; place-items: center; font-weight: 700; font-size: 15px; }
+  ol.steps h3 { margin: 0 0 6px; font-size: 1.05rem; }
+  ol.steps p { margin: 6px 0; }
+  .browsers { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+  .btn { display: inline-block; padding: 8px 14px; border-radius: 999px; text-decoration: none;
+    border: 1px solid var(--accent); color: var(--accent); font-weight: 600; font-size: 15px; background: none; cursor: pointer; }
+  .btn.primary { background: var(--accent); color: #fff; }
+  blockquote { margin: 0; padding: 14px 18px; border-left: 4px solid var(--accent);
+    background: var(--accent-soft); border-radius: 0 8px 8px 0; }
+  .note { background: var(--warn-soft); color: var(--text); border-radius: 10px; padding: 14px 18px; margin-top: 20px; }
+  .note strong { color: var(--warn); }
+  ul.what { padding-left: 20px; margin: 0; }
+  ul.what li { margin: 4px 0; }
+  details { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 12px 18px; margin-top: 10px; }
+  summary { cursor: pointer; font-weight: 600; }
+  footer { margin-top: 56px; color: var(--muted); font-size: 14px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Denuncia en LinkedIn las ofertas sin salario</h1>
+  <p class="lead">Desde el 19 de noviembre de 2026 las ofertas de empleo en España deben indicar la retribución inicial. Este script de Tampermonkey rellena por ti el formulario de denuncia de LinkedIn. Tú solo revisas y pulsas «Enviar».</p>
+
+  <div class="card">
+    <strong>Con un clic en ⚑ Denunciar (auto), el script:</strong>
+    <ul class="what">
+      <li>abre «Denunciar empleo» y elige <em>Contenido ilegal</em>;</li>
+      <li>pone País = <em>España</em> y Categoría = <em>Otro</em>;</li>
+      <li>escribe el mensaje legal (abajo) en «otros detalles»;</li>
+      <li>pone el correo <code>salarios@proton.me</code>;</li>
+      <li>marca solo la casilla final de confirmación.</li>
+    </ul>
+    <p style="margin:12px 0 0"><strong>Nunca envía la denuncia.</strong> El último clic es siempre tuyo.</p>
+  </div>
+
+  <h2>Configuración en 5 pasos</h2>
+  <ol class="steps">
+    <li>
+      <h3>Instala Tampermonkey</h3>
+      <p>Es una extensión gratuita para ejecutar scripts de usuario. Elige tu navegador:</p>
+      <div class="browsers">
+        <a class="btn" href="https://chromewebstore.google.com/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo" target="_blank" rel="noopener">Chrome</a>
+        <a class="btn" href="https://microsoftedge.microsoft.com/addons/detail/tampermonkey/iikmkjmpaadaobahmlepeloendndfphd" target="_blank" rel="noopener">Edge</a>
+        <a class="btn" href="https://addons.mozilla.org/es/firefox/addon/tampermonkey/" target="_blank" rel="noopener">Firefox</a>
+        <a class="btn" href="https://www.tampermonkey.net/?browser=safari" target="_blank" rel="noopener">Safari</a>
+      </div>
+      <p>Después, fija el icono de Tampermonkey en la barra (icono de la pieza de puzle → chincheta).</p>
+    </li>
+    <li>
+      <h3>Permite los scripts de usuario (Chrome y Edge)</h3>
+      <p>Abre <code>chrome://extensions</code> (en Edge, <code>edge://extensions</code>), pulsa <strong>Detalles</strong> en Tampermonkey y activa <strong>Permitir scripts de usuario</strong>.</p>
+      <p>Si no ves esa opción, activa el <strong>Modo de desarrollador</strong> arriba a la derecha de la página de extensiones. En Firefox no hace falta.</p>
+    </li>
+    <li>
+      <h3>Añade el script</h3>
+      <p><strong>Opción rápida:</strong> pulsa el botón. Tampermonkey abrirá una pantalla de instalación: pulsa <strong>Instalar</strong>.</p>
+      <p><a class="btn primary" href="linkedin-denunciar-oferta-es.user.js">Instalar el script</a></p>
+      <p><strong>Si no se abre Tampermonkey:</strong> haz clic en el icono de Tampermonkey → <strong>Crear un nuevo script</strong>. Borra la plantilla, pega todo el contenido de <a href="linkedin-denunciar-oferta-es.user.js"><code>linkedin-denunciar-oferta-es.user.js</code></a> y guarda con <kbd>Ctrl</kbd>+<kbd>S</kbd> (<kbd>Cmd</kbd>+<kbd>S</kbd> en Mac).</p>
+      <p><button class="btn" id="copy" type="button" hidden>Copiar el código del script</button> <span id="copy-status" aria-live="polite"></span></p>
+    </li>
+    <li>
+      <h3>Comprueba que está activo</h3>
+      <p>En el panel de Tampermonkey debe aparecer <em>LinkedIn – Denunciar oferta sin salario (España)</em> con el interruptor encendido. Si tenías instalada la versión italiana, desactívala.</p>
+    </li>
+    <li>
+      <h3>Úsalo en una oferta</h3>
+      <p>Recarga LinkedIn y abre una oferta sin salario. Junto a «Solicitar» y «Guardar» verás el botón azul <strong>⚑ Denunciar (auto)</strong>. Púlsalo, espera a que se rellene el formulario, revísalo y pulsa <strong>Enviar denuncia</strong>.</p>
+    </li>
+  </ol>
+
+  <h2>El mensaje que se envía</h2>
+  <blockquote>Esta oferta está dirigida a España y no muestra el rango salarial ni la retribución inicial. Desde el 19 de noviembre de 2026, el Real Decreto-ley 39/2026 (que modifica el art. 5.g de la Ley 3/2023, de Empleo y el art. 28 del Estatuto de los Trabajadores) exige transparencia salarial previa al empleo en España. Solicito su revisión por posible contenido ilegal en España.</blockquote>
+  <p>Puedes cambiarlo en el panel <strong>⚙ Config. denuncia</strong>, abajo a la izquierda en las páginas de empleo. El correo <code>salarios@proton.me</code> es fijo.</p>
+
+  <div class="note"><strong>Úsalo con criterio.</strong> Denuncia solo las ofertas dirigidas a España que de verdad no indican el salario ni en la descripción ni en los datos de la oferta.</div>
+
+  <h2>Problemas frecuentes</h2>
+  <details>
+    <summary>No aparece el botón ⚑ Denunciar (auto)</summary>
+    <p>Recarga la página con <kbd>F5</kbd>. Comprueba que el script está activo en Tampermonkey y, en Chrome o Edge, que «Permitir scripts de usuario» está activado (paso 2).</p>
+  </details>
+  <details>
+    <summary>El formulario se queda a medias</summary>
+    <p>LinkedIn cambia sus textos a veces. El aviso del script indica en qué paso se ha parado; el formulario queda abierto para que lo termines a mano.</p>
+  </details>
+  <details>
+    <summary>¿El script envía algo por su cuenta?</summary>
+    <p>No. Solo rellena campos en tu navegador. La denuncia se envía únicamente cuando pulsas «Enviar denuncia».</p>
+  </details>
+
+  <footer>Adaptación española de <a href="https://github.com/raizer88/fai-impazzire-hr">fai-impazzire-hr</a> (licencia MIT).</footer>
+</main>
+<script>
+  // Botón «Copiar»: solo funciona cuando la página se sirve por http(s) junto al script.
+  (function () {
+    const btn = document.getElementById('copy');
+    const status = document.getElementById('copy-status');
+    if (!location.protocol.startsWith('http') || !navigator.clipboard) return;
+    btn.hidden = false;
+    btn.addEventListener('click', async () => {
+      try {
+        const res = await fetch('linkedin-denunciar-oferta-es.user.js', { cache: 'no-store' });
+        if (!res.ok) throw new Error(res.status);
+        await navigator.clipboard.writeText(await res.text());
+        status.textContent = 'Copiado. Pégalo en el nuevo script de Tampermonkey.';
+      } catch (e) {
+        status.textContent = 'No se pudo copiar. Abre el archivo y cópialo a mano.';
+      }
+    });
+  })();
+</script>
+</body>
+</html>

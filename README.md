@@ -1,9 +1,44 @@
-# LinkedIn: denunciar ofertas sin salario (España)
+# Denunciar en LinkedIn ofertas sin salario (España)
+
+**Guía paso a paso para configurar Tampermonkey: [`index.html`](index.html)** (es una página web: ábrela en el navegador o publícala con GitHub Pages).
+
+## ¿Qué hace?
+
+Es un script para Tampermonkey. En cada oferta de LinkedIn añade un botón azul **⚑ Denunciar (auto)** junto a «Solicitar» y «Guardar». Con un clic:
+
+1. abre «Denunciar empleo» y elige **Contenido ilegal**;
+2. pone País = **España** y Categoría = **Otro**;
+3. escribe este mensaje en «otros detalles»:
+
+   > Esta oferta está dirigida a España y no muestra el rango salarial ni la retribución inicial. Desde el 19 de noviembre de 2026, el Real Decreto-ley 39/2026 (que modifica el art. 5.g de la Ley 3/2023, de Empleo y el art. 28 del Estatuto de los Trabajadores) exige transparencia salarial previa al empleo en España. Solicito su revisión por posible contenido ilegal en España.
+
+4. pone el correo **salarios@proton.me**;
+5. marca solo la casilla final «mi denuncia es correcta y completa».
+
+**Nunca envía la denuncia.** Revisa el formulario y pulsa tú «Enviar denuncia». Úsalo solo en ofertas que de verdad no indiquen el salario.
+
+## Instalación
+
+1. Instala Tampermonkey: [Chrome](https://chromewebstore.google.com/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo), [Firefox](https://addons.mozilla.org/es/firefox/addon/tampermonkey/), [Edge](https://microsoftedge.microsoft.com/addons/detail/tampermonkey/iikmkjmpaadaobahmlepeloendndfphd).
+2. En Chrome o Edge: ve a `chrome://extensions` (o `edge://extensions`), abre **Detalles** de Tampermonkey y activa **Permitir scripts de usuario** (en versiones antiguas: activa el **Modo de desarrollador** arriba a la derecha).
+3. Abre el panel de Tampermonkey → pestaña **+** (nuevo script) → borra la plantilla, pega todo el contenido de [`linkedin-denunciar-oferta-es.user.js`](linkedin-denunciar-oferta-es.user.js) y guarda con Ctrl+S / Cmd+S.
+4. Recarga LinkedIn y abre una oferta: verás el botón **⚑ Denunciar (auto)**.
+
+Puedes cambiar el mensaje en el panel **⚙ Config. denuncia** (abajo a la izquierda en las páginas de empleo). El correo es fijo.
+
+## Si algo falla
+
+Los textos de LinkedIn en español pueden cambiar. Si un paso no encuentra un elemento, el aviso dice cuál y el formulario queda abierto para que lo termines a mano.
+
+---
+
+# English
+
 
 Spanish adaptation of [raizer88/fai-impazzire-hr](https://github.com/raizer88/fai-impazzire-hr) (MIT licence, see LICENSE).
 A Tampermonkey userscript: on a LinkedIn job page it adds a blue **⚑ Denunciar (auto)** button next to Apply/Save.
 One click opens "Report this job", picks **Illegal content**, sets Country = **Spain**, Category = **Other**,
-pastes the message below, adds your email if set, and ticks only the final "accurate and complete" box.
+pastes the message below, fills the email field with **salarios@proton.me** (fixed), and ticks only the final "accurate and complete" box.
 **It never submits.** You check the form and press Submit yourself.
 
 ## What changed from the Italian original
@@ -11,9 +46,10 @@ pastes the message below, adds your email if set, and ticks only the final "accu
 - Country: España / Spain instead of Italia.
 - Default message (Spanish), based on Real Decreto-ley 39/2026 (in force since 19 November 2026):
 
-  > Esta oferta de empleo no indica la retribución inicial del puesto. Desde el 19 de noviembre de 2026, el Real Decreto-ley 39/2026, de 17 de noviembre, que transpone la Directiva (UE) 2023/970 sobre transparencia retributiva, obliga a que las ofertas de empleo incluyan la retribución inicial del puesto (artículo 5, letra g, de la Ley 3/2023, de 28 de febrero, de Empleo).
+  > Esta oferta está dirigida a España y no muestra el rango salarial ni la retribución inicial. Desde el 19 de noviembre de 2026, el Real Decreto-ley 39/2026 (que modifica el art. 5.g de la Ley 3/2023, de Empleo y el art. 28 del Estatuto de los Trabajadores) exige transparencia salarial previa al empleo en España. Solicito su revisión por posible contenido ilegal en España.
 
   You can edit it in the **⚙ Config. denuncia** panel (bottom left on job pages).
+- Email field always set to `salarios@proton.me` (constant `REPORT_EMAIL` in the script; read-only in the panel).
 - Panel, button and status messages in Spanish.
 - Recognises LinkedIn's interface in Spanish and English (Italian kept as a fallback).
 - No auto-update link, so Tampermonkey won't swap it back for the Italian version.

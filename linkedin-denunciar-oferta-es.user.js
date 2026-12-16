@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         LinkedIn – Denunciar oferta sin salario (España)
 // @namespace    linkedin-denunciar-oferta-es
-// @version      2.1.3-es.1
+// @version      2.1.3-es.2
 // @description  Botón en la fila "Solicitar / Guardar" de la oferta: abre "Denunciar empleo", elige "Contenido ilegal" y rellena el formulario para España. Se detiene ANTES de enviar.
 // @author       raizer88 (original); adaptación para España
 // @match        *://*.linkedin.com/*
@@ -49,8 +49,8 @@
  * Pannello di configurazione: pulsante "⚙ Config segnalazione" in basso a
  * SINISTRA (o voce nel menu di Tampermonkey). Messaggio ed email sono salvati
  * con GM_setValue/GM_getValue, cioè restano nello storage di Tampermonkey su
- * questo browser: nel file .user.js non c'è nessuna email, solo il testo di
- * default. Se hai attivato la sincronizzazione di Tampermonkey i valori
+ * questo browser. Versione ES: l'email è fissa (salarios@proton.me, costante
+ * REPORT_EMAIL) e non viene salvata. Se hai attivato la sincronizzazione di Tampermonkey i valori
  * possono essere sincronizzati tra i tuoi dispositivi.
  *
  * Gli elementi vengono cercati per testo visibile / aria-label (italiano, con
@@ -109,8 +109,14 @@
 
   // ----------------------------- configurazione -----------------------------
   const DEFAULT_MESSAGE =
+    "Esta oferta está dirigida a España y no muestra el rango salarial ni la retribución inicial. Desde el 19 de noviembre de 2026, el Real Decreto-ley 39/2026 (que modifica el art. 5.g de la Ley 3/2023, de Empleo y el art. 28 del Estatuto de los Trabajadores) exige transparencia salarial previa al empleo en España. Solicito su revisión por posible contenido ilegal en España.";
+  // Mensaje por defecto de la versión anterior: si alguien lo tiene guardado
+  // tal cual en Tampermonkey, se sustituye por el nuevo.
+  const OLD_DEFAULT_MESSAGE =
     "Esta oferta de empleo no indica la retribución inicial del puesto. Desde el 19 de noviembre de 2026, el Real Decreto-ley 39/2026, de 17 de noviembre, que transpone la Directiva (UE) 2023/970 sobre transparencia retributiva, obliga a que las ofertas de empleo incluyan la retribución inicial del puesto (artículo 5, letra g, de la Ley 3/2023, de 28 de febrero, de Empleo).";
-  const STORE = { message: 'liDenunciaES.msg', email: 'liDenunciaES.email' };
+  // Correo fijo que se pone siempre en el campo de correo del formulario.
+  const REPORT_EMAIL = 'salarios@proton.me';
+  const STORE = { message: 'liDenunciaES.msg' };
   const BTN_ID = 'tm-li-denuncia-es-btn';
   const WRAP_ID = 'tm-li-segnala-wrap';
   const FAB_ID = 'tm-li-segnala-fab';
@@ -146,10 +152,9 @@
     } catch (e) { /* resta in memoria */ }
   }
   function getCfg() {
-    return {
-      message: String(storeGet(STORE.message, DEFAULT_MESSAGE) || DEFAULT_MESSAGE),
-      email: String(storeGet(STORE.email, '') || '').trim(),
-    };
+    let message = String(storeGet(STORE.message, DEFAULT_MESSAGE) || DEFAULT_MESSAGE);
+    if (message.trim() === OLD_DEFAULT_MESSAGE) message = DEFAULT_MESSAGE;
+    return { message, email: REPORT_EMAIL };
   }
 
   // ------------------------------- helper base ------------------------------
@@ -391,13 +396,15 @@
     ta.id = 'tm-li-seg-msg';
     ta.rows = 6;
 
-    const labEmail = h('label', LABEL_STYLE, 'Correo electrónico para el formulario (opcional)');
+    const labEmail = h('label', LABEL_STYLE, 'Correo electrónico para el formulario (fijo)');
     labEmail.htmlFor = 'tm-li-seg-email';
     const inpEmail = h('input', FIELD_STYLE);
     inpEmail.id = 'tm-li-seg-email';
     inpEmail.type = 'email';
     inpEmail.autocomplete = 'off';
-    inpEmail.placeholder = 'nombre@ejemplo.es';
+    inpEmail.value = REPORT_EMAIL;
+    inpEmail.readOnly = true;
+    inpEmail.style.background = '#f3f2ef';
 
     const row = h('div', 'display:flex;gap:8px;margin-top:12px;flex-wrap:wrap;');
     const btnSave = h('button', BTN_STYLE + 'background:#0a66c2;color:#fff;border:1px solid #0a66c2;', 'Guardar');
@@ -409,9 +416,8 @@
     row.append(btnSave, btnDefault, btnClose);
 
     const note = h('div', NOTE_STYLE,
-      'Mensaje y correo se guardan en Tampermonkey (GM storage) solo en ' +
-      'este navegador (si activas la sincronización de Tampermonkey pueden ' +
-      'sincronizarse entre tus dispositivos): no se escriben en el archivo del script.');
+      'El mensaje se guarda en Tampermonkey (GM storage) solo en este ' +
+      'navegador. El correo es siempre ' + REPORT_EMAIL + ' y no se puede cambiar aquí.');
     const status = h('div',
       'margin-top:12px;padding:8px 10px;border-radius:8px;background:#eef4fb;' +
       'font-size:13px;white-space:pre-wrap;', 'Listo.');
@@ -428,7 +434,6 @@
 
     btnSave.addEventListener('click', () => {
       storeSet(STORE.message, ta.value.trim() || DEFAULT_MESSAGE);
-      storeSet(STORE.email, inpEmail.value.trim());
       setStatus('Configuración guardada en Tampermonkey (solo en este navegador).', 'ok');
     });
     btnDefault.addEventListener('click', () => {
@@ -453,7 +458,7 @@
     if (show) {
       const cfg = getCfg();
       panel.querySelector('#tm-li-seg-msg').value = cfg.message;
-      panel.querySelector('#tm-li-seg-email').value = cfg.email;
+      panel.querySelector('#tm-li-seg-email').value = REPORT_EMAIL;
     }
     panel.style.display = show ? 'block' : 'none';
     panel.hidden = !show;
@@ -942,10 +947,8 @@
           /@/.test(i.getAttribute('placeholder') || '')
         ) ||
         null;
-      if (emailInput && cfg.email) {
+      if (emailInput) {
         await fillField(emailInput, cfg.email, 'email');
-      } else if (emailInput) {
-        warnings.push('correo vacío en el panel: el campo de correo queda vacío (rellénalo a mano si quieres recibir el resultado)');
       } else {
         warnings.push('campo de correo no encontrado en el formulario');
       }
