@@ -24,4 +24,4 @@ Spain, and only emails from `@cs.linkedin.com` count. Case numbers are stored ha
 
 Logs: **Executions** in the left menu. Each run that finds new reports makes one commit.
 To remove a job from the list, delete it from `data/denunciadas.json` (processed emails get
-the Gmail label `salarios-importado` and are not read again).
+the Gmail label `salarios-importado-v2` and are not read again).
