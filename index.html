@@ -5,6 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ofertas de LinkedIn sin salario denunciadas en España</title>
 <meta name="description" content="Guía para instalar Tampermonkey y el script que rellena la denuncia de ofertas de LinkedIn sin salario en España.">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#0a66c2">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Salarios ES">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
 <style>
   :root {
     --bg: #f7f6f3; --card: #fff; --text: #1d1d1b; --muted: #5c5b57;
@@ -200,6 +208,12 @@
     tr.cases-row { padding: 0; border: none; background: none; margin-top: -4px; }
     tr.cases-row > td { border-radius: 12px; padding: 8px; }
   }
+  .install { margin-top: 56px; padding-top: 28px; border-top: 1px solid var(--border); }
+  .install h2 { margin-top: 0; }
+  .install ol { margin: 8px 0 4px; padding-left: 22px; }
+  .install li { margin: 6px 0; }
+  .install-done { color: var(--muted); }
+  .muted-s { color: var(--muted); font-size: 14px; margin-top: 14px; }
   footer { margin-top: 56px; color: var(--muted); font-size: 14px; }
 </style>
 </head>
@@ -391,6 +405,32 @@
   </section>
 
 
+
+  <section class="install" id="app" aria-labelledby="app-h">
+    <h2 id="app-h">📲 Añadir a la pantalla de inicio</h2>
+    <p>Puedes instalar esta web en el móvil como una aplicación: tendrá su propio icono, se abrirá a pantalla completa y mostrará la última versión de la lista guardada aunque no tengas conexión. No ocupa casi espacio y no pide ningún permiso.</p>
+    <p id="install-wrap" hidden><button type="button" class="btn primary" id="install-btn">Instalar la aplicación</button></p>
+    <p id="install-done" class="install-done" hidden>✅ Ya estás usando la aplicación instalada.</p>
+    <details id="install-android">
+      <summary>Android (Chrome, Edge, Samsung Internet)</summary>
+      <ol>
+        <li>Abre <strong>developingprogress.github.io/salarios-es</strong> en Chrome.</li>
+        <li>Si aparece el botón <strong>Instalar la aplicación</strong> de arriba o un aviso abajo, púlsalo y confirma con <strong>Instalar</strong>.</li>
+        <li>Si no, toca el menú <strong>⋮</strong> (arriba a la derecha) y elige <strong>Añadir a pantalla de inicio</strong> o <strong>Instalar aplicación</strong>. En Samsung Internet, el menú es <strong>☰</strong> → <strong>Añadir página a</strong> → <strong>Pantalla de inicio</strong>.</li>
+        <li>Confirma con <strong>Instalar</strong> (o <strong>Añadir</strong>). El icono <strong>Salarios ES</strong> aparece en la pantalla de inicio o en el cajón de aplicaciones.</li>
+      </ol>
+    </details>
+    <details id="install-ios">
+      <summary>iPhone y iPad (Safari)</summary>
+      <ol>
+        <li>Abre <strong>developingprogress.github.io/salarios-es</strong> en <strong>Safari</strong>. Desde iOS 16.4 también funciona en Chrome, Edge y Firefox para iPhone.</li>
+        <li>Toca el botón <strong>Compartir</strong> (el cuadrado con una flecha hacia arriba): abajo en el iPhone, arriba a la derecha en el iPad. Si no lo ves, toca primero <strong>⋯</strong> en la barra de direcciones.</li>
+        <li>Desliza hacia abajo y elige <strong>Añadir a pantalla de inicio</strong>. Si no aparece, toca <strong>Editar acciones</strong> al final de la lista y actívalo.</li>
+        <li>Deja activado <strong>Abrir como app web</strong> (si aparece) y toca <strong>Añadir</strong>.</li>
+      </ol>
+    </details>
+    <p class="muted-s">Si abriste el enlace desde LinkedIn, WhatsApp, Instagram u otra aplicación, primero ábrelo en el navegador (menú <strong>⋮</strong> o <strong>⋯</strong> → <strong>Abrir en el navegador</strong>): los navegadores integrados en otras aplicaciones no permiten instalarla. Para quitarla, mantén pulsado el icono y elige <strong>Desinstalar</strong> o <strong>Eliminar app</strong>.</p>
+  </section>
 
   <footer>Adaptación española de <a href="https://github.com/raizer88/fai-impazzire-hr">fai-impazzire-hr</a> (licencia MIT).</footer>
 </main>
@@ -731,6 +771,30 @@
     if (TABS.includes(h)) window.scrollTo(0, 0);
   }
   window.addEventListener('hashchange', showTab);
+
+  // Instalación como aplicación (PWA). Chrome/Edge en Android avisan con «beforeinstallprompt»;
+  // Safari en iOS no, así que allí solo sirven las instrucciones.
+  (function () {
+    const standalone = window.matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
+    if (standalone) { $('install-done').hidden = false; return; }
+    const ua = navigator.userAgent;
+    if (/iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1)) $('install-ios').open = true;
+    else if (/Android/.test(ua)) $('install-android').open = true;
+    let deferred = null;
+    window.addEventListener('beforeinstallprompt', (e) => {
+      e.preventDefault();
+      deferred = e;
+      $('install-wrap').hidden = false;
+    });
+    $('install-btn').addEventListener('click', async () => {
+      if (!deferred) return;
+      deferred.prompt();
+      await deferred.userChoice.catch(() => null);
+      deferred = null;
+      $('install-wrap').hidden = true;
+    });
+    window.addEventListener('appinstalled', () => { $('install-wrap').hidden = true; $('install-done').hidden = false; });
+  })();
   // El resumen se abre solo en pantallas anchas; en el móvil queda plegado.
   if (window.matchMedia('(min-width: 720px)').matches) $('ranks-wrap').open = true;
 
@@ -750,6 +814,11 @@
     });
   }
   showTab();
+</script>
+<script>
+  if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
+    window.addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
+  }
 </script>
 </body>
 </html>
