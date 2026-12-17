@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T22:32:03Z",
+ "updated": "2026-12-17T22:42:06Z",
  "total": 41,
  "jobs": [
   {
@@ -114,8 +114,8 @@
     }
    ],
    "info_err": "view 429, guest 429",
-   "info_tries": 1,
-   "info_next": "2026-12-17T22:42:02Z"
+   "info_tries": 2,
+   "info_next": "2026-12-17T23:12:06Z"
   },
   {
    "id": "4495284675",
