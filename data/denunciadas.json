@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-17T07:52:42Z",
- "total": 14,
+ "updated": "2026-12-17T07:59:02Z",
+ "total": 15,
  "jobs": [
+  {
+   "id": "4503297876",
+   "url": "https://www.linkedin.com/jobs/view/4503297876/",
+   "title": "MLOps Engineer",
+   "company": "GamblingCareers.com",
+   "location": "Barcelona",
+   "sector": "Casinos y centros de apuestas",
+   "first": "2026-12-17T07:56:56Z",
+   "last": "2026-12-17T07:56:56Z",
+   "count": 1,
+   "cases": [
+    "e2f05d6c84960679"
+   ]
+  },
   {
    "id": "4502335003",
    "url": "https://www.linkedin.com/jobs/view/4502335003/",
