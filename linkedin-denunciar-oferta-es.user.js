@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         LinkedIn – Denunciar oferta sin salario (España)
 // @namespace    linkedin-denunciar-oferta-es
-// @version      2.3.0-es.1
+// @version      2.3.1-es.1
 // @description  Botón en la fila "Solicitar / Guardar" de la oferta: abre "Denunciar empleo", elige "Contenido ilegal" y rellena el formulario para España. Se detiene ANTES de enviar.
 // @author       raizer88 (original); adaptación para España
 // @match        *://*.linkedin.com/*
@@ -681,38 +681,103 @@
     return el || document.body;
   }
 
+  // Id de la oferta abierta: /jobs/view/<id>/ o ?currentJobId=<id> (búsqueda, colecciones).
+  function currentJobId() {
+    const m = window.location.pathname.match(/\/jobs\/view\/(?:[^/]*-)?(\d{6,20})/);
+    if (m) return m[1];
+    const q = new URLSearchParams(window.location.search).get('currentJobId');
+    return q && /^\d{6,20}$/.test(q) ? q : '';
+  }
+
+  // Título de la oferta abierta. En la búsqueda document.title es la frase buscada, así que
+  // solo se usa en /jobs/view/. Si no, se busca en el panel de detalle (clases conocidas o el
+  // enlace a /jobs/view/<id>) y, como último recurso, en la tarjeta de la lista.
+  function findInfoTitleEl() {
+    const sels = [
+      '.job-details-jobs-unified-top-card__job-title',
+      '.jobs-unified-top-card__job-title',
+      '.top-card-layout__title',
+    ];
+    for (const sel of sels) {
+      const el = Array.from(document.querySelectorAll(sel)).find((x) => visText(x).trim());
+      if (el) return el;
+    }
+    if (isJobViewPath()) {
+      const el = findJobTitleEl();
+      if (el && visText(el).trim()) return el;
+    }
+    const id = currentJobId();
+    if (!id) return null;
+    const links = Array.from(document.querySelectorAll('a[href*="/jobs/view/' + id + '"], a[href*="currentJobId=' + id + '"]'))
+      .filter((a) => visText(a).trim().length >= 3);
+    const inList = (a) => Boolean(a.closest('li, [data-occludable-job-id], [data-job-id]'));
+    return links.find((a) => !inList(a)) || links[0] || null;
+  }
+
   function jobInfo() {
+    const onView = isJobViewPath();
     const parts = (document.title || '').replace(/^\(\d+\)\s*/, '').split('|').map((x) => x.trim());
-    const titleEl = findJobTitleEl();
-    const title = clip(visText(titleEl) || parts[0]);
-    let company = parts.length >= 3 ? parts[1] : '';
-    const card = topCard(titleEl);
-    if (!company) {
+    const titleEl = findInfoTitleEl();
+    // Primera línea: las tarjetas repiten el título y añaden "con verificación", etc.
+    let title = clip((visText(titleEl) || '').split('\n').map((x) => x.trim()).filter(Boolean)[0] ||
+      (onView ? parts[0] : ''));
+    // Nunca la frase de búsqueda.
+    const kw = norm(new URLSearchParams(window.location.search).get('keywords') || '');
+    if (kw && norm(title) === kw && !onView) title = '';
+    let company = onView && parts.length >= 3 ? parts[1] : '';
+    const card = titleEl ? topCard(titleEl) : document.body;
+    if (!company && titleEl) {
       const a = Array.from(card.querySelectorAll('a[href*="/company/"]')).find((x) => visText(x).trim());
       company = a ? visText(a) : '';
     }
     // Ubicación: primer tramo de la línea "Ciudad, Provincia, España · hace 2 días · 40 solicitudes".
     let location = '';
-    const lines = (card.innerText || '').split('\n').map((x) => x.trim()).filter(Boolean);
+    const lines = (titleEl ? card.innerText || '' : '').split('\n').map((x) => x.trim()).filter(Boolean);
     const locLine = lines.find((l) => / · /.test(l) && /(españa|spain|\bspagna\b|comunidad|provincia|en remoto|remote|madrid|barcelona|valencia|sevilla|bilbao|málaga|zaragoza)/i.test(l.split(' · ')[0]));
     if (locLine) location = locLine.split(' · ')[0];
-    // Sector: en "Acerca de la empresa", la línea "Sector · 1001-5000 empleados".
-    let sector = '';
-    const heads = Array.from(document.querySelectorAll('h2, h3, [role="heading"]')).filter((h) =>
-      /^(acerca de la empresa|about the company|informazioni sull'azienda)$/i.test(norm(visText(h)))
-    );
-    for (const h of heads) {
-      let box = h.parentElement;
-      for (let i = 0; i < 4 && box && (box.innerText || '').length < 60; i++) box = box.parentElement;
-      const l = (box && box.innerText ? box.innerText : '').split('\n').map((x) => x.trim())
-        .find((x) => /·.*(empleados|employees|dipendenti)/i.test(x));
-      if (l) { sector = l.split('·')[0]; break; }
-    }
-    return { title, company: clip(company), location: clip(location), sector: clip(sector) };
+    return { title, company: clip(company), location: clip(location), sector: clip(findSector()) };
   }
 
-  function jobInfoLine() {
+  // Sector: en "Acerca de la empresa", la línea "Sector · 1001-5000 empleados · 300 en LinkedIn".
+  // El encabezado puede ser h2/h3 o un <p>/<div> sin hijos (interfaz nueva).
+  const ABOUT_RE = /^(acerca de la empresa|sobre la empresa|about the company|informazioni sull'azienda)$/i;
+  const SIZE_RE = /·.*(empleados|trabajadores|employees|dipendenti)/i;
+  function findSector() {
+    const heads = Array.from(document.querySelectorAll('h1, h2, h3, h4, [role="heading"], p, span, div'))
+      .filter((h) => h.childElementCount <= 1 && ABOUT_RE.test(norm(h.textContent)));
+    for (const h of heads) {
+      let box = h.parentElement;
+      for (let i = 0; i < 6 && box; i++, box = box.parentElement) {
+        const l = (box.innerText || '').split('\n').map((x) => x.trim()).find((x) => SIZE_RE.test(x));
+        if (l) {
+          const first = l.split('·')[0].trim();
+          // "51-200 empleados · …" sin sector delante: no hay sector.
+          return /empleados|trabajadores|employees|dipendenti/i.test(first) ? '' : first;
+        }
+      }
+    }
+    return '';
+  }
+
+  // "Acerca de la empresa" se carga al hacer scroll: si aún no está, se baja el panel de la
+  // oferta un momento y se vuelve a la posición original.
+  async function loadAboutSection() {
+    if (findSector()) return;
+    const scrollers = Array.from(document.querySelectorAll('.jobs-search__job-details--container, .jobs-search__job-details, .scaffold-layout__detail, main, [class*="job-details"]'))
+      .filter((el) => el.scrollHeight > el.clientHeight + 50);
+    const targets = scrollers.length ? scrollers : [document.scrollingElement || document.documentElement];
+    const saved = targets.map((el) => el.scrollTop);
+    for (let step = 0; step < 4 && !findSector(); step++) {
+      targets.forEach((el) => { el.scrollTop = el.scrollHeight; });
+      await sleep(600);
+    }
+    targets.forEach((el, i) => { el.scrollTop = saved[i]; });
+
+  }
+
+  async function jobInfoLine() {
     try {
+      await loadAboutSection();
       const i = jobInfo();
       const f = [['Puesto', i.title], ['Empresa', i.company], ['Ubicación', i.location], ['Sector', i.sector]]
         .filter((x) => x[1]).map((x) => x[0] + ': ' + x[1]);
@@ -967,7 +1032,7 @@
         return;
       }
       // Datos de la oferta, leídos de la página antes de abrir el menú.
-      const infoLine = jobInfoLine();
+      const infoLine = await jobInfoLine();
       for (let attempt = 1; attempt <= MAX_ATTEMPTS; attempt++) {
         try {
           const warnings = [];
