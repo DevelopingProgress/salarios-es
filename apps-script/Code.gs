@@ -1,7 +1,8 @@
 /**
  * Publica automáticamente las denuncias confirmadas por LinkedIn (Google Apps Script).
  *
- * Cada 15 minutos lee en Gmail los correos "Report Illegal Content [Case: …]" de
+ * Cada 15 minutos lee en Gmail los correos "Report Illegal Content [Case: …]" o
+ * "[Incidente: …]" (en inglés o en español) de
  * @cs.linkedin.com, saca el enlace de la oferta y el número de caso, y actualiza
  * data/denunciadas.json en GitHub.
  * La pestaña «Ofertas denunciadas» de index.html lee ese archivo.
@@ -14,9 +15,11 @@
  * Instalación: apps-script/README.md.
  */
 const DATA_PATH = 'data/denunciadas.json';
-const MAIL_QUERY = 'from:cs.linkedin.com subject:"Report Illegal Content" -label:salarios-importado';
-const DONE_LABEL = 'salarios-importado';
-const COUNTRY = 'spain';
+const MAIL_QUERY = 'from:cs.linkedin.com subject:"Report Illegal Content" -label:salarios-importado-v2';
+// v2: la versión anterior no entendía los correos en español y los marcaba igualmente.
+// Con la etiqueta nueva se vuelven a leer todos; los casos ya contados no se duplican.
+const DONE_LABEL = 'salarios-importado-v2';
+const COUNTRY = /^(spain|españa|espana)\b/;
 
 function prop_(k) {
   const v = PropertiesService.getScriptProperties().getProperty(k);
@@ -49,11 +52,12 @@ function isoZ_(d) {
 }
 
 function parseMail_(subject, body) {
-  const m = body.match(/URL of the content:\s*(\S+)/i);
+  const m = body.match(/(?:URL of the content|URL del contenido):?\s*(https:\S+)/i);
   const job = m && m[1].match(/^https:\/\/(?:[a-z]{2,3}\.|www\.)?linkedin\.com\/jobs\/view\/(\d{6,20})\/?/);
   if (!job) return null;
-  const c = body.match(/Where is this illegal\?*:\s*([^\n]+)/i);
-  const cs = String(subject).match(/Case:\s*([\d-]+)/i);
+  const c = body.match(/(?:Where is this illegal|D[oó]nde es ilegal esto)\?*:?\s*([^\n]+)/i);
+  const cs = String(subject).match(/(?:Case|Caso|Incidente):\s*([\d-]+)/i) ||
+    body.match(/Reference\s*#\s*([\d-]+)/i);
   return { id: job[1], country: c ? c[1].trim().toLowerCase() : '', caseNo: cs ? cs[1] : '' };
 }
 
@@ -104,7 +108,7 @@ function importLinkedInMail() {
     threads.forEach((th) => th.getMessages().forEach((msg) => {
       if (!/@cs\.linkedin\.com>?$/i.test(msg.getFrom().trim())) return;
       const p = parseMail_(msg.getSubject(), msg.getPlainBody() || '');
-      if (!p || (p.country && p.country !== COUNTRY)) return;
+      if (!p || (p.country && !COUNTRY.test(p.country))) return;
       const when = isoZ_(msg.getDate());
       let j = jobs[p.id];
       if (!j) {
