@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         LinkedIn – Denunciar oferta sin salario (España)
 // @namespace    linkedin-denunciar-oferta-es
-// @version      2.2.0-es.1
+// @version      2.3.0-es.1
 // @description  Botón en la fila "Solicitar / Guardar" de la oferta: abre "Denunciar empleo", elige "Contenido ilegal" y rellena el formulario para España. Se detiene ANTES de enviar.
 // @author       raizer88 (original); adaptación para España
 // @match        *://*.linkedin.com/*
@@ -663,6 +663,66 @@
     return true;
   }
 
+  // ------------------------ datos de la oferta ------------------------------
+  // Se añaden al final del mensaje ("[Datos de la oferta] Puesto: … | Empresa: …").
+  // LinkedIn los devuelve en el correo de confirmación y apps-script/Code.gs los
+  // usa para los filtros de la lista. Todo es "lo mejor posible": si un dato no
+  // se encuentra, se omite.
+  const INFO_TAG = '[Datos de la oferta]';
+  const visText = (el) => (el && isVisible(el) ? el.innerText || el.textContent || '' : '');
+  const clip = (v) => String(v || '').replace(/[|\n\r]+/g, ' ').replace(/\s+/g, ' ').trim().slice(0, 90);
+
+  function topCard(titleEl) {
+    let el = titleEl;
+    for (let i = 0; i < 8 && el && el.parentElement; i++) {
+      el = el.parentElement;
+      if ((el.innerText || '').length > 160) return el;
+    }
+    return el || document.body;
+  }
+
+  function jobInfo() {
+    const parts = (document.title || '').replace(/^\(\d+\)\s*/, '').split('|').map((x) => x.trim());
+    const titleEl = findJobTitleEl();
+    const title = clip(visText(titleEl) || parts[0]);
+    let company = parts.length >= 3 ? parts[1] : '';
+    const card = topCard(titleEl);
+    if (!company) {
+      const a = Array.from(card.querySelectorAll('a[href*="/company/"]')).find((x) => visText(x).trim());
+      company = a ? visText(a) : '';
+    }
+    // Ubicación: primer tramo de la línea "Ciudad, Provincia, España · hace 2 días · 40 solicitudes".
+    let location = '';
+    const lines = (card.innerText || '').split('\n').map((x) => x.trim()).filter(Boolean);
+    const locLine = lines.find((l) => / · /.test(l) && /(españa|spain|\bspagna\b|comunidad|provincia|en remoto|remote|madrid|barcelona|valencia|sevilla|bilbao|málaga|zaragoza)/i.test(l.split(' · ')[0]));
+    if (locLine) location = locLine.split(' · ')[0];
+    // Sector: en "Acerca de la empresa", la línea "Sector · 1001-5000 empleados".
+    let sector = '';
+    const heads = Array.from(document.querySelectorAll('h2, h3, [role="heading"]')).filter((h) =>
+      /^(acerca de la empresa|about the company|informazioni sull'azienda)$/i.test(norm(visText(h)))
+    );
+    for (const h of heads) {
+      let box = h.parentElement;
+      for (let i = 0; i < 4 && box && (box.innerText || '').length < 60; i++) box = box.parentElement;
+      const l = (box && box.innerText ? box.innerText : '').split('\n').map((x) => x.trim())
+        .find((x) => /·.*(empleados|employees|dipendenti)/i.test(x));
+      if (l) { sector = l.split('·')[0]; break; }
+    }
+    return { title, company: clip(company), location: clip(location), sector: clip(sector) };
+  }
+
+  function jobInfoLine() {
+    try {
+      const i = jobInfo();
+      const f = [['Puesto', i.title], ['Empresa', i.company], ['Ubicación', i.location], ['Sector', i.sector]]
+        .filter((x) => x[1]).map((x) => x[0] + ': ' + x[1]);
+      return f.length ? INFO_TAG + ' ' + f.join(' | ') : '';
+    } catch (e) {
+      console.warn('[DenunciaLinkedInES] datos de la oferta:', e);
+      return '';
+    }
+  }
+
   // ------------------------- correo fijo y bloqueado ------------------------
   // El campo de correo del formulario queda en solo lectura con REPORT_EMAIL:
   // si algo lo cambia, se restaura, y se vuelve a comprobar justo antes de "Enviar".
@@ -906,10 +966,14 @@
         setStatus(wait, 'err');
         return;
       }
+      // Datos de la oferta, leídos de la página antes de abrir el menú.
+      const infoLine = jobInfoLine();
       for (let attempt = 1; attempt <= MAX_ATTEMPTS; attempt++) {
         try {
           const warnings = [];
-          await attemptReport(getCfg(), warnings, attempt);
+          const cfg = getCfg();
+          if (infoLine) cfg.message = cfg.message.trim() + '\n\n' + infoLine;
+          await attemptReport(cfg, warnings, attempt);
           recordReport();
           const extra = warnings.length ? '\n' + warnings.join('\n') : '';
           setStatus(

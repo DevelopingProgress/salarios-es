@@ -58,7 +58,31 @@ function parseMail_(subject, body) {
   const c = body.match(/(?:Where is this illegal|D[oó]nde es ilegal esto)\?*:?\s*([^\n]+)/i);
   const cs = String(subject).match(/(?:Case|Caso|Incidente):\s*([\d-]+)/i) ||
     body.match(/Reference\s*#\s*([\d-]+)/i);
-  return { id: job[1], country: c ? c[1].trim().toLowerCase() : '', caseNo: cs ? cs[1] : '' };
+  return { id: job[1], country: c ? c[1].trim().toLowerCase() : '', caseNo: cs ? cs[1] : '', info: parseInfo_(body) };
+}
+
+/**
+ * Datos que el userscript (2.3.0+) añade al final del mensaje de la denuncia y que LinkedIn
+ * devuelve en el correo: "[Datos de la oferta] Puesto: … | Empresa: … | Ubicación: … | Sector: …".
+ * Así no hace falta pedir la oferta a LinkedIn, que limita las peticiones desde Google (429).
+ */
+function parseInfo_(body) {
+  const i = body.indexOf('[Datos de la oferta]');
+  if (i === -1) return {};
+  let t = body.slice(i + 20);
+  const stop = t.search(/By checking this box|Al marcar esta casilla|\n\s*\n/i);
+  if (stop !== -1) t = t.slice(0, stop);
+  t = t.replace(/\s+/g, ' ');
+  const keys = { puesto: 'title', empresa: 'company', 'ubicación': 'location', ubicacion: 'location', sector: 'sector' };
+  const out = {};
+  t.split(' | ').forEach((part) => {
+    const m = part.match(/^\s*([^:]+):\s*(.*)$/);
+    if (!m) return;
+    const k = keys[m[1].trim().toLowerCase()];
+    const v = m[2].replace(/[<>]/g, '').trim().slice(0, 90);
+    if (k && v) out[k] = v;
+  });
+  return out;
 }
 
 /** Extrae puesto, empresa, ubicación y sector del HTML de una oferta (o null). */
@@ -191,6 +215,12 @@ function importLinkedInMail() {
         };
         newJobs.push(j);
       }
+      // Datos del correo (userscript 2.3.0+): rellenan lo que falte sin preguntar a LinkedIn.
+      let filled = false;
+      ['title', 'company', 'location', 'sector'].forEach((f) => {
+        if (p.info[f] && !j[f]) { j[f] = p.info[f]; filled = true; }
+      });
+      if (filled && j.title && j.company) { delete j.info_tries; delete j.info_next; delete j.info_err; }
       const key = hash_(p.caseNo || ('no-case-' + when));
       if (j.cases.indexOf(key) !== -1) return;
       j.cases.push(key);
