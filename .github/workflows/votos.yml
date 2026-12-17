@@ -1,0 +1,69 @@
+# Abre un issue de votación por cada oferta de data/denunciadas.json que aún no lo tenga.
+# Los votos son reacciones 👍 / 👎 en el issue (hace falta cuenta de GitHub);
+# index.html lee los recuentos directamente de la API de GitHub.
+name: Issues de votación
+on:
+  push:
+    paths: ['data/denunciadas.json']
+  schedule:
+    - cron: '17 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+concurrency:
+  group: votos
+  cancel-in-progress: false
+jobs:
+  issues:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('fs');
+            const LABEL = 'votos';
+            const BOT = 'github-actions[bot]';
+            const MAX_NEW = 20; // por ejecución, para no chocar con los límites de GitHub
+            const data = JSON.parse(fs.readFileSync('data/denunciadas.json', 'utf8'));
+            const { owner, repo } = context.repo;
+
+            try {
+              await github.rest.issues.createLabel({ owner, repo, name: LABEL, color: '0a66c2',
+                description: 'Votación sobre una oferta denunciada' });
+            } catch (e) { if (e.status !== 422) throw e; } // 422 = ya existe
+
+            const have = new Set();
+            const all = await github.paginate(github.rest.issues.listForRepo,
+              { owner, repo, labels: LABEL, state: 'all', per_page: 100 });
+            for (const is of all) {
+              const m = String(is.body || '').match(/<!-- job:(\d{6,20}) -->/);
+              if (m && is.user && is.user.login === BOT) have.add(m[1]);
+            }
+
+            let created = 0;
+            const jobs = (data.jobs || []).filter((j) => /^\d{6,20}$/.test(String(j.id)));
+            for (const j of jobs) {
+              if (have.has(String(j.id))) continue;
+              if (created >= MAX_NEW) { core.info('Límite alcanzado; el resto en la próxima ejecución.'); break; }
+              const name = (j.title || 'Oferta ' + j.id) + (j.company ? ' — ' + j.company : '');
+              await github.rest.issues.create({
+                owner, repo, labels: [LABEL],
+                title: 'Votación: ' + name.slice(0, 200),
+                body: [
+                  '<!-- job:' + j.id + ' -->',
+                  'Oferta de LinkedIn denunciada por no indicar el salario: https://www.linkedin.com/jobs/view/' + j.id + '/',
+                  '',
+                  '**Vota con una reacción en este mensaje** (no hace falta comentar):',
+                  '- 👍 la oferta de verdad **no** indica el salario',
+                  '- 👎 la oferta **sí** indica el salario: la denuncia es un error',
+                  '',
+                  'Si votas 👎, un comentario que diga dónde aparece el salario ayuda a revisarla.',
+                ].join('\n'),
+              });
+              created++;
+            }
+            core.info(created + ' issues nuevos, ' + have.size + ' ya existían.');

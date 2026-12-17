@@ -76,3 +76,13 @@ pastes the message below, fills the email field with **salarios.es.rangos@gmail.
 The Spanish-language LinkedIn labels (e.g. "Denunciar empleo", "Contenido ilegal", "Siguiente") are best guesses and
 have not been tested live (the original was checked against LinkedIn in Italian). If a step stops, the toast says
 which one and the form stays open for you to finish by hand.
+
+## Votes on reported jobs
+
+Each reported job gets a GitHub issue labelled `votos`, opened by
+[`.github/workflows/votos.yml`](.github/workflows/votos.yml) (on every update of
+`data/denunciadas.json` and hourly). People vote with a 👍 (the job really shows no salary) or
+👎 (it does show one) reaction on that issue, so voting needs a GitHub account. The
+"Ofertas denunciadas" tab reads the counts straight from the GitHub API, counts only issues
+opened by `github-actions[bot]`, and hides jobs with at least 3 👎 and more 👎 than 👍 as
+"en duda" (a checkbox shows them again). No votes are stored in Google Apps Script.
