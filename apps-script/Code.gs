@@ -61,39 +61,68 @@ function parseMail_(subject, body) {
   return { id: job[1], country: c ? c[1].trim().toLowerCase() : '', caseNo: cs ? cs[1] : '' };
 }
 
+/** Extrae puesto, empresa, ubicación y sector del HTML de una oferta (o null). */
+function parseJobHtml_(html) {
+  const clean = (s) => String(s || '').replace(/<[^>]*>/g, ' ').replace(/&amp;/g, '&').replace(/&#39;|&apos;/g, "'")
+    .replace(/&quot;/g, '"').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim().slice(0, 200);
+  const grab = (re) => { const m = html.match(re); return m ? clean(m[1]) : ''; };
+  // Criterios al final de la oferta: "Sector" / "Sectores" / "Industries".
+  let sector = '';
+  const re = /job-criteria-subheader[^>]*>([\s\S]*?)<\/h3>\s*<span[^>]*job-criteria-text[^>]*>([\s\S]*?)<\/span>/g;
+  let m;
+  while ((m = re.exec(html))) {
+    if (/^(sector|sectores|industries|industria)$/i.test(clean(m[1]))) { sector = clean(m[2]); break; }
+  }
+  const info = {
+    // h1 en /jobs/view/, h2 en la API para invitados.
+    title: grab(/<h[12][^>]*top-card-layout__title[^>]*>([\s\S]*?)<\/h[12]>/),
+    company: grab(/topcard__org-name-link[^>]*>([\s\S]*?)<\/a>/) ||
+      grab(/topcard__flavor[^"]*"[^>]*>\s*([^<]{2,}?)\s*<\/span>/),
+    location: grab(/topcard__flavor--bullet[^>]*>([\s\S]*?)<\/span>/),
+    sector: sector,
+  };
+  // Último recurso: <meta property="og:title" content="Empresa hiring Puesto in Lugar | LinkedIn">.
+  if (!info.title) {
+    const og = grab(/<meta[^>]*property="og:title"[^>]*content="([^"]*)"/);
+    const o = og.match(/^(.+?) (?:hiring|busca|contrata) (.+?)(?: (?:in|en) (.+?))?(?: \| LinkedIn)?$/i);
+    if (o) {
+      info.company = info.company || o[1];
+      info.title = o[2];
+      info.location = info.location || o[3] || '';
+    }
+  }
+  return info.title || info.company ? info : null;
+}
+
 /**
- * Puesto, empresa, ubicación y sector desde la página pública de la oferta.
- * Devuelve null si LinkedIn no la sirve (bloqueo, oferta retirada…).
+ * Datos de la oferta desde LinkedIn: primero la página pública y, si LinkedIn la bloquea o
+ * devuelve la pantalla de inicio de sesión, la API para invitados (jobs-guest).
+ * Devuelve { info } o { err } con el motivo (se guarda en el JSON como info_err).
  */
 function jobInfo_(id) {
-  try {
-    const r = UrlFetchApp.fetch('https://www.linkedin.com/jobs/view/' + id + '/', {
-      muteHttpExceptions: true,
-      headers: { 'Accept-Language': 'es-ES,es;q=0.9' },
-    });
-    if (r.getResponseCode() !== 200) return null;
-    const html = r.getContentText();
-    const clean = (s) => String(s || '').replace(/<[^>]*>/g, ' ').replace(/&amp;/g, '&').replace(/&#39;|&apos;/g, "'")
-      .replace(/&quot;/g, '"').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim().slice(0, 200);
-    const grab = (re) => { const m = html.match(re); return m ? clean(m[1]) : ''; };
-    // Criterios al final de la oferta: "Sector" / "Sectores" / "Industries".
-    let sector = '';
-    const re = /job-criteria-subheader[^>]*>([\s\S]*?)<\/h3>\s*<span[^>]*job-criteria-text[^>]*>([\s\S]*?)<\/span>/g;
-    let m;
-    while ((m = re.exec(html))) {
-      if (/^(sector|sectores|industries|industria)$/i.test(clean(m[1]))) { sector = clean(m[2]); break; }
+  const urls = [
+    'https://www.linkedin.com/jobs/view/' + id + '/',
+    'https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/' + id,
+  ];
+  const errs = [];
+  for (let i = 0; i < urls.length; i++) {
+    try {
+      const r = UrlFetchApp.fetch(urls[i], {
+        muteHttpExceptions: true,
+        followRedirects: true,
+        headers: { 'Accept-Language': 'es-ES,es;q=0.9' },
+      });
+      const code = r.getResponseCode();
+      if (code !== 200) { errs.push((i ? 'guest ' : 'view ') + code); continue; }
+      const info = parseJobHtml_(r.getContentText());
+      if (info) return { info: info };
+      errs.push((i ? 'guest ' : 'view ') + 'sin datos');
+    } catch (e) {
+      errs.push((i ? 'guest ' : 'view ') + String(e.message || e).slice(0, 60));
     }
-    const info = {
-      title: grab(/<h1[^>]*top-card-layout__title[^>]*>([\s\S]*?)<\/h1>/),
-      company: grab(/topcard__org-name-link[^>]*>([\s\S]*?)<\/a>/) ||
-        grab(/topcard__flavor[^"]*"[^>]*>\s*([^<]{2,}?)\s*<\/span>/),
-      location: grab(/topcard__flavor--bullet[^>]*>([\s\S]*?)<\/span>/),
-      sector: sector,
-    };
-    return info.title || info.company ? info : null;
-  } catch (e) {
-    return null;
   }
+  console.warn('Oferta ' + id + ': ' + errs.join(', '));
+  return { err: errs.join(', ') };
 }
 
 /**
@@ -106,18 +135,22 @@ const RETRY_MAX_MS = 24 * 60 * 60 * 1000;
 function needsInfo_(j) {
   const complete = j.title && j.company && j.location !== undefined && j.sector !== undefined;
   if (complete) return false;
-  return !j.info_next || new Date(j.info_next).getTime() <= Date.now();
+  // Sin info_err = lo intentó una versión anterior del script: se reintenta ya con la nueva.
+  return !j.info_next || !j.info_err || new Date(j.info_next).getTime() <= Date.now();
 }
 
 function enrich_(j) {
   if (!needsInfo_(j)) return false;
-  const info = jobInfo_(j.id);
+  const res = jobInfo_(j.id);
+  const info = res.info;
   if (info) ['title', 'company', 'location', 'sector'].forEach((k) => { if (!j[k]) j[k] = info[k] || ''; });
   if (j.title && j.company) {
     delete j.info_tries;
     delete j.info_next;
+    delete j.info_err;
     return true;
   }
+  j.info_err = res.err || 'sin título o empresa';
   j.info_tries = (j.info_tries || 0) + 1;
   const wait = Math.min(RETRY_MAX_MS, RETRY_BASE_MS * Math.pow(2, j.info_tries - 1));
   j.info_next = isoZ_(new Date(Date.now() + wait));
