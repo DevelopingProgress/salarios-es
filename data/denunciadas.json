@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-17T17:41:51Z",
- "total": 34,
+ "updated": "2026-12-17T17:46:49Z",
+ "total": 36,
  "jobs": [
+  {
+   "id": "4503702831",
+   "url": "https://www.linkedin.com/jobs/view/4503702831/",
+   "title": "DevOps Engineer",
+   "company": "BME | Bolsas y Mercados Españoles",
+   "location": "Las Rozas de Madrid",
+   "sector": "Mercados de capitales",
+   "first": "2026-12-17T17:42:41Z",
+   "last": "2026-12-17T17:42:41Z",
+   "count": 1,
+   "cases": [
+    "0c9579e05e863a54"
+   ]
+  },
+  {
+   "id": "4502417851",
+   "url": "https://www.linkedin.com/jobs/view/4502417851/",
+   "title": "GERENTE INGENIERO MLOPS (MAD/BCN)",
+   "company": "CaixaBank",
+   "location": "Madrid",
+   "sector": "Banca",
+   "first": "2026-12-17T17:42:03Z",
+   "last": "2026-12-17T17:42:03Z",
+   "count": 1,
+   "cases": [
+    "2fe668c11c6875c4"
+   ]
+  },
   {
    "id": "4503481222",
    "url": "https://www.linkedin.com/jobs/view/4503481222/",
@@ -120,8 +148,8 @@
     "cf68b462ac0f9949"
    ],
    "info_err": "view 429, guest 429",
-   "info_tries": 1,
-   "info_next": "2026-12-17T17:46:48Z"
+   "info_tries": 2,
+   "info_next": "2026-12-17T18:16:49Z"
   },
   {
    "id": "4503468753",
