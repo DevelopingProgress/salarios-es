@@ -20,7 +20,8 @@
   [hidden] { display: none !important; }
   body { margin: 0; background: var(--bg); color: var(--text);
     font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
-  main { max-width: 760px; margin: 0 auto; padding: 48px 20px 80px; }
+  html { scrollbar-gutter: stable; }
+  main { max-width: 1040px; margin: 0 auto; padding: 48px 28px 80px; }
   h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 12px; }
   h2 { font-size: 1.3rem; margin: 40px 0 12px; }
   p.lead { color: var(--muted); font-size: 1.1rem; margin: 0 0 28px; }
@@ -98,14 +99,26 @@
   .disputed-toggle { font-size: 15px; color: var(--muted); margin: 0 0 8px; }
 
   /* ---------- Responsive: ordenador, tableta y móvil ---------- */
-  main { transition: max-width .2s; }
-  body.wide main { max-width: 1120px; }
   img, video { max-width: 100%; }
   code, ol.steps, .card { overflow-wrap: anywhere; }
   ol.steps > li { min-width: 0; }
-  .tabs { overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
-  .tabs::-webkit-scrollbar { display: none; }
-  .tabs a { white-space: nowrap; flex: 0 0 auto; }
+  .tabs a { white-space: nowrap; }
+  .tab-ico, .tab-s { display: none; }
+
+  /* Móvil y tableta pequeña: barra fija arriba con tres botones iguales. */
+  @media (max-width: 679px) {
+    main { padding-top: 0; }
+    .tabs { position: sticky; top: 0; z-index: 20; display: grid; grid-template-columns: repeat(3, 1fr); gap: 0;
+      margin: 0 -28px 24px; padding: 0; background: var(--bg); border-bottom: 1px solid var(--border);
+      box-shadow: 0 2px 8px rgba(0,0,0,.06); }
+    .tabs a { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px;
+      min-height: 56px; padding: 6px 4px; font-size: 13px; line-height: 1.2; text-align: center; white-space: normal;
+      border-bottom-width: 3px; -webkit-tap-highlight-color: transparent; }
+    .tabs a[aria-selected="true"] { background: var(--accent-soft); }
+    .tab-ico { display: block; font-size: 18px; line-height: 1; }
+    .tab-l { display: none; }
+    .tab-s { display: block; }
+  }
   .ranks-wrap { margin: 16px 0 24px; padding: 0; border: none; background: none; }
   .ranks-wrap > summary { font-size: 15px; color: var(--muted); padding: 6px 0; }
   .ranks-wrap .ranks { margin: 8px 0 0; }
@@ -131,7 +144,6 @@
     a.vb { padding: 6px 12px; font-size: 15px; }
   }
   @media (min-width: 900px) { td.date, th.date { white-space: nowrap; } }
-  @media (min-width: 900px) and (max-width: 1100px) { body.wide main { padding-left: 28px; padding-right: 28px; } }
 
   /* Tableta */
   @media (max-width: 899px) and (min-width: 600px) {
@@ -142,12 +154,11 @@
   /* Móvil */
   @media (max-width: 599px) {
     body { font-size: 16px; }
-    main { padding: 16px 14px 56px; }
+    main { padding: 0 14px 56px; }
+    .tabs { margin: 0 -14px 20px; }
     h1 { font-size: 1.55rem; }
     h2 { font-size: 1.2rem; margin-top: 32px; }
     p.lead { font-size: 1rem; margin-bottom: 20px; }
-    .tabs { margin: 0 -14px 20px; padding: 0 6px; }
-    .tabs a { padding: 12px 10px; font-size: 15px; }
     .tiles { gap: 8px; }
     .tile { padding: 10px 12px; }
     .tv { font-size: 1.4rem; }
@@ -169,9 +180,9 @@
 <body>
 <main>
   <nav class="tabs" role="tablist">
-    <a href="#denunciadas" role="tab" id="t-denunciadas" aria-controls="denunciadas" aria-selected="true">Ofertas denunciadas</a>
-    <a href="#manual" role="tab" id="t-manual" aria-controls="manual" aria-selected="false">Denunciar a mano</a>
-    <a href="#instrucciones" role="tab" id="t-instrucciones" aria-controls="instrucciones" aria-selected="false">Denunciar con Tampermonkey</a>
+    <a href="#denunciadas" role="tab" id="t-denunciadas" aria-controls="denunciadas" aria-selected="true"><span class="tab-ico" aria-hidden="true">📋</span><span class="tab-l">Ofertas denunciadas</span><span class="tab-s">Ofertas</span></a>
+    <a href="#manual" role="tab" id="t-manual" aria-controls="manual" aria-selected="false"><span class="tab-ico" aria-hidden="true">✍️</span><span class="tab-l">Denunciar a mano</span><span class="tab-s">A mano</span></a>
+    <a href="#instrucciones" role="tab" id="t-instrucciones" aria-controls="instrucciones" aria-selected="false"><span class="tab-ico" aria-hidden="true">⚡</span><span class="tab-l">Denunciar con Tampermonkey</span><span class="tab-s">Automático</span></a>
   </nav>
   <section id="denunciadas" role="tabpanel" aria-labelledby="t-denunciadas">
   <h1>Ofertas denunciadas por no indicar el salario</h1>
@@ -596,7 +607,6 @@
       document.getElementById(t).hidden = t !== id;
       document.getElementById('t-' + t).setAttribute('aria-selected', String(t === id));
     });
-    document.body.classList.toggle('wide', id === 'denunciadas');
     if (id === 'denunciadas') loadList();
     if (TABS.includes(h)) window.scrollTo(0, 0);
   }
