@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Denunciar ofertas sin salario en LinkedIn: cómo configurar Tampermonkey y ofertas denunciadas</title>
+<title>Ofertas de LinkedIn sin salario denunciadas en España</title>
 <meta name="description" content="Guía para instalar Tampermonkey y el script que rellena la denuncia de ofertas de LinkedIn sin salario en España.">
 <style>
   :root {
@@ -104,12 +104,83 @@
 <body>
 <main>
   <nav class="tabs" role="tablist">
-    <a href="#instrucciones" role="tab" id="t-instrucciones" aria-controls="instrucciones" aria-selected="true">Instrucciones</a>
-    <a href="#denunciadas" role="tab" id="t-denunciadas" aria-controls="denunciadas" aria-selected="false">Ofertas denunciadas</a>
+    <a href="#denunciadas" role="tab" id="t-denunciadas" aria-controls="denunciadas" aria-selected="true">Ofertas denunciadas</a>
+    <a href="#manual" role="tab" id="t-manual" aria-controls="manual" aria-selected="false">Denunciar a mano</a>
+    <a href="#instrucciones" role="tab" id="t-instrucciones" aria-controls="instrucciones" aria-selected="false">Denunciar con Tampermonkey</a>
   </nav>
-  <section id="instrucciones" role="tabpanel" aria-labelledby="t-instrucciones">
-  <h1>Denuncia en LinkedIn las ofertas sin salario</h1>
-  <p class="lead">Desde el 19 de noviembre de 2026 las ofertas de empleo en España deben indicar la retribución inicial. Este script de Tampermonkey rellena por ti el formulario de denuncia de LinkedIn. Tú solo revisas y pulsas «Enviar».</p>
+  <section id="denunciadas" role="tabpanel" aria-labelledby="t-denunciadas">
+  <h1>Ofertas denunciadas por no indicar el salario</h1>
+  <p class="lead">Ofertas de LinkedIn dirigidas a España denunciadas <a href="#manual">a mano</a> o <a href="#instrucciones">con Tampermonkey</a> por no mostrar la retribución inicial, como exige el Real Decreto-ley 39/2026. Solo aparecen las denuncias cuya recepción ha confirmado LinkedIn por correo.</p>
+
+  <div class="tiles">
+    <div class="tile"><span class="tv" id="s-jobs">–</span><span class="tl">ofertas</span></div>
+    <div class="tile"><span class="tv" id="s-reports">–</span><span class="tl">denuncias</span></div>
+    <div class="tile"><span class="tv" id="s-companies">–</span><span class="tl">empresas</span></div>
+  </div>
+
+  <div class="filters">
+    <input id="q" type="search" placeholder="Buscar por puesto" aria-label="Buscar por puesto">
+    <select id="f-company" aria-label="Empresa"></select>
+    <select id="f-sector" aria-label="Sector"></select>
+    <select id="f-location" aria-label="Ubicación"></select>
+    <button type="button" class="btn" id="f-reset">Quitar filtros</button>
+  </div>
+  <p class="count" id="count" aria-live="polite">Cargando…</p>
+  <p class="disputed-toggle" id="disputed-wrap" hidden><label><input type="checkbox" id="show-disputed"> Mostrar también <span id="disputed-n"></span> en duda (al menos 3 votos 👎 y más 👎 que 👍).</label></p>
+
+  <div class="ranks">
+    <div><h3>Empresas</h3><ol class="rank" id="r-company"></ol></div>
+    <div><h3>Sectores</h3><ol class="rank" id="r-sector"></ol></div>
+    <div><h3>Ubicaciones</h3><ol class="rank" id="r-location"></ol></div>
+  </div>
+
+  <table>
+    <thead><tr><th>Oferta</th><th class="hide-s">Ubicación</th><th class="hide-s">Sector</th><th class="date">Última denuncia</th><th class="num">Denuncias</th><th class="num" title="¿Es verdad que la oferta no indica el salario? Vota en GitHub.">¿Sin salario?</th></tr></thead>
+    <tbody id="rows"></tbody>
+  </table>
+
+  <p class="note"><strong>Votos:</strong> cada oferta tiene una votación en GitHub. Pulsa 👍 o 👎 en la fila para abrirla y vota con una reacción (hace falta una cuenta de GitHub, una por persona). 👍 = la oferta de verdad no indica el salario; 👎 = sí lo indica y la denuncia es un error. Las ofertas con al menos 3 👎 y más 👎 que 👍 se ocultan como «en duda».</p>
+  <p class="note"><strong>Importante:</strong> la lista recoge denuncias recibidas por LinkedIn, no una decisión de LinkedIn ni de ninguna autoridad. Una oferta puede haberse corregido o retirado después. No se guarda ningún dato de quien denuncia.</p>
+  <p><a class="btn primary" href="#manual">Denunciar una oferta</a> <a class="btn" href="#instrucciones">Instalar el script automático</a></p>
+  <p class="count">Datos en bruto: <a id="raw" href="data/denunciadas.json">JSON</a>.<span id="updated"></span></p>
+  </section>
+
+  <section id="manual" role="tabpanel" aria-labelledby="t-manual" hidden>
+  <h1>Denunciar a mano</h1>
+  <p class="lead">Sirve en el navegador y en la app de LinkedIn del móvil, sin instalar nada. Lo importante es poner el correo <code>salarios.es.rangos@gmail.com</code>: así la confirmación de LinkedIn llega allí y la oferta aparece en la <a href="#denunciadas">lista</a>.</p>
+
+  <div class="card">
+    <p style="margin:0 0 6px"><strong>Correo para el formulario</strong></p>
+    <p style="margin:0"><code id="m-email">salarios.es.rangos@gmail.com</code> <button class="btn copy" type="button" data-copy="m-email" hidden>Copiar correo</button></p>
+    <p style="margin:16px 0 6px"><strong>Mensaje para «otros detalles»</strong></p>
+    <blockquote id="m-msg">Esta oferta está dirigida a España y no muestra el rango salarial ni la retribución inicial. Desde el 19 de noviembre de 2026, el Real Decreto-ley 39/2026 (que modifica el art. 5.g de la Ley 3/2023, de Empleo y el art. 28 del Estatuto de los Trabajadores) exige transparencia salarial previa al empleo en España. Solicito su revisión por posible contenido ilegal en España.</blockquote>
+    <p style="margin:8px 0 0"><button class="btn copy" type="button" data-copy="m-msg" hidden>Copiar mensaje</button> <span class="copy-status" aria-live="polite"></span></p>
+  </div>
+
+  <h2>Paso a paso</h2>
+  <ol class="steps">
+    <li><h3>Abre la oferta</h3><p>Comprueba que está dirigida a España y que no indica el salario ni en la descripción ni en los datos de la oferta.</p></li>
+    <li><h3>Abre «Denunciar empleo»</h3><p>Pulsa el menú <strong>⋯</strong> de la oferta (junto a «Solicitar» y «Guardar», o arriba a la derecha en la app) y elige <strong>Denunciar empleo</strong>.</p></li>
+    <li><h3>Elige «Contenido ilegal»</h3><p>Selecciona <strong>Contenido ilegal</strong> y pulsa <strong>Siguiente</strong>.</p></li>
+    <li><h3>Rellena el formulario</h3>
+      <ul class="what">
+        <li>¿Dónde es ilegal esto? → <strong>España</strong></li>
+        <li>Categoría de contenido ilegal → <strong>Otro</strong></li>
+        <li>¿Hay otros detalles…? → pega el <strong>mensaje</strong> de arriba</li>
+        <li>Correo electrónico → <strong>salarios.es.rangos@gmail.com</strong> (borra el tuyo si aparece)</li>
+        <li>Marca la casilla final de confirmación</li>
+      </ul>
+    </li>
+    <li><h3>Envía</h3><p>Pulsa <strong>Enviar denuncia</strong>. En unos minutos LinkedIn manda la confirmación a ese correo y la oferta se añade sola a la lista.</p></li>
+  </ol>
+
+  <p class="note"><strong>Qué se publica:</strong> solo el enlace de la oferta y sus datos públicos (puesto, empresa, ubicación, sector). Nada sobre ti: ni tu nombre ni tu cuenta. Si dejas tu propio correo, la denuncia llega igual a LinkedIn, pero no aparecerá en la lista.</p>
+  <div class="note"><strong>Úsalo con criterio.</strong> Denuncia solo ofertas que de verdad no indican el salario, y ve con calma: LinkedIn puede restringir cuentas que envían muchas denuncias seguidas.</div>
+  </section>
+
+  <section id="instrucciones" role="tabpanel" aria-labelledby="t-instrucciones" hidden>
+  <h1>Denunciar con Tampermonkey (automático)</h1>
+  <p class="lead">Desde el 19 de noviembre de 2026 las ofertas de empleo en España deben indicar la retribución inicial. Este script de Tampermonkey rellena por ti el formulario de denuncia de LinkedIn en el ordenador. Tú solo revisas y pulsas «Enviar». En el móvil, o sin instalar nada, usa la <a href="#manual">denuncia a mano</a>.</p>
 
   <div class="card">
     <strong>Con un clic en ⚑ Denunciar (auto), el script:</strong>
@@ -207,41 +278,6 @@
   <p><a class="btn" href="#denunciadas">Ver las ofertas ya denunciadas</a></p>
   </section>
 
-  <section id="denunciadas" role="tabpanel" aria-labelledby="t-denunciadas" hidden>
-  <h1>Ofertas denunciadas por no indicar el salario</h1>
-  <p class="lead">Ofertas de LinkedIn dirigidas a España denunciadas con el <a href="#instrucciones">script de denuncia</a> por no mostrar la retribución inicial, como exige el Real Decreto-ley 39/2026. Solo aparecen las denuncias cuya recepción ha confirmado LinkedIn por correo.</p>
-
-  <div class="tiles">
-    <div class="tile"><span class="tv" id="s-jobs">–</span><span class="tl">ofertas</span></div>
-    <div class="tile"><span class="tv" id="s-reports">–</span><span class="tl">denuncias</span></div>
-    <div class="tile"><span class="tv" id="s-companies">–</span><span class="tl">empresas</span></div>
-  </div>
-
-  <div class="filters">
-    <input id="q" type="search" placeholder="Buscar por puesto" aria-label="Buscar por puesto">
-    <select id="f-company" aria-label="Empresa"></select>
-    <select id="f-sector" aria-label="Sector"></select>
-    <select id="f-location" aria-label="Ubicación"></select>
-    <button type="button" class="btn" id="f-reset">Quitar filtros</button>
-  </div>
-  <p class="count" id="count" aria-live="polite">Cargando…</p>
-  <p class="disputed-toggle" id="disputed-wrap" hidden><label><input type="checkbox" id="show-disputed"> Mostrar también <span id="disputed-n"></span> en duda (al menos 3 votos 👎 y más 👎 que 👍).</label></p>
-
-  <div class="ranks">
-    <div><h3>Empresas</h3><ol class="rank" id="r-company"></ol></div>
-    <div><h3>Sectores</h3><ol class="rank" id="r-sector"></ol></div>
-    <div><h3>Ubicaciones</h3><ol class="rank" id="r-location"></ol></div>
-  </div>
-
-  <table>
-    <thead><tr><th>Oferta</th><th class="hide-s">Ubicación</th><th class="hide-s">Sector</th><th class="date">Última denuncia</th><th class="num">Denuncias</th><th class="num" title="¿Es verdad que la oferta no indica el salario? Vota en GitHub.">¿Sin salario?</th></tr></thead>
-    <tbody id="rows"></tbody>
-  </table>
-
-  <p class="note"><strong>Votos:</strong> cada oferta tiene una votación en GitHub. Pulsa 👍 o 👎 en la fila para abrirla y vota con una reacción (hace falta una cuenta de GitHub, una por persona). 👍 = la oferta de verdad no indica el salario; 👎 = sí lo indica y la denuncia es un error. Las ofertas con al menos 3 👎 y más 👎 que 👍 se ocultan como «en duda».</p>
-  <p class="note"><strong>Importante:</strong> la lista recoge denuncias recibidas por LinkedIn, no una decisión de LinkedIn ni de ninguna autoridad. Una oferta puede haberse corregido o retirado después. No se guarda ningún dato de quien denuncia.</p>
-  <p class="count">Datos en bruto: <a id="raw" href="data/denunciadas.json">JSON</a>.<span id="updated"></span></p>
-  </section>
 
 
   <footer>Adaptación española de <a href="https://github.com/raizer88/fai-impazzire-hr">fai-impazzire-hr</a> (licencia MIT).</footer>
@@ -481,17 +517,35 @@
   }
   }
 
-  // Pestañas: #instrucciones (por defecto) y #denunciadas.
+  // Pestañas: #denunciadas (por defecto), #manual e #instrucciones (Tampermonkey).
+  const TABS = ['denunciadas', 'manual', 'instrucciones'];
   function showTab() {
-    const id = location.hash === '#denunciadas' ? 'denunciadas' : 'instrucciones';
-    ['instrucciones', 'denunciadas'].forEach((t) => {
+    const h = location.hash.slice(1);
+    const id = TABS.includes(h) ? h : 'denunciadas';
+    TABS.forEach((t) => {
       document.getElementById(t).hidden = t !== id;
       document.getElementById('t-' + t).setAttribute('aria-selected', String(t === id));
     });
     if (id === 'denunciadas') loadList();
-    if (location.hash === '#denunciadas' || location.hash === '#instrucciones') window.scrollTo(0, 0);
+    if (TABS.includes(h)) window.scrollTo(0, 0);
   }
   window.addEventListener('hashchange', showTab);
+
+  // Botones «Copiar» de la denuncia a mano.
+  if (navigator.clipboard && window.isSecureContext) {
+    document.querySelectorAll('button.copy').forEach((b) => {
+      b.hidden = false;
+      b.addEventListener('click', async () => {
+        const st = document.querySelector('#manual .copy-status');
+        try {
+          await navigator.clipboard.writeText(document.getElementById(b.dataset.copy).textContent.trim());
+          st.textContent = 'Copiado.';
+        } catch (e) {
+          st.textContent = 'No se pudo copiar: selecciónalo y cópialo a mano.';
+        }
+      });
+    });
+  }
   showTab();
 </script>
 </body>
