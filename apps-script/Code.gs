@@ -3,7 +3,7 @@
  *
  * Cada 15 minutos lee en Gmail los correos "Report Illegal Content [Case: …]" de
  * @cs.linkedin.com, saca el enlace de la oferta y el número de caso, y actualiza
- * data/denunciadas.json en GitHub (mismo formato que tools/import_reports.py).
+ * data/denunciadas.json en GitHub.
  * La página denunciadas.html lee ese archivo.
  *
  * Propiedades del script (Configuración del proyecto → Propiedades del script):

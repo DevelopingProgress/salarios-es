@@ -25,14 +25,3 @@ Spain, and only emails from `@cs.linkedin.com` count. Case numbers are stored ha
 Logs: **Executions** in the left menu. Each run that finds new reports makes one commit.
 To remove a job from the list, delete it from `data/denunciadas.json` (processed emails get
 the Gmail label `salarios-importado` and are not read again).
-
-## Older reports in Proton Mail
-
-Reports sent to the old Proton address can be added by hand with
-[`tools/import_reports.py`](../tools/import_reports.py), which writes the same file:
-
-1. Download the [Proton Mail Export Tool](https://proton.me/support/proton-mail-export-tool)
-   (free), log in, choose **Backup**.
-2. `python3 tools/import_reports.py <export folder>` then commit `data/denunciadas.json`.
-
-Running it again on the same export adds nothing, so overlapping exports are fine.
