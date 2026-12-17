@@ -90,6 +90,14 @@
   .tabs a { padding: 10px 16px; text-decoration: none; color: var(--muted); font-weight: 600;
     border-bottom: 3px solid transparent; margin-bottom: -1px; }
   .tabs a[aria-selected="true"] { color: var(--accent); border-bottom-color: var(--accent); }
+  td.votes { white-space: nowrap; text-align: right; }
+  a.vb { display: inline-block; font-size: 14px; padding: 1px 8px; margin-left: 4px; border-radius: 999px; text-decoration: none;
+    border: 1px solid var(--border); color: var(--text); font-variant-numeric: tabular-nums; }
+  a.vb:hover, a.vb:focus-visible { border-color: var(--accent); background: var(--accent-soft); }
+  tr.disputed td { opacity: .6; }
+  .badge { display: inline-block; font-size: 12px; font-weight: 700; color: var(--warn); background: var(--warn-soft);
+    border-radius: 999px; padding: 0 8px; margin-left: 6px; }
+  .disputed-toggle { font-size: 15px; color: var(--muted); margin: 0 0 8px; }
   footer { margin-top: 56px; color: var(--muted); font-size: 14px; }
 </style>
 </head>
@@ -217,6 +225,7 @@
     <button type="button" class="btn" id="f-reset">Quitar filtros</button>
   </div>
   <p class="count" id="count" aria-live="polite">Cargando…</p>
+  <p class="disputed-toggle" id="disputed-wrap" hidden><label><input type="checkbox" id="show-disputed"> Mostrar también <span id="disputed-n"></span> en duda (al menos 3 votos 👎 y más 👎 que 👍).</label></p>
 
   <div class="ranks">
     <div><h3>Empresas</h3><ol class="rank" id="r-company"></ol></div>
@@ -225,10 +234,11 @@
   </div>
 
   <table>
-    <thead><tr><th>Oferta</th><th class="hide-s">Ubicación</th><th class="hide-s">Sector</th><th class="date">Última denuncia</th><th class="num">Denuncias</th></tr></thead>
+    <thead><tr><th>Oferta</th><th class="hide-s">Ubicación</th><th class="hide-s">Sector</th><th class="date">Última denuncia</th><th class="num">Denuncias</th><th class="num" title="¿Es verdad que la oferta no indica el salario? Vota en GitHub.">¿Sin salario?</th></tr></thead>
     <tbody id="rows"></tbody>
   </table>
 
+  <p class="note"><strong>Votos:</strong> cada oferta tiene una votación en GitHub. Pulsa 👍 o 👎 en la fila para abrirla y vota con una reacción (hace falta una cuenta de GitHub, una por persona). 👍 = la oferta de verdad no indica el salario; 👎 = sí lo indica y la denuncia es un error. Las ofertas con al menos 3 👎 y más 👎 que 👍 se ocultan como «en duda».</p>
   <p class="note"><strong>Importante:</strong> la lista recoge denuncias recibidas por LinkedIn, no una decisión de LinkedIn ni de ninguna autoridad. Una oferta puede haberse corregido o retirado después. No se guarda ningún dato de quien denuncia.</p>
   <p class="count">Datos en bruto: <a id="raw" href="data/denunciadas.json">JSON</a>.<span id="updated"></span></p>
   </section>
@@ -258,6 +268,11 @@
 
   // Lo actualiza apps-script/Code.gs a partir de los correos de confirmación de LinkedIn.
   const ENDPOINT = 'data/denunciadas.json';
+  // Votos: reacciones en los issues con la etiqueta «votos» que abre .github/workflows/votos.yml.
+  const VOTES_API = 'https://api.github.com/repos/developingprogress/salarios-es/issues?labels=votos&state=all&per_page=100&page=';
+  const VOTES_BOT = 'github-actions[bot]'; // solo cuentan los issues que abre el workflow
+  const DISPUTE_MIN = 3;
+  let votes = {}; // id de oferta -> { url, up, down }
 
   const $ = (id) => document.getElementById(id);
   const rowsEl = $('rows');
@@ -313,9 +328,16 @@
     });
   }
 
+  function disputed(j) {
+    const v = votes[j.id];
+    return Boolean(v && v.down >= DISPUTE_MIN && v.down > v.up);
+  }
+
   function filtered(except) {
     const q = qEl.value.trim().toLowerCase();
+    const showDisputed = $('show-disputed').checked;
     return jobs.filter((j) => {
+      if (!showDisputed && disputed(j)) return false;
       if (q && !String(j.title || '').toLowerCase().includes(q)) return false;
       return FILTERS.every((f) => {
         if (f.key === except || !f.sel.value) return true;
@@ -365,6 +387,7 @@
       a.target = '_blank';
       a.rel = 'noopener nofollow';
       td.append(a);
+      if (disputed(j)) td.append(el('span', 'en duda', 'badge'));
       if (j.company) { td.append(el('br'), el('span', j.company, 'company')); }
       const d = new Date(j.last);
       tr.append(
@@ -372,17 +395,65 @@
         el('td', j.location || '—', 'hide-s' + (j.location ? '' : ' muted')),
         el('td', j.sector || '—', 'hide-s' + (j.sector ? '' : ' muted')),
         el('td', isNaN(d) ? '' : fmt.format(d), 'date'),
-        el('td', String(j.count || 1), 'num')
+        el('td', String(j.count || 1), 'num'),
+        voteCell(j)
       );
+      if (disputed(j)) tr.className = 'disputed';
       return tr;
     }));
     const n = (k) => nf.format(k) + (k === 1 ? ' oferta' : ' ofertas');
     const active = qEl.value.trim() || FILTERS.some((f) => f.sel.value);
     countEl.textContent = !jobs.length ? 'Todavía no hay ofertas en la lista.'
-      : active ? 'Mostrando ' + list.length + ' de ' + n(jobs.length) + '.' : 'Mostrando ' + n(jobs.length) + '.';
+      : list.length !== jobs.length ? 'Mostrando ' + list.length + ' de ' + n(jobs.length) + '.' : 'Mostrando ' + n(jobs.length) + '.';
     $('f-reset').hidden = !active;
+    const nd = jobs.filter(disputed).length;
+    $('disputed-wrap').hidden = !nd;
+    $('disputed-n').textContent = nd === 1 ? '1 oferta' : nf.format(nd) + ' ofertas';
+  }
+
+  function voteCell(j) {
+    const td = el('td', null, 'votes');
+    const v = votes[j.id];
+    if (!v) { td.append(el('span', '—', 'muted')); td.title = 'La votación se abre en menos de una hora.'; return td; }
+    [['👍', v.up, 'No indica el salario'], ['👎', v.down, 'Sí indica el salario']].forEach(([icon, n, label]) => {
+      const a = el('a', icon + ' ' + nf.format(n), 'vb');
+      a.href = v.url;
+      a.target = '_blank';
+      a.rel = 'noopener';
+      a.title = label + ': ' + n + '. Vota en GitHub con una reacción.';
+      td.append(a);
+    });
+    return td;
+  }
+
+  // Recuentos desde la API pública de GitHub (60 peticiones/hora por IP: se guardan 5 min).
+  async function loadVotes() {
+    const KEY = 'salarios-votes-v1';
+    try {
+      const c = JSON.parse(sessionStorage.getItem(KEY) || 'null');
+      if (c && Date.now() - c.t < 300000) { votes = c.v; return; }
+    } catch (e) { /* sin caché */ }
+    const out = {};
+    try {
+      for (let page = 1; page <= 20; page++) {
+        const r = await fetch(VOTES_API + page, { headers: { Accept: 'application/vnd.github+json' } });
+        if (!r.ok) throw new Error(r.status);
+        const list = await r.json();
+        list.forEach((is) => {
+          const m = String(is.body || '').match(/<!-- job:(\d{6,20}) -->/);
+          if (!m || !is.user || is.user.login !== VOTES_BOT || out[m[1]]) return;
+          if (!/^https:\/\/github\.com\//.test(is.html_url)) return;
+          const re = is.reactions || {};
+          out[m[1]] = { url: is.html_url, up: Number(re['+1']) || 0, down: Number(re['-1']) || 0 };
+        });
+        if (list.length < 100) break;
+      }
+      votes = out;
+      try { sessionStorage.setItem(KEY, JSON.stringify({ t: Date.now(), v: out })); } catch (e) { /* ignora */ }
+    } catch (e) { /* sin votos: la lista se muestra igual */ }
   }
   qEl.addEventListener('input', render);
+  $('show-disputed').addEventListener('change', render);
   FILTERS.forEach((f) => f.sel.addEventListener('change', render));
   $('f-reset').addEventListener('click', () => {
     qEl.value = '';
@@ -398,9 +469,8 @@
     countEl.textContent = 'La lista aún no está conectada.';
   } else {
     document.getElementById('raw').href = ENDPOINT;
-    fetch(ENDPOINT, { cache: 'no-cache' })
-      .then((r) => r.json())
-      .then((data) => {
+    Promise.all([fetch(ENDPOINT, { cache: 'no-cache' }).then((r) => r.json()), loadVotes()])
+      .then(([data]) => {
         jobs = (data.jobs || []).filter((j) => /^\d{6,20}$/.test(String(j.id)));
         fillSelects();
         render();
