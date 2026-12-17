@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T18:21:48Z",
+ "updated": "2026-12-17T18:27:20Z",
  "total": 36,
  "jobs": [
   {
@@ -14,6 +14,20 @@
    "count": 1,
    "cases": [
     "0c9579e05e863a54"
+   ],
+   "reports": [
+    {
+     "case": "261217-019059",
+     "reported": "2026-12-17T17:42:41Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-17T17:42:41Z",
+     "sig": "dabbf2d443003b73"
+    }
    ]
   },
   {
@@ -28,6 +42,20 @@
    "count": 1,
    "cases": [
     "2fe668c11c6875c4"
+   ],
+   "reports": [
+    {
+     "case": "261217-019043",
+     "reported": "2026-12-17T17:42:03Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-17T17:42:03Z",
+     "sig": "9680a7f564a9bf94"
+    }
    ]
   },
   {
@@ -42,6 +70,20 @@
    "count": 1,
    "cases": [
     "a500f0aa7e492d57"
+   ],
+   "reports": [
+    {
+     "case": "261217-019029",
+     "reported": "2026-12-17T17:41:19Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-17T17:41:19Z",
+     "sig": "4260abe9ef7cfe78"
+    }
    ]
   },
   {
@@ -56,6 +98,20 @@
    "count": 1,
    "cases": [
     "0e26d451110e1d90"
+   ],
+   "reports": [
+    {
+     "case": "261217-019006",
+     "reported": "2026-12-17T17:40:36Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-17T17:40:36Z",
+     "sig": "f8ecaf33f3cfd2ef"
+    }
    ]
   },
   {
@@ -70,6 +126,20 @@
    "count": 1,
    "cases": [
     "c6879db1a3aef7c5"
+   ],
+   "reports": [
+    {
+     "case": "261217-018779",
+     "reported": "2026-12-17T17:33:06Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-17T17:33:06Z",
+     "sig": "d428b8cc479459f4"
+    }
    ]
   },
   {
@@ -84,6 +154,20 @@
    "count": 1,
    "cases": [
     "66e3755cdd101c98"
+   ],
+   "reports": [
+    {
+     "case": "261217-018756",
+     "reported": "2026-12-17T17:32:26Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-17T17:32:26Z",
+     "sig": "5cd4e9460aee1a52"
+    }
    ]
   },
   {
@@ -98,6 +182,20 @@
    "count": 1,
    "cases": [
     "4f94878fadf7af15"
+   ],
+   "reports": [
+    {
+     "case": "261217-018716",
+     "reported": "2026-12-17T17:31:22Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-17T17:31:22Z",
+     "sig": "d0c358ff93d61d00"
+    }
    ]
   },
   {
@@ -112,6 +210,20 @@
    "count": 1,
    "cases": [
     "56976062d2a63d6b"
+   ],
+   "reports": [
+    {
+     "case": "261217-018694",
+     "reported": "2026-12-17T17:30:44Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-17T17:30:44Z",
+     "sig": "5684d6e5d75a6684"
+    }
    ]
   },
   {
@@ -126,6 +238,20 @@
    "count": 1,
    "cases": [
     "1b8a77336abd00b5"
+   ],
+   "reports": [
+    {
+     "case": "261217-018661",
+     "reported": "2026-12-17T17:29:49Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-17T17:29:49Z",
+     "sig": "140af1178d4e68f6"
+    }
    ]
   },
   {
@@ -143,7 +269,21 @@
    ],
    "info_err": "view 429, guest 429",
    "info_tries": 3,
-   "info_next": "2026-12-17T19:21:48Z"
+   "info_next": "2026-12-17T19:21:48Z",
+   "reports": [
+    {
+     "case": "261217-018633",
+     "reported": "2026-12-17T17:28:58Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-17T17:28:58Z",
+     "sig": "8748adf3eac86b57"
+    }
+   ]
   },
   {
    "id": "4503468753",
@@ -157,6 +297,20 @@
    "count": 1,
    "cases": [
     "0674e781340b5b67"
+   ],
+   "reports": [
+    {
+     "case": "261217-017785",
+     "reported": "2026-12-17T17:00:29Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-17T17:00:29Z",
+     "sig": "1af0229368715164"
+    }
    ]
   },
   {
@@ -171,6 +325,20 @@
    "count": 1,
    "cases": [
     "bed2e800ff6357f8"
+   ],
+   "reports": [
+    {
+     "case": "261217-017744",
+     "reported": "2026-12-17T16:59:36Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-17T16:59:36Z",
+     "sig": "ddc90d481df28eae"
+    }
    ]
   },
   {
@@ -185,6 +353,20 @@
    "count": 1,
    "cases": [
     "35ca6f0046ada979"
+   ],
+   "reports": [
+    {
+     "case": "261217-017733",
+     "reported": "2026-12-17T16:59:20Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-17T16:59:20Z",
+     "sig": "086ab9d71fef88aa"
+    }
    ]
   },
   {
@@ -199,6 +381,20 @@
    "count": 1,
    "cases": [
     "2fb42e0767bf992d"
+   ],
+   "reports": [
+    {
+     "case": "261217-017715",
+     "reported": "2026-12-17T16:58:54Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-17T16:58:54Z",
+     "sig": "17b5ba19170af33c"
+    }
    ]
   },
   {
@@ -213,6 +409,20 @@
    "count": 1,
    "cases": [
     "2a38f8c6dfe5b38c"
+   ],
+   "reports": [
+    {
+     "case": "261217-017589",
+     "reported": "2026-12-17T16:55:04Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-17T16:55:04Z",
+     "sig": "d2101ce6e5748c6f"
+    }
    ]
   },
   {
@@ -227,6 +437,20 @@
    "count": 1,
    "cases": [
     "e2537d78bf62d352"
+   ],
+   "reports": [
+    {
+     "case": "261217-014291",
+     "reported": "2026-12-17T15:15:19Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-17T15:15:19Z",
+     "sig": "594368655e38c065"
+    }
    ]
   },
   {
@@ -242,6 +466,32 @@
    "cases": [
     "02a631ed4d501799",
     "f2c02b339189efb8"
+   ],
+   "reports": [
+    {
+     "case": "261216-030416",
+     "reported": "2026-12-17T02:01:27Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-17T02:01:27Z",
+     "sig": "58619f31f96f9f87"
+    },
+    {
+     "case": "261217-007543",
+     "reported": "2026-12-17T11:21:20Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-17T11:21:20Z",
+     "sig": "acf27173a552bf68"
+    }
    ]
   },
   {
@@ -256,6 +506,20 @@
    "count": 1,
    "cases": [
     "b83e2cecc1cd0b77"
+   ],
+   "reports": [
+    {
+     "case": "261217-007509",
+     "reported": "2026-12-17T11:20:28Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-17T11:20:28Z",
+     "sig": "1105f14087b1dd6e"
+    }
    ]
   },
   {
@@ -271,6 +535,32 @@
    "cases": [
     "96aa61a13eac4479",
     "950b3eb8021cc09b"
+   ],
+   "reports": [
+    {
+     "case": "261216-030388",
+     "reported": "2026-12-17T02:00:07Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-17T02:00:07Z",
+     "sig": "d9e5b73f5defe6d2"
+    },
+    {
+     "case": "261217-007448",
+     "reported": "2026-12-17T11:18:17Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-17T11:18:17Z",
+     "sig": "2640099e94610fc0"
+    }
    ]
   },
   {
@@ -286,6 +576,32 @@
    "cases": [
     "962cd28b8f1d7e0e",
     "686ff843776a2101"
+   ],
+   "reports": [
+    {
+     "case": "261216-030359",
+     "reported": "2026-12-17T01:58:41Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-17T01:58:41Z",
+     "sig": "0bdf60e583157518"
+    },
+    {
+     "case": "261217-007429",
+     "reported": "2026-12-17T11:17:27Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-17T11:17:27Z",
+     "sig": "ee307d4693a553c0"
+    }
    ]
   },
   {
@@ -300,6 +616,20 @@
    "count": 1,
    "cases": [
     "697c66536275cadb"
+   ],
+   "reports": [
+    {
+     "case": "261217-007407",
+     "reported": "2026-12-17T11:16:31Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-17T11:16:31Z",
+     "sig": "61d5cab03d72680f"
+    }
    ]
   },
   {
@@ -314,6 +644,20 @@
    "count": 1,
    "cases": [
     "a644ba2fa4f103a1"
+   ],
+   "reports": [
+    {
+     "case": "261217-007376",
+     "reported": "2026-12-17T11:15:26Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-17T11:15:26Z",
+     "sig": "622fbfcfe20b08a3"
+    }
    ]
   },
   {
@@ -328,6 +672,20 @@
    "count": 1,
    "cases": [
     "93ccae32cf71651a"
+   ],
+   "reports": [
+    {
+     "case": "261217-007348",
+     "reported": "2026-12-17T11:14:18Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-17T11:14:18Z",
+     "sig": "b7de8256f7b884fc"
+    }
    ]
   },
   {
@@ -342,6 +700,20 @@
    "count": 1,
    "cases": [
     "18a1dc0b63a1dfe5"
+   ],
+   "reports": [
+    {
+     "case": "261217-007306",
+     "reported": "2026-12-17T11:12:58Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-17T11:12:58Z",
+     "sig": "f1e627d70bc21019"
+    }
    ]
   },
   {
@@ -356,6 +728,20 @@
    "count": 1,
    "cases": [
     "e2f05d6c84960679"
+   ],
+   "reports": [
+    {
+     "case": "261217-002297",
+     "reported": "2026-12-17T07:56:56Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-17T07:56:56Z",
+     "sig": "ec05512f308a1e8b"
+    }
    ]
   },
   {
@@ -370,6 +756,20 @@
    "count": 1,
    "cases": [
     "b3ff0d34cc558b59"
+   ],
+   "reports": [
+    {
+     "case": "261217-001911",
+     "reported": "2026-12-17T07:36:37Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-17T07:36:37Z",
+     "sig": "ae8a29c51b21d24c"
+    }
    ]
   },
   {
@@ -384,6 +784,20 @@
    "count": 1,
    "cases": [
     "94361892d2aa38dc"
+   ],
+   "reports": [
+    {
+     "case": "261216-030730",
+     "reported": "2026-12-17T02:22:49Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-17T02:22:49Z",
+     "sig": "db57f074a41e3e19"
+    }
    ]
   },
   {
@@ -401,7 +815,21 @@
    ],
    "info_tries": 2,
    "info_next": "2026-12-17T02:46:46Z",
-   "info_err": "view 429, guest 429"
+   "info_err": "view 429, guest 429",
+   "reports": [
+    {
+     "case": "261216-030573",
+     "reported": "2026-12-17T02:11:02Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-17T02:11:02Z",
+     "sig": "1a142706103dfce5"
+    }
+   ]
   },
   {
    "id": "4503094166",
@@ -415,6 +843,20 @@
    "count": 1,
    "cases": [
     "3955662e799f56b6"
+   ],
+   "reports": [
+    {
+     "case": "261216-030401",
+     "reported": "2026-12-17T02:00:49Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-17T02:00:49Z",
+     "sig": "4dae1f12738c3da5"
+    }
    ]
   },
   {
@@ -432,7 +874,21 @@
    ],
    "info_tries": 3,
    "info_next": "2026-12-17T03:16:48Z",
-   "info_err": "view 429, guest 429"
+   "info_err": "view 429, guest 429",
+   "reports": [
+    {
+     "case": "261216-030377",
+     "reported": "2026-12-17T01:59:19Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-17T01:59:19Z",
+     "sig": "cd017757d65be09f"
+    }
+   ]
   },
   {
    "id": "4499701763",
@@ -446,6 +902,20 @@
    "count": 1,
    "cases": [
     "b78f22063b54c5be"
+   ],
+   "reports": [
+    {
+     "case": "261216-030247",
+     "reported": "2026-12-17T01:51:06Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-17T01:51:06Z",
+     "sig": "ebad3bd0b485cf4c"
+    }
    ]
   },
   {
@@ -460,6 +930,20 @@
    "count": 1,
    "cases": [
     "0adab14898cbf84b"
+   ],
+   "reports": [
+    {
+     "case": "261216-029640",
+     "reported": "2026-12-17T01:05:44Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-17T01:05:44Z",
+     "sig": "ac6ff4a6b47c1c6b"
+    }
    ]
   },
   {
@@ -474,6 +958,20 @@
    "count": 1,
    "cases": [
     "b456ebbfffa16d83"
+   ],
+   "reports": [
+    {
+     "case": "261216-029614",
+     "reported": "2026-12-17T01:04:25Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-17T01:04:25Z",
+     "sig": "736ffdefe5b5d91d"
+    }
    ]
   },
   {
@@ -488,7 +986,21 @@
     "a4f76221d8b6a1f1"
    ],
    "location": "Madrid",
-   "sector": "Asuntos exteriores"
+   "sector": "Asuntos exteriores",
+   "reports": [
+    {
+     "case": "261216-029506",
+     "reported": "2026-12-17T00:58:03Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-17T00:58:03Z",
+     "sig": "0c5c76236a9da9ae"
+    }
+   ]
   },
   {
    "id": "4503231287",
@@ -502,7 +1014,21 @@
     "46989bdae9586617"
    ],
    "location": "Madrid",
-   "sector": "Servicios de investigación"
+   "sector": "Servicios de investigación",
+   "reports": [
+    {
+     "case": "261216-029388",
+     "reported": "2026-12-17T00:50:12Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-17T00:50:12Z",
+     "sig": "c6d909a0e6cf4d25"
+    }
+   ]
   },
   {
    "id": "4499383729",
@@ -516,7 +1042,21 @@
     "13a3a02ff7bd8e6f"
    ],
    "location": "Valencia/València",
-   "sector": "Comercio al por menor"
+   "sector": "Comercio al por menor",
+   "reports": [
+    {
+     "case": "261216-029277",
+     "reported": "2026-12-17T00:41:06Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-17T00:41:06Z",
+     "sig": "b46e2b2760d12c4c"
+    }
+   ]
   }
  ]
 }

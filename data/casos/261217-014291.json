@@ -1,0 +1,24 @@
+{
+ "case": "261217-014291",
+ "job": {
+  "id": "4503061435",
+  "url": "https://www.linkedin.com/jobs/view/4503061435/",
+  "title": "Business Analyst",
+  "company": "DIGITAL55"
+ },
+ "reported": "2026-12-17T15:15:19Z",
+ "status": "recibida",
+ "decision": "",
+ "decided": "",
+ "appeal": "",
+ "appeal_result": "",
+ "messages": [
+  {
+   "date": "2026-12-17T15:15:19Z",
+   "from": "linkedin",
+   "auto": true,
+   "subject": "Report Illegal Content [Case: 261217-014291]",
+   "text": "LinkedIn\n\n[enlace]\n\nSubject: Report Illegal Content[261217-014291]\n\nDiscussion Thread\n---------------------------------------------------------------\n\nAuto-Response 12/17/2026 09:15 CST\nThank you for contacting LinkedIn. We’ve received your report. If you’d like to share any files (e.g., PDF documents) in support of your report, you can do that by replying to this email.\n\nLinkedIn Regulatory Escalations\n\nMember 12/17/2026 09:15 CST\nURL of the content: https://www.linkedin.com/jobs/view/4503061435/\nWhere is this illegal?: Spain\nSelect the category of illegal content: Other\nAre there other details you think we should know?: Real decreto-ley 39/2026\nBy checking this box, I confirm that my allegations are accurate and complete*: Yes\n\n© 2017 LinkedIn Corporation, 1000 West Maude Avenue, Sunnyvale, CA 94085.\nLinkedIn and the LinkedIn logo are registered trademarks of LinkedIn.\n\n[---002:000800:08138---]"
+  }
+ ]
+}
