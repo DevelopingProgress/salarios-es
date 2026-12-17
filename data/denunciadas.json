@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T02:11:47Z",
+ "updated": "2026-12-17T02:16:48Z",
  "total": 12,
  "jobs": [
   {
@@ -15,8 +15,9 @@
    "cases": [
     "ffee2bfbc528b755"
    ],
-   "info_tries": 1,
-   "info_next": "2026-12-17T02:26:47Z"
+   "info_tries": 2,
+   "info_next": "2026-12-17T02:46:46Z",
+   "info_err": "view 429, guest 429"
   },
   {
    "id": "4503236410",
@@ -35,34 +36,30 @@
   {
    "id": "4503094166",
    "url": "https://www.linkedin.com/jobs/view/4503094166/",
-   "title": "",
-   "company": "",
-   "location": "",
-   "sector": "",
+   "title": "Senior Azure DevOps Engineer",
+   "company": "hiberus",
+   "location": "Comunidad Valenciana / Comunitat Valenciana, España",
+   "sector": "Servicios y consultoría de TI",
    "first": "2026-12-17T02:00:49Z",
    "last": "2026-12-17T02:00:49Z",
    "count": 1,
    "cases": [
     "3955662e799f56b6"
-   ],
-   "info_tries": 2,
-   "info_next": "2026-12-17T02:36:08Z"
+   ]
   },
   {
    "id": "4501178225",
    "url": "https://www.linkedin.com/jobs/view/4501178225/",
-   "title": "",
-   "company": "",
-   "location": "",
-   "sector": "",
+   "title": "Technical Lead - Advanced Analytics & MLOps (m/f/d)",
+   "company": "ZF Group",
+   "location": "Barcelona",
+   "sector": "Fabricación de vehículos de motor",
    "first": "2026-12-17T02:00:07Z",
    "last": "2026-12-17T02:00:07Z",
    "count": 1,
    "cases": [
     "96aa61a13eac4479"
-   ],
-   "info_tries": 2,
-   "info_next": "2026-12-17T02:36:08Z"
+   ]
   },
   {
    "id": "4503221208",
@@ -77,8 +74,9 @@
    "cases": [
     "fa96c276c7f601b7"
    ],
-   "info_tries": 2,
-   "info_next": "2026-12-17T02:36:08Z"
+   "info_tries": 3,
+   "info_next": "2026-12-17T03:16:48Z",
+   "info_err": "view 429, guest 429"
   },
   {
    "id": "4496120139",
@@ -167,16 +165,16 @@
   {
    "id": "4499383729",
    "url": "https://www.linkedin.com/jobs/view/4499383729/",
-   "title": "",
-   "company": "",
+   "title": "Técnico/a de selección",
+   "company": "SKLUM",
    "first": "2026-12-17T00:41:06Z",
    "last": "2026-12-17T00:41:06Z",
    "count": 1,
    "cases": [
     "13a3a02ff7bd8e6f"
    ],
-   "info_tries": 4,
-   "info_next": "2026-12-17T04:06:08Z"
+   "location": "Valencia/València",
+   "sector": "Comercio al por menor"
   }
  ]
 }
