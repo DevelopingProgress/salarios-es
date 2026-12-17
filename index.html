@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ofertas de LinkedIn sin salario denunciadas en España</title>
+<title>Salario Claro · Ofertas de LinkedIn sin salario denunciadas en España</title>
 <meta name="description" content="Guía para instalar Tampermonkey y el script que rellena la denuncia de ofertas de LinkedIn sin salario en España.">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#0a66c2">
@@ -11,7 +11,7 @@
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="Salarios ES">
+<meta name="apple-mobile-web-app-title" content="Salario Claro">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <style>
   :root {
@@ -93,6 +93,10 @@
   .rb { height: 6px; border-radius: 0 4px 4px 0; background: var(--accent); margin-top: 3px; min-width: 2px; }
   .empty { color: var(--muted); font-size: 14px; }
   .muted { color: var(--muted); }
+  .topbar { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 0 0 18px; }
+  .brand { display: inline-flex; align-items: center; gap: 10px; margin: 0; font-size: 1.15rem; font-weight: 800;
+    letter-spacing: -.01em; color: var(--text); text-decoration: none; }
+  .brand img { border-radius: 7px; }
   .tabs { display: flex; gap: 4px; border-bottom: 1px solid var(--border); margin: 0 0 32px; }
   .tabs a { padding: 10px 16px; text-decoration: none; color: var(--muted); font-weight: 600;
     border-bottom: 3px solid transparent; margin-bottom: -1px; }
@@ -116,6 +120,8 @@
   /* Móvil y tableta: barra fija arriba con cuatro botones iguales. */
   @media (max-width: 899px) {
     main { padding-top: 0; }
+    .topbar { margin: 10px 0 8px; }
+    .brand { font-size: 1.05rem; }
     .tabs { position: sticky; top: 0; z-index: 20; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0;
       margin: 0 -28px 24px; padding: 0; background: var(--bg); border-bottom: 1px solid var(--border);
       box-shadow: 0 2px 8px rgba(0,0,0,.06); }
@@ -217,6 +223,9 @@
 </head>
 <body>
 <main>
+  <div class="topbar">
+    <a class="brand" href="#denunciadas"><img src="icons/icon.svg" alt="" width="28" height="28"> Salario Claro</a>
+  </div>
   <nav class="tabs" role="tablist">
     <a href="#denunciadas" role="tab" id="t-denunciadas" aria-controls="denunciadas" aria-selected="true"><span class="tab-ico" aria-hidden="true">📋</span><span class="tab-l">Ofertas denunciadas</span><span class="tab-s">Ofertas</span></a>
     <a href="#manual" role="tab" id="t-manual" aria-controls="manual" aria-selected="false"><span class="tab-ico" aria-hidden="true">✍️</span><span class="tab-l">Denunciar a mano</span><span class="tab-s">A mano</span></a>
@@ -408,7 +417,8 @@
   <section class="install" id="app" role="tabpanel" aria-labelledby="t-app" hidden>
     <h1>Añadir la app a la pantalla de inicio</h1>
     <p>Puedes instalar esta web en el móvil como una aplicación: tendrá su propio icono, se abrirá a pantalla completa y mostrará la última versión de la lista guardada aunque no tengas conexión. No ocupa casi espacio y no pide ningún permiso.</p>
-    <p id="install-wrap" hidden><button type="button" class="btn primary" id="install-btn">Instalar la aplicación</button></p>
+    <p id="install-wrap"><button type="button" class="btn primary" id="install-btn">Instalar la aplicación</button></p>
+    <p id="install-hint" class="muted-s" hidden>Tu navegador no ha ofrecido la instalación directa: puede que la app ya esté instalada (búscala en el menú de inicio o en tus aplicaciones) o que haya que hacerlo desde su menú. Sigue los pasos de tu sistema.</p>
     <p id="install-done" class="install-done" hidden>✅ Ya estás usando la aplicación instalada.</p>
     <details id="install-android">
       <summary>Android (Chrome, Edge, Samsung Internet)</summary>
@@ -416,8 +426,18 @@
         <li>Abre <strong>developingprogress.github.io/salarios-es</strong> en Chrome.</li>
         <li>Si aparece el botón <strong>Instalar la aplicación</strong> de arriba o un aviso abajo, púlsalo y confirma con <strong>Instalar</strong>.</li>
         <li>Si no, toca el menú <strong>⋮</strong> (arriba a la derecha) y elige <strong>Añadir a pantalla de inicio</strong> o <strong>Instalar aplicación</strong>. En Samsung Internet, el menú es <strong>☰</strong> → <strong>Añadir página a</strong> → <strong>Pantalla de inicio</strong>.</li>
-        <li>Confirma con <strong>Instalar</strong> (o <strong>Añadir</strong>). El icono <strong>Salarios ES</strong> aparece en la pantalla de inicio o en el cajón de aplicaciones.</li>
+        <li>Confirma con <strong>Instalar</strong> (o <strong>Añadir</strong>). El icono <strong>Salario Claro</strong> aparece en la pantalla de inicio o en el cajón de aplicaciones.</li>
       </ol>
+    </details>
+    <details id="install-desktop">
+      <summary>Ordenador (Chrome o Edge en Windows, Mac o Linux)</summary>
+      <ol>
+        <li>Abre la web en Chrome o Edge.</li>
+        <li>Pulsa el botón <strong>Instalar la aplicación</strong> de arriba. También puedes usar el icono de instalar (una pantalla con una flecha) a la derecha de la barra de direcciones.</li>
+        <li>Si no aparece: en Chrome, menú <strong>⋮</strong> → <strong>Transmitir, guardar y compartir</strong> → <strong>Instalar página como aplicación</strong>. En Edge, menú <strong>⋯</strong> → <strong>Aplicaciones</strong> → <strong>Instalar este sitio como una aplicación</strong>.</li>
+        <li>Confirma con <strong>Instalar</strong>. La app aparece en el menú de inicio (Windows) o en Aplicaciones (Mac) y se puede anclar a la barra de tareas.</li>
+      </ol>
+      <p class="muted-s">Firefox y Safari en Mac: Safari 17 o posterior, menú <strong>Archivo</strong> → <strong>Añadir al Dock</strong>. Firefox para ordenador no permite instalar aplicaciones web.</p>
     </details>
     <details id="install-ios">
       <summary>iPhone y iPad (Safari)</summary>
@@ -771,28 +791,37 @@
   }
   window.addEventListener('hashchange', showTab);
 
-  // Instalación como aplicación (PWA). Chrome/Edge en Android avisan con «beforeinstallprompt»;
-  // Safari en iOS no, así que allí solo sirven las instrucciones.
+  // Instalación como aplicación (PWA). Chrome y Edge avisan con «beforeinstallprompt» (entonces el botón abre
+  // su diálogo); Safari y Firefox no, y Chrome tampoco si ya está instalada: el botón muestra entonces los pasos.
+  // El botón solo está en la pestaña #app.
   (function () {
     const standalone = window.matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
-    if (standalone) { $('install-done').hidden = false; return; }
+    if (standalone) { $('install-done').hidden = false; $('install-wrap').hidden = true; return; }
     const ua = navigator.userAgent;
-    if (/iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1)) $('install-ios').open = true;
-    else if (/Android/.test(ua)) $('install-android').open = true;
+    const ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+    const mine = ios ? 'install-ios' : /Android/.test(ua) ? 'install-android' : 'install-desktop';
+    $(mine).open = true;
     let deferred = null;
     window.addEventListener('beforeinstallprompt', (e) => {
       e.preventDefault();
       deferred = e;
-      $('install-wrap').hidden = false;
+      $('install-hint').hidden = true;
     });
-    $('install-btn').addEventListener('click', async () => {
-      if (!deferred) return;
+    async function install() {
+      if (!deferred) {
+        $('install-hint').hidden = false;
+        $(mine).open = true;
+        setTimeout(() => $(mine).scrollIntoView({ block: 'start' }), 50);
+        return;
+      }
       deferred.prompt();
       await deferred.userChoice.catch(() => null);
       deferred = null;
-      $('install-wrap').hidden = true;
+    }
+    $('install-btn').addEventListener('click', install);
+    window.addEventListener('appinstalled', () => {
+      $('install-wrap').hidden = true; $('install-done').hidden = false;
     });
-    window.addEventListener('appinstalled', () => { $('install-wrap').hidden = true; $('install-done').hidden = false; });
   })();
   // El resumen se abre solo en pantallas anchas; en el móvil queda plegado.
   if (window.matchMedia('(min-width: 720px)').matches) $('ranks-wrap').open = true;
