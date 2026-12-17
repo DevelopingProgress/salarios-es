@@ -1,7 +1,69 @@
 {
- "updated": "2026-12-17T17:21:48Z",
- "total": 26,
+ "updated": "2026-12-17T17:31:50Z",
+ "total": 30,
  "jobs": [
+  {
+   "id": "4503468168",
+   "url": "https://www.linkedin.com/jobs/view/4503468168/",
+   "title": "Junior IT Site Reliability Engineer",
+   "company": "Semidynamics",
+   "location": "Barcelona",
+   "sector": "Semiconductores",
+   "first": "2026-12-17T17:31:22Z",
+   "last": "2026-12-17T17:31:22Z",
+   "count": 1,
+   "cases": [
+    "4f94878fadf7af15"
+   ]
+  },
+  {
+   "id": "4494921844",
+   "url": "https://www.linkedin.com/jobs/view/4494921844/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-17T17:30:44Z",
+   "last": "2026-12-17T17:30:44Z",
+   "count": 1,
+   "cases": [
+    "56976062d2a63d6b"
+   ],
+   "info_err": "view 429, guest 429",
+   "info_tries": 1,
+   "info_next": "2026-12-17T17:46:49Z"
+  },
+  {
+   "id": "4501658943",
+   "url": "https://www.linkedin.com/jobs/view/4501658943/",
+   "title": "AI Operations Support Engineer",
+   "company": "PRACYVA",
+   "location": "Barcelona",
+   "sector": "Servicios y consultoría de TI",
+   "first": "2026-12-17T17:29:49Z",
+   "last": "2026-12-17T17:29:49Z",
+   "count": 1,
+   "cases": [
+    "1b8a77336abd00b5"
+   ]
+  },
+  {
+   "id": "4503461249",
+   "url": "https://www.linkedin.com/jobs/view/4503461249/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-17T17:28:58Z",
+   "last": "2026-12-17T17:28:58Z",
+   "count": 1,
+   "cases": [
+    "cf68b462ac0f9949"
+   ],
+   "info_err": "view 429, guest 429",
+   "info_tries": 1,
+   "info_next": "2026-12-17T17:46:48Z"
+  },
   {
    "id": "4503468753",
    "url": "https://www.linkedin.com/jobs/view/4503468753/",
