@@ -139,6 +139,7 @@
       min-height: 56px; padding: 6px 4px; font-size: 13px; line-height: 1.2; text-align: center; white-space: normal;
       border-bottom-width: 3px; -webkit-tap-highlight-color: transparent; }
     .tabs a[aria-selected="true"] { background: var(--accent-soft); }
+    .tabs.no-app { grid-template-columns: repeat(3, minmax(0, 1fr)); }
     .tab-ico { display: block; font-size: 18px; line-height: 1; }
     .tab-l { display: none; }
     .tab-s { display: block; }
@@ -226,7 +227,6 @@
   }
   .install ol { margin: 8px 0 4px; padding-left: 22px; }
   .install li { margin: 6px 0; }
-  .install-done { color: var(--muted); }
   .muted-s { color: var(--muted); font-size: 14px; margin-top: 14px; }
   footer { margin-top: 56px; color: var(--muted); font-size: 14px; }
 </style>
@@ -428,9 +428,7 @@
     <h1>Añadir la app a la pantalla de inicio</h1>
     <p>Puedes instalar esta web en el móvil como una aplicación: tendrá su propio icono, se abrirá a pantalla completa y mostrará la última versión de la lista guardada aunque no tengas conexión. No ocupa casi espacio y no pide ningún permiso.</p>
     <p id="install-wrap" hidden><button type="button" class="btn primary" id="install-btn">Instalar la aplicación</button></p>
-    <p id="install-installed" class="install-done" hidden>✅ La app ya está instalada en este dispositivo. Ábrela desde la pantalla de inicio, el menú Inicio o tus aplicaciones.</p>
-    <p id="install-hint" class="muted-s" hidden>Tu navegador no ofrece ahora la instalación con un clic (pasa en Safari y Firefox, si ya la instalaste, o si cerraste antes el aviso de instalación). Usa los pasos de tu sistema.</p>
-    <p id="install-done" class="install-done" hidden>✅ Ya estás usando la aplicación instalada.</p>
+    <p id="install-hint" class="muted-s" hidden>Tu navegador no ofrece ahora la instalación con un clic (pasa en Safari y Firefox, o si cerraste antes el aviso de instalación). Usa los pasos de tu sistema.</p>
     <details id="install-android">
       <summary>Android (Chrome, Edge, Samsung Internet)</summary>
       <ol>
@@ -805,13 +803,24 @@
   // Instalación como aplicación (PWA). Chrome y Edge envían «beforeinstallprompt» (capturado en <head>):
   // entonces el botón de la pestaña #app abre directamente su diálogo de instalación. Sin ese aviso
   // (Safari, Firefox, app ya instalada o aviso cerrado antes) el botón no se muestra y quedan los pasos.
+  // Si la app ya está instalada (se abre como app, o el navegador dice que lo está), la pestaña desaparece.
+  let tabsReady = false;
+  function hideAppTab() {
+    const i = TABS.indexOf('app');
+    if (i < 0) return;
+    TABS.splice(i, 1);
+    $('t-app').hidden = true;
+    $('app').hidden = true;
+    document.querySelector('nav.tabs').classList.add('no-app');
+    if (location.hash === '#app') { history.replaceState(null, '', '#denunciadas'); if (tabsReady) showTab(); }
+  }
   (function () {
     const standalone = window.matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
-    if (standalone) { $('install-done').hidden = false; return; }
+    if (standalone) { hideAppTab(); return; }
     const ua = navigator.userAgent;
     const ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
     $(ios ? 'install-ios' : /Android/.test(ua) ? 'install-android' : 'install-desktop').open = true;
-    function ready() { $('install-wrap').hidden = false; $('install-hint').hidden = true; $('install-installed').hidden = true; }
+    function ready() { $('install-wrap').hidden = false; $('install-hint').hidden = true; }
     if (window.__bip) ready();
     window.addEventListener('bip-ready', ready);
     $('install-btn').addEventListener('click', async () => {
@@ -823,14 +832,15 @@
       $('install-wrap').hidden = true;
       if (!choice || choice.outcome !== 'accepted') $('install-hint').hidden = false;
     });
-    window.addEventListener('appinstalled', () => { $('install-wrap').hidden = true; $('install-installed').hidden = false; });
+    window.addEventListener('appinstalled', hideAppTab);
     // Si tras cargar no ha llegado el aviso, se explica por qué (y si consta como instalada, se dice).
     window.addEventListener('load', () => setTimeout(async () => {
       if (window.__bip) return;
-      let installed = false;
-      try { installed = navigator.getInstalledRelatedApps && (await navigator.getInstalledRelatedApps()).length > 0; } catch (err) {}
-      $(installed ? 'install-installed' : 'install-hint').hidden = false;
+      $('install-hint').hidden = false;
     }, 2500));
+    if (navigator.getInstalledRelatedApps) {
+      navigator.getInstalledRelatedApps().then((apps) => { if (apps.length) hideAppTab(); }).catch(() => {});
+    }
   })();
   // El resumen se abre solo en pantallas anchas; en el móvil queda plegado.
   if (window.matchMedia('(min-width: 720px)').matches) $('ranks-wrap').open = true;
@@ -851,6 +861,7 @@
     });
   }
   showTab();
+  tabsReady = true;
 </script>
 <script>
   if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
