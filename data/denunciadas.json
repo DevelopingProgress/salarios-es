@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-17T11:36:50Z",
- "total": 20,
+ "updated": "2026-12-17T15:16:48Z",
+ "total": 21,
  "jobs": [
+  {
+   "id": "4503061435",
+   "url": "https://www.linkedin.com/jobs/view/4503061435/",
+   "title": "Business Analyst",
+   "company": "DIGITAL55",
+   "location": "España",
+   "sector": "Desarrollo de software",
+   "first": "2026-12-17T15:15:19Z",
+   "last": "2026-12-17T15:15:19Z",
+   "count": 1,
+   "cases": [
+    "e2537d78bf62d352"
+   ]
+  },
   {
    "id": "4503236410",
    "url": "https://www.linkedin.com/jobs/view/4503236410/",
