@@ -20,7 +20,8 @@
   [hidden] { display: none !important; }
   body { margin: 0; background: var(--bg); color: var(--text);
     font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
-  main { max-width: 760px; margin: 0 auto; padding: 48px 20px 80px; }
+  html { scrollbar-gutter: stable; }
+  main { max-width: 1040px; margin: 0 auto; padding: 48px 28px 80px; }
   h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 12px; }
   h2 { font-size: 1.3rem; margin: 40px 0 12px; }
   p.lead { color: var(--muted); font-size: 1.1rem; margin: 0 0 28px; }
@@ -98,8 +99,6 @@
   .disputed-toggle { font-size: 15px; color: var(--muted); margin: 0 0 8px; }
 
   /* ---------- Responsive: ordenador, tableta y móvil ---------- */
-  main { transition: max-width .2s; }
-  body.wide main { max-width: 1120px; }
   img, video { max-width: 100%; }
   code, ol.steps, .card { overflow-wrap: anywhere; }
   ol.steps > li { min-width: 0; }
@@ -110,7 +109,7 @@
   @media (max-width: 679px) {
     main { padding-top: 0; }
     .tabs { position: sticky; top: 0; z-index: 20; display: grid; grid-template-columns: repeat(3, 1fr); gap: 0;
-      margin: 0 -20px 24px; padding: 0; background: var(--bg); border-bottom: 1px solid var(--border);
+      margin: 0 -28px 24px; padding: 0; background: var(--bg); border-bottom: 1px solid var(--border);
       box-shadow: 0 2px 8px rgba(0,0,0,.06); }
     .tabs a { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px;
       min-height: 56px; padding: 6px 4px; font-size: 13px; line-height: 1.2; text-align: center; white-space: normal;
@@ -145,7 +144,6 @@
     a.vb { padding: 6px 12px; font-size: 15px; }
   }
   @media (min-width: 900px) { td.date, th.date { white-space: nowrap; } }
-  @media (min-width: 900px) and (max-width: 1100px) { body.wide main { padding-left: 28px; padding-right: 28px; } }
 
   /* Tableta */
   @media (max-width: 899px) and (min-width: 600px) {
@@ -609,7 +607,6 @@
       document.getElementById(t).hidden = t !== id;
       document.getElementById('t-' + t).setAttribute('aria-selected', String(t === id));
     });
-    document.body.classList.toggle('wide', id === 'denunciadas');
     if (id === 'denunciadas') loadList();
     if (TABS.includes(h)) window.scrollTo(0, 0);
   }
