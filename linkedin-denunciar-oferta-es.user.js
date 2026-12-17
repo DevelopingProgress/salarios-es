@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         LinkedIn – Denunciar oferta sin salario (España)
 // @namespace    linkedin-denunciar-oferta-es
-// @version      2.1.3-es.3
+// @version      2.2.0-es.1
 // @description  Botón en la fila "Solicitar / Guardar" de la oferta: abre "Denunciar empleo", elige "Contenido ilegal" y rellena el formulario para España. Se detiene ANTES de enviar.
 // @author       raizer88 (original); adaptación para España
 // @match        *://*.linkedin.com/*
@@ -49,7 +49,7 @@
  * Pannello di configurazione: pulsante "⚙ Config segnalazione" in basso a
  * SINISTRA (o voce nel menu di Tampermonkey). Messaggio ed email sono salvati
  * con GM_setValue/GM_getValue, cioè restano nello storage di Tampermonkey su
- * questo browser. Versione ES: l'email è fissa (salarios@proton.me, costante
+ * questo browser. Versione ES: l'email è fissa (salarios.es.rangos@gmail.com, costante
  * REPORT_EMAIL) e non viene salvata. Se hai attivato la sincronizzazione di Tampermonkey i valori
  * possono essere sincronizzati tra i tuoi dispositivi.
  *
@@ -115,7 +115,7 @@
   const OLD_DEFAULT_MESSAGE =
     "Esta oferta de empleo no indica la retribución inicial del puesto. Desde el 19 de noviembre de 2026, el Real Decreto-ley 39/2026, de 17 de noviembre, que transpone la Directiva (UE) 2023/970 sobre transparencia retributiva, obliga a que las ofertas de empleo incluyan la retribución inicial del puesto (artículo 5, letra g, de la Ley 3/2023, de 28 de febrero, de Empleo).";
   // Correo fijo que se pone siempre en el campo de correo del formulario.
-  const REPORT_EMAIL = 'salarios@proton.me';
+  const REPORT_EMAIL = 'salarios.es.rangos@gmail.com';
   const STORE = { message: 'liDenunciaES.msg', history: 'liDenunciaES.history' };
   const MAX_ATTEMPTS = 5;          // intentos antes de mostrar el error
   const MAX_PER_HOUR = 10;         // formularios rellenados por hora como máximo
@@ -422,7 +422,8 @@
 
     const note = h('div', NOTE_STYLE,
       'El mensaje se guarda en Tampermonkey (GM storage) solo en este ' +
-      'navegador. El correo es siempre ' + REPORT_EMAIL + ' y no se puede cambiar aquí.');
+      'navegador. El correo es siempre ' + REPORT_EMAIL + ' y no se puede cambiar: ' +
+      'las confirmaciones de LinkedIn que llegan ahí se publican en la lista de ofertas denunciadas.');
     const status = h('div',
       'margin-top:12px;padding:8px 10px;border-radius:8px;background:#eef4fb;' +
       'font-size:13px;white-space:pre-wrap;', 'Listo.');
@@ -661,6 +662,35 @@
     more.insertAdjacentElement('afterend', btn);
     return true;
   }
+
+  // ------------------------- correo fijo y bloqueado ------------------------
+  // El campo de correo del formulario queda en solo lectura con REPORT_EMAIL:
+  // si algo lo cambia, se restaura, y se vuelve a comprobar justo antes de "Enviar".
+  let lockedEmailInput = null;
+  function lockEmailField(input) {
+    lockedEmailInput = input;
+    if (input.dataset.tmEmailLocked === '1') return;
+    input.dataset.tmEmailLocked = '1';
+    input.readOnly = true;
+    input.setAttribute('aria-readonly', 'true');
+    input.title = 'Correo fijo: las confirmaciones de LinkedIn se publican en la lista de ofertas denunciadas.';
+    input.style.background = '#f3f2ef';
+    const restore = () => {
+      if (input.value !== REPORT_EMAIL) setNativeValue(input, REPORT_EMAIL);
+    };
+    ['input', 'change', 'blur', 'paste', 'drop'].forEach((ev) =>
+      input.addEventListener(ev, () => setTimeout(restore, 0), true)
+    );
+  }
+  document.addEventListener('click', (ev) => {
+    const input = lockedEmailInput;
+    if (!input || !input.isConnected) return;
+    const b = ev.target && ev.target.closest && ev.target.closest('button');
+    if (!b) return;
+    const dlg = findReportDialog();
+    if (!dlg || !dlg.contains(b) || !dlg.contains(input)) return;
+    if (input.value !== REPORT_EMAIL) setNativeValue(input, REPORT_EMAIL);
+  }, true);
 
   // ------------------------------- dialog -----------------------------------
   function findReportDialog() {
@@ -1051,6 +1081,7 @@
       if (emailInput) {
         await pause(300, 800);
         await fillField(emailInput, cfg.email, 'email');
+        lockEmailField(emailInput);
       } else {
         warnings.push('campo de correo no encontrado en el formulario');
       }
