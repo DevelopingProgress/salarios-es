@@ -174,6 +174,32 @@
     .btn { padding: 10px 16px; }
     p > .btn { margin: 4px 0; }
   }
+  .tiles-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  button.cases-btn { font: inherit; font-size: 15px; font-variant-numeric: tabular-nums; cursor: pointer; background: none;
+    border: 1px solid var(--border); color: var(--accent); border-radius: 999px; padding: 2px 10px; white-space: nowrap; }
+  button.cases-btn:hover, button.cases-btn:focus-visible { border-color: var(--accent); background: var(--accent-soft); }
+  button.cases-btn .chev { display: inline-block; transition: transform .15s; }
+  button.cases-btn[aria-expanded="true"] .chev { transform: rotate(180deg); }
+  tr.cases-row > td { background: var(--accent-soft); padding: 12px; }
+  .cases { display: grid; gap: 10px; }
+  .case { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 10px 14px; }
+  .case-head { display: flex; flex-wrap: wrap; gap: 6px 12px; align-items: baseline; margin-bottom: 6px; }
+  .case-id { font: 600 14px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  .st { display: inline-block; font-size: 12px; font-weight: 700; border-radius: 999px; padding: 1px 9px; }
+  .st-recibida { background: var(--border); color: var(--text); }
+  .st-respondida { background: var(--warn-soft); color: var(--warn); }
+  .st-retirada { background: #dff3e4; color: #1d6b34; }
+  .st-rechazada { background: #fbe3e1; color: #9b2c22; }
+  @media (prefers-color-scheme: dark) { .st-retirada { background: #183522; color: #8fdca6; } .st-rechazada { background: #3b1d1a; color: #f2a59c; } }
+  dl.case-facts { display: grid; grid-template-columns: max-content 1fr; gap: 2px 12px; margin: 0 0 8px; font-size: 14px; }
+  dl.case-facts dt { color: var(--muted); }
+  dl.case-facts dd { margin: 0; }
+  .case a.corr { font-size: 14px; font-weight: 600; }
+  @media (max-width: 599px) { .tiles-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); } dl.case-facts { font-size: 13px; gap: 2px 10px; } }
+  @media (max-width: 899px) {
+    tr.cases-row { padding: 0; border: none; background: none; margin-top: -4px; }
+    tr.cases-row > td { border-radius: 12px; padding: 8px; }
+  }
   footer { margin-top: 56px; color: var(--muted); font-size: 14px; }
 </style>
 </head>
@@ -192,6 +218,12 @@
     <div class="tile"><span class="tv" id="s-jobs">–</span><span class="tl">ofertas</span></div>
     <div class="tile"><span class="tv" id="s-reports">–</span><span class="tl">denuncias</span></div>
     <div class="tile"><span class="tv" id="s-companies">–</span><span class="tl">empresas</span></div>
+  </div>
+  <div class="tiles tiles-4" aria-label="Decisiones de LinkedIn">
+    <div class="tile"><span class="tv" id="s-pending">–</span><span class="tl">sin decisión</span></div>
+    <div class="tile"><span class="tv" id="s-removed">–</span><span class="tl">ofertas retiradas</span></div>
+    <div class="tile"><span class="tv" id="s-rejected">–</span><span class="tl">denuncias rechazadas</span></div>
+    <div class="tile"><span class="tv" id="s-days">–</span><span class="tl">días hasta la decisión (media)</span></div>
   </div>
 
   <div class="filters">
@@ -219,6 +251,7 @@
   </table>
 
   <p class="note"><strong>Votos:</strong> cada oferta tiene una votación en GitHub. Pulsa 👍 o 👎 en la fila para abrirla y vota con una reacción (hace falta una cuenta de GitHub, una por persona). 👍 = la oferta de verdad no indica el salario; 👎 = sí lo indica y la denuncia es un error. Las ofertas con al menos 3 👎 y más 👎 que 👍 se ocultan como «en duda».</p>
+  <p class="note"><strong>Seguimiento:</strong> pulsa el número de denuncias de una oferta para ver cada denuncia: número de caso de LinkedIn, fechas, tiempo transcurrido, estado, decisión y recurso, con un enlace a toda la correspondencia (sin datos personales). El estado se deduce de los correos de LinkedIn; si un correo no deja clara la decisión, aparece como «LinkedIn ha respondido» y puedes leerlo entero.</p>
   <p class="note"><strong>Importante:</strong> la lista recoge denuncias recibidas por LinkedIn, no una decisión de LinkedIn ni de ninguna autoridad. Una oferta puede haberse corregido o retirado después. No se guarda ningún dato de quien denuncia.</p>
   <p><a class="btn primary" href="#manual">Denunciar una oferta</a> <a class="btn" href="#instrucciones">Instalar el script automático</a></p>
   <p class="count">Datos en bruto: <a id="raw" href="data/denunciadas.json">JSON</a>.<span id="updated"></span></p>
@@ -493,6 +526,7 @@
     $('s-reports').textContent = nf.format(list.reduce((s, j) => s + (Number(j.count) || 1), 0));
     $('s-companies').textContent = nf.format(new Set(list.map((j) => val(j, 'company')).filter(Boolean)).size);
     FILTERS.forEach((f) => renderRank(f, list));
+    decisionStats(list);
 
     rowsEl.replaceChildren(...list.map((j) => {
       const tr = el('tr');
@@ -510,13 +544,16 @@
         el('td', j.location || '—', 'loc' + (j.location ? '' : ' muted')),
         el('td', j.sector || '—', 'sec' + (j.sector ? '' : ' muted')),
         el('td', isNaN(d) ? '' : fmt.format(d), 'date'),
-        el('td', String(j.count || 1), 'num'),
+        casesCell(j),
         voteCell(j)
       );
       const labels = ['Oferta', 'Ubicación', 'Sector', 'Última denuncia', 'Denuncias', '¿Sin salario?'];
       Array.from(tr.children).forEach((c, i) => c.setAttribute('data-label', labels[i]));
       if (disputed(j)) tr.className = 'disputed';
-      return tr;
+      if (!openJobs.has(j.id)) return tr;
+      const frag = document.createDocumentFragment();
+      frag.append(tr, casesRow(j));
+      return frag;
     }));
     const n = (k) => nf.format(k) + (k === 1 ? ' oferta' : ' ofertas');
     const active = qEl.value.trim() || FILTERS.some((f) => f.sel.value);
@@ -526,6 +563,89 @@
     const nd = jobs.filter(disputed).length;
     $('disputed-wrap').hidden = !nd;
     $('disputed-n').textContent = nd === 1 ? '1 oferta' : nf.format(nd) + ' ofertas';
+  }
+
+  // ---- Seguimiento de cada denuncia (caso de LinkedIn) ----
+  const openJobs = new Set();
+  const DAY = 86400000;
+  const STATUS = {
+    recibida: ['Recibida, sin decisión', 'st-recibida'],
+    respondida: ['LinkedIn ha respondido', 'st-respondida'],
+    retirada: ['Oferta retirada', 'st-retirada'],
+    rechazada: ['Denuncia rechazada', 'st-rechazada'],
+  };
+  const statusOf = (r) => (r.status === 'resuelta' && STATUS[r.decision] ? r.decision : (STATUS[r.status] ? r.status : 'recibida'));
+  function days(ms) {
+    const d = Math.floor(ms / DAY);
+    if (d < 1) { const h = Math.max(1, Math.round(ms / 3600000)); return h + (h === 1 ? ' hora' : ' horas'); }
+    return d + (d === 1 ? ' día' : ' días');
+  }
+  const fmtDT = new Intl.DateTimeFormat('es-ES', { dateStyle: 'medium', timeStyle: 'short' });
+  const fdt = (iso) => { const d = new Date(iso); return isNaN(d) ? '' : fmtDT.format(d); };
+
+  function casesCell(j) {
+    const td = el('td', null, 'num');
+    const n = Number(j.count) || (j.reports || []).length || 1;
+    const b = el('button', null, 'cases-btn');
+    b.type = 'button';
+    b.setAttribute('aria-expanded', String(openJobs.has(j.id)));
+    b.title = 'Ver las denuncias de esta oferta';
+    b.append(document.createTextNode(nf.format(n) + ' '), el('span', '▾', 'chev'));
+    b.addEventListener('click', () => {
+      if (openJobs.has(j.id)) openJobs.delete(j.id); else openJobs.add(j.id);
+      render();
+    });
+    td.append(b);
+    return td;
+  }
+
+  function casesRow(j) {
+    const tr = el('tr', null, 'cases-row');
+    const td = el('td');
+    td.colSpan = 6;
+    const box = el('div', null, 'cases');
+    const reps = (j.reports || []).slice().sort((a, b) => (a.reported < b.reported ? -1 : 1));
+    reps.forEach((r) => {
+      const c = el('div', null, 'case');
+      const head = el('div', null, 'case-head');
+      const st = statusOf(r);
+      head.append(el('span', 'Caso ' + r.case, 'case-id'), el('span', STATUS[st][0], 'st ' + STATUS[st][1]));
+      const dl = el('dl', null, 'case-facts');
+      const add = (k, v) => { if (v) dl.append(el('dt', k), el('dd', v)); };
+      const t0 = new Date(r.reported).getTime();
+      add('Denunciada', fdt(r.reported));
+      if (r.decided) {
+        add('Decisión', fdt(r.decided));
+        add('Tiempo hasta la decisión', days(new Date(r.decided).getTime() - t0));
+      } else {
+        add('Tiempo sin decisión', days(Date.now() - t0));
+      }
+      if (r.appeal) add('Recurso', fdt(r.appeal) + (r.appeal_result ? ' → ' + STATUS[r.appeal_result][0].toLowerCase() : ' (pendiente)'));
+      add('Último mensaje', fdt(r.last_message));
+      add('Mensajes', String(r.messages || 1));
+      const a = el('a', 'Ver toda la correspondencia →', 'corr');
+      a.href = 'caso.html?id=' + encodeURIComponent(r.case);
+      c.append(head, dl, a);
+      box.append(c);
+    });
+    const legacy = (Number(j.count) || 0) - reps.length;
+    if (legacy > 0) box.append(el('p', (legacy === 1 ? '1 denuncia anterior' : legacy + ' denuncias anteriores') +
+      ' sin seguimiento: llegó antes de que se guardara la correspondencia.', 'muted'));
+    if (!reps.length && legacy <= 0) box.append(el('p', 'Todavía no hay datos de seguimiento.', 'muted'));
+    td.append(box);
+    tr.append(td);
+    return tr;
+  }
+
+  function decisionStats(list) {
+    const reps = [].concat(...list.map((j) => j.reports || []));
+    const st = reps.map(statusOf);
+    const decided = reps.filter((r) => r.decided);
+    const avg = decided.length ? decided.reduce((s, r) => s + (new Date(r.decided) - new Date(r.reported)), 0) / decided.length / DAY : null;
+    $('s-pending').textContent = nf.format(st.filter((x) => x === 'recibida' || x === 'respondida').length);
+    $('s-removed').textContent = nf.format(st.filter((x) => x === 'retirada').length);
+    $('s-rejected').textContent = nf.format(st.filter((x) => x === 'rechazada').length);
+    $('s-days').textContent = avg === null ? '–' : new Intl.NumberFormat('es-ES', { maximumFractionDigits: 1 }).format(avg);
   }
 
   function voteCell(j) {

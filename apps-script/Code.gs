@@ -7,6 +7,11 @@
  * data/denunciadas.json en GitHub.
  * La pestaña «Ofertas denunciadas» de index.html lee ese archivo.
  *
+ * Además sigue cada denuncia (caso) hasta el final: lee toda la conversación con LinkedIn
+ * (respuesta automática, decisión, recurso…) y guarda en denunciadas.json, por oferta, la
+ * lista `reports` (número de caso, fechas, estado, decisión) y en data/casos/<caso>.json la
+ * correspondencia completa SIN datos personales (ver redact_). Todo va en un solo commit.
+ *
  * Propiedades del script (Configuración del proyecto → Propiedades del script):
  *   GITHUB_TOKEN   token fine-grained con "Contents: Read and write" solo en este repo
  *   GITHUB_REPO    p. ej. developingprogress/salarios-es
@@ -15,10 +20,13 @@
  * Instalación: apps-script/README.md.
  */
 const DATA_PATH = 'data/denunciadas.json';
-const MAIL_QUERY = 'from:cs.linkedin.com subject:"Report Illegal Content" -label:salarios-importado-v2';
-// v2: la versión anterior no entendía los correos en español y los marcaba igualmente.
-// Con la etiqueta nueva se vuelven a leer todos; los casos ya contados no se duplican.
-const DONE_LABEL = 'salarios-importado-v2';
+const CASES_DIR = 'data/casos/';
+// Conversaciones con LinkedIn: las de los últimos 3 días en cada ejecución (cubre respuestas
+// nuevas en casos antiguos) y, la primera vez, todas (FULL_QUERY) para rellenar el historial.
+const MAIL_QUERY = '(from:cs.linkedin.com OR to:cs.linkedin.com) newer_than:3d';
+const FULL_QUERY = '(from:cs.linkedin.com OR to:cs.linkedin.com)';
+const BACKFILL_PROP = 'casos_backfill_v1';
+const REPORT_EMAIL = 'salarios.es.rangos@gmail.com';
 const COUNTRY = /^(spain|españa|espana)\b/;
 
 function prop_(k) {
@@ -181,54 +189,244 @@ function enrich_(j) {
   return true;
 }
 
+// ------------------------------ casos -------------------------------------
+
+const RE_AUTO = /auto-?response|respuesta autom[aá]tica|we['’]ve received your report|hemos recibido tu denuncia|thank you for contacting linkedin|gracias por ponerte en contacto/i;
+// Decisión de LinkedIn. Reglas por palabras clave (inglés y español); si un correo de LinkedIn
+// no encaja en ninguna, el caso queda como «respondida (sin clasificar)» y se puede leer entero.
+const RE_REMOVED = /(we|we['’]ve|we have|hemos)\s+(removed|taken down|restricted|eliminado|retirado|restringido|suprimido)|(has been|was|ha sido|fue)\s+(removed|taken down|restricted|eliminad[ao]|retirad[ao]|restringid[ao])|(took|taken|tomado|adoptado)\s+(action|medidas)|no longer (available|visible)|ya no (est[aá] disponible|es visible)/i;
+const RE_REJECTED = /(does not|doesn['’]t|did not|didn['’]t)\s+(violate|go against|breach|find)|no\s+(infringe|incumple|viola|vulnera|contraviene)|no hemos (encontrado|detectado|podido confirmar)|not (be )?taking (any )?action|no (vamos a tomar|tomaremos|adoptaremos|podemos tomar) (ninguna )?medida|unable to take action|no action (will be|was) taken|isn['’]t illegal|no es ilegal|not illegal/i;
+
+function caseFromSubject_(subject) {
+  const m = String(subject || '').match(/(?:Case|Caso|Incidente)\s*:?\s*#?\s*([\d][\d-]{4,})/i);
+  return m ? m[1] : '';
+}
+
+function isLinkedIn_(msg) {
+  return /@cs\.linkedin\.com>?\s*$/i.test(String(msg.getFrom() || '').trim());
+}
+
+/**
+ * Quita datos personales antes de publicar: el nombre del miembro (sale en «estaba dirigido a …»
+ * / «intended for …» y en el saludo), direcciones de correo salvo la del proyecto, teléfonos,
+ * enlaces que no sean ofertas de LinkedIn (los de ayuda pueden llevar tokens de sesión), texto
+ * citado de correos anteriores y el pie legal.
+ */
+function redact_(text, extraNames) {
+  let t = String(text || '').replace(/\r/g, '');
+  const names = (extraNames || []).slice();
+  const grab = (re) => { const m = t.match(re); if (m && m[1]) names.push(m[1].trim()); };
+  grab(/(?:estaba dirigido a|was intended for|is intended for|iba dirigido a)\s+([^.\n<]{2,60})/i);
+  grab(/^\s*(?:Hola|Hi|Hello|Dear|Estimad[oa])\s+([^,\n]{2,40}),/im);
+  // Citas de correos anteriores: se cortan en «On … wrote:» / «El … escribió:» o líneas con «>».
+  const cut = t.search(/^\s*(On .{5,200}wrote:|El .{5,200}escribi[oó]:|-{2,}\s*(Original Message|Mensaje original)\s*-{2,}|From:\s.+@)/im);
+  if (cut > 0) t = t.slice(0, cut);
+  t = t.split('\n').filter((l) => !/^\s*>/.test(l)).join('\n');
+  // Pie legal y enlaces de baja.
+  const foot = t.search(/^\s*(Pol[ií]tica de privacidad|Privacy Policy)\b/im);
+  if (foot > 0) t = t.slice(0, foot);
+  t = t.split('\n').filter((l) => !/(estaba dirigido a|was intended for|is intended for|Descubre por qu[eé]|Learn why we included)/i.test(l)).join('\n');
+  names.map((n) => String(n || '').trim()).filter((n) => n.length >= 3 && !/linkedin/i.test(n)).forEach((n) => {
+    const esc = n.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    t = t.replace(new RegExp('(^|[^\\wÀ-ÿ])' + esc + '(?=$|[^\\wÀ-ÿ])', 'gi'), '$1[denunciante]');
+  });
+  t = t.replace(/[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}/gi, (e) => (e.toLowerCase() === REPORT_EMAIL ? e : '[correo]'));
+  t = t.replace(/https?:\/\/[^\s<>()"]+/gi, (u) =>
+    /^https:\/\/(www\.|[a-z]{2}\.)?linkedin\.com\/jobs\/view\/\d+\/?$/i.test(u) ? u : '[enlace]');
+  t = t.replace(/<\s*\[enlace\]\s*>/g, '[enlace]');
+  t = t.replace(/(\+?\d[\d ().-]{7,}\d)/g, (m) => {
+    const digits = m.replace(/\D/g, '');
+    if (digits.length < 9 || /\d\.\d{3}\b/.test(m) || /^\d{6}-\d{6}$/.test(m.trim()) || /^\d{10,20}$/.test(m.trim())) return m;
+    return '[teléfono]';
+  });
+  t = t.replace(/[ \t]+\n/g, '\n').replace(/\n{3,}/g, '\n\n').trim();
+  return t.slice(0, 12000);
+}
+
+/** Estado y decisión de un caso a partir de sus mensajes (ordenados por fecha). */
+function classify_(msgs) {
+  const out = { status: 'recibida', decision: '', decided: '', appeal: '', appeal_result: '' };
+  msgs.forEach((m) => {
+    if (m.from === 'denunciante') {
+      if (out.decision === 'rechazada' && !out.appeal) out.appeal = m.date;
+      return;
+    }
+    const removed = RE_REMOVED.test(m.text);
+    const rejected = !removed && RE_REJECTED.test(m.text);
+    if (removed || rejected) {
+      const d = removed ? 'retirada' : 'rechazada';
+      if (out.appeal && m.date > out.appeal) out.appeal_result = d;
+      out.status = 'resuelta';
+      out.decision = d;
+      out.decided = m.date;
+    } else if (!m.auto && out.status !== 'resuelta') {
+      out.status = 'respondida';
+    }
+  });
+  return out;
+}
+
+/** Lee las conversaciones con LinkedIn y devuelve { casos } agrupados por número de caso. */
+function readCases_(query) {
+  const cases = {};
+  for (let start = 0; start < 2000; start += 100) {
+    const threads = GmailApp.search(query, start, 100);
+    threads.forEach((th) => {
+      const msgs = th.getMessages();
+      let threadCase = '';
+      let first = null;
+      msgs.forEach((msg) => {
+        const subject = msg.getSubject();
+        const body = msg.getPlainBody() || '';
+        const linkedin = isLinkedIn_(msg);
+        let caseNo = caseFromSubject_(subject);
+        if (!caseNo && linkedin) {
+          const r = body.match(/Reference\s*#\s*([\d-]{5,})/i);
+          if (r) caseNo = r[1];
+        }
+        caseNo = caseNo || threadCase;
+        if (!caseNo) return;
+        threadCase = threadCase || caseNo;
+        const c = cases[caseNo] = cases[caseNo] || { caseNo: caseNo, job: '', country: '', info: {}, msgs: [] };
+        if (linkedin && !c.job) {
+          const p = parseMail_(subject, body);
+          if (p) { c.job = p.id; c.country = p.country; c.info = p.info; }
+        }
+        // Nombre del miembro en la cabecera del correo («Para: Nombre <…>») para taparlo.
+        const toName = (String(msg.getTo() || '').match(/^\s*"?([^"<@]{2,60}?)"?\s*</) || [])[1];
+        const fromName = linkedin ? '' : (String(msg.getFrom() || '').match(/^\s*"?([^"<@]{2,60}?)"?\s*</) || [])[1];
+        c.msgs.push({
+          id: msg.getId(),
+          date: isoZ_(msg.getDate()),
+          from: linkedin ? 'linkedin' : 'denunciante',
+          subject: redact_(subject, [toName, fromName]).slice(0, 200),
+          auto: linkedin && RE_AUTO.test(body),
+          text: redact_(body, [toName, fromName]),
+        });
+      });
+    });
+    if (threads.length < 100) break;
+  }
+  Object.keys(cases).forEach((k) => {
+    const seen = {};
+    cases[k].msgs = cases[k].msgs.filter((m) => !seen[m.id] && (seen[m.id] = true))
+      .sort((a, b) => (a.date < b.date ? -1 : 1));
+  });
+  return cases;
+}
+
+// ---------------------------- GitHub (un commit) ---------------------------
+
+function readFile_(path, branch) {
+  const r = gh_('get', '/contents/' + path + '?ref=' + encodeURIComponent(branch));
+  if (r.code === 404) return null;
+  if (r.code !== 200) throw new Error('GitHub GET ' + path + ' ' + r.code + ': ' + JSON.stringify(r.json));
+  return Utilities.newBlob(Utilities.base64Decode(r.json.content)).getDataAsString('UTF-8');
+}
+
+/** Escribe varios archivos en un único commit (API de Git Data). */
+function commitFiles_(branch, files, message) {
+  const ref = gh_('get', '/git/ref/heads/' + encodeURIComponent(branch));
+  if (ref.code !== 200) throw new Error('GitHub ref ' + ref.code + ': ' + JSON.stringify(ref.json));
+  const parent = ref.json.object.sha;
+  const base = gh_('get', '/git/commits/' + parent);
+  if (base.code !== 200) throw new Error('GitHub commit ' + base.code);
+  const tree = gh_('post', '/git/trees', {
+    base_tree: base.json.tree.sha,
+    tree: Object.keys(files).map((path) => ({ path: path, mode: '100644', type: 'blob', content: files[path] })),
+  });
+  if (tree.code !== 201) throw new Error('GitHub tree ' + tree.code + ': ' + JSON.stringify(tree.json));
+  const commit = gh_('post', '/git/commits', { message: message, tree: tree.json.sha, parents: [parent] });
+  if (commit.code !== 201) throw new Error('GitHub commit ' + commit.code + ': ' + JSON.stringify(commit.json));
+  const upd = gh_('patch', '/git/refs/heads/' + encodeURIComponent(branch), { sha: commit.json.sha });
+  if (upd.code !== 200) throw new Error('GitHub ref update ' + upd.code + ': ' + JSON.stringify(upd.json));
+}
+
+// ------------------------------ importación --------------------------------
+
 function importLinkedInMail() {
   const lock = LockService.getScriptLock();
   if (!lock.tryLock(5000)) return;
   try {
-    const threads = GmailApp.search(MAIL_QUERY, 0, 100);
+    const props = PropertiesService.getScriptProperties();
+    const full = !props.getProperty(BACKFILL_PROP);
+    const found = readCases_(full ? FULL_QUERY : MAIL_QUERY);
 
     const branch = prop_('GITHUB_BRANCH');
-    const cur = gh_('get', '/contents/' + DATA_PATH + '?ref=' + encodeURIComponent(branch));
-    let data = { jobs: [] };
-    let sha;
-    if (cur.code === 200) {
-      sha = cur.json.sha;
-      data = JSON.parse(Utilities.newBlob(Utilities.base64Decode(cur.json.content)).getDataAsString('UTF-8'));
-    } else if (cur.code !== 404) {
-      throw new Error('GitHub GET ' + cur.code + ': ' + JSON.stringify(cur.json));
-    }
+    const before = readFile_(DATA_PATH, branch);
+    const data = before ? JSON.parse(before) : { jobs: [] };
     const jobs = {};
     (data.jobs || []).forEach((j) => { jobs[j.id] = j; });
+    // Caso -> oferta, para respuestas de LinkedIn en conversaciones ya conocidas.
+    const caseJob = {};
+    Object.keys(jobs).forEach((id) => (jobs[id].reports || []).forEach((r) => { caseJob[r.case] = id; }));
 
+    const files = {};
     let newReports = 0;
+    let updatedCases = 0;
     const newJobs = [];
-    threads.forEach((th) => th.getMessages().forEach((msg) => {
-      if (!/@cs\.linkedin\.com>?$/i.test(msg.getFrom().trim())) return;
-      const p = parseMail_(msg.getSubject(), msg.getPlainBody() || '');
-      if (!p || (p.country && !COUNTRY.test(p.country))) return;
-      const when = isoZ_(msg.getDate());
-      let j = jobs[p.id];
+    Object.keys(found).forEach((caseNo) => {
+      const c = found[caseNo];
+      const jobId = c.job || caseJob[caseNo];
+      if (!jobId) return; // conversación sin oferta (no es una denuncia de empleo)
+      if (c.job && c.country && !COUNTRY.test(c.country)) return;
+      if (!c.msgs.some((m) => m.from === 'linkedin')) return; // sin confirmación de LinkedIn
+      let j = jobs[jobId];
+      const first = c.msgs[0].date;
       if (!j) {
-        j = jobs[p.id] = {
-          id: p.id, url: 'https://www.linkedin.com/jobs/view/' + p.id + '/',
-          title: '', company: '', location: '', sector: '', first: when, last: when, count: 0, cases: [],
+        j = jobs[jobId] = {
+          id: jobId, url: 'https://www.linkedin.com/jobs/view/' + jobId + '/',
+          title: '', company: '', location: '', sector: '', first: first, last: first, count: 0, cases: [],
         };
         newJobs.push(j);
       }
-      // Datos del correo (userscript 2.3.0+): rellenan lo que falte sin preguntar a LinkedIn.
       let filled = false;
       ['title', 'company', 'location', 'sector'].forEach((f) => {
-        if (p.info[f] && !j[f]) { j[f] = p.info[f]; filled = true; }
+        if (c.info[f] && !j[f]) { j[f] = c.info[f]; filled = true; }
       });
       if (filled && j.title && j.company) { delete j.info_tries; delete j.info_next; delete j.info_err; }
-      const key = hash_(p.caseNo || ('no-case-' + when));
-      if (j.cases.indexOf(key) !== -1) return;
-      j.cases.push(key);
+
+      const key = hash_(caseNo);
+      j.cases = j.cases || [];
+      if (j.cases.indexOf(key) === -1) {
+        j.cases.push(key);
+        newReports++;
+        if (first < j.first) j.first = first;
+        if (first > j.last) j.last = first;
+      }
       j.count = j.cases.length;
-      if (when < j.first) j.first = when;
-      if (when > j.last) j.last = when;
-      newReports++;
-    }));
+
+      const st = classify_(c.msgs);
+      const rep = {
+        case: caseNo,
+        reported: first,
+        status: st.status,
+        decision: st.decision,
+        decided: st.decided,
+        appeal: st.appeal,
+        appeal_result: st.appeal_result,
+        messages: c.msgs.length,
+        last_message: c.msgs[c.msgs.length - 1].date,
+      };
+      const oldRep = (j.reports || []).find((r) => r.case === caseNo);
+      j.reports = (j.reports || []).filter((r) => r.case !== caseNo);
+      j.reports.push(rep);
+      j.reports.sort((a, b) => (a.reported < b.reported ? -1 : 1));
+
+      const corr = {
+        case: caseNo,
+        job: { id: jobId, url: j.url, title: j.title, company: j.company },
+        reported: rep.reported, status: rep.status, decision: rep.decision, decided: rep.decided,
+        appeal: rep.appeal, appeal_result: rep.appeal_result,
+        messages: c.msgs.map((m) => ({ date: m.date, from: m.from, auto: m.auto, subject: m.subject, text: m.text })),
+      };
+      const sig = hash_(JSON.stringify(corr.messages) + rep.status + rep.decision);
+      rep.sig = sig;
+      if (!oldRep || oldRep.sig !== sig || JSON.stringify(oldRep) !== JSON.stringify(rep)) {
+        files[CASES_DIR + caseNo + '.json'] = JSON.stringify(corr, null, 1) + '\n';
+        updatedCases++;
+      }
+    });
 
     // Datos de la oferta: nuevas y, poco a poco, las antiguas sin datos cuyo próximo intento
     // ya toca (5 por ejecución, para no saturar LinkedIn).
@@ -239,25 +437,19 @@ function importLinkedInMail() {
       .slice(0, Math.max(5, newJobs.length))
       .forEach((j) => { if (enrich_(j)) enriched++; });
 
-    if (newReports || enriched) {
+    if (newReports || enriched || updatedCases) {
       const out = Object.keys(jobs).map((k) => jobs[k]).sort((a, b) => (a.last < b.last ? 1 : -1));
-      const text = JSON.stringify({ updated: isoZ_(new Date()), total: out.length, jobs: out }, null, 1) + '\n';
-      const put = gh_('put', '/contents/' + DATA_PATH, {
-        message: newReports
-          ? 'Add ' + newReports + ' LinkedIn report(s), ' + newJobs.length + ' new job(s)'
-          : 'Update job details for ' + enriched + ' job(s)',
-        content: Utilities.base64Encode(text, Utilities.Charset.UTF_8),
-        branch: branch,
-        sha: sha,
-      });
-      if (put.code !== 200 && put.code !== 201) {
-        throw new Error('GitHub PUT ' + put.code + ': ' + JSON.stringify(put.json));
-      }
+      files[DATA_PATH] = JSON.stringify({ updated: isoZ_(new Date()), total: out.length, jobs: out }, null, 1) + '\n';
+      const parts = [];
+      if (newReports) parts.push('add ' + newReports + ' report(s), ' + newJobs.length + ' new job(s)');
+      if (updatedCases) parts.push('update ' + updatedCases + ' case(s)');
+      if (enriched) parts.push('job details for ' + enriched + ' job(s)');
+      const msg = parts.join('; ');
+      commitFiles_(branch, files, msg.charAt(0).toUpperCase() + msg.slice(1));
     }
-    // Solo se marcan como importados cuando GitHub ya tiene los datos.
-    const label = GmailApp.getUserLabelByName(DONE_LABEL) || GmailApp.createLabel(DONE_LABEL);
-    threads.forEach((th) => th.addLabel(label));
-    console.log(threads.length + ' correos, ' + newReports + ' denuncias nuevas, ' + newJobs.length + ' ofertas nuevas.');
+    if (full) props.setProperty(BACKFILL_PROP, isoZ_(new Date()));
+    console.log(Object.keys(found).length + ' casos leídos, ' + newReports + ' denuncias nuevas, ' +
+      newJobs.length + ' ofertas nuevas, ' + updatedCases + ' casos actualizados, ' + enriched + ' ofertas completadas.');
   } finally {
     lock.releaseLock();
   }
