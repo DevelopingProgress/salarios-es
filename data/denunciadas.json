@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-17T18:27:20Z",
- "total": 36,
+ "updated": "2026-12-17T19:02:00Z",
+ "total": 37,
  "jobs": [
+  {
+   "id": "4495284675",
+   "url": "https://www.linkedin.com/jobs/view/4495284675/",
+   "title": "OpenShift Platform Engineer",
+   "company": "Boehringer Ingelheim",
+   "location": "Barcelona",
+   "sector": "Fabricación de productos farmacéuticos",
+   "first": "2026-12-17T18:58:17Z",
+   "last": "2026-12-17T18:58:17Z",
+   "count": 1,
+   "cases": [
+    "08037fa781c03de8"
+   ],
+   "reports": [
+    {
+     "case": "261217-021142",
+     "reported": "2026-12-17T18:58:17Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-17T18:58:17Z",
+     "sig": "05aae9d387eb810c"
+    }
+   ]
+  },
   {
    "id": "4503702831",
    "url": "https://www.linkedin.com/jobs/view/4503702831/",
