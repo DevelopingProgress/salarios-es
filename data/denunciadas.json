@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T17:46:49Z",
+ "updated": "2026-12-17T17:51:49Z",
  "total": 36,
  "jobs": [
   {
@@ -106,19 +106,16 @@
   {
    "id": "4494921844",
    "url": "https://www.linkedin.com/jobs/view/4494921844/",
-   "title": "",
-   "company": "",
-   "location": "",
-   "sector": "",
+   "title": "Data Platform Engineer, Data Infrastructure & Services",
+   "company": "Trimble Inc.",
+   "location": "España",
+   "sector": "Desarrollo de software",
    "first": "2026-12-17T17:30:44Z",
    "last": "2026-12-17T17:30:44Z",
    "count": 1,
    "cases": [
     "56976062d2a63d6b"
-   ],
-   "info_err": "view 429, guest 429",
-   "info_tries": 1,
-   "info_next": "2026-12-17T17:46:49Z"
+   ]
   },
   {
    "id": "4501658943",
