@@ -96,18 +96,31 @@ function jobInfo_(id) {
   }
 }
 
-/** Rellena los datos que falten (como mucho 3 intentos por oferta). */
+/**
+ * Rellena los datos que falten. Si LinkedIn no sirve la oferta, se vuelve a intentar más tarde,
+ * sin límite de intentos pero con esperas crecientes: 15 min, 30 min, 1 h, 2 h… hasta 1 vez al día.
+ */
+const RETRY_BASE_MS = 15 * 60 * 1000;
+const RETRY_MAX_MS = 24 * 60 * 60 * 1000;
+
 function needsInfo_(j) {
   const complete = j.title && j.company && j.location !== undefined && j.sector !== undefined;
-  return !complete && (j.info_tries || 0) < 3;
+  if (complete) return false;
+  return !j.info_next || new Date(j.info_next).getTime() <= Date.now();
 }
 
 function enrich_(j) {
   if (!needsInfo_(j)) return false;
   const info = jobInfo_(j.id);
-  if (!info) { j.info_tries = (j.info_tries || 0) + 1; return true; }
-  ['title', 'company', 'location', 'sector'].forEach((k) => { if (!j[k]) j[k] = info[k] || ''; });
-  delete j.info_tries;
+  if (info) ['title', 'company', 'location', 'sector'].forEach((k) => { if (!j[k]) j[k] = info[k] || ''; });
+  if (j.title && j.company) {
+    delete j.info_tries;
+    delete j.info_next;
+    return true;
+  }
+  j.info_tries = (j.info_tries || 0) + 1;
+  const wait = Math.min(RETRY_MAX_MS, RETRY_BASE_MS * Math.pow(2, j.info_tries - 1));
+  j.info_next = isoZ_(new Date(Date.now() + wait));
   return true;
 }
 
@@ -154,10 +167,11 @@ function importLinkedInMail() {
       newReports++;
     }));
 
-    // Datos de la oferta: nuevas y, poco a poco, las antiguas sin datos (5 por ejecución).
+    // Datos de la oferta: nuevas y, poco a poco, las antiguas sin datos cuyo próximo intento
+    // ya toca (5 por ejecución, para no saturar LinkedIn).
     let enriched = 0;
     Object.keys(jobs).map((k) => jobs[k])
-      .filter(needsInfo_)
+      .filter((j) => needsInfo_(j))
       .sort((a, b) => newJobs.indexOf(b) - newJobs.indexOf(a))
       .slice(0, Math.max(5, newJobs.length))
       .forEach((j) => { if (enrich_(j)) enriched++; });
