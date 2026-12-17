@@ -62,7 +62,6 @@
   td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
   tr:last-child td { border-bottom: none; }
   .company { color: var(--muted); }
-  @media (max-width: 560px) { th.date, td.date { display: none; } .tv { font-size: 1.4rem; } }
   .tiles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin: 0 0 20px; }
   .tile { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px; }
   .tv { display: block; font-size: 1.8rem; font-weight: 700; line-height: 1.1; font-variant-numeric: tabular-nums; }
@@ -85,7 +84,6 @@
   .rb { height: 6px; border-radius: 0 4px 4px 0; background: var(--accent); margin-top: 3px; min-width: 2px; }
   .empty { color: var(--muted); font-size: 14px; }
   .muted { color: var(--muted); }
-  @media (max-width: 680px) { .ranks { grid-template-columns: 1fr; } th.hide-s, td.hide-s { display: none; } }
   .tabs { display: flex; gap: 4px; border-bottom: 1px solid var(--border); margin: 0 0 32px; }
   .tabs a { padding: 10px 16px; text-decoration: none; color: var(--muted); font-weight: 600;
     border-bottom: 3px solid transparent; margin-bottom: -1px; }
@@ -98,6 +96,73 @@
   .badge { display: inline-block; font-size: 12px; font-weight: 700; color: var(--warn); background: var(--warn-soft);
     border-radius: 999px; padding: 0 8px; margin-left: 6px; }
   .disputed-toggle { font-size: 15px; color: var(--muted); margin: 0 0 8px; }
+
+  /* ---------- Responsive: ordenador, tableta y móvil ---------- */
+  main { transition: max-width .2s; }
+  body.wide main { max-width: 1120px; }
+  img, video { max-width: 100%; }
+  code, ol.steps, .card { overflow-wrap: anywhere; }
+  ol.steps > li { min-width: 0; }
+  .tabs { overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+  .tabs::-webkit-scrollbar { display: none; }
+  .tabs a { white-space: nowrap; flex: 0 0 auto; }
+  .ranks-wrap { margin: 16px 0 24px; padding: 0; border: none; background: none; }
+  .ranks-wrap > summary { font-size: 15px; color: var(--muted); padding: 6px 0; }
+  .ranks-wrap .ranks { margin: 8px 0 0; }
+  .filters button { flex: 0 0 auto; }
+  td.title-cell a { overflow-wrap: anywhere; }
+
+  /* Tableta y móvil: la tabla pasa a tarjetas. */
+  @media (max-width: 899px) {
+    table, thead, tbody, tr, td { display: block; width: 100%; }
+    table { background: none; border: none; border-radius: 0; overflow: visible; }
+    thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+    tbody { display: grid; gap: 10px; }
+    tr { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 12px 14px;
+      display: grid; grid-template-columns: 1fr auto; gap: 2px 12px; }
+    td { padding: 0; border: none; }
+    td:first-child { grid-column: 1 / -1; margin-bottom: 6px; font-size: 16px; }
+    td.loc, td.sec, td.date { grid-column: 1 / -1; font-size: 14px; color: var(--muted); }
+    td.loc::before, td.sec::before, td.date::before { content: attr(data-label) ": "; font-weight: 600; }
+    td.loc.muted, td.sec.muted { display: none; }
+    td.num { grid-column: 1; text-align: left; font-size: 14px; color: var(--muted); margin-top: 6px; align-self: center; }
+    td.num::before { content: attr(data-label) ": "; font-weight: 600; }
+    td.votes { grid-column: 2; grid-row: auto; margin-top: 6px; align-self: center; }
+    a.vb { padding: 6px 12px; font-size: 15px; }
+  }
+  @media (min-width: 900px) { td.date, th.date { white-space: nowrap; } }
+  @media (min-width: 900px) and (max-width: 1100px) { body.wide main { padding-left: 28px; padding-right: 28px; } }
+
+  /* Tableta */
+  @media (max-width: 899px) and (min-width: 600px) {
+    .filters input { flex: 1 1 100%; }
+    .filters select { flex: 1 1 calc(33% - 8px); }
+  }
+
+  /* Móvil */
+  @media (max-width: 599px) {
+    body { font-size: 16px; }
+    main { padding: 16px 14px 56px; }
+    h1 { font-size: 1.55rem; }
+    h2 { font-size: 1.2rem; margin-top: 32px; }
+    p.lead { font-size: 1rem; margin-bottom: 20px; }
+    .tabs { margin: 0 -14px 20px; padding: 0 6px; }
+    .tabs a { padding: 12px 10px; font-size: 15px; }
+    .tiles { gap: 8px; }
+    .tile { padding: 10px 12px; }
+    .tv { font-size: 1.4rem; }
+    .tl { font-size: 13px; }
+    .filters input, .filters select { flex: 1 1 100%; width: 100%; font-size: 16px; padding: 10px 12px; }
+    .filters button { flex: 1 1 100%; }
+    .ranks { grid-template-columns: 1fr; gap: 16px; }
+    .card { padding: 16px; }
+    ol.steps > li { padding: 14px 14px 14px 52px; }
+    ol.steps > li::before { left: 12px; top: 13px; width: 28px; height: 28px; font-size: 14px; }
+    blockquote { padding: 12px 14px; }
+    .note { padding: 12px 14px; }
+    .btn { padding: 10px 16px; }
+    p > .btn { margin: 4px 0; }
+  }
   footer { margin-top: 56px; color: var(--muted); font-size: 14px; }
 </style>
 </head>
@@ -128,14 +193,17 @@
   <p class="count" id="count" aria-live="polite">Cargando…</p>
   <p class="disputed-toggle" id="disputed-wrap" hidden><label><input type="checkbox" id="show-disputed"> Mostrar también <span id="disputed-n"></span> en duda (al menos 3 votos 👎 y más 👎 que 👍).</label></p>
 
+  <details class="ranks-wrap" id="ranks-wrap">
+  <summary>Resumen por empresa, sector y ubicación</summary>
   <div class="ranks">
     <div><h3>Empresas</h3><ol class="rank" id="r-company"></ol></div>
     <div><h3>Sectores</h3><ol class="rank" id="r-sector"></ol></div>
     <div><h3>Ubicaciones</h3><ol class="rank" id="r-location"></ol></div>
   </div>
+  </details>
 
   <table>
-    <thead><tr><th>Oferta</th><th class="hide-s">Ubicación</th><th class="hide-s">Sector</th><th class="date">Última denuncia</th><th class="num">Denuncias</th><th class="num" title="¿Es verdad que la oferta no indica el salario? Vota en GitHub.">¿Sin salario?</th></tr></thead>
+    <thead><tr><th>Oferta</th><th class="loc">Ubicación</th><th class="sec">Sector</th><th class="date">Última denuncia</th><th class="num">Denuncias</th><th class="num" title="¿Es verdad que la oferta no indica el salario? Vota en GitHub.">¿Sin salario?</th></tr></thead>
     <tbody id="rows"></tbody>
   </table>
 
@@ -428,12 +496,14 @@
       const d = new Date(j.last);
       tr.append(
         td,
-        el('td', j.location || '—', 'hide-s' + (j.location ? '' : ' muted')),
-        el('td', j.sector || '—', 'hide-s' + (j.sector ? '' : ' muted')),
+        el('td', j.location || '—', 'loc' + (j.location ? '' : ' muted')),
+        el('td', j.sector || '—', 'sec' + (j.sector ? '' : ' muted')),
         el('td', isNaN(d) ? '' : fmt.format(d), 'date'),
         el('td', String(j.count || 1), 'num'),
         voteCell(j)
       );
+      const labels = ['Oferta', 'Ubicación', 'Sector', 'Última denuncia', 'Denuncias', '¿Sin salario?'];
+      Array.from(tr.children).forEach((c, i) => c.setAttribute('data-label', labels[i]));
       if (disputed(j)) tr.className = 'disputed';
       return tr;
     }));
@@ -526,10 +596,13 @@
       document.getElementById(t).hidden = t !== id;
       document.getElementById('t-' + t).setAttribute('aria-selected', String(t === id));
     });
+    document.body.classList.toggle('wide', id === 'denunciadas');
     if (id === 'denunciadas') loadList();
     if (TABS.includes(h)) window.scrollTo(0, 0);
   }
   window.addEventListener('hashchange', showTab);
+  // El resumen se abre solo en pantallas anchas; en el móvil queda plegado.
+  if (window.matchMedia('(min-width: 720px)').matches) $('ranks-wrap').open = true;
 
   // Botones «Copiar» de la denuncia a mano.
   if (navigator.clipboard && window.isSecureContext) {
