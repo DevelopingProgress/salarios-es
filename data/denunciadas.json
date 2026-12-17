@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T19:02:00Z",
+ "updated": "2026-12-17T19:22:09Z",
  "total": 37,
  "jobs": [
   {
@@ -285,19 +285,16 @@
   {
    "id": "4503461249",
    "url": "https://www.linkedin.com/jobs/view/4503461249/",
-   "title": "",
-   "company": "",
-   "location": "",
-   "sector": "",
+   "title": "AI operations Support Engineer",
+   "company": "PRIMUS Global Solutions (PRIMUS UK & Europe)",
+   "location": "Barcelona",
+   "sector": "Servicios y consultoría de TI",
    "first": "2026-12-17T17:28:58Z",
    "last": "2026-12-17T17:28:58Z",
    "count": 1,
    "cases": [
     "cf68b462ac0f9949"
    ],
-   "info_err": "view 429, guest 429",
-   "info_tries": 3,
-   "info_next": "2026-12-17T19:21:48Z",
    "reports": [
     {
      "case": "261217-018633",
