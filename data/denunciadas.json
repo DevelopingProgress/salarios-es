@@ -1,7 +1,38 @@
 {
- "updated": "2026-12-17T17:36:49Z",
- "total": 32,
+ "updated": "2026-12-17T17:41:51Z",
+ "total": 34,
  "jobs": [
+  {
+   "id": "4503481222",
+   "url": "https://www.linkedin.com/jobs/view/4503481222/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-17T17:41:19Z",
+   "last": "2026-12-17T17:41:19Z",
+   "count": 1,
+   "cases": [
+    "a500f0aa7e492d57"
+   ],
+   "info_err": "view 429, guest 429",
+   "info_tries": 1,
+   "info_next": "2026-12-17T17:56:51Z"
+  },
+  {
+   "id": "4503741252",
+   "url": "https://www.linkedin.com/jobs/view/4503741252/",
+   "title": "MLOps Engineer | Machine Learning & Stratio",
+   "company": "Infortec Consultores",
+   "location": "Madrid",
+   "sector": "Telecomunicaciones",
+   "first": "2026-12-17T17:40:36Z",
+   "last": "2026-12-17T17:40:36Z",
+   "count": 1,
+   "cases": [
+    "0e26d451110e1d90"
+   ]
+  },
   {
    "id": "4502000365",
    "url": "https://www.linkedin.com/jobs/view/4502000365/",
