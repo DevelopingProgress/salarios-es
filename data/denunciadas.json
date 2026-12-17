@@ -1,7 +1,66 @@
 {
- "updated": "2026-12-17T19:22:09Z",
- "total": 37,
+ "updated": "2026-12-17T22:27:03Z",
+ "total": 39,
  "jobs": [
+  {
+   "id": "4442548596",
+   "url": "https://www.linkedin.com/jobs/view/4442548596/",
+   "title": "Responsable BIM- Orense",
+   "company": "EPTISA Philippines Inc",
+   "location": "Orense",
+   "sector": "Consultoría y servicios a empresas",
+   "first": "2026-12-17T22:25:30Z",
+   "last": "2026-12-17T22:25:30Z",
+   "count": 1,
+   "cases": [
+    "398be81398fe3014"
+   ],
+   "reports": [
+    {
+     "case": "261217-025874",
+     "reported": "2026-12-17T22:25:30Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-17T22:25:30Z",
+     "sig": "fdb17a1fdc460c82"
+    }
+   ]
+  },
+  {
+   "id": "4447140427",
+   "url": "https://www.linkedin.com/jobs/view/4447140427/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-17T22:24:26Z",
+   "last": "2026-12-17T22:24:26Z",
+   "count": 1,
+   "cases": [
+    "83a71da9ef2b0be9"
+   ],
+   "reports": [
+    {
+     "case": "261217-025856",
+     "reported": "2026-12-17T22:24:26Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-17T22:24:26Z",
+     "sig": "3b7629c689592d38"
+    }
+   ],
+   "info_err": "view 429, guest 429",
+   "info_tries": 1,
+   "info_next": "2026-12-17T22:42:02Z"
+  },
   {
    "id": "4495284675",
    "url": "https://www.linkedin.com/jobs/view/4495284675/",
