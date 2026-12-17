@@ -66,7 +66,7 @@
 <body>
 <main>
   <h1>Ofertas denunciadas por no indicar el salario</h1>
-  <p class="lead">Ofertas de LinkedIn dirigidas a España que alguien ha denunciado con el <a href="./">script de denuncia</a> por no mostrar la retribución inicial, como exige el Real Decreto-ley 39/2026. La lista se actualiza sola cada vez que se envía una denuncia.</p>
+  <p class="lead">Ofertas de LinkedIn dirigidas a España denunciadas con el <a href="./">script de denuncia</a> por no mostrar la retribución inicial, como exige el Real Decreto-ley 39/2026. Solo aparecen las denuncias cuya recepción ha confirmado LinkedIn por correo.</p>
 
   <div class="bar">
     <input id="q" type="search" placeholder="Buscar por puesto o empresa" aria-label="Buscar por puesto o empresa">
@@ -77,13 +77,13 @@
     <tbody id="rows"></tbody>
   </table>
 
-  <p class="note"><strong>Importante:</strong> la lista recoge las denuncias enviadas con el script, no una decisión de LinkedIn ni de ninguna autoridad. Una oferta puede haberse corregido o retirado después. No se guarda ningún dato de quien denuncia.</p>
+  <p class="note"><strong>Importante:</strong> la lista recoge denuncias recibidas por LinkedIn, no una decisión de LinkedIn ni de ninguna autoridad. Una oferta puede haberse corregido o retirado después. No se guarda ningún dato de quien denuncia.</p>
 
-  <footer>Datos en bruto: <a id="raw" href="#">JSON</a>.</footer>
+  <footer>Datos en bruto: <a id="raw" href="data/denunciadas.json">JSON</a>.<span id="updated"></span></footer>
 </main>
 <script>
-  // URL de la aplicación web de Google Apps Script (apps-script/README.md).
-  const ENDPOINT = '';
+  // Generado por tools/import_reports.py a partir de los correos de confirmación de LinkedIn.
+  const ENDPOINT = 'data/denunciadas.json';
 
   const rowsEl = document.getElementById('rows');
   const countEl = document.getElementById('count');
@@ -113,7 +113,8 @@
       tr.append(td, el('td', isNaN(d) ? '' : fmt.format(d), 'date'), el('td', String(j.count || 1), 'num'));
       return tr;
     }));
-    countEl.textContent = q ? list.length + ' de ' + jobs.length + ' ofertas' : jobs.length + ' ofertas';
+    const n = (k) => k + (k === 1 ? ' oferta' : ' ofertas');
+    countEl.textContent = q ? list.length + ' de ' + n(jobs.length) : (jobs.length ? n(jobs.length) : 'Todavía no hay ofertas en la lista.');
   }
   qEl.addEventListener('input', render);
 
@@ -121,11 +122,13 @@
     countEl.textContent = 'La lista aún no está conectada.';
   } else {
     document.getElementById('raw').href = ENDPOINT;
-    fetch(ENDPOINT)
+    fetch(ENDPOINT, { cache: 'no-cache' })
       .then((r) => r.json())
       .then((data) => {
         jobs = (data.jobs || []).filter((j) => /^\d{6,20}$/.test(String(j.id)));
         render();
+        const u = new Date(data.updated);
+        if (!isNaN(u)) document.getElementById('updated').textContent = ' Actualizada el ' + fmt.format(u) + '.';
       })
       .catch(() => { countEl.textContent = 'No se ha podido cargar la lista. Inténtalo más tarde.'; });
   }

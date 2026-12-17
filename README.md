@@ -28,7 +28,7 @@ Puedes cambiar el mensaje en el panel **⚙ Config. denuncia** (abajo a la izqui
 
 ## Lista pública de ofertas denunciadas
 
-Al pulsar «Enviar denuncia», el script envía el enlace, el título y la empresa de la oferta (ningún dato tuyo) a la lista pública [`denunciadas.html`](denunciadas.html). Configuración: [`apps-script/README.md`](apps-script/README.md).
+[`denunciadas.html`](denunciadas.html) muestra las ofertas cuya denuncia ha confirmado LinkedIn por correo. Se actualiza sola cada 15 minutos (ver [`apps-script/README.md`](apps-script/README.md)).
 
 ## Si algo falla
 

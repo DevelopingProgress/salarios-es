@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         LinkedIn – Denunciar oferta sin salario (España)
 // @namespace    linkedin-denunciar-oferta-es
-// @version      2.2.0-es.1
+// @version      2.1.3-es.2
 // @description  Botón en la fila "Solicitar / Guardar" de la oferta: abre "Denunciar empleo", elige "Contenido ilegal" y rellena el formulario para España. Se detiene ANTES de enviar.
 // @author       raizer88 (original); adaptación para España
 // @match        *://*.linkedin.com/*
@@ -10,9 +10,6 @@
 // @grant        GM_setValue
 // @grant        GM_addStyle
 // @grant        GM_registerMenuCommand
-// @grant        GM_xmlhttpRequest
-// @connect      script.google.com
-// @connect      script.googleusercontent.com
 // @license      MIT
 // @noframes
 // ==/UserScript==
@@ -119,10 +116,6 @@
     "Esta oferta de empleo no indica la retribución inicial del puesto. Desde el 19 de noviembre de 2026, el Real Decreto-ley 39/2026, de 17 de noviembre, que transpone la Directiva (UE) 2023/970 sobre transparencia retributiva, obliga a que las ofertas de empleo incluyan la retribución inicial del puesto (artículo 5, letra g, de la Ley 3/2023, de 28 de febrero, de Empleo).";
   // Correo fijo que se pone siempre en el campo de correo del formulario.
   const REPORT_EMAIL = 'salarios@proton.me';
-  // Registro público: cuando pulsas "Enviar denuncia", el enlace, el título y la
-  // empresa de la oferta se envían aquí y aparecen en denunciadas.html.
-  // Nada sobre quien denuncia. Vacío = desactivado.
-  const LOG_ENDPOINT = '';
   const STORE = { message: 'liDenunciaES.msg' };
   const BTN_ID = 'tm-li-denuncia-es-btn';
   const WRAP_ID = 'tm-li-segnala-wrap';
@@ -424,8 +417,7 @@
 
     const note = h('div', NOTE_STYLE,
       'El mensaje se guarda en Tampermonkey (GM storage) solo en este ' +
-      'navegador. El correo es siempre ' + REPORT_EMAIL + ' y no se puede cambiar aquí.' +
-      (LOG_ENDPOINT ? ' Al pulsar "Enviar denuncia", el enlace de la oferta (sin datos tuyos) se añade a la lista pública de ofertas denunciadas.' : ''));
+      'navegador. El correo es siempre ' + REPORT_EMAIL + ' y no se puede cambiar aquí.');
     const status = h('div',
       'margin-top:12px;padding:8px 10px;border-radius:8px;background:#eef4fb;' +
       'font-size:13px;white-space:pre-wrap;', 'Listo.');
@@ -665,63 +657,6 @@
     return true;
   }
 
-  // ---------------------------- registro público ----------------------------
-  function currentJob() {
-    let id = null;
-    const m = window.location.pathname.match(/\/jobs\/view\/(\d+)/);
-    if (m) id = m[1];
-    if (!id) {
-      try { id = new URL(window.location.href).searchParams.get('currentJobId'); } catch (e) { /* nada */ }
-    }
-    if (!id || !/^\d{6,20}$/.test(id)) return null;
-    const parts = (document.title || '').split('|').map((x) => x.trim());
-    const titleEl = findJobTitleEl();
-    return {
-      url: 'https://www.linkedin.com/jobs/view/' + id + '/',
-      title: (titleEl && titleEl.textContent.trim()) || parts[0] || '',
-      company: parts.length >= 3 ? parts[1] : '',
-    };
-  }
-
-  function sendToLog(job) {
-    if (!LOG_ENDPOINT || !job || typeof GM_xmlhttpRequest !== 'function') return;
-    try {
-      GM_xmlhttpRequest({
-        method: 'POST',
-        url: LOG_ENDPOINT,
-        headers: { 'Content-Type': 'text/plain;charset=utf-8' },
-        data: JSON.stringify(job),
-        timeout: 15000,
-        onload: (r) => console.log('[DenunciaLinkedInES] registro:', r.status, r.responseText),
-        onerror: (e) => console.warn('[DenunciaLinkedInES] registro: error', e),
-      });
-    } catch (e) {
-      console.warn('[DenunciaLinkedInES] registro:', e);
-    }
-  }
-
-  // Escucha (una sola vez) el clic en "Enviar denuncia" del diálogo de denuncia.
-  // A nivel de documento, porque LinkedIn puede volver a crear el diálogo.
-  let pendingLog = null;
-  function armSubmitLogger(job) {
-    if (!LOG_ENDPOINT || !job) return;
-    const first = !pendingLog;
-    pendingLog = { job, until: Date.now() + 15 * 60 * 1000 };
-    if (!first) return;
-    const SUBMIT = ['enviar denuncia', 'enviar', 'submit report', 'submit', 'invia segnalazione', 'invia'];
-    document.addEventListener('click', (ev) => {
-      if (!pendingLog || Date.now() > pendingLog.until) return;
-      const b = ev.target && ev.target.closest && ev.target.closest('button');
-      if (!b || !SUBMIT.includes(norm(b.textContent))) return;
-      if (b.disabled || b.getAttribute('aria-disabled') === 'true') return;
-      const dlg = findReportDialog();
-      if (!dlg || !dlg.contains(b)) return;
-      const j = pendingLog.job;
-      pendingLog = { job: null, until: 0 };
-      sendToLog(j);
-    }, true);
-  }
-
   // ------------------------------- dialog -----------------------------------
   function findReportDialog() {
     const heads = Array.from(document.querySelectorAll('h1, h2, [role="heading"]')).filter(
@@ -932,7 +867,6 @@
     const warnings = [];
     try {
       const cfg = getCfg();
-      const job = currentJob();
 
       // Se un tentativo precedente ha lasciato il dialog aperto, lo chiudo e riparto.
       if (findReportDialog()) {
@@ -1021,7 +955,6 @@
 
       setStatus('6/6 — Marco la casilla de confirmación final…');
       await checkConfirmation(dialog);
-      armSubmitLogger(job);
 
       const extra = warnings.length ? '\n' + warnings.join('\n') : '';
       setStatus(

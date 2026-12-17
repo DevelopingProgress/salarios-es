@@ -1,31 +1,38 @@
-# Public list of reported jobs (Google Apps Script)
+# Automatic list of reported jobs (Gmail + Google Apps Script)
 
-When someone presses LinkedIn's "Enviar denuncia" after the userscript filled the form,
-the script sends the job link, title and company (nothing about the reporter) to a
-Google Apps Script web app. The app stores each job once in a Google Sheet and counts
-repeat reports. `denunciadas.html` reads the list from the same web app.
+LinkedIn emails a confirmation for every report ("Report Illegal Content [Case: …]")
+to the address the userscript puts in the form. This Apps Script reads those emails in
+Gmail every 15 minutes and updates `data/denunciadas.json` in this repository.
+`denunciadas.html` shows that file. Only reports LinkedIn confirmed are listed, only for
+Spain, and only emails from `@cs.linkedin.com` count. Case numbers are stored hashed.
 
-Why not the salarios@proton.me inbox: Proton Mail has no public API, and email
-forwarding needs a paid plan.
+## Setup (once)
 
-## Setup (once, about 5 minutes)
+1. **GitHub token.** github.com → Settings → Developer settings → Personal access tokens →
+   **Fine-grained tokens** → Generate. Repository access: *Only select repositories* →
+   `salarios-es`. Permissions: **Contents: Read and write**. Copy the token.
+2. **Script.** Signed in to the Gmail account that receives the reports, open
+   [script.google.com](https://script.google.com) → **New project**. Replace `Code.gs` with
+   [`Code.gs`](Code.gs) from this folder and save.
+3. **Properties.** Project Settings (gear icon) → **Script properties** → add:
+   - `GITHUB_TOKEN` = the token
+   - `GITHUB_REPO` = `developingprogress/salarios-es`
+   - `GITHUB_BRANCH` = the branch GitHub Pages publishes
+4. **Start.** In the editor pick the function `setup` and press **Run**. Allow the
+   permissions (Gmail, external requests, triggers). It imports what is already in the
+   inbox and then runs every 15 minutes.
 
-1. Create a new Google Sheet (any name). Menu **Extensions → Apps Script**.
-2. Replace the contents of `Code.gs` with [`Code.gs`](Code.gs) from this folder and save.
-3. **Deploy → New deployment → Select type: Web app**.
-   - Execute as: **Me**
-   - Who has access: **Anyone**
-   - Deploy, allow the permissions, copy the **Web app URL** (ends in `/exec`).
-4. Paste that URL into:
-   - `LOG_ENDPOINT` in `linkedin-denunciar-oferta-es.user.js`
-   - `ENDPOINT` in `denunciadas.html`
-5. Bump `@version` in the userscript and ask people to update it.
+Logs: **Executions** in the left menu. Each run that finds new reports makes one commit.
+To remove a job from the list, delete it from `data/denunciadas.json` (processed emails get
+the Gmail label `salarios-importado` and are not read again).
 
-Test: open the `/exec` URL in a browser, you should see `{"updated":…,"total":0,"jobs":[]}`.
+## Older reports in Proton Mail
 
-## Moderation
+Reports sent to the old Proton address can be added by hand with
+[`tools/import_reports.py`](../tools/import_reports.py), which writes the same file:
 
-To remove a job from the list, delete its row in the sheet. Only URLs of the form
-`https://www.linkedin.com/jobs/view/<id>/` are accepted, the same job is never added twice,
-and at most 300 new jobs per hour are accepted.
-After editing `Code.gs`, use **Deploy → Manage deployments → Edit → New version** so the URL stays the same.
+1. Download the [Proton Mail Export Tool](https://proton.me/support/proton-mail-export-tool)
+   (free), log in, choose **Backup**.
+2. `python3 tools/import_reports.py <export folder>` then commit `data/denunciadas.json`.
+
+Running it again on the same export adds nothing, so overlapping exports are fine.
