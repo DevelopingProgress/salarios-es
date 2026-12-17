@@ -54,29 +54,30 @@ function parseMail_(subject, body) {
   if (!job) return null;
   const c = body.match(/Where is this illegal\?*:\s*([^\n]+)/i);
   const cs = String(subject).match(/Case:\s*([\d-]+)/i);
-  return { id: job[1], country: c ? c[1].trim().toLowerCase() : '', caseNo: cs ? cs[1] : '' };
+  return { id: job[1], country: c ? c[1].trim().toLowerCase() : '', caseNo: cs ? cs[1] : '', info: parseInfo_(body) };
 }
 
-function jobInfo_(id) {
-  try {
-    const r = UrlFetchApp.fetch('https://www.linkedin.com/jobs/view/' + id + '/', {
-      muteHttpExceptions: true,
-      headers: { 'Accept-Language': 'es-ES,es;q=0.9' },
-    });
-    if (r.getResponseCode() !== 200) return { title: '', company: '' };
-    const html = r.getContentText();
-    const grab = (re) => {
-      const m = html.match(re);
-      return m ? m[1].replace(/<[^>]*>/g, ' ').replace(/&amp;/g, '&').replace(/&#39;|&apos;/g, "'")
-        .replace(/&quot;/g, '"').replace(/\s+/g, ' ').trim().slice(0, 200) : '';
-    };
-    return {
-      title: grab(/<h1[^>]*top-card-layout__title[^>]*>([\s\S]*?)<\/h1>/),
-      company: grab(/topcard__org-name-link[^>]*>([\s\S]*?)<\/a>/),
-    };
-  } catch (e) {
-    return { title: '', company: '' };
-  }
+/**
+ * Datos que el userscript añade al final del mensaje:
+ * "[Datos de la oferta] Puesto: … | Empresa: … | Ubicación: … | Sector: …"
+ */
+function parseInfo_(body) {
+  const i = body.indexOf('[Datos de la oferta]');
+  if (i === -1) return {};
+  let t = body.slice(i + 20);
+  const stop = t.search(/By checking this box|Al marcar esta casilla|\n\s*\n/i);
+  if (stop !== -1) t = t.slice(0, stop);
+  t = t.replace(/\s+/g, ' ');
+  const keys = { puesto: 'title', empresa: 'company', 'ubicación': 'location', ubicacion: 'location', sector: 'sector' };
+  const out = {};
+  t.split(' | ').forEach((part) => {
+    const m = part.match(/^\s*([^:]+):\s*(.*)$/);
+    if (!m) return;
+    const k = keys[m[1].trim().toLowerCase()];
+    const v = m[2].replace(/[<>]/g, '').trim().slice(0, 90);
+    if (k && v) out[k] = v;
+  });
+  return out;
 }
 
 function importLinkedInMail() {
@@ -110,10 +111,13 @@ function importLinkedInMail() {
       if (!j) {
         j = jobs[p.id] = {
           id: p.id, url: 'https://www.linkedin.com/jobs/view/' + p.id + '/',
-          title: '', company: '', first: when, last: when, count: 0, cases: [],
+          title: '', company: '', location: '', sector: '', first: when, last: when, count: 0, cases: [],
         };
         newJobs.push(j);
       }
+      ['title', 'company', 'location', 'sector'].forEach((f) => {
+        if (p.info[f] && (!j[f] || when >= j.last)) j[f] = p.info[f];
+      });
       const key = hash_(p.caseNo || ('no-case-' + when));
       if (j.cases.indexOf(key) !== -1) return;
       j.cases.push(key);
@@ -124,7 +128,6 @@ function importLinkedInMail() {
     }));
 
     if (newReports) {
-      newJobs.forEach((j) => { Object.assign(j, jobInfo_(j.id)); });
       const out = Object.keys(jobs).map((k) => jobs[k]).sort((a, b) => (a.last < b.last ? 1 : -1));
       const text = JSON.stringify({ updated: isoZ_(new Date()), total: out.length, jobs: out }, null, 1) + '\n';
       const put = gh_('put', '/contents/' + DATA_PATH, {

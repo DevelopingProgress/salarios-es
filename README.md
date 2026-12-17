@@ -34,7 +34,7 @@ Puedes cambiar el mensaje en el panel **⚙ Config. denuncia** (abajo a la izqui
 
 ## Lista pública de ofertas denunciadas
 
-Todas las denuncias hechas con el script llevan el correo **salarios.es.rangos@gmail.com**. LinkedIn envía ahí la confirmación y la pestaña «Ofertas denunciadas» de [`index.html`](index.html#denunciadas) publica el enlace de la oferta (nada sobre quien denuncia). Se actualiza sola cada 15 minutos (ver [`apps-script/README.md`](apps-script/README.md)).
+Todas las denuncias hechas con el script llevan el correo **salarios.es.rangos@gmail.com**. LinkedIn envía ahí la confirmación y la pestaña «Ofertas denunciadas» de [`index.html`](index.html#denunciadas) publica el enlace de la oferta (nada sobre quien denuncia), con filtros por empresa, sector y ubicación. Para eso, el script añade al final del mensaje una línea con los datos de la oferta (`[Datos de la oferta] Puesto: … | Empresa: … | Ubicación: … | Sector: …`) que LinkedIn devuelve en el correo de confirmación. Se actualiza sola cada 15 minutos (ver [`apps-script/README.md`](apps-script/README.md)).
 
 ## Si algo falla
 
