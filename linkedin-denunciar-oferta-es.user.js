@@ -116,7 +116,10 @@
     "Esta oferta de empleo no indica la retribución inicial del puesto. Desde el 19 de noviembre de 2026, el Real Decreto-ley 39/2026, de 17 de noviembre, que transpone la Directiva (UE) 2023/970 sobre transparencia retributiva, obliga a que las ofertas de empleo incluyan la retribución inicial del puesto (artículo 5, letra g, de la Ley 3/2023, de 28 de febrero, de Empleo).";
   // Correo fijo que se pone siempre en el campo de correo del formulario.
   const REPORT_EMAIL = 'salarios.es.rangos@gmail.com';
-  const STORE = { message: 'liDenunciaES.msg' };
+  const STORE = { message: 'liDenunciaES.msg', history: 'liDenunciaES.history' };
+  const MAX_ATTEMPTS = 5;          // intentos antes de mostrar el error
+  const MAX_PER_HOUR = 10;         // formularios rellenados por hora como máximo
+  const MIN_GAP_MS = 30 * 1000;    // espera mínima entre dos denuncias
   const BTN_ID = 'tm-li-denuncia-es-btn';
   const WRAP_ID = 'tm-li-segnala-wrap';
   const FAB_ID = 'tm-li-segnala-fab';
@@ -161,6 +164,8 @@
   const norm = (s) =>
     String(s || '').replace(/[’‘]/g, "'").replace(/\s+/g, ' ').trim().toLowerCase();
   const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+  // Pausa de duración variable entre pasos, a ritmo de una persona.
+  const pause = (min, max) => sleep(min + Math.random() * (max - min));
 
   function isVisible(el) {
     if (!el || !el.isConnected) return false;
@@ -894,10 +899,101 @@
       btn.disabled = true;
       setBtnLabel(btn, 'Denunciando…', false);
     }
-    const warnings = [];
+    let lastErr = null;
     try {
-      const cfg = getCfg();
+      const wait = rateLimitWait();
+      if (wait) {
+        setStatus(wait, 'err');
+        return;
+      }
+      for (let attempt = 1; attempt <= MAX_ATTEMPTS; attempt++) {
+        try {
+          const warnings = [];
+          await attemptReport(getCfg(), warnings, attempt);
+          recordReport();
+          const extra = warnings.length ? '\n' + warnings.join('\n') : '';
+          setStatus(
+            'Hecho: formulario rellenado. Revisa los campos y pulsa tú "Enviar" — el script se detiene aquí.' + extra,
+            'ok'
+          );
+          return;
+        } catch (err) {
+          lastErr = err;
+          console.warn('[DenunciaLinkedInES] intento ' + attempt + '/' + MAX_ATTEMPTS, err);
+          if (attempt === MAX_ATTEMPTS) break;
+          setStatus('Intento ' + attempt + '/' + MAX_ATTEMPTS + ' fallido (' +
+            (err && err.message ? err.message : err) + '). Lo vuelvo a intentar…');
+          await resetForRetry();
+          await pause(1500, 3000);
+        }
+      }
+      throw lastErr;
+    } catch (err) {
+      console.error('[DenunciaLinkedInES]', err);
+      setStatus(
+        'Se ha detenido tras ' + MAX_ATTEMPTS + ' intentos: ' + (err && err.message ? err.message : err) +
+        '\nEl diálogo se queda como está: corrígelo a mano o vuelve a intentarlo (al reintentar, el script lo cierra y empieza de nuevo).',
+        'err'
+      );
+    } finally {
+      running = false;
+      const b = document.getElementById(BTN_ID);
+      if (b) {
+        b.disabled = false;
+        setBtnLabel(b, 'Denunciar (auto)', true);
+      }
+    }
+  }
 
+  // Límite de ritmo: como mucho MAX_PER_HOUR formularios por hora y
+  // MIN_GAP_MS entre uno y otro. Denunciar en ráfaga es lo que más llama la atención.
+  function reportHistory() {
+    const now = Date.now();
+    let h = storeGet(STORE.history, []);
+    if (!Array.isArray(h)) h = [];
+    return h.filter((t) => typeof t === 'number' && now - t < 3600 * 1000);
+  }
+  function recordReport() {
+    const h = reportHistory();
+    h.push(Date.now());
+    storeSet(STORE.history, h);
+  }
+  function rateLimitWait() {
+    const h = reportHistory();
+    const now = Date.now();
+    const last = h.length ? Math.max.apply(null, h) : 0;
+    if (last && now - last < MIN_GAP_MS) {
+      const s = Math.ceil((MIN_GAP_MS - (now - last)) / 1000);
+      return 'Espera ' + s + ' s antes de la siguiente denuncia (mejor ir con calma: lee la oferta primero).';
+    }
+    if (h.length >= MAX_PER_HOUR) {
+      const min = Math.ceil((Math.min.apply(null, h) + 3600 * 1000 - now) / 60000);
+      return 'Has rellenado ' + h.length + ' denuncias en la última hora. Para no parecer un bot, espera unos ' +
+        min + ' min antes de seguir.';
+    }
+    return '';
+  }
+
+  // Antes de reintentar: cierro el diálogo si quedó abierto y el menú ⋯ con Esc.
+  async function resetForRetry() {
+    try {
+      if (findReportDialog()) {
+        closeReportDialog();
+        await waitFor(() => !findReportDialog(), 'cierre del diálogo abierto', 4000);
+      }
+    } catch (e) { /* el siguiente intento lo volverá a probar */ }
+    try {
+      const t = document.activeElement || document.body;
+      const opts = { key: 'Escape', code: 'Escape', keyCode: 27, which: 27, bubbles: true };
+      t.dispatchEvent(new KeyboardEvent('keydown', opts));
+      t.dispatchEvent(new KeyboardEvent('keyup', opts));
+    } catch (e) { /* nada */ }
+    await sleep(400);
+  }
+
+  async function attemptReport(cfg, warnings, attempt) {
+    const tag = attempt > 1 ? '(intento ' + attempt + '/' + MAX_ATTEMPTS + ') ' : '';
+    {
       // Se un tentativo precedente ha lasciato il dialog aperto, lo chiudo e riparto.
       if (findReportDialog()) {
         setStatus('Hay un diálogo abierto: lo cierro y empiezo de nuevo…');
@@ -908,20 +1004,22 @@
 
       let item = findMenuItem(document);
       if (!item) {
-        setStatus('1/6 — Abro el menú ⋯ de la oferta…');
+        setStatus(tag + '1/6 — Abro el menú ⋯ de la oferta…');
         const more = await waitFor(() => findMoreButton(), 'botón ⋯ (menú de acciones)');
+        await pause(300, 800);
         clickEl(more);
-        setStatus('2/6 — Selecciono "Denunciar empleo"…');
+        setStatus(tag + '2/6 — Selecciono "Denunciar empleo"…');
         item = await waitFor(
           () => findMenuItem(document),
           'opción "Denunciar empleo" en el menú'
         );
       } else {
-        setStatus('2/6 — Selecciono "Denunciar empleo"…');
+        setStatus(tag + '2/6 — Selecciono "Denunciar empleo"…');
       }
+      await pause(400, 1000);
       clickEl(item);
 
-      setStatus('3/6 — Elijo "Contenido ilegal"…');
+      setStatus(tag + '3/6 — Elijo "Contenido ilegal"…');
       let dialog = await waitFor(() => findReportDialog(), 'diálogo de denuncia');
       const pill = await waitFor(
         () => findByExactText(
@@ -931,16 +1029,18 @@
         ),
         'opción "Contenido ilegal"'
       );
+      await pause(500, 1200);
       clickEl(pill);
 
-      setStatus('4/6 — Pulso "Siguiente"…');
+      setStatus(tag + '4/6 — Pulso "Siguiente"…');
       const avanti = await waitFor(() => {
         const b = findByExactText(findReportDialog() || dialog, ['Siguiente', 'Continuar', 'Avanti', 'Continue', 'Next']);
         return b && !b.disabled && b.getAttribute('aria-disabled') !== 'true' ? b : null;
       }, 'botón "Siguiente" activo');
+      await pause(400, 1000);
       clickEl(avanti);
 
-      setStatus('5/6 — Relleno país, categoría, detalles y correo…');
+      setStatus(tag + '5/6 — Relleno país, categoría, detalles y correo…');
       dialog = await waitFor(() => {
         const d = findReportDialog();
         return d && d.querySelector('select, [role="combobox"], textarea') ? d : null;
@@ -968,6 +1068,7 @@
         findControlByLabel(dialog, ['Hay otros detalles', '¿Hay otros detalles', 'Otros detalles', 'Any other details', 'Ci sono altri dettagli'], 'textarea') ||
         dialog.querySelector('textarea');
       if (!ta) throw new Error('campo de texto de detalles no encontrado');
+      await pause(400, 1000);
       await fillField(ta, cfg.message, 'detalles');
 
       const emailInput =
@@ -978,34 +1079,16 @@
         ) ||
         null;
       if (emailInput) {
+        await pause(300, 800);
         await fillField(emailInput, cfg.email, 'email');
         lockEmailField(emailInput);
       } else {
         warnings.push('campo de correo no encontrado en el formulario');
       }
 
-      setStatus('6/6 — Marco la casilla de confirmación final…');
+      setStatus(tag + '6/6 — Marco la casilla de confirmación final…');
+      await pause(400, 900);
       await checkConfirmation(dialog);
-
-      const extra = warnings.length ? '\n' + warnings.join('\n') : '';
-      setStatus(
-        'Hecho: formulario rellenado. Revisa los campos y pulsa tú "Enviar" — el script se detiene aquí.' + extra,
-        'ok'
-      );
-    } catch (err) {
-      console.error('[DenunciaLinkedInES]', err);
-      setStatus(
-        'Se ha detenido: ' + (err && err.message ? err.message : err) +
-        '\nEl diálogo se queda como está: corrígelo a mano o vuelve a intentarlo (al reintentar, el script lo cierra y empieza de nuevo).',
-        'err'
-      );
-    } finally {
-      running = false;
-      const b = document.getElementById(BTN_ID);
-      if (b) {
-        b.disabled = false;
-        setBtnLabel(b, 'Denunciar (auto)', true);
-      }
     }
   }
 
