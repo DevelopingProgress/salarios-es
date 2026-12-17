@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-17T17:31:50Z",
- "total": 30,
+ "updated": "2026-12-17T17:36:49Z",
+ "total": 32,
  "jobs": [
+  {
+   "id": "4502000365",
+   "url": "https://www.linkedin.com/jobs/view/4502000365/",
+   "title": "Machine Learning Engineer",
+   "company": "RemoteStar",
+   "location": "España",
+   "sector": "Dotación y selección de personal",
+   "first": "2026-12-17T17:33:06Z",
+   "last": "2026-12-17T17:33:06Z",
+   "count": 1,
+   "cases": [
+    "c6879db1a3aef7c5"
+   ]
+  },
+  {
+   "id": "4502447714",
+   "url": "https://www.linkedin.com/jobs/view/4502447714/",
+   "title": "Observability Engineer Datadog",
+   "company": "Babel",
+   "location": "Madrid",
+   "sector": "Servicios y consultoría de TI",
+   "first": "2026-12-17T17:32:26Z",
+   "last": "2026-12-17T17:32:26Z",
+   "count": 1,
+   "cases": [
+    "66e3755cdd101c98"
+   ]
+  },
   {
    "id": "4503468168",
    "url": "https://www.linkedin.com/jobs/view/4503468168/",
