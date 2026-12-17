@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-17T01:01:55Z",
- "total": 3,
+ "updated": "2026-12-17T01:06:49Z",
+ "total": 5,
  "jobs": [
+  {
+   "id": "4492788442",
+   "url": "https://www.linkedin.com/jobs/view/4492788442/",
+   "title": "Sourcing Specialist",
+   "company": "WIN SOURCE",
+   "location": "Barcelona",
+   "sector": "Comercio al por mayor de electrodomésticos y productos eléctricos y electrónicos",
+   "first": "2026-12-17T01:05:44Z",
+   "last": "2026-12-17T01:05:44Z",
+   "count": 1,
+   "cases": [
+    "0adab14898cbf84b"
+   ]
+  },
+  {
+   "id": "4501156108",
+   "url": "https://www.linkedin.com/jobs/view/4501156108/",
+   "title": "Prácticas Técnico/a de Selección",
+   "company": "ECB Group SP",
+   "location": "Madrid",
+   "sector": "Servicios de recursos humanos",
+   "first": "2026-12-17T01:04:25Z",
+   "last": "2026-12-17T01:04:25Z",
+   "count": 1,
+   "cases": [
+    "b456ebbfffa16d83"
+   ]
+  },
   {
    "id": "4503212501",
    "url": "https://www.linkedin.com/jobs/view/4503212501/",
