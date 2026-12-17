@@ -94,7 +94,6 @@
   .empty { color: var(--muted); font-size: 14px; }
   .muted { color: var(--muted); }
   .topbar { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 0 0 18px; }
-  .install-top { padding: 6px 14px; font-size: 14px; }
   .brand { display: inline-flex; align-items: center; gap: 10px; margin: 0; font-size: 1.15rem; font-weight: 800;
     letter-spacing: -.01em; color: var(--text); text-decoration: none; }
   .brand img { border-radius: 7px; }
@@ -123,7 +122,6 @@
     main { padding-top: 0; }
     .topbar { margin: 10px 0 8px; }
     .brand { font-size: 1.05rem; }
-    .install-top { padding: 5px 12px; font-size: 13px; }
     .tabs { position: sticky; top: 0; z-index: 20; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0;
       margin: 0 -28px 24px; padding: 0; background: var(--bg); border-bottom: 1px solid var(--border);
       box-shadow: 0 2px 8px rgba(0,0,0,.06); }
@@ -227,7 +225,6 @@
 <main>
   <div class="topbar">
     <a class="brand" href="#denunciadas"><img src="icons/icon.svg" alt="" width="28" height="28"> Salario Claro</a>
-    <button type="button" class="btn primary install-top" id="install-top" hidden>📲 Instalar app</button>
   </div>
   <nav class="tabs" role="tablist">
     <a href="#denunciadas" role="tab" id="t-denunciadas" aria-controls="denunciadas" aria-selected="true"><span class="tab-ico" aria-hidden="true">📋</span><span class="tab-l">Ofertas denunciadas</span><span class="tab-s">Ofertas</span></a>
@@ -436,7 +433,7 @@
       <summary>Ordenador (Chrome o Edge en Windows, Mac o Linux)</summary>
       <ol>
         <li>Abre la web en Chrome o Edge.</li>
-        <li>Pulsa el botón <strong>Instalar la aplicación</strong> de arriba o <strong>📲 Instalar app</strong> junto al nombre. También puedes usar el icono de instalar (una pantalla con una flecha) a la derecha de la barra de direcciones.</li>
+        <li>Pulsa el botón <strong>Instalar la aplicación</strong> de arriba. También puedes usar el icono de instalar (una pantalla con una flecha) a la derecha de la barra de direcciones.</li>
         <li>Si no aparece: en Chrome, menú <strong>⋮</strong> → <strong>Transmitir, guardar y compartir</strong> → <strong>Instalar página como aplicación</strong>. En Edge, menú <strong>⋯</strong> → <strong>Aplicaciones</strong> → <strong>Instalar este sitio como una aplicación</strong>.</li>
         <li>Confirma con <strong>Instalar</strong>. La app aparece en el menú de inicio (Windows) o en Aplicaciones (Mac) y se puede anclar a la barra de tareas.</li>
       </ol>
@@ -796,6 +793,7 @@
 
   // Instalación como aplicación (PWA). Chrome y Edge avisan con «beforeinstallprompt» (entonces el botón abre
   // su diálogo); Safari y Firefox no, y Chrome tampoco si ya está instalada: el botón muestra entonces los pasos.
+  // El botón solo está en la pestaña #app.
   (function () {
     const standalone = window.matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
     if (standalone) { $('install-done').hidden = false; $('install-wrap').hidden = true; return; }
@@ -807,12 +805,10 @@
     window.addEventListener('beforeinstallprompt', (e) => {
       e.preventDefault();
       deferred = e;
-      $('install-top').hidden = false;
       $('install-hint').hidden = true;
     });
     async function install() {
       if (!deferred) {
-        if (location.hash !== '#app') location.hash = '#app';
         $('install-hint').hidden = false;
         $(mine).open = true;
         setTimeout(() => $(mine).scrollIntoView({ block: 'start' }), 50);
@@ -821,12 +817,10 @@
       deferred.prompt();
       await deferred.userChoice.catch(() => null);
       deferred = null;
-      $('install-top').hidden = true;
     }
     $('install-btn').addEventListener('click', install);
-    $('install-top').addEventListener('click', install);
     window.addEventListener('appinstalled', () => {
-      $('install-top').hidden = true; $('install-wrap').hidden = true; $('install-done').hidden = false;
+      $('install-wrap').hidden = true; $('install-done').hidden = false;
     });
   })();
   // El resumen se abre solo en pantallas anchas; en el móvil queda plegado.
