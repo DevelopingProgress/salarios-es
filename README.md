@@ -17,6 +17,12 @@ Es un script para Tampermonkey. En cada oferta de LinkedIn añade un botón azul
 
 **Nunca envía la denuncia.** Revisa el formulario y pulsa tú «Enviar denuncia». Úsalo solo en ofertas que de verdad no indiquen el salario.
 
+Si un paso falla, el script lo reintenta hasta 5 veces antes de mostrar el error. Para ir a ritmo humano deja al menos 30 segundos entre denuncias y como máximo 10 por hora.
+
+> **Riesgo de bloqueo:** LinkedIn puede restringir cuentas que envían muchas denuncias. No uses tu cuenta principal: usa una cuenta nueva que no te importe perder (las condiciones de LinkedIn solo permiten una cuenta por persona, así que también puede cerrarla).
+
+Vídeo de demostración: [`media/demo-bf119866.mp4`](media/demo-bf119866.mp4)
+
 ## Instalación
 
 1. Instala Tampermonkey: [Chrome](https://chromewebstore.google.com/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo), [Firefox](https://addons.mozilla.org/es/firefox/addon/tampermonkey/), [Edge](https://microsoftedge.microsoft.com/addons/detail/tampermonkey/iikmkjmpaadaobahmlepeloendndfphd).

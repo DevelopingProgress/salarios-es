@@ -45,6 +45,9 @@
     background: var(--accent-soft); border-radius: 0 8px 8px 0; }
   .note { background: var(--warn-soft); color: var(--text); border-radius: 10px; padding: 14px 18px; margin-top: 20px; }
   .note strong { color: var(--warn); }
+  .note ul { margin: 8px 0 0; padding-left: 20px; }
+  .note li { margin: 4px 0; }
+  video { width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border); background: #000; display: block; }
   ul.what { padding-left: 20px; margin: 0; }
   ul.what li { margin: 4px 0; }
   details { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 12px 18px; margin-top: 10px; }
@@ -68,6 +71,22 @@
     </ul>
     <p style="margin:12px 0 0"><strong>Nunca envía la denuncia.</strong> El último clic es siempre tuyo.</p>
   </div>
+
+  <div class="note">
+    <strong>Riesgo de bloqueo en LinkedIn.</strong> LinkedIn puede restringir o suspender cuentas que envían muchas denuncias o que parecen automatizadas.
+    <ul>
+      <li><strong>No uses tu cuenta personal o profesional principal.</strong> Usa una cuenta nueva que no te importe perder. Ten en cuenta que las condiciones de LinkedIn permiten una sola cuenta por persona, así que esa cuenta también puede ser cerrada.</li>
+      <li>Ve con calma: lee cada oferta antes de denunciarla. El script deja como mínimo 30 segundos entre denuncias y como máximo 10 por hora.</li>
+      <li>Denuncia solo ofertas que de verdad no indican el salario.</li>
+    </ul>
+  </div>
+
+  <h2>Mira cómo funciona</h2>
+  <video controls preload="metadata" playsinline muted poster="media/demo-bf119866-poster.jpg">
+    <source src="media/demo-bf119866.mp4" type="video/mp4">
+    Tu navegador no puede reproducir el vídeo. <a href="media/demo-bf119866.mp4">Descárgalo aquí</a>.
+  </video>
+  <p style="color:var(--muted);font-size:15px;margin-top:8px">Vídeo sin sonido. Los datos personales de terceros aparecen difuminados.</p>
 
   <h2>Configuración en 5 pasos</h2>
   <ol class="steps">
@@ -110,6 +129,7 @@
 
   <div class="note"><strong>Úsalo con criterio.</strong> Denuncia solo las ofertas dirigidas a España que de verdad no indican el salario ni en la descripción ni en los datos de la oferta.</div>
 
+
   <h2>Problemas frecuentes</h2>
   <details>
     <summary>No aparece el botón ⚑ Denunciar (auto)</summary>
@@ -118,6 +138,14 @@
   <details>
     <summary>El formulario se queda a medias</summary>
     <p>LinkedIn cambia sus textos a veces. El aviso del script indica en qué paso se ha parado; el formulario queda abierto para que lo termines a mano.</p>
+  </details>
+  <details>
+    <summary>Sale «Intento 2/5 fallido…»</summary>
+    <p>LinkedIn a veces tarda en abrir el menú o el formulario. El script lo reintenta solo hasta 5 veces, con una pausa entre intentos. Solo muestra el error si fallan los 5.</p>
+  </details>
+  <details>
+    <summary>Sale «Espera … antes de la siguiente denuncia»</summary>
+    <p>Es el límite de ritmo del script: 30 segundos entre denuncias y 10 por hora como máximo, para reducir el riesgo de bloqueo de la cuenta.</p>
   </details>
   <details>
     <summary>¿El script envía algo por su cuenta?</summary>
