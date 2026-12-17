@@ -1,7 +1,66 @@
 {
- "updated": "2026-12-17T07:59:02Z",
- "total": 15,
+ "updated": "2026-12-17T11:16:52Z",
+ "total": 19,
  "jobs": [
+  {
+   "id": "4478906682",
+   "url": "https://www.linkedin.com/jobs/view/4478906682/",
+   "title": "Machine Learning / MLOps Architect",
+   "company": "SDG Group España",
+   "location": "España",
+   "sector": "Consultoría y servicios a empresas, Servicios y consultoría de TI y Servicios de información",
+   "first": "2026-12-17T11:16:31Z",
+   "last": "2026-12-17T11:16:31Z",
+   "count": 1,
+   "cases": [
+    "697c66536275cadb"
+   ]
+  },
+  {
+   "id": "4501160360",
+   "url": "https://www.linkedin.com/jobs/view/4501160360/",
+   "title": "Senior MLOps Engineer",
+   "company": "UST",
+   "location": "Madrid",
+   "sector": "Servicios y consultoría de TI",
+   "first": "2026-12-17T11:15:26Z",
+   "last": "2026-12-17T11:15:26Z",
+   "count": 1,
+   "cases": [
+    "a644ba2fa4f103a1"
+   ]
+  },
+  {
+   "id": "4501163664",
+   "url": "https://www.linkedin.com/jobs/view/4501163664/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-17T11:14:18Z",
+   "last": "2026-12-17T11:14:18Z",
+   "count": 1,
+   "cases": [
+    "93ccae32cf71651a"
+   ],
+   "info_err": "view 429, guest 429",
+   "info_tries": 1,
+   "info_next": "2026-12-17T11:31:51Z"
+  },
+  {
+   "id": "4501177574",
+   "url": "https://www.linkedin.com/jobs/view/4501177574/",
+   "title": "Senior AI Engineer",
+   "company": "Heymondo",
+   "location": "España",
+   "sector": "Seguros",
+   "first": "2026-12-17T11:12:58Z",
+   "last": "2026-12-17T11:12:58Z",
+   "count": 1,
+   "cases": [
+    "18a1dc0b63a1dfe5"
+   ]
+  },
   {
    "id": "4503297876",
    "url": "https://www.linkedin.com/jobs/view/4503297876/",
