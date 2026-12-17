@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T17:01:54Z",
+ "updated": "2026-12-17T17:21:48Z",
  "total": 26,
  "jobs": [
   {
@@ -47,19 +47,16 @@
   {
    "id": "4485027909",
    "url": "https://www.linkedin.com/jobs/view/4485027909/",
-   "title": "",
-   "company": "",
-   "location": "",
-   "sector": "",
+   "title": "Senior Platform engineer (m/f/d) (SRE | Automation | Infrastructure | Operations)",
+   "company": "SOFICO",
+   "location": "Madrid",
+   "sector": "Desarrollo de software y Servicios y consultoría de TI",
    "first": "2026-12-17T16:58:54Z",
    "last": "2026-12-17T16:58:54Z",
    "count": 1,
    "cases": [
     "2fb42e0767bf992d"
-   ],
-   "info_err": "view 429, guest 429",
-   "info_tries": 1,
-   "info_next": "2026-12-17T17:16:52Z"
+   ]
   },
   {
    "id": "4500173510",
