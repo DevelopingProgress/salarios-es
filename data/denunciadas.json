@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T01:01:47Z",
+ "updated": "2026-12-17T01:01:55Z",
  "total": 3,
  "jobs": [
   {
@@ -27,7 +27,8 @@
    "cases": [
     "46989bdae9586617"
    ],
-   "info_tries": 2
+   "location": "Madrid",
+   "sector": "Servicios de investigación"
   },
   {
    "id": "4499383729",
@@ -40,7 +41,7 @@
    "cases": [
     "13a3a02ff7bd8e6f"
    ],
-   "info_tries": 2
+   "info_tries": 3
   }
  ]
 }
