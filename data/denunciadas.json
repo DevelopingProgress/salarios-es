@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-17T01:06:49Z",
- "total": 5,
+ "updated": "2026-12-17T01:51:48Z",
+ "total": 6,
  "jobs": [
+  {
+   "id": "4499701763",
+   "url": "https://www.linkedin.com/jobs/view/4499701763/",
+   "title": "Infrastructure Engineer (Linux Platforms)",
+   "company": "Colt Technology Services",
+   "location": "Barcelona",
+   "sector": "Telecomunicaciones",
+   "first": "2026-12-17T01:51:06Z",
+   "last": "2026-12-17T01:51:06Z",
+   "count": 1,
+   "cases": [
+    "b78f22063b54c5be"
+   ]
+  },
   {
    "id": "4492788442",
    "url": "https://www.linkedin.com/jobs/view/4492788442/",
