@@ -1,18 +1,20 @@
 {
- "updated": "2026-12-17T00:58:10Z",
+ "updated": "2026-12-17T01:01:37Z",
  "total": 3,
  "jobs": [
   {
    "id": "4503212501",
    "url": "https://www.linkedin.com/jobs/view/4503212501/",
-   "title": "",
-   "company": "",
+   "title": "Smart Specialisation Experts – Senior and Junior",
+   "company": "NTU International A/S",
    "first": "2026-12-17T00:58:03Z",
    "last": "2026-12-17T00:58:03Z",
    "count": 1,
    "cases": [
     "a4f76221d8b6a1f1"
-   ]
+   ],
+   "location": "Madrid",
+   "sector": "Asuntos exteriores"
   },
   {
    "id": "4503231287",
@@ -24,7 +26,8 @@
    "count": 1,
    "cases": [
     "46989bdae9586617"
-   ]
+   ],
+   "info_tries": 1
   },
   {
    "id": "4499383729",
@@ -36,7 +39,8 @@
    "count": 1,
    "cases": [
     "13a3a02ff7bd8e6f"
-   ]
+   ],
+   "info_tries": 1
   }
  ]
 }
