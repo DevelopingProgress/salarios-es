@@ -26,6 +26,10 @@ Es un script para Tampermonkey. En cada oferta de LinkedIn añade un botón azul
 
 Puedes cambiar el mensaje en el panel **⚙ Config. denuncia** (abajo a la izquierda en las páginas de empleo). El correo es fijo.
 
+## Lista pública de ofertas denunciadas
+
+Al pulsar «Enviar denuncia», el script envía el enlace, el título y la empresa de la oferta (ningún dato tuyo) a la lista pública [`denunciadas.html`](denunciadas.html). Configuración: [`apps-script/README.md`](apps-script/README.md).
+
 ## Si algo falla
 
 Los textos de LinkedIn en español pueden cambiar. Si un paso no encuentra un elemento, el aviso dice cuál y el formulario queda abierto para que lo termines a mano.
