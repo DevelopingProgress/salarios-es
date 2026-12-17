@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T02:01:50Z",
+ "updated": "2026-12-17T02:06:08Z",
  "total": 11,
  "jobs": [
   {
@@ -29,7 +29,8 @@
    "cases": [
     "3955662e799f56b6"
    ],
-   "info_tries": 1
+   "info_tries": 2,
+   "info_next": "2026-12-17T02:36:08Z"
   },
   {
    "id": "4501178225",
@@ -44,7 +45,8 @@
    "cases": [
     "96aa61a13eac4479"
    ],
-   "info_tries": 1
+   "info_tries": 2,
+   "info_next": "2026-12-17T02:36:08Z"
   },
   {
    "id": "4503221208",
@@ -59,7 +61,8 @@
    "cases": [
     "fa96c276c7f601b7"
    ],
-   "info_tries": 1
+   "info_tries": 2,
+   "info_next": "2026-12-17T02:36:08Z"
   },
   {
    "id": "4496120139",
@@ -156,7 +159,8 @@
    "cases": [
     "13a3a02ff7bd8e6f"
    ],
-   "info_tries": 3
+   "info_tries": 4,
+   "info_next": "2026-12-17T04:06:08Z"
   }
  ]
 }
