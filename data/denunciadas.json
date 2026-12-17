@@ -1,7 +1,66 @@
 {
- "updated": "2026-12-17T16:56:48Z",
- "total": 22,
+ "updated": "2026-12-17T17:01:54Z",
+ "total": 26,
  "jobs": [
+  {
+   "id": "4503468753",
+   "url": "https://www.linkedin.com/jobs/view/4503468753/",
+   "title": "STACKIT Platform Services - Observability Suite - Software Engineer (m/f/d)",
+   "company": "Schwarz Digits",
+   "location": "Barcelona",
+   "sector": "Servicios y consultoría de TI",
+   "first": "2026-12-17T17:00:29Z",
+   "last": "2026-12-17T17:00:29Z",
+   "count": 1,
+   "cases": [
+    "0674e781340b5b67"
+   ]
+  },
+  {
+   "id": "4503482075",
+   "url": "https://www.linkedin.com/jobs/view/4503482075/",
+   "title": "STACKIT Platform Services - Site Reliability Engineer (m/f/d)",
+   "company": "Schwarz Digits",
+   "location": "Barcelona",
+   "sector": "Servicios y consultoría de TI",
+   "first": "2026-12-17T16:59:36Z",
+   "last": "2026-12-17T16:59:36Z",
+   "count": 1,
+   "cases": [
+    "bed2e800ff6357f8"
+   ]
+  },
+  {
+   "id": "4493681055",
+   "url": "https://www.linkedin.com/jobs/view/4493681055/",
+   "title": "Snr Commodity Buyer",
+   "company": "Tenneco",
+   "location": "Ermua",
+   "sector": "Fabricación de vehículos de motor",
+   "first": "2026-12-17T16:59:20Z",
+   "last": "2026-12-17T16:59:20Z",
+   "count": 1,
+   "cases": [
+    "35ca6f0046ada979"
+   ]
+  },
+  {
+   "id": "4485027909",
+   "url": "https://www.linkedin.com/jobs/view/4485027909/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-17T16:58:54Z",
+   "last": "2026-12-17T16:58:54Z",
+   "count": 1,
+   "cases": [
+    "2fb42e0767bf992d"
+   ],
+   "info_err": "view 429, guest 429",
+   "info_tries": 1,
+   "info_next": "2026-12-17T17:16:52Z"
+  },
   {
    "id": "4500173510",
    "url": "https://www.linkedin.com/jobs/view/4500173510/",
