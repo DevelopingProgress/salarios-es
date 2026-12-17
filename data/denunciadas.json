@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T22:42:06Z",
+ "updated": "2026-12-17T23:12:14Z",
  "total": 41,
  "jobs": [
   {
@@ -89,10 +89,10 @@
   {
    "id": "4447140427",
    "url": "https://www.linkedin.com/jobs/view/4447140427/",
-   "title": "",
-   "company": "",
-   "location": "",
-   "sector": "",
+   "title": "Especialista BIM para Ejecución de Obra - Ourense (Galicia España)",
+   "company": "EADIC",
+   "location": "Orense",
+   "sector": "Proveedores de e-learning",
    "first": "2026-12-17T22:24:26Z",
    "last": "2026-12-17T22:24:26Z",
    "count": 1,
@@ -112,10 +112,7 @@
      "last_message": "2026-12-17T22:24:26Z",
      "sig": "3b7629c689592d38"
     }
-   ],
-   "info_err": "view 429, guest 429",
-   "info_tries": 2,
-   "info_next": "2026-12-17T23:12:06Z"
+   ]
   },
   {
    "id": "4495284675",
