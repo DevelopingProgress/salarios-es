@@ -61,26 +61,54 @@ function parseMail_(subject, body) {
   return { id: job[1], country: c ? c[1].trim().toLowerCase() : '', caseNo: cs ? cs[1] : '' };
 }
 
+/**
+ * Puesto, empresa, ubicación y sector desde la página pública de la oferta.
+ * Devuelve null si LinkedIn no la sirve (bloqueo, oferta retirada…).
+ */
 function jobInfo_(id) {
   try {
     const r = UrlFetchApp.fetch('https://www.linkedin.com/jobs/view/' + id + '/', {
       muteHttpExceptions: true,
       headers: { 'Accept-Language': 'es-ES,es;q=0.9' },
     });
-    if (r.getResponseCode() !== 200) return { title: '', company: '' };
+    if (r.getResponseCode() !== 200) return null;
     const html = r.getContentText();
-    const grab = (re) => {
-      const m = html.match(re);
-      return m ? m[1].replace(/<[^>]*>/g, ' ').replace(/&amp;/g, '&').replace(/&#39;|&apos;/g, "'")
-        .replace(/&quot;/g, '"').replace(/\s+/g, ' ').trim().slice(0, 200) : '';
-    };
-    return {
+    const clean = (s) => String(s || '').replace(/<[^>]*>/g, ' ').replace(/&amp;/g, '&').replace(/&#39;|&apos;/g, "'")
+      .replace(/&quot;/g, '"').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim().slice(0, 200);
+    const grab = (re) => { const m = html.match(re); return m ? clean(m[1]) : ''; };
+    // Criterios al final de la oferta: "Sector" / "Sectores" / "Industries".
+    let sector = '';
+    const re = /job-criteria-subheader[^>]*>([\s\S]*?)<\/h3>\s*<span[^>]*job-criteria-text[^>]*>([\s\S]*?)<\/span>/g;
+    let m;
+    while ((m = re.exec(html))) {
+      if (/^(sector|sectores|industries|industria)$/i.test(clean(m[1]))) { sector = clean(m[2]); break; }
+    }
+    const info = {
       title: grab(/<h1[^>]*top-card-layout__title[^>]*>([\s\S]*?)<\/h1>/),
-      company: grab(/topcard__org-name-link[^>]*>([\s\S]*?)<\/a>/),
+      company: grab(/topcard__org-name-link[^>]*>([\s\S]*?)<\/a>/) ||
+        grab(/topcard__flavor[^"]*"[^>]*>\s*([^<]{2,}?)\s*<\/span>/),
+      location: grab(/topcard__flavor--bullet[^>]*>([\s\S]*?)<\/span>/),
+      sector: sector,
     };
+    return info.title || info.company ? info : null;
   } catch (e) {
-    return { title: '', company: '' };
+    return null;
   }
+}
+
+/** Rellena los datos que falten (como mucho 3 intentos por oferta). */
+function needsInfo_(j) {
+  const complete = j.title && j.company && j.location !== undefined && j.sector !== undefined;
+  return !complete && (j.info_tries || 0) < 3;
+}
+
+function enrich_(j) {
+  if (!needsInfo_(j)) return false;
+  const info = jobInfo_(j.id);
+  if (!info) { j.info_tries = (j.info_tries || 0) + 1; return true; }
+  ['title', 'company', 'location', 'sector'].forEach((k) => { if (!j[k]) j[k] = info[k] || ''; });
+  delete j.info_tries;
+  return true;
 }
 
 function importLinkedInMail() {
@@ -88,7 +116,6 @@ function importLinkedInMail() {
   if (!lock.tryLock(5000)) return;
   try {
     const threads = GmailApp.search(MAIL_QUERY, 0, 100);
-    if (!threads.length) return;
 
     const branch = prop_('GITHUB_BRANCH');
     const cur = gh_('get', '/contents/' + DATA_PATH + '?ref=' + encodeURIComponent(branch));
@@ -114,7 +141,7 @@ function importLinkedInMail() {
       if (!j) {
         j = jobs[p.id] = {
           id: p.id, url: 'https://www.linkedin.com/jobs/view/' + p.id + '/',
-          title: '', company: '', first: when, last: when, count: 0, cases: [],
+          title: '', company: '', location: '', sector: '', first: when, last: when, count: 0, cases: [],
         };
         newJobs.push(j);
       }
@@ -127,12 +154,21 @@ function importLinkedInMail() {
       newReports++;
     }));
 
-    if (newReports) {
-      newJobs.forEach((j) => { Object.assign(j, jobInfo_(j.id)); });
+    // Datos de la oferta: nuevas y, poco a poco, las antiguas sin datos (5 por ejecución).
+    let enriched = 0;
+    Object.keys(jobs).map((k) => jobs[k])
+      .filter(needsInfo_)
+      .sort((a, b) => newJobs.indexOf(b) - newJobs.indexOf(a))
+      .slice(0, Math.max(5, newJobs.length))
+      .forEach((j) => { if (enrich_(j)) enriched++; });
+
+    if (newReports || enriched) {
       const out = Object.keys(jobs).map((k) => jobs[k]).sort((a, b) => (a.last < b.last ? 1 : -1));
       const text = JSON.stringify({ updated: isoZ_(new Date()), total: out.length, jobs: out }, null, 1) + '\n';
       const put = gh_('put', '/contents/' + DATA_PATH, {
-        message: 'Add ' + newReports + ' LinkedIn report(s), ' + newJobs.length + ' new job(s)',
+        message: newReports
+          ? 'Add ' + newReports + ' LinkedIn report(s), ' + newJobs.length + ' new job(s)'
+          : 'Update job details for ' + enriched + ' job(s)',
         content: Utilities.base64Encode(text, Utilities.Charset.UTF_8),
         branch: branch,
         sha: sha,
