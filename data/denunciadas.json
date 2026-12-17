@@ -1,7 +1,63 @@
 {
- "updated": "2026-12-17T22:27:03Z",
- "total": 39,
+ "updated": "2026-12-17T22:32:03Z",
+ "total": 41,
  "jobs": [
+  {
+   "id": "4495475557",
+   "url": "https://www.linkedin.com/jobs/view/4495475557/",
+   "title": "Modelador/a BIM de Instalaciones – Revit MEP (Data Center)",
+   "company": "CAD & BIM SERVICES",
+   "location": "España",
+   "sector": "Ingeniería civil, Construcción y Consultoría y servicios a empresas",
+   "first": "2026-12-17T22:31:42Z",
+   "last": "2026-12-17T22:31:42Z",
+   "count": 1,
+   "cases": [
+    "2edb78d021fc8e73"
+   ],
+   "reports": [
+    {
+     "case": "261217-025976",
+     "reported": "2026-12-17T22:31:42Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-17T22:31:42Z",
+     "sig": "a867967695c23573"
+    }
+   ]
+  },
+  {
+   "id": "4503704426",
+   "url": "https://www.linkedin.com/jobs/view/4503704426/",
+   "title": "Modelador BIM",
+   "company": "agap2 España",
+   "location": "España",
+   "sector": "Servicios y consultoría de TI",
+   "first": "2026-12-17T22:28:23Z",
+   "last": "2026-12-17T22:28:23Z",
+   "count": 1,
+   "cases": [
+    "288409b46d312ac8"
+   ],
+   "reports": [
+    {
+     "case": "261217-025922",
+     "reported": "2026-12-17T22:28:23Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-17T22:28:23Z",
+     "sig": "d31fafa69910d5a9"
+    }
+   ]
+  },
   {
    "id": "4442548596",
    "url": "https://www.linkedin.com/jobs/view/4442548596/",
