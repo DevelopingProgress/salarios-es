@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ofertas de LinkedIn sin salario denunciadas en España</title>
+<title>Salario Claro · Ofertas de LinkedIn sin salario denunciadas en España</title>
 <meta name="description" content="Guía para instalar Tampermonkey y el script que rellena la denuncia de ofertas de LinkedIn sin salario en España.">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#0a66c2">
@@ -11,7 +11,7 @@
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="Salarios ES">
+<meta name="apple-mobile-web-app-title" content="Salario Claro">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <style>
   :root {
@@ -93,6 +93,9 @@
   .rb { height: 6px; border-radius: 0 4px 4px 0; background: var(--accent); margin-top: 3px; min-width: 2px; }
   .empty { color: var(--muted); font-size: 14px; }
   .muted { color: var(--muted); }
+  .brand { display: inline-flex; align-items: center; gap: 10px; margin: 0 0 18px; font-size: 1.15rem; font-weight: 800;
+    letter-spacing: -.01em; color: var(--text); text-decoration: none; }
+  .brand img { border-radius: 7px; }
   .tabs { display: flex; gap: 4px; border-bottom: 1px solid var(--border); margin: 0 0 32px; }
   .tabs a { padding: 10px 16px; text-decoration: none; color: var(--muted); font-weight: 600;
     border-bottom: 3px solid transparent; margin-bottom: -1px; }
@@ -116,6 +119,7 @@
   /* Móvil y tableta: barra fija arriba con cuatro botones iguales. */
   @media (max-width: 899px) {
     main { padding-top: 0; }
+    .brand { margin: 12px 0 10px; font-size: 1.05rem; }
     .tabs { position: sticky; top: 0; z-index: 20; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0;
       margin: 0 -28px 24px; padding: 0; background: var(--bg); border-bottom: 1px solid var(--border);
       box-shadow: 0 2px 8px rgba(0,0,0,.06); }
@@ -217,6 +221,7 @@
 </head>
 <body>
 <main>
+  <a class="brand" href="#denunciadas"><img src="icons/icon.svg" alt="" width="28" height="28"> Salario Claro</a>
   <nav class="tabs" role="tablist">
     <a href="#denunciadas" role="tab" id="t-denunciadas" aria-controls="denunciadas" aria-selected="true"><span class="tab-ico" aria-hidden="true">📋</span><span class="tab-l">Ofertas denunciadas</span><span class="tab-s">Ofertas</span></a>
     <a href="#manual" role="tab" id="t-manual" aria-controls="manual" aria-selected="false"><span class="tab-ico" aria-hidden="true">✍️</span><span class="tab-l">Denunciar a mano</span><span class="tab-s">A mano</span></a>
@@ -416,7 +421,7 @@
         <li>Abre <strong>developingprogress.github.io/salarios-es</strong> en Chrome.</li>
         <li>Si aparece el botón <strong>Instalar la aplicación</strong> de arriba o un aviso abajo, púlsalo y confirma con <strong>Instalar</strong>.</li>
         <li>Si no, toca el menú <strong>⋮</strong> (arriba a la derecha) y elige <strong>Añadir a pantalla de inicio</strong> o <strong>Instalar aplicación</strong>. En Samsung Internet, el menú es <strong>☰</strong> → <strong>Añadir página a</strong> → <strong>Pantalla de inicio</strong>.</li>
-        <li>Confirma con <strong>Instalar</strong> (o <strong>Añadir</strong>). El icono <strong>Salarios ES</strong> aparece en la pantalla de inicio o en el cajón de aplicaciones.</li>
+        <li>Confirma con <strong>Instalar</strong> (o <strong>Añadir</strong>). El icono <strong>Salario Claro</strong> aparece en la pantalla de inicio o en el cajón de aplicaciones.</li>
       </ol>
     </details>
     <details id="install-ios">

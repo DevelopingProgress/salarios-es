@@ -1,4 +1,4 @@
-# Denunciar en LinkedIn ofertas sin salario (España)
+# Salario Claro: denunciar en LinkedIn ofertas sin salario (España)
 
 **Guía paso a paso para configurar Tampermonkey: [`index.html`](index.html)** (es una página web: ábrela en el navegador o publícala con GitHub Pages).
 

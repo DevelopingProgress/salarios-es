@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Correspondencia de la denuncia</title>
+<title>Correspondencia de la denuncia · Salario Claro</title>
 <meta name="robots" content="noindex">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#0a66c2">
@@ -11,7 +11,7 @@
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="Salarios ES">
+<meta name="apple-mobile-web-app-title" content="Salario Claro">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <style>
   :root {
@@ -93,7 +93,7 @@
   if (!/^\d[\d-]{2,30}$/.test(id)) {
     $('status').textContent = 'Falta el número de caso o no es válido.';
   } else {
-    document.title = 'Caso ' + id + ' · Correspondencia de la denuncia';
+    document.title = 'Caso ' + id + ' · Correspondencia de la denuncia · Salario Claro';
     $('title').textContent = 'Caso ' + id;
     Promise.all([
       fetch('data/casos/' + encodeURIComponent(id) + '.json', { cache: 'no-cache' }).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }),
