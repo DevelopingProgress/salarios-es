@@ -1,7 +1,7 @@
 # Automatic list of reported jobs (Gmail + Google Apps Script)
 
 LinkedIn emails a confirmation for every report ("Report Illegal Content [Case: …]")
-to the address the userscript puts in the form. This Apps Script reads those emails in
+to the address the userscript puts in the form (`salarios.es.rangos@gmail.com`). This Apps Script reads those emails in
 Gmail every 15 minutes and updates `data/denunciadas.json` in this repository.
 `denunciadas.html` shows that file. Only reports LinkedIn confirmed are listed, only for
 Spain, and only emails from `@cs.linkedin.com` count. Case numbers are stored hashed.
@@ -11,7 +11,7 @@ Spain, and only emails from `@cs.linkedin.com` count. Case numbers are stored ha
 1. **GitHub token.** github.com → Settings → Developer settings → Personal access tokens →
    **Fine-grained tokens** → Generate. Repository access: *Only select repositories* →
    `salarios-es`. Permissions: **Contents: Read and write**. Copy the token.
-2. **Script.** Signed in to the Gmail account that receives the reports, open
+2. **Script.** Signed in to salarios.es.rangos@gmail.com, open
    [script.google.com](https://script.google.com) → **New project**. Replace `Code.gs` with
    [`Code.gs`](Code.gs) from this folder and save.
 3. **Properties.** Project Settings (gear icon) → **Script properties** → add:

@@ -12,7 +12,7 @@ Es un script para Tampermonkey. En cada oferta de LinkedIn añade un botón azul
 
    > Esta oferta está dirigida a España y no muestra el rango salarial ni la retribución inicial. Desde el 19 de noviembre de 2026, el Real Decreto-ley 39/2026 (que modifica el art. 5.g de la Ley 3/2023, de Empleo y el art. 28 del Estatuto de los Trabajadores) exige transparencia salarial previa al empleo en España. Solicito su revisión por posible contenido ilegal en España.
 
-4. pone el correo **salarios@proton.me**;
+4. pone el correo **salarios.es.rangos@gmail.com** (fijo y bloqueado en el formulario);
 5. marca solo la casilla final «mi denuncia es correcta y completa».
 
 **Nunca envía la denuncia.** Revisa el formulario y pulsa tú «Enviar denuncia». Úsalo solo en ofertas que de verdad no indiquen el salario.
@@ -28,7 +28,7 @@ Puedes cambiar el mensaje en el panel **⚙ Config. denuncia** (abajo a la izqui
 
 ## Lista pública de ofertas denunciadas
 
-[`denunciadas.html`](denunciadas.html) muestra las ofertas cuya denuncia ha confirmado LinkedIn por correo. Se actualiza sola cada 15 minutos (ver [`apps-script/README.md`](apps-script/README.md)).
+Todas las denuncias hechas con el script llevan el correo **salarios.es.rangos@gmail.com**. LinkedIn envía ahí la confirmación y [`denunciadas.html`](denunciadas.html) publica el enlace de la oferta (nada sobre quien denuncia). Se actualiza sola cada 15 minutos (ver [`apps-script/README.md`](apps-script/README.md)).
 
 ## Si algo falla
 
@@ -42,7 +42,7 @@ Los textos de LinkedIn en español pueden cambiar. Si un paso no encuentra un el
 Spanish adaptation of [raizer88/fai-impazzire-hr](https://github.com/raizer88/fai-impazzire-hr) (MIT licence, see LICENSE).
 A Tampermonkey userscript: on a LinkedIn job page it adds a blue **⚑ Denunciar (auto)** button next to Apply/Save.
 One click opens "Report this job", picks **Illegal content**, sets Country = **Spain**, Category = **Other**,
-pastes the message below, fills the email field with **salarios@proton.me** (fixed), and ticks only the final "accurate and complete" box.
+pastes the message below, fills the email field with **salarios.es.rangos@gmail.com** (fixed and locked), and ticks only the final "accurate and complete" box.
 **It never submits.** You check the form and press Submit yourself.
 
 ## What changed from the Italian original
@@ -53,7 +53,7 @@ pastes the message below, fills the email field with **salarios@proton.me** (fix
   > Esta oferta está dirigida a España y no muestra el rango salarial ni la retribución inicial. Desde el 19 de noviembre de 2026, el Real Decreto-ley 39/2026 (que modifica el art. 5.g de la Ley 3/2023, de Empleo y el art. 28 del Estatuto de los Trabajadores) exige transparencia salarial previa al empleo en España. Solicito su revisión por posible contenido ilegal en España.
 
   You can edit it in the **⚙ Config. denuncia** panel (bottom left on job pages).
-- Email field always set to `salarios@proton.me` (constant `REPORT_EMAIL` in the script; read-only in the panel).
+- Email field always set to `salarios.es.rangos@gmail.com` (constant `REPORT_EMAIL`). The field in LinkedIn's form is made read-only and restored before submit, so every confirmation reaches that inbox and is published on [`denunciadas.html`](denunciadas.html).
 - Panel, button and status messages in Spanish.
 - Recognises LinkedIn's interface in Spanish and English (Italian kept as a fallback).
 - No auto-update link, so Tampermonkey won't swap it back for the Italian version.
