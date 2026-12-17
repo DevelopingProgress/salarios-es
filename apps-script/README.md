@@ -3,7 +3,7 @@
 LinkedIn emails a confirmation for every report ("Report Illegal Content [Case: …]")
 to the address the userscript puts in the form (`salarios.es.rangos@gmail.com`). This Apps Script reads those emails in
 Gmail every 15 minutes and updates `data/denunciadas.json` in this repository.
-`denunciadas.html` shows that file. Only reports LinkedIn confirmed are listed, only for
+The "Ofertas denunciadas" tab of `index.html` shows that file. Only reports LinkedIn confirmed are listed, only for
 Spain, and only emails from `@cs.linkedin.com` count. Case numbers are stored hashed.
 
 ## Setup (once)

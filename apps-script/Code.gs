@@ -4,7 +4,7 @@
  * Cada 15 minutos lee en Gmail los correos "Report Illegal Content [Case: …]" de
  * @cs.linkedin.com, saca el enlace de la oferta y el número de caso, y actualiza
  * data/denunciadas.json en GitHub.
- * La página denunciadas.html lee ese archivo.
+ * La pestaña «Ofertas denunciadas» de index.html lee ese archivo.
  *
  * Propiedades del script (Configuración del proyecto → Propiedades del script):
  *   GITHUB_TOKEN   token fine-grained con "Contents: Read and write" solo en este repo
