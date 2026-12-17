@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T11:21:59Z",
+ "updated": "2026-12-17T11:36:50Z",
  "total": 20,
  "jobs": [
   {
@@ -92,19 +92,16 @@
   {
    "id": "4501163664",
    "url": "https://www.linkedin.com/jobs/view/4501163664/",
-   "title": "",
-   "company": "",
-   "location": "",
-   "sector": "",
+   "title": "Cloud & Data Platform Engineer (AWS/Azure) / REMOTO / (H/X/M)",
+   "company": "Experis España",
+   "location": "España",
+   "sector": "Servicios y consultoría de TI",
    "first": "2026-12-17T11:14:18Z",
    "last": "2026-12-17T11:14:18Z",
    "count": 1,
    "cases": [
     "93ccae32cf71651a"
-   ],
-   "info_err": "view 429, guest 429",
-   "info_tries": 1,
-   "info_next": "2026-12-17T11:31:51Z"
+   ]
   },
   {
    "id": "4501177574",
