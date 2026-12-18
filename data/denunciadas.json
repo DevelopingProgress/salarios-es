@@ -1,7 +1,274 @@
 {
- "updated": "2026-12-18T07:32:07Z",
- "total": 58,
+ "updated": "2026-12-18T07:37:11Z",
+ "total": 67,
  "jobs": [
+  {
+   "id": "4501686740",
+   "url": "https://www.linkedin.com/jobs/view/4501686740/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-18T07:36:11Z",
+   "last": "2026-12-18T07:36:11Z",
+   "count": 1,
+   "cases": [
+    "bcae1e36f9f237ed"
+   ],
+   "reports": [
+    {
+     "case": "261218-001608",
+     "reported": "2026-12-18T07:36:11Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T07:36:11Z",
+     "sig": "433a5ba801aa5815"
+    }
+   ],
+   "info_err": "view 429, guest 429",
+   "info_tries": 1,
+   "info_next": "2026-12-18T07:52:11Z"
+  },
+  {
+   "id": "4502022310",
+   "url": "https://www.linkedin.com/jobs/view/4502022310/",
+   "title": "CLOUD ENGINEER (AWS / TERRAFORM) - REMOTO (H/M/X)",
+   "company": "Experis España",
+   "location": "España",
+   "sector": "Servicios y consultoría de TI",
+   "first": "2026-12-18T07:35:14Z",
+   "last": "2026-12-18T07:35:14Z",
+   "count": 1,
+   "cases": [
+    "4828c2fd61c3218f"
+   ],
+   "reports": [
+    {
+     "case": "261218-001598",
+     "reported": "2026-12-18T07:35:14Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T07:35:14Z",
+     "sig": "df8442b7ba877973"
+    }
+   ]
+  },
+  {
+   "id": "4503709600",
+   "url": "https://www.linkedin.com/jobs/view/4503709600/",
+   "title": "Lead Data Devops Engineer",
+   "company": "Permira",
+   "location": "Madrid",
+   "sector": "Gestión de inversiones",
+   "first": "2026-12-18T07:34:23Z",
+   "last": "2026-12-18T07:34:23Z",
+   "count": 1,
+   "cases": [
+    "e90a7d03522447ca"
+   ],
+   "reports": [
+    {
+     "case": "261218-001585",
+     "reported": "2026-12-18T07:34:23Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T07:34:23Z",
+     "sig": "c540bd96f318f099"
+    }
+   ]
+  },
+  {
+   "id": "4489640301",
+   "url": "https://www.linkedin.com/jobs/view/4489640301/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-18T07:33:45Z",
+   "last": "2026-12-18T07:33:45Z",
+   "count": 1,
+   "cases": [
+    "738e8b249b81111a"
+   ],
+   "reports": [
+    {
+     "case": "261218-001574",
+     "reported": "2026-12-18T07:33:45Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T07:33:45Z",
+     "sig": "5b9257605678f3fe"
+    }
+   ],
+   "info_err": "view 429, guest 429",
+   "info_tries": 1,
+   "info_next": "2026-12-18T07:52:10Z"
+  },
+  {
+   "id": "4503477610",
+   "url": "https://www.linkedin.com/jobs/view/4503477610/",
+   "title": "Senior MLOps Engineer, Inference Optimisation – LLM Training / vLLM / TensorRT-LLM / NVIDIA NeMo / Kubernetes",
+   "company": "European Tech Recruit",
+   "location": "Zaragoza",
+   "sector": "Dotación y selección de personal",
+   "first": "2026-12-18T07:33:39Z",
+   "last": "2026-12-18T07:33:39Z",
+   "count": 1,
+   "cases": [
+    "dd00991af19e4a01"
+   ],
+   "reports": [
+    {
+     "case": "261218-001569",
+     "reported": "2026-12-18T07:33:39Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T07:33:39Z",
+     "sig": "e6818be8636d1bb0"
+    }
+   ]
+  },
+  {
+   "id": "4502448792",
+   "url": "https://www.linkedin.com/jobs/view/4502448792/",
+   "title": "Ingeniero/A Observabilidad, Monitorizacion E Infraestructuras It",
+   "company": "Ibertech IT Services",
+   "location": "Madrid",
+   "sector": "Fabricación de artículos de deporte",
+   "first": "2026-12-18T07:32:48Z",
+   "last": "2026-12-18T07:32:48Z",
+   "count": 1,
+   "cases": [
+    "1d05383aec215700"
+   ],
+   "reports": [
+    {
+     "case": "261218-001553",
+     "reported": "2026-12-18T07:32:48Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T07:32:48Z",
+     "sig": "fe8a50f06d7d15f8"
+    }
+   ]
+  },
+  {
+   "id": "4390348066",
+   "url": "https://www.linkedin.com/jobs/view/4390348066/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-18T07:32:29Z",
+   "last": "2026-12-18T07:32:29Z",
+   "count": 1,
+   "cases": [
+    "db3411050df9f1d3"
+   ],
+   "reports": [
+    {
+     "case": "261218-001542",
+     "reported": "2026-12-18T07:32:29Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T07:32:29Z",
+     "sig": "30e77e06abcea288"
+    }
+   ],
+   "info_err": "view 429, guest 429",
+   "info_tries": 1,
+   "info_next": "2026-12-18T07:52:09Z"
+  },
+  {
+   "id": "4503462373",
+   "url": "https://www.linkedin.com/jobs/view/4503462373/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-18T07:32:03Z",
+   "last": "2026-12-18T07:32:03Z",
+   "count": 1,
+   "cases": [
+    "fecfc3d61423ae3f"
+   ],
+   "reports": [
+    {
+     "case": "261218-001534",
+     "reported": "2026-12-18T07:32:03Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T07:32:03Z",
+     "sig": "47b74722e71c59ea"
+    }
+   ],
+   "info_err": "view 429, guest 429",
+   "info_tries": 1,
+   "info_next": "2026-12-18T07:52:09Z"
+  },
+  {
+   "id": "4501186111",
+   "url": "https://www.linkedin.com/jobs/view/4501186111/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-18T07:31:51Z",
+   "last": "2026-12-18T07:31:51Z",
+   "count": 1,
+   "cases": [
+    "d7a47cd9edac8e13"
+   ],
+   "reports": [
+    {
+     "case": "261218-001530",
+     "reported": "2026-12-18T07:31:51Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T07:31:51Z",
+     "sig": "f534fcfeb12eedef"
+    }
+   ],
+   "info_err": "view 429, guest 429",
+   "info_tries": 1,
+   "info_next": "2026-12-18T07:52:09Z"
+  },
   {
    "id": "4503482621",
    "url": "https://www.linkedin.com/jobs/view/4503482621/",
