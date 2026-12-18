@@ -66,7 +66,7 @@
 </head>
 <body>
 <main>
-  <a class="back" href="index.html#denunciadas">← Ofertas denunciadas</a>
+  <a class="back" id="back" href="index.html#denunciadas">← Ofertas denunciadas</a>
   <h1 id="title">Correspondencia de la denuncia</h1>
   <p class="job" id="job"></p>
   <div class="card" id="facts" hidden><dl id="dl"></dl></div>
@@ -75,6 +75,10 @@
   <p class="muted" id="status" aria-live="polite">Cargando…</p>
   <p class="note">Correos tal como los recibe <code>salarios.es.rangos@gmail.com</code>, con los datos personales ocultos: nombres de quien denuncia, direcciones de correo, teléfonos y enlaces privados aparecen como <em>[denunciante]</em>, <em>[correo]</em>, <em>[teléfono]</em> o <em>[enlace]</em>. El estado se deduce del texto de los correos de LinkedIn.</p>
 </main>
+<script>
+  // Desde linkedin.html, volver a esa página.
+  if (new URLSearchParams(location.search).get('from') === 'linkedin') document.getElementById('back').href = 'linkedin.html';
+</script>
 <script>
   const $ = (id) => document.getElementById(id);
   const el = (tag, text, cls) => { const e = document.createElement(tag); if (text != null) e.textContent = text; if (cls) e.className = cls; return e; };
