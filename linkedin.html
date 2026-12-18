@@ -144,15 +144,15 @@
       display: grid; grid-template-columns: 1fr auto; gap: 2px 12px; }
     td { padding: 0; border: none; }
     td:first-child { grid-column: 1 / -1; margin-bottom: 6px; font-size: 16px; }
-    td.loc, td.sec, td.date { grid-column: 1 / -1; font-size: 14px; color: var(--muted); }
-    td.loc::before, td.sec::before, td.date::before { content: attr(data-label) ": "; font-weight: 600; }
-    td.loc.muted, td.sec.muted { display: none; }
+    td.loc, td.sec, td.date, td.caseno { grid-column: 1 / -1; font-size: 14px; color: var(--muted); }
+    td.loc::before, td.sec::before, td.date::before, td.caseno::before { content: attr(data-label) ": "; font-weight: 600; }
+    td.loc.muted, td.sec.muted, td.caseno.muted { display: none; }
     td.num { grid-column: 1; text-align: left; font-size: 14px; color: var(--muted); margin-top: 6px; align-self: center; }
     td.num::before { content: attr(data-label) ": "; font-weight: 600; }
     td.votes { grid-column: 2; grid-row: auto; margin-top: 6px; align-self: center; }
     a.vb { padding: 6px 12px; font-size: 15px; }
   }
-  @media (min-width: 900px) { td.date, th.date { white-space: nowrap; } }
+  @media (min-width: 900px) { td.date, th.date, td.caseno { white-space: nowrap; } td.caseno { font-variant-numeric: tabular-nums; font-size: 14px; } }
 
   /* Tableta */
   @media (max-width: 899px) and (min-width: 600px) {
@@ -339,7 +339,7 @@
   </div>
 
   <div class="filters">
-    <input id="q" type="search" placeholder="Search by job title" aria-label="Search by job title">
+    <input id="q" type="search" placeholder="Search by job title or case no." aria-label="Search by job title or case number">
     <select id="f-company" aria-label="Company"></select>
     <select id="f-sector" aria-label="Sector"></select>
     <select id="f-location" aria-label="Location"></select>
@@ -357,7 +357,7 @@
   </details>
 
   <table>
-    <thead><tr><th>Job ad</th><th class="loc">Location</th><th class="sec">Sector</th><th class="date">Last report</th><th class="num">Reports</th></tr></thead>
+    <thead><tr><th>Job ad</th><th class="loc">Location</th><th class="sec">Sector</th><th class="date">Last report</th><th class="caseno">LinkedIn case no.</th><th class="num">Reports</th></tr></thead>
     <tbody id="rows"></tbody>
   </table>
 
@@ -439,7 +439,8 @@
     const showDisputed = false;
     return jobs.filter((j) => {
       if (!showDisputed && disputed(j)) return false;
-      if (q && !String(j.title || '').toLowerCase().includes(q)) return false;
+      if (q && !String(j.title || '').toLowerCase().includes(q) &&
+        !(j.reports || []).some((r) => String(r.case || '').toLowerCase().includes(q))) return false;
       return FILTERS.every((f) => {
         if (f.key === except || !f.sel.value) return true;
         const v = val(j, f.key);
@@ -497,9 +498,10 @@
         el('td', j.location || '—', 'loc' + (j.location ? '' : ' muted')),
         el('td', j.sector || '—', 'sec' + (j.sector ? '' : ' muted')),
         el('td', isNaN(d) ? '' : fmt.format(d), 'date'),
+        caseNoCell(j),
         casesCell(j)
       );
-      const labels = ['Job ad', 'Location', 'Sector', 'Last report', 'Reports'];
+      const labels = ['Job ad', 'Location', 'Sector', 'Last report', 'LinkedIn case no.', 'Reports'];
       Array.from(tr.children).forEach((c, i) => c.setAttribute('data-label', labels[i]));
       if (disputed(j)) tr.className = 'disputed';
       if (!openJobs.has(j.id)) return tr;
@@ -532,6 +534,19 @@
   const fmtDT = new Intl.DateTimeFormat('en-GB', { dateStyle: 'medium', timeStyle: 'short' });
   const fdt = (iso) => { const d = new Date(iso); return isNaN(d) ? '' : fmtDT.format(d); };
 
+  function caseNoCell(j) {
+    const ids = (j.reports || []).map((r) => r.case).filter(Boolean);
+    if (!ids.length) return el('td', '—', 'caseno muted');
+    const td = el('td', null, 'caseno');
+    ids.forEach((id, i) => {
+      if (i) td.append(el('br'));
+      const a = el('a', id);
+      a.href = 'caso.html?id=' + encodeURIComponent(id) + '&from=linkedin';
+      td.append(a);
+    });
+    return td;
+  }
+
   function casesCell(j) {
     const td = el('td', null, 'num');
     const n = Number(j.count) || (j.reports || []).length || 1;
@@ -551,7 +566,7 @@
   function casesRow(j) {
     const tr = el('tr', null, 'cases-row');
     const td = el('td');
-    td.colSpan = 5;
+    td.colSpan = 6;
     const box = el('div', null, 'cases');
     const reps = (j.reports || []).slice().sort((a, b) => (a.reported < b.reported ? -1 : 1));
     reps.forEach((r) => {
