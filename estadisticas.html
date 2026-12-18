@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Estadísticas · Salario Claro</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<script src="stats-config.js"></script>
+<style>
+  :root {
+    --bg: #f7f6f3; --card: #fff; --text: #1d1d1b; --muted: #5c5b57; --grid: #e9e7e2;
+    --accent: #0a66c2; --accent-soft: #e8f1fb; --border: #e3e1dc; --warn-soft: #fff6e0;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #161615; --card: #1f1f1d; --text: #ecebe7; --muted: #a8a6a0; --grid: #2a2927;
+      --accent: #5aa6f0; --accent-soft: #1c2a38; --border: #33322f; --warn-soft: #2d2616; }
+  }
+  * { box-sizing: border-box; }
+  [hidden] { display: none !important; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 1040px; margin: 0 auto; padding: 32px 28px 64px; }
+  a { color: var(--accent); }
+  h1 { font-size: 1.6rem; margin: 0 0 4px; }
+  .muted { color: var(--muted); }
+  .tiles { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin: 24px 0; }
+  .tile { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px; }
+  .tv { display: block; font-size: 1.9rem; font-weight: 800; font-variant-numeric: tabular-nums; line-height: 1.15; }
+  .tl { color: var(--muted); font-size: 14px; }
+  .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 16px 18px; }
+  h2 { font-size: 1.1rem; margin: 0 0 4px; }
+  .chart { position: relative; margin-top: 14px; }
+  .bars { display: grid; grid-template-columns: repeat(30, minmax(0, 1fr)); gap: 2px; align-items: end; height: 180px;
+    border-bottom: 1px solid var(--muted); background: repeating-linear-gradient(to top, var(--grid) 0 1px, transparent 1px 45px); }
+  .bar { position: relative; height: 100%; display: flex; align-items: flex-end; cursor: default; }
+  .bar i { display: block; width: 100%; max-width: 22px; margin: 0 auto; background: var(--accent); border-radius: 4px 4px 0 0; min-height: 0; }
+  .bar:hover i, .bar:focus-visible i { filter: brightness(1.15); }
+  .axis { display: flex; justify-content: space-between; font-size: 12px; color: var(--muted); margin-top: 4px; }
+  .tip { position: absolute; pointer-events: none; background: var(--text); color: var(--bg); font-size: 13px; padding: 6px 10px;
+    border-radius: 8px; white-space: nowrap; transform: translate(-50%, -100%); margin-top: -8px; }
+  details { margin-top: 14px; }
+  table { border-collapse: collapse; width: 100%; font-size: 14px; font-variant-numeric: tabular-nums; margin-top: 8px; }
+  th, td { text-align: left; padding: 4px 8px; border-bottom: 1px solid var(--border); }
+  td.n, th.n { text-align: right; }
+  form.key { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 20px; }
+  form.key input { flex: 1 1 240px; font: inherit; padding: 8px 12px; border-radius: 8px; border: 1px solid var(--border); background: var(--card); color: var(--text); }
+  button { font: inherit; font-weight: 600; padding: 8px 16px; border-radius: 999px; border: 1px solid var(--accent); background: var(--accent); color: #fff; cursor: pointer; }
+  .note { background: var(--warn-soft); border-radius: 10px; padding: 12px 16px; margin-top: 20px; font-size: 14px; }
+  @media (max-width: 699px) {
+    main { padding: 20px 14px 48px; }
+    .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .tv { font-size: 1.6rem; }
+    .bars { height: 140px; gap: 1px; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <a href="index.html">← Salario Claro</a>
+  <h1 style="margin-top:14px">Estadísticas de la web</h1>
+  <p class="muted" id="status">Cargando…</p>
+
+  <form class="key" id="key-form" hidden>
+    <input id="key" type="password" autocomplete="off" placeholder="Clave de estadísticas (STATS_KEY)" aria-label="Clave de estadísticas">
+    <button type="submit">Ver</button>
+  </form>
+
+  <div id="out" hidden>
+    <div class="tiles">
+      <div class="tile"><span class="tv" id="t-unique">–</span><span class="tl">visitantes únicos (total)</span></div>
+      <div class="tile"><span class="tv" id="t-avg7">–</span><span class="tl">visitantes al día (media 7 días)</span></div>
+      <div class="tile"><span class="tv" id="t-regular">–</span><span class="tl">visitan con regularidad (4+ días de los últimos 30)</span></div>
+      <div class="tile"><span class="tv" id="t-joins">–</span><span class="tl">se han unido con «¡Me uno!»</span></div>
+    </div>
+    <div class="card">
+      <h2>Visitantes únicos por día</h2>
+      <p class="muted" style="margin:0;font-size:14px">Últimos 30 días · hoy: <strong id="t-today">–</strong> · media 30 días: <strong id="t-avg30">–</strong> · han vuelto (2+ días): <strong id="t-returning">–</strong></p>
+      <div class="chart" id="chart">
+        <div class="bars" id="bars" role="img" aria-label="Visitantes únicos por día en los últimos 30 días"></div>
+        <div class="axis"><span id="ax-from"></span><span id="ax-max"></span><span id="ax-to"></span></div>
+        <div class="tip" id="tip" hidden></div>
+      </div>
+      <details>
+        <summary>Ver como tabla</summary>
+        <table><thead><tr><th>Día</th><th class="n">Visitantes</th><th class="n">«¡Me uno!»</th></tr></thead><tbody id="rows"></tbody></table>
+      </details>
+    </div>
+    <p class="note">Cada navegador cuenta como un visitante (un identificador aleatorio guardado en el navegador). La misma persona con dos dispositivos cuenta dos veces, y quien borra los datos del navegador o tiene activado «Do Not Track» / GPC no se cuenta. Cifras de la hoja «Salario Claro – estadísticas» de la cuenta de Google del proyecto.</p>
+  </div>
+</main>
+<script>
+(function () {
+  const $ = (id) => document.getElementById(id);
+  const fmt = new Intl.NumberFormat('es-ES');
+  const dfmt = new Intl.DateTimeFormat('es-ES', { day: 'numeric', month: 'short' });
+  const day = (s) => dfmt.format(new Date(s + 'T12:00:00'));
+  const url = window.STATS_URL;
+  if (!url) { $('status').textContent = 'Falta configurar STATS_URL en stats-config.js (ver apps-script/README.md).'; return; }
+
+  // La clave va en el fragmento (#k=...), que el navegador no envía a GitHub, y se recuerda en este navegador.
+  const m = location.hash.match(/k=([^&]+)/);
+  if (m) { try { localStorage.setItem('sc-stats-key', decodeURIComponent(m[1])); } catch (e) {} history.replaceState(null, '', location.pathname); }
+  let key = ''; try { key = localStorage.getItem('sc-stats-key') || ''; } catch (e) {}
+
+  $('key-form').addEventListener('submit', (e) => {
+    e.preventDefault();
+    key = $('key').value.trim();
+    try { localStorage.setItem('sc-stats-key', key); } catch (err) {}
+    load();
+  });
+
+  function load() {
+    if (!key) { $('status').textContent = 'Introduce la clave de estadísticas.'; $('key-form').hidden = false; return; }
+    $('status').textContent = 'Cargando…';
+    fetch(url + (url.includes('?') ? '&' : '?') + 'k=' + encodeURIComponent(key))
+      .then((r) => r.json())
+      .then((d) => {
+        if (d.error) { $('status').textContent = 'Clave incorrecta.'; $('key-form').hidden = false; return; }
+        render(d);
+      })
+      .catch(() => { $('status').textContent = 'No se han podido cargar las estadísticas.'; });
+  }
+
+  function render(d) {
+    $('key-form').hidden = true;
+    $('out').hidden = false;
+    $('status').textContent = 'Actualizado: ' + new Date(d.generated).toLocaleString('es-ES') + '.';
+    $('t-unique').textContent = fmt.format(d.unique_visitors);
+    $('t-avg7').textContent = fmt.format(d.avg_daily_7);
+    $('t-regular').textContent = fmt.format(d.regular_30);
+    $('t-joins').textContent = fmt.format(d.joins);
+    $('t-today').textContent = fmt.format(d.today);
+    $('t-avg30').textContent = fmt.format(d.avg_daily_30);
+    $('t-returning').textContent = fmt.format(d.returning_30);
+    const max = Math.max(1, ...d.days.map((x) => x.visitors));
+    const bars = $('bars'); bars.innerHTML = '';
+    const tip = $('tip');
+    d.days.forEach((x) => {
+      const b = document.createElement('div');
+      b.className = 'bar'; b.tabIndex = 0;
+      b.setAttribute('aria-label', day(x.day) + ': ' + x.visitors + ' visitantes');
+      const i = document.createElement('i');
+      i.style.height = (x.visitors / max * 100) + '%';
+      b.appendChild(i);
+      const showTip = () => {
+        tip.textContent = day(x.day) + ' · ' + fmt.format(x.visitors) + ' visitantes' + (x.joins ? ' · ' + x.joins + ' ¡Me uno!' : '');
+        const cr = $('chart').getBoundingClientRect(), br = b.getBoundingClientRect();
+        const left = Math.min(Math.max(br.left - cr.left + br.width / 2, 80), cr.width - 80);
+        tip.style.left = left + 'px';
+        tip.style.top = (br.bottom - cr.top - Math.max(i.offsetHeight, 0)) + 'px';
+        tip.hidden = false;
+      };
+      b.addEventListener('mouseenter', showTip); b.addEventListener('focus', showTip);
+      b.addEventListener('mouseleave', () => { tip.hidden = true; }); b.addEventListener('blur', () => { tip.hidden = true; });
+      bars.appendChild(b);
+    });
+    $('ax-from').textContent = day(d.days[0].day);
+    $('ax-max').textContent = 'máx. ' + fmt.format(max) + '/día';
+    $('ax-to').textContent = day(d.days[d.days.length - 1].day);
+    $('rows').innerHTML = d.days.slice().reverse().map((x) =>
+      '<tr><td>' + day(x.day) + '</td><td class="n">' + x.visitors + '</td><td class="n">' + x.joins + '</td></tr>').join('');
+  }
+  load();
+})();
+</script>
+</body>
+</html>
