@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T06:42:03Z",
+ "updated": "2026-12-18T06:52:15Z",
  "total": 47,
  "jobs": [
   {
@@ -86,8 +86,8 @@
     }
    ],
    "info_err": "view 429, guest 429",
-   "info_tries": 1,
-   "info_next": "2026-12-18T06:52:07Z"
+   "info_tries": 2,
+   "info_next": "2026-12-18T07:22:14Z"
   },
   {
    "id": "4458731971",
@@ -117,8 +117,8 @@
     }
    ],
    "info_err": "view 429, guest 429",
-   "info_tries": 1,
-   "info_next": "2026-12-18T06:47:42Z"
+   "info_tries": 2,
+   "info_next": "2026-12-18T07:22:15Z"
   },
   {
    "id": "4502010213",
