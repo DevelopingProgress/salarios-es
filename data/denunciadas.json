@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-17T23:12:14Z",
- "total": 41,
+ "updated": "2026-12-18T06:12:10Z",
+ "total": 42,
  "jobs": [
+  {
+   "id": "4491189499",
+   "url": "https://www.linkedin.com/jobs/view/4491189499/",
+   "title": "UX DATA VISUALIZATION",
+   "company": "VidaCaixa",
+   "location": "Madrid",
+   "sector": "Seguros",
+   "first": "2026-12-18T06:10:41Z",
+   "last": "2026-12-18T06:10:41Z",
+   "count": 1,
+   "cases": [
+    "62ba026e68fbc9a5"
+   ],
+   "reports": [
+    {
+     "case": "261218-000147",
+     "reported": "2026-12-18T06:10:41Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T06:10:41Z",
+     "sig": "3f950df33fe99e29"
+    }
+   ]
+  },
   {
    "id": "4495475557",
    "url": "https://www.linkedin.com/jobs/view/4495475557/",
