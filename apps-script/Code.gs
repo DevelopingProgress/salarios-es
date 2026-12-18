@@ -192,6 +192,88 @@ function enrich_(j) {
   return true;
 }
 
+// ------------------------- ¿sigue publicada? -------------------------------
+
+// Cada oferta se comprueba como mucho una vez al día (una vez por semana si ya no está publicada),
+// unas pocas por ejecución, con la API para invitados de LinkedIn. La hora de la última
+// comprobación se guarda en las propiedades del script (no en GitHub), así solo se hace un commit
+// cuando cambia el estado. Estados: active (publicada), closed («Ya no se aceptan solicitudes»),
+// gone (LinkedIn devuelve 404/410: la oferta ya no existe; se confirma con dos comprobaciones).
+const LIVE_PROP = 'linkedin_comprobadas';
+const LIVE_PER_RUN = 6;
+const LIVE_EVERY_H = 24;
+const LIVE_EVERY_OFF_H = 7 * 24;
+const LIVE_RECHECK_H = 1;
+const RE_CLOSED = /closed-job|no longer accepting applications|ya no se aceptan solicitudes/i;
+
+function liveCheck_(id) {
+  try {
+    const r = UrlFetchApp.fetch('https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/' + id, {
+      muteHttpExceptions: true, followRedirects: true, headers: { 'Accept-Language': 'es-ES,es;q=0.9' },
+    });
+    const code = r.getResponseCode();
+    if (code === 404 || code === 410) return 'gone';
+    if (code !== 200) return null; // bloqueo o error temporal: no se cambia nada
+    const html = r.getContentText();
+    if (RE_CLOSED.test(html)) return 'closed';
+    return parseJobHtml_(html) ? 'active' : null;
+  } catch (e) {
+    return null;
+  }
+}
+
+function readLiveMap_(props) {
+  const m = {};
+  String(props.getProperty(LIVE_PROP) || '').split(',').forEach((e) => {
+    const p = e.split(':');
+    if (p[0] && p[1]) m[p[0]] = { h: Number(p[1]) || 0, g: p[2] === 'g' };
+  });
+  return m;
+}
+
+function writeLiveMap_(props, m) {
+  let ids = Object.keys(m).sort((a, b) => m[b].h - m[a].h);
+  let s;
+  do { // límite de 9 KB por propiedad: si no cabe, se olvidan las más antiguas (se comprobarán antes)
+    s = ids.map((id) => id + ':' + m[id].h + (m[id].g ? ':g' : '')).join(',');
+    ids = ids.slice(0, Math.floor(ids.length * 0.9));
+  } while (s.length > 8500);
+  props.setProperty(LIVE_PROP, s);
+}
+
+/** Comprueba unas pocas ofertas; devuelve cuántas han cambiado de estado. */
+function checkLive_(jobs, props) {
+  const nowH = Math.floor(Date.now() / 3600000);
+  const map = readLiveMap_(props);
+  const due = (j) => {
+    const c = map[j.id];
+    if (!c) return true;
+    const every = c.g ? LIVE_RECHECK_H : (j.live && j.live !== 'active' ? LIVE_EVERY_OFF_H : LIVE_EVERY_H);
+    return nowH - c.h >= every;
+  };
+  let changed = 0;
+  jobs.filter(due)
+    .sort((a, b) => ((map[a.id] || { h: 0 }).h - (map[b.id] || { h: 0 }).h))
+    .slice(0, LIVE_PER_RUN)
+    .forEach((j) => {
+      const st = liveCheck_(j.id);
+      if (st === null) { // no se ha podido comprobar: se reintenta en unas horas, sin bloquear a las demás
+        map[j.id] = { h: nowH - LIVE_EVERY_H + 3, g: Boolean(map[j.id] && map[j.id].g) };
+        return;
+      }
+      const pendingGone = st === 'gone' && j.live !== 'gone' && !(map[j.id] && map[j.id].g);
+      map[j.id] = { h: nowH, g: pendingGone };
+      if (pendingGone) return; // un 404 aislado no basta: se vuelve a comprobar en una hora
+      if (j.live !== st) {
+        j.live = st;
+        j.live_since = isoZ_(new Date());
+        changed++;
+      }
+    });
+  writeLiveMap_(props, map);
+  return changed;
+}
+
 // ------------------------------ casos -------------------------------------
 
 const RE_AUTO = /auto-?response|respuesta autom[aá]tica|we['’]ve received your report|hemos recibido tu denuncia|thank you for contacting linkedin|gracias por ponerte en contacto/i;
@@ -469,13 +551,22 @@ function importLinkedInMail() {
       .slice(0, Math.max(5, newJobs.length))
       .forEach((j) => { if (enrich_(j)) enriched++; });
 
-    if (newReports || enriched || updatedCases) {
+    // ¿Siguen publicadas en LinkedIn?
+    let liveChanged = 0;
+    try {
+      liveChanged = checkLive_(Object.keys(jobs).map((k) => jobs[k]), props);
+    } catch (err) {
+      console.warn('Comprobación de ofertas publicadas: ' + err.message);
+    }
+
+    if (newReports || enriched || updatedCases || liveChanged) {
       const out = Object.keys(jobs).map((k) => jobs[k]).sort((a, b) => (a.last < b.last ? 1 : -1));
       files[DATA_PATH] = JSON.stringify({ updated: isoZ_(new Date()), total: out.length, jobs: out }, null, 1) + '\n';
       const parts = [];
       if (newReports) parts.push('add ' + newReports + ' report(s), ' + newJobs.length + ' new job(s)');
       if (updatedCases) parts.push('update ' + updatedCases + ' case(s)');
       if (enriched) parts.push('job details for ' + enriched + ' job(s)');
+      if (liveChanged) parts.push('LinkedIn availability for ' + liveChanged + ' job(s)');
       const msg = parts.join('; ');
       commitFiles_(branch, files, msg.charAt(0).toUpperCase() + msg.slice(1));
     }
@@ -484,7 +575,8 @@ function importLinkedInMail() {
       props.setProperty(SCAN_PROP, isoZ_(scanStart));
     }
     console.log(Object.keys(found).length + ' casos leídos, ' + newReports + ' denuncias nuevas, ' +
-      newJobs.length + ' ofertas nuevas, ' + updatedCases + ' casos actualizados, ' + enriched + ' ofertas completadas.');
+      newJobs.length + ' ofertas nuevas, ' + updatedCases + ' casos actualizados, ' + enriched + ' ofertas completadas, ' +
+      liveChanged + ' cambios de publicación.');
   } finally {
     lock.releaseLock();
   }
