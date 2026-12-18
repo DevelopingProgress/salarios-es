@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-18T10:17:34Z",
- "total": 108,
+ "updated": "2026-12-18T10:33:06Z",
+ "total": 109,
  "jobs": [
+  {
+   "id": "4502052990",
+   "url": "https://www.linkedin.com/jobs/view/4502052990/",
+   "title": "AI Researcher",
+   "company": "Jobgether",
+   "location": "España",
+   "sector": "Plataformas de comercio en internet",
+   "first": "2026-12-18T10:31:16Z",
+   "last": "2026-12-18T10:31:16Z",
+   "count": 1,
+   "cases": [
+    "0d4c090fe59b013a"
+   ],
+   "reports": [
+    {
+     "case": "261218-005561",
+     "reported": "2026-12-18T10:31:16Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T10:31:16Z",
+     "sig": "0f56d0a89846833c"
+    }
+   ]
+  },
   {
    "id": "4449395484",
    "url": "https://www.linkedin.com/jobs/view/4449395484/",
