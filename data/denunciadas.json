@@ -1,7 +1,212 @@
 {
- "updated": "2026-12-18T09:22:24Z",
- "total": 91,
+ "updated": "2026-12-18T09:27:25Z",
+ "total": 98,
  "jobs": [
+  {
+   "id": "4462943634",
+   "url": "https://www.linkedin.com/jobs/view/4462943634/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-18T09:26:02Z",
+   "last": "2026-12-18T09:26:02Z",
+   "count": 1,
+   "cases": [
+    "3eebd56e334f0284"
+   ],
+   "reports": [
+    {
+     "case": "261218-004046",
+     "reported": "2026-12-18T09:26:02Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T09:26:02Z",
+     "sig": "041c20ccf2386fc8"
+    }
+   ],
+   "info_err": "view 429, guest 429",
+   "info_tries": 1,
+   "info_next": "2026-12-18T09:42:25Z"
+  },
+  {
+   "id": "4495753227",
+   "url": "https://www.linkedin.com/jobs/view/4495753227/",
+   "title": "Accommodation Sales Contractor (Hybrid)",
+   "company": "eDreams ODIGEO",
+   "location": "Barcelona",
+   "sector": "Tecnología, información e internet",
+   "first": "2026-12-18T09:25:25Z",
+   "last": "2026-12-18T09:25:25Z",
+   "count": 1,
+   "cases": [
+    "0304ee86d04f3ddc"
+   ],
+   "reports": [
+    {
+     "case": "261218-004037",
+     "reported": "2026-12-18T09:25:25Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T09:25:25Z",
+     "sig": "5cfdd7e4b19fc9f7"
+    }
+   ]
+  },
+  {
+   "id": "4501811507",
+   "url": "https://www.linkedin.com/jobs/view/4501811507/",
+   "title": "Head of Paid Social and Video",
+   "company": "eDreams ODIGEO",
+   "location": "Barcelona",
+   "sector": "Tecnología, información e internet",
+   "first": "2026-12-18T09:24:48Z",
+   "last": "2026-12-18T09:24:48Z",
+   "count": 1,
+   "cases": [
+    "cbfea0f13846ef99"
+   ],
+   "reports": [
+    {
+     "case": "261218-004021",
+     "reported": "2026-12-18T09:24:48Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T09:24:48Z",
+     "sig": "1576bc3bf7a7723c"
+    }
+   ]
+  },
+  {
+   "id": "4448217094",
+   "url": "https://www.linkedin.com/jobs/view/4448217094/",
+   "title": "Senior Data Engineer",
+   "company": "eDreams ODIGEO",
+   "location": "Barcelona",
+   "sector": "Tecnología, información e internet",
+   "first": "2026-12-18T09:24:13Z",
+   "last": "2026-12-18T09:24:13Z",
+   "count": 1,
+   "cases": [
+    "f9ccf470d8d65767"
+   ],
+   "reports": [
+    {
+     "case": "261218-004014",
+     "reported": "2026-12-18T09:24:13Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T09:24:13Z",
+     "sig": "2e2ec25a8efa1d83"
+    }
+   ]
+  },
+  {
+   "id": "4480023928",
+   "url": "https://www.linkedin.com/jobs/view/4480023928/",
+   "title": "AI Adoption Partner",
+   "company": "eDreams ODIGEO",
+   "location": "Barcelona y alrededores",
+   "sector": "Tecnología, información e internet",
+   "first": "2026-12-18T09:23:28Z",
+   "last": "2026-12-18T09:23:28Z",
+   "count": 1,
+   "cases": [
+    "3361967984c226a3"
+   ],
+   "reports": [
+    {
+     "case": "261218-003996",
+     "reported": "2026-12-18T09:23:28Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T09:23:28Z",
+     "sig": "dc871b585e16510c"
+    }
+   ]
+  },
+  {
+   "id": "4426025979",
+   "url": "https://www.linkedin.com/jobs/view/4426025979/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-18T09:22:47Z",
+   "last": "2026-12-18T09:22:47Z",
+   "count": 1,
+   "cases": [
+    "78b955dbe24ee4c7"
+   ],
+   "reports": [
+    {
+     "case": "261218-003985",
+     "reported": "2026-12-18T09:22:47Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T09:22:47Z",
+     "sig": "507b5946706c3e05"
+    }
+   ],
+   "info_err": "view 429, guest 429",
+   "info_tries": 1,
+   "info_next": "2026-12-18T09:42:22Z"
+  },
+  {
+   "id": "4497537920",
+   "url": "https://www.linkedin.com/jobs/view/4497537920/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-18T09:22:09Z",
+   "last": "2026-12-18T09:22:09Z",
+   "count": 1,
+   "cases": [
+    "648fdea444b1c953"
+   ],
+   "reports": [
+    {
+     "case": "261218-003969",
+     "reported": "2026-12-18T09:22:09Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T09:22:09Z",
+     "sig": "6b8cf05dae86c1e0"
+    }
+   ],
+   "info_err": "view 429, guest 429",
+   "info_tries": 1,
+   "info_next": "2026-12-18T09:42:22Z"
+  },
   {
    "id": "4491195824",
    "url": "https://www.linkedin.com/jobs/view/4491195824/",
