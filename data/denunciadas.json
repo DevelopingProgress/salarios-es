@@ -1,7 +1,159 @@
 {
- "updated": "2026-12-18T07:37:11Z",
- "total": 67,
+ "updated": "2026-12-18T07:42:21Z",
+ "total": 72,
  "jobs": [
+  {
+   "id": "4503717158",
+   "url": "https://www.linkedin.com/jobs/view/4503717158/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-18T07:41:13Z",
+   "last": "2026-12-18T07:41:13Z",
+   "count": 1,
+   "cases": [
+    "443f8cccca86a90a"
+   ],
+   "reports": [
+    {
+     "case": "261218-001702",
+     "reported": "2026-12-18T07:41:13Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T07:41:13Z",
+     "sig": "a8c8ccab05e5d492"
+    }
+   ],
+   "info_err": "view 429, guest 429",
+   "info_tries": 1,
+   "info_next": "2026-12-18T07:57:21Z"
+  },
+  {
+   "id": "4477015739",
+   "url": "https://www.linkedin.com/jobs/view/4477015739/",
+   "title": "Senior AI Engineer | T&T AI",
+   "company": "Deloitte",
+   "location": "Madrid",
+   "sector": "Consultoría y servicios a empresas",
+   "first": "2026-12-18T07:40:16Z",
+   "last": "2026-12-18T07:40:16Z",
+   "count": 1,
+   "cases": [
+    "c06486f2649c197a"
+   ],
+   "reports": [
+    {
+     "case": "261218-001686",
+     "reported": "2026-12-18T07:40:16Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T07:40:16Z",
+     "sig": "d0a35ef78f86761b"
+    }
+   ]
+  },
+  {
+   "id": "4501670727",
+   "url": "https://www.linkedin.com/jobs/view/4501670727/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-18T07:39:02Z",
+   "last": "2026-12-18T07:39:02Z",
+   "count": 1,
+   "cases": [
+    "13f00cb38eadf2c5"
+   ],
+   "reports": [
+    {
+     "case": "261218-001661",
+     "reported": "2026-12-18T07:39:02Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T07:39:02Z",
+     "sig": "73a15e129eaa3677"
+    }
+   ],
+   "info_err": "view 429, guest 429",
+   "info_tries": 1,
+   "info_next": "2026-12-18T07:57:20Z"
+  },
+  {
+   "id": "4502428763",
+   "url": "https://www.linkedin.com/jobs/view/4502428763/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-18T07:38:06Z",
+   "last": "2026-12-18T07:38:06Z",
+   "count": 1,
+   "cases": [
+    "c34a513e0b882890"
+   ],
+   "reports": [
+    {
+     "case": "261218-001650",
+     "reported": "2026-12-18T07:38:06Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T07:38:06Z",
+     "sig": "90e391f05f645a2e"
+    }
+   ],
+   "info_err": "view 429, guest 429",
+   "info_tries": 1,
+   "info_next": "2026-12-18T07:57:19Z"
+  },
+  {
+   "id": "4478111776",
+   "url": "https://www.linkedin.com/jobs/view/4478111776/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-18T07:37:03Z",
+   "last": "2026-12-18T07:37:03Z",
+   "count": 1,
+   "cases": [
+    "d7198675fcfef6bb"
+   ],
+   "reports": [
+    {
+     "case": "261218-001626",
+     "reported": "2026-12-18T07:37:03Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T07:37:03Z",
+     "sig": "305cf80ca6420402"
+    }
+   ],
+   "info_err": "view 429, guest 429",
+   "info_tries": 1,
+   "info_next": "2026-12-18T07:57:19Z"
+  },
   {
    "id": "4501686740",
    "url": "https://www.linkedin.com/jobs/view/4501686740/",
