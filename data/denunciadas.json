@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-18T08:02:11Z",
+ "updated": "2026-12-18T08:07:11Z",
  "total": 73,
  "jobs": [
   {
    "id": "4481348791",
    "url": "https://www.linkedin.com/jobs/view/4481348791/",
-   "title": "",
-   "company": "",
-   "location": "",
-   "sector": "",
+   "title": "Arquitecto/a Cloud y de Plataformas",
+   "company": "RACC",
+   "location": "Barcelona",
+   "sector": "Servicios al consumidor",
    "first": "2026-12-18T07:42:06Z",
    "last": "2026-12-18T07:42:06Z",
    "count": 1,
@@ -28,10 +28,7 @@
      "last_message": "2026-12-18T07:42:06Z",
      "sig": "d5674c2fd297a76b"
     }
-   ],
-   "info_err": "view 429, guest 429",
-   "info_tries": 1,
-   "info_next": "2026-12-18T08:03:05Z"
+   ]
   },
   {
    "id": "4503717158",
