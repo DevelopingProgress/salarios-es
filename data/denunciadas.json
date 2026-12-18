@@ -1,7 +1,97 @@
 {
- "updated": "2026-12-18T10:37:45Z",
- "total": 115,
+ "updated": "2026-12-18T10:42:28Z",
+ "total": 118,
  "jobs": [
+  {
+   "id": "4503479793",
+   "url": "https://www.linkedin.com/jobs/view/4503479793/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-18T10:40:20Z",
+   "last": "2026-12-18T10:40:20Z",
+   "count": 1,
+   "cases": [
+    "763db9e6df194f22"
+   ],
+   "reports": [
+    {
+     "case": "261218-005802",
+     "reported": "2026-12-18T10:40:20Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T10:40:20Z",
+     "sig": "5f7ddf2627ac0c66"
+    }
+   ],
+   "info_err": "view 429, guest 429",
+   "info_tries": 1,
+   "info_next": "2026-12-18T10:57:27Z"
+  },
+  {
+   "id": "4503722630",
+   "url": "https://www.linkedin.com/jobs/view/4503722630/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-18T10:39:37Z",
+   "last": "2026-12-18T10:39:37Z",
+   "count": 1,
+   "cases": [
+    "a187500a38bdf509"
+   ],
+   "reports": [
+    {
+     "case": "261218-005779",
+     "reported": "2026-12-18T10:39:37Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T10:39:37Z",
+     "sig": "3b5f08f9d7932d44"
+    }
+   ],
+   "info_err": "view 429, guest 429",
+   "info_tries": 1,
+   "info_next": "2026-12-18T10:57:27Z"
+  },
+  {
+   "id": "4502387022",
+   "url": "https://www.linkedin.com/jobs/view/4502387022/",
+   "title": "R&D Manager – Raw Materials Qualification & Development",
+   "company": "LHH",
+   "location": "Barcelona",
+   "sector": "Servicios de recursos humanos",
+   "first": "2026-12-18T10:38:59Z",
+   "last": "2026-12-18T10:38:59Z",
+   "count": 1,
+   "cases": [
+    "9a188529a6a8f149"
+   ],
+   "reports": [
+    {
+     "case": "261218-005757",
+     "reported": "2026-12-18T10:38:59Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T10:38:59Z",
+     "sig": "e2a800051bf9d8b7"
+    }
+   ]
+  },
   {
    "id": "4503974314",
    "url": "https://www.linkedin.com/jobs/view/4503974314/",
@@ -2034,10 +2124,10 @@
   {
    "id": "4458731971",
    "url": "https://www.linkedin.com/jobs/view/4458731971/",
-   "title": "",
-   "company": "",
-   "location": "",
-   "sector": "",
+   "title": "Principal Product Designer",
+   "company": "New Relic",
+   "location": "Madrid",
+   "sector": "Desarrollo de software",
    "first": "2026-12-18T06:31:31Z",
    "last": "2026-12-18T06:31:31Z",
    "count": 1,
@@ -2057,10 +2147,7 @@
      "last_message": "2026-12-18T06:31:31Z",
      "sig": "3670cb467065c9c7"
     }
-   ],
-   "info_err": "view 429, guest 429",
-   "info_tries": 4,
-   "info_next": "2026-12-18T10:42:16Z"
+   ]
   },
   {
    "id": "4502010213",
