@@ -1,7 +1,38 @@
 {
- "updated": "2026-12-18T11:52:33Z",
- "total": 119,
+ "updated": "2026-12-18T12:07:39Z",
+ "total": 120,
  "jobs": [
+  {
+   "id": "4491197214",
+   "url": "https://www.linkedin.com/jobs/view/4491197214/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-18T12:03:14Z",
+   "last": "2026-12-18T12:03:14Z",
+   "count": 1,
+   "cases": [
+    "e949affeb07a3843"
+   ],
+   "reports": [
+    {
+     "case": "261218-007823",
+     "reported": "2026-12-18T12:03:14Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T12:03:14Z",
+     "sig": "66d25d57f845a6dd"
+    }
+   ],
+   "info_err": "view 429, guest 429",
+   "info_tries": 1,
+   "info_next": "2026-12-18T12:22:39Z"
+  },
   {
    "id": "4497892106",
    "url": "https://www.linkedin.com/jobs/view/4497892106/",
