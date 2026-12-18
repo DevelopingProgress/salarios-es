@@ -119,6 +119,7 @@
   tr.disputed td { opacity: .6; }
   .badge { display: inline-block; font-size: 12px; font-weight: 700; color: var(--warn); background: var(--warn-soft);
     border-radius: 999px; padding: 0 8px; margin-left: 6px; }
+  .badge.off { color: var(--muted); background: var(--border); margin: 4px 0 0; }
   .disputed-toggle { font-size: 15px; color: var(--muted); margin: 0 0 8px; }
 
   /* ---------- Responsive: ordenador, tableta y móvil ---------- */
@@ -283,10 +284,11 @@
   <h1>Ofertas denunciadas por no indicar el salario</h1>
   <p class="lead">Ofertas de LinkedIn dirigidas a España denunciadas <a href="#manual">a mano</a> o <a href="#instrucciones">con Tampermonkey</a> por no mostrar la retribución inicial, como exige el Real Decreto-ley 39/2026. Solo aparecen las denuncias cuya recepción ha confirmado LinkedIn por correo.</p>
 
-  <div class="tiles">
+  <div class="tiles tiles-4">
     <div class="tile"><span class="tv" id="s-jobs">–</span><span class="tl">ofertas</span></div>
     <div class="tile"><span class="tv" id="s-reports">–</span><span class="tl">denuncias</span></div>
     <div class="tile"><span class="tv" id="s-companies">–</span><span class="tl">empresas</span></div>
+    <div class="tile"><span class="tv" id="s-off">–</span><span class="tl">ya no publicadas</span></div>
   </div>
   <div class="tiles tiles-4" aria-label="Decisiones de LinkedIn">
     <div class="tile"><span class="tv" id="s-pending">–</span><span class="tl">sin decisión</span></div>
@@ -320,6 +322,7 @@
   </table>
 
   <p class="note"><strong>Votos:</strong> cada oferta tiene una votación en GitHub. Pulsa 👍 o 👎 en la fila para abrirla y vota con una reacción (hace falta una cuenta de GitHub, una por persona). 👍 = la oferta de verdad no indica el salario; 👎 = sí lo indica y la denuncia es un error. Las ofertas con al menos 3 👎 y más 👎 que 👍 se ocultan como «en duda».</p>
+  <p class="note"><strong>¿Sigue publicada?</strong> Cada oferta se comprueba en LinkedIn una vez al día. «Cerrada en LinkedIn» = ya no acepta solicitudes; «Ya no está en LinkedIn» = la oferta se ha eliminado (la haya retirado LinkedIn o la empresa).</p>
   <p class="note"><strong>Seguimiento:</strong> pulsa el número de denuncias de una oferta para ver cada denuncia: número de caso de LinkedIn, fechas, tiempo transcurrido, estado, decisión y recurso, con un enlace a toda la correspondencia (sin datos personales). El estado se deduce de los correos de LinkedIn; si un correo no deja clara la decisión, aparece como «LinkedIn ha respondido» y puedes leerlo entero.</p>
   <p class="note"><strong>Importante:</strong> la lista recoge denuncias recibidas por LinkedIn, no una decisión de LinkedIn ni de ninguna autoridad. Una oferta puede haberse corregido o retirado después. No se guarda ningún dato de quien denuncia.</p>
   <p><a class="btn primary" href="#manual">Denunciar una oferta</a> <a class="btn" href="#instrucciones">Instalar el script automático</a></p>
@@ -704,11 +707,22 @@
     }));
   }
 
+  // ¿Sigue publicada en LinkedIn? Lo comprueba apps-script/Code.gs una vez al día.
+  const LIVE = { closed: ['Cerrada en LinkedIn', 'LinkedIn indica «Ya no se aceptan solicitudes»'], gone: ['Ya no está en LinkedIn', 'La oferta ya no existe en LinkedIn'] };
+  function liveBadge(td, j) {
+    if (!LIVE[j.live]) return;
+    const b = el('span', LIVE[j.live][0], 'badge off');
+    const since = new Date(j.live_since);
+    b.title = LIVE[j.live][1] + (isNaN(since) ? '' : ' (detectado el ' + fmt.format(since) + ')') + '.';
+    td.append(el('br'), b);
+  }
+
   function render() {
     const list = filtered();
     $('s-jobs').textContent = nf.format(list.length);
     $('s-reports').textContent = nf.format(list.reduce((s, j) => s + (Number(j.count) || 1), 0));
     $('s-companies').textContent = nf.format(new Set(list.map((j) => val(j, 'company')).filter(Boolean)).size);
+    $('s-off').textContent = nf.format(list.filter((j) => j.live === 'closed' || j.live === 'gone').length);
     FILTERS.forEach((f) => renderRank(f, list));
     decisionStats(list);
 
@@ -722,6 +736,7 @@
       td.append(a);
       if (disputed(j)) td.append(el('span', 'en duda', 'badge'));
       if (j.company) { td.append(el('br'), el('span', j.company, 'company')); }
+      liveBadge(td, j);
       const d = new Date(j.last);
       tr.append(
         td,

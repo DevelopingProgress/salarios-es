@@ -102,6 +102,7 @@
   tr.disputed td { opacity: .6; }
   .badge { display: inline-block; font-size: 12px; font-weight: 700; color: var(--warn); background: var(--warn-soft);
     border-radius: 999px; padding: 0 8px; margin-left: 6px; }
+  .badge.off { color: var(--muted); background: var(--border); margin: 4px 0 0; }
   .disputed-toggle { font-size: 15px; color: var(--muted); margin: 0 0 8px; }
 
   /* ---------- Responsive: ordenador, tableta y móvil ---------- */
@@ -326,10 +327,11 @@
   <h2 style="font-size:1.6rem">Job ads reported for not stating pay</h2>
   <p class="lead">LinkedIn job ads aimed at Spain reported for not showing the starting pay, as required by Royal Decree-law 39/2026. Only reports whose receipt LinkedIn has confirmed by email are listed.</p>
 
-  <div class="tiles">
+  <div class="tiles tiles-4">
     <div class="tile"><span class="tv" id="s-jobs">–</span><span class="tl">job ads</span></div>
     <div class="tile"><span class="tv" id="s-reports">–</span><span class="tl">reports</span></div>
     <div class="tile"><span class="tv" id="s-companies">–</span><span class="tl">companies</span></div>
+    <div class="tile"><span class="tv" id="s-off">–</span><span class="tl">no longer live</span></div>
   </div>
   <div class="tiles tiles-4" aria-label="LinkedIn decisions">
     <div class="tile"><span class="tv" id="s-pending">–</span><span class="tl">awaiting decision</span></div>
@@ -361,6 +363,7 @@
     <tbody id="rows"></tbody>
   </table>
 
+  <p class="note"><strong>Still live?</strong> Each ad is checked on LinkedIn once a day. "Closed on LinkedIn" = no longer accepting applications; "No longer on LinkedIn" = the ad has been deleted (by LinkedIn or by the company).</p>
   <p class="note"><strong>Tracking:</strong> click the number of reports for an ad to see each report: LinkedIn case number, dates, elapsed time, status, decision and appeal, with a link to the full correspondence (personal data removed; the correspondence itself is in Spanish). The status is derived from LinkedIn's emails; when an email does not make the decision clear, it shows as "LinkedIn replied" and can be read in full.</p>
   <p class="note"><strong>Important:</strong> the list shows reports received by LinkedIn, not a decision by LinkedIn or any authority. An ad may have been corrected or removed afterwards. No data about the people who report is stored.</p>
   <p class="count">Raw data: <a id="raw" href="data/denunciadas.json">JSON</a>.<span id="updated"></span></p>
@@ -474,11 +477,22 @@
     }));
   }
 
+  // ¿Sigue publicada en LinkedIn? Lo comprueba apps-script/Code.gs una vez al día.
+  const LIVE = { closed: ['Closed on LinkedIn', 'LinkedIn shows "No longer accepting applications"'], gone: ['No longer on LinkedIn', 'The ad no longer exists on LinkedIn'] };
+  function liveBadge(td, j) {
+    if (!LIVE[j.live]) return;
+    const b = el('span', LIVE[j.live][0], 'badge off');
+    const since = new Date(j.live_since);
+    b.title = LIVE[j.live][1] + (isNaN(since) ? '' : ' (detected ' + fmt.format(since) + ')') + '.';
+    td.append(el('br'), b);
+  }
+
   function render() {
     const list = filtered();
     $('s-jobs').textContent = nf.format(list.length);
     $('s-reports').textContent = nf.format(list.reduce((s, j) => s + (Number(j.count) || 1), 0));
     $('s-companies').textContent = nf.format(new Set(list.map((j) => val(j, 'company')).filter(Boolean)).size);
+    $('s-off').textContent = nf.format(list.filter((j) => j.live === 'closed' || j.live === 'gone').length);
     FILTERS.forEach((f) => renderRank(f, list));
     decisionStats(list);
 
@@ -492,6 +506,7 @@
       td.append(a);
       if (disputed(j)) td.append(el('span', 'disputed', 'badge'));
       if (j.company) { td.append(el('br'), el('span', j.company, 'company')); }
+      liveBadge(td, j);
       const d = new Date(j.last);
       tr.append(
         td,
