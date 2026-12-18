@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-18T10:42:28Z",
+ "updated": "2026-12-18T10:59:10Z",
  "total": 118,
  "jobs": [
   {
    "id": "4503479793",
    "url": "https://www.linkedin.com/jobs/view/4503479793/",
-   "title": "",
-   "company": "",
-   "location": "",
-   "sector": "",
+   "title": "Personal Economista Titulado Nivel 6",
+   "company": "Banco de España",
+   "location": "Madrid",
+   "sector": "Administración pública y Banca",
    "first": "2026-12-18T10:40:20Z",
    "last": "2026-12-18T10:40:20Z",
    "count": 1,
@@ -28,18 +28,15 @@
      "last_message": "2026-12-18T10:40:20Z",
      "sig": "5f7ddf2627ac0c66"
     }
-   ],
-   "info_err": "view 429, guest 429",
-   "info_tries": 1,
-   "info_next": "2026-12-18T10:57:27Z"
+   ]
   },
   {
    "id": "4503722630",
    "url": "https://www.linkedin.com/jobs/view/4503722630/",
-   "title": "",
-   "company": "",
-   "location": "",
-   "sector": "",
+   "title": "M&A Analyst, Motion Services (Europe or India)",
+   "company": "ABB",
+   "location": "Madrid",
+   "sector": "Fabricación de electrodomésticos y productos eléctricos y electrónicos",
    "first": "2026-12-18T10:39:37Z",
    "last": "2026-12-18T10:39:37Z",
    "count": 1,
@@ -59,10 +56,7 @@
      "last_message": "2026-12-18T10:39:37Z",
      "sig": "3b5f08f9d7932d44"
     }
-   ],
-   "info_err": "view 429, guest 429",
-   "info_tries": 1,
-   "info_next": "2026-12-18T10:57:27Z"
+   ]
   },
   {
    "id": "4502387022",
@@ -123,10 +117,10 @@
   {
    "id": "4502434776",
    "url": "https://www.linkedin.com/jobs/view/4502434776/",
-   "title": "",
-   "company": "",
-   "location": "",
-   "sector": "",
+   "title": "Business Analyst",
+   "company": "Boomerang",
+   "location": "Vallés Oriental",
+   "sector": "Servicios financieros y Fabricación de maquinaria industrial",
    "first": "2026-12-18T10:35:08Z",
    "last": "2026-12-18T10:35:08Z",
    "count": 1,
@@ -146,10 +140,7 @@
      "last_message": "2026-12-18T10:35:08Z",
      "sig": "558ee1928625263f"
     }
-   ],
-   "info_err": "view 429, guest 429",
-   "info_tries": 1,
-   "info_next": "2026-12-18T10:52:44Z"
+   ]
   },
   {
    "id": "4503955747",
@@ -182,10 +173,10 @@
   {
    "id": "4502006647",
    "url": "https://www.linkedin.com/jobs/view/4502006647/",
-   "title": "",
-   "company": "",
-   "location": "",
-   "sector": "",
+   "title": "INTERNSHIP - Human Resources",
+   "company": "Drees & Sommer España",
+   "location": "Málaga",
+   "sector": "Bienes inmuebles",
    "first": "2026-12-18T10:33:09Z",
    "last": "2026-12-18T10:33:09Z",
    "count": 1,
@@ -205,18 +196,15 @@
      "last_message": "2026-12-18T10:33:09Z",
      "sig": "a307d725f323c0c0"
     }
-   ],
-   "info_err": "view 429, guest 429",
-   "info_tries": 1,
-   "info_next": "2026-12-18T10:52:43Z"
+   ]
   },
   {
    "id": "4503475422",
    "url": "https://www.linkedin.com/jobs/view/4503475422/",
-   "title": "",
-   "company": "",
-   "location": "",
-   "sector": "",
+   "title": "Data Scientist - Permanent",
+   "company": "Collective.work",
+   "location": "Madrid",
+   "sector": "Desarrollo de software",
    "first": "2026-12-18T10:32:33Z",
    "last": "2026-12-18T10:32:33Z",
    "count": 1,
@@ -236,10 +224,7 @@
      "last_message": "2026-12-18T10:32:33Z",
      "sig": "218eed87f792161e"
     }
-   ],
-   "info_err": "view 429, guest 429",
-   "info_tries": 1,
-   "info_next": "2026-12-18T10:52:43Z"
+   ]
   },
   {
    "id": "4459505992",
