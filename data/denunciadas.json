@@ -1,7 +1,104 @@
 {
- "updated": "2026-12-18T08:27:12Z",
- "total": 76,
+ "updated": "2026-12-18T08:32:39Z",
+ "total": 78,
  "jobs": [
+  {
+   "id": "4493624774",
+   "url": "https://www.linkedin.com/jobs/view/4493624774/",
+   "title": "Product Designer",
+   "company": "Azenea",
+   "location": "Madrid",
+   "sector": "Consultoría y servicios a empresas",
+   "first": "2026-12-18T06:37:11Z",
+   "last": "2026-12-18T08:28:54Z",
+   "count": 2,
+   "cases": [
+    "5ab2c2d6e29c732e",
+    "8b6687ef57cbb2f2"
+   ],
+   "reports": [
+    {
+     "case": "261218-000587",
+     "reported": "2026-12-18T06:37:11Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T06:37:11Z",
+     "sig": "10447307f6bb53d8"
+    },
+    {
+     "case": "261218-002771",
+     "reported": "2026-12-18T08:28:54Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T08:28:54Z",
+     "sig": "24889ce536d275b3"
+    }
+   ]
+  },
+  {
+   "id": "4489456331",
+   "url": "https://www.linkedin.com/jobs/view/4489456331/",
+   "title": "Product Designer (UI/UX)",
+   "company": "BJAK",
+   "location": "España",
+   "sector": "Desarrollo de software",
+   "first": "2026-12-18T08:28:10Z",
+   "last": "2026-12-18T08:28:10Z",
+   "count": 1,
+   "cases": [
+    "464d4cc683605f10"
+   ],
+   "reports": [
+    {
+     "case": "261218-002750",
+     "reported": "2026-12-18T08:28:10Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T08:28:10Z",
+     "sig": "26756294243c1869"
+    }
+   ]
+  },
+  {
+   "id": "4498396669",
+   "url": "https://www.linkedin.com/jobs/view/4498396669/",
+   "title": "Senior Product Designer",
+   "company": "RemoFirst",
+   "location": "España",
+   "sector": "Servicios de recursos humanos",
+   "first": "2026-12-18T08:27:26Z",
+   "last": "2026-12-18T08:27:26Z",
+   "count": 1,
+   "cases": [
+    "29b46b89fe208f5c"
+   ],
+   "reports": [
+    {
+     "case": "261218-002724",
+     "reported": "2026-12-18T08:27:26Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T08:27:26Z",
+     "sig": "b91874c71d475836"
+    }
+   ]
+  },
   {
    "id": "4489628423",
    "url": "https://www.linkedin.com/jobs/view/4489628423/",
@@ -120,10 +217,10 @@
   {
    "id": "4503717158",
    "url": "https://www.linkedin.com/jobs/view/4503717158/",
-   "title": "",
-   "company": "",
-   "location": "",
-   "sector": "",
+   "title": "IT Application DevOps Engineer - Windows & Automation",
+   "company": "BME | Bolsas y Mercados Españoles",
+   "location": "Las Rozas de Madrid",
+   "sector": "Banca, Mercados de capitales y Servicios y consultoría de TI",
    "first": "2026-12-18T07:41:13Z",
    "last": "2026-12-18T07:41:13Z",
    "count": 1,
@@ -143,10 +240,7 @@
      "last_message": "2026-12-18T07:41:13Z",
      "sig": "a8c8ccab05e5d492"
     }
-   ],
-   "info_err": "view 429, guest 429",
-   "info_tries": 2,
-   "info_next": "2026-12-18T08:32:10Z"
+   ]
   },
   {
    "id": "4477015739",
@@ -204,16 +298,16 @@
     }
    ],
    "info_err": "view 429, guest 429",
-   "info_tries": 2,
-   "info_next": "2026-12-18T08:32:10Z"
+   "info_tries": 3,
+   "info_next": "2026-12-18T09:32:38Z"
   },
   {
    "id": "4502428763",
    "url": "https://www.linkedin.com/jobs/view/4502428763/",
-   "title": "",
-   "company": "",
-   "location": "",
-   "sector": "",
+   "title": "ARQUITECTO/A DE INFRAESTRUCTURAS CLOUD & MICROSERVICIOS",
+   "company": "Sectorea",
+   "location": "Madrid",
+   "sector": "Servicios y consultoría de TI",
    "first": "2026-12-18T07:38:06Z",
    "last": "2026-12-18T07:38:06Z",
    "count": 1,
@@ -233,10 +327,7 @@
      "last_message": "2026-12-18T07:38:06Z",
      "sig": "90e391f05f645a2e"
     }
-   ],
-   "info_err": "view 429, guest 429",
-   "info_tries": 2,
-   "info_next": "2026-12-18T08:32:10Z"
+   ]
   },
   {
    "id": "4478111776",
@@ -898,34 +989,6 @@
      "messages": 1,
      "last_message": "2026-12-18T06:37:56Z",
      "sig": "dc61b8f085e0a4ea"
-    }
-   ]
-  },
-  {
-   "id": "4493624774",
-   "url": "https://www.linkedin.com/jobs/view/4493624774/",
-   "title": "Product Designer",
-   "company": "Azenea",
-   "location": "Madrid",
-   "sector": "Consultoría y servicios a empresas",
-   "first": "2026-12-18T06:37:11Z",
-   "last": "2026-12-18T06:37:11Z",
-   "count": 1,
-   "cases": [
-    "5ab2c2d6e29c732e"
-   ],
-   "reports": [
-    {
-     "case": "261218-000587",
-     "reported": "2026-12-18T06:37:11Z",
-     "status": "recibida",
-     "decision": "",
-     "decided": "",
-     "appeal": "",
-     "appeal_result": "",
-     "messages": 1,
-     "last_message": "2026-12-18T06:37:11Z",
-     "sig": "10447307f6bb53d8"
     }
    ]
   },
