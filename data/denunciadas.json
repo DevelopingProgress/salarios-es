@@ -1,7 +1,63 @@
 {
- "updated": "2026-12-18T06:57:05Z",
- "total": 48,
+ "updated": "2026-12-18T07:02:05Z",
+ "total": 50,
  "jobs": [
+  {
+   "id": "4490553288",
+   "url": "https://www.linkedin.com/jobs/view/4490553288/",
+   "title": "Senior UX/Product Researcher, EU INTech Experience",
+   "company": "Amazon",
+   "location": "Madrid",
+   "sector": "Desarrollo de software",
+   "first": "2026-12-18T06:59:04Z",
+   "last": "2026-12-18T06:59:04Z",
+   "count": 1,
+   "cases": [
+    "69dc98c053a74fc6"
+   ],
+   "reports": [
+    {
+     "case": "261218-000953",
+     "reported": "2026-12-18T06:59:04Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T06:59:04Z",
+     "sig": "eae4f1e57fec538b"
+    }
+   ]
+  },
+  {
+   "id": "4430766662",
+   "url": "https://www.linkedin.com/jobs/view/4430766662/",
+   "title": "Product Designer (Confirmed/Senior) - Germany (m/w/d)",
+   "company": "Pennylane",
+   "location": "Madrid",
+   "sector": "Contabilidad",
+   "first": "2026-12-18T06:57:57Z",
+   "last": "2026-12-18T06:57:57Z",
+   "count": 1,
+   "cases": [
+    "2df35b76d765ef6e"
+   ],
+   "reports": [
+    {
+     "case": "261218-000936",
+     "reported": "2026-12-18T06:57:57Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T06:57:57Z",
+     "sig": "379a0fedec49a73b"
+    }
+   ]
+  },
   {
    "id": "4489436712",
    "url": "https://www.linkedin.com/jobs/view/4489436712/",
