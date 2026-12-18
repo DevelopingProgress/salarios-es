@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T09:52:31Z",
+ "updated": "2026-12-18T10:10:52Z",
  "total": 108,
  "jobs": [
   {
@@ -714,10 +714,10 @@
   {
    "id": "4426036198",
    "url": "https://www.linkedin.com/jobs/view/4426036198/",
-   "title": "",
-   "company": "",
-   "location": "",
-   "sector": "",
+   "title": "Senior Platform Engineer- (Hybrid)",
+   "company": "eDreams ODIGEO",
+   "location": "Barcelona",
+   "sector": "Tecnología, información e internet",
    "first": "2026-12-18T09:16:07Z",
    "last": "2026-12-18T09:16:07Z",
    "count": 1,
@@ -737,18 +737,15 @@
      "last_message": "2026-12-18T09:16:07Z",
      "sig": "c85ab34fd123c7e9"
     }
-   ],
-   "info_err": "view 429, guest 429",
-   "info_tries": 2,
-   "info_next": "2026-12-18T10:07:30Z"
+   ]
   },
   {
    "id": "4425872200",
    "url": "https://www.linkedin.com/jobs/view/4425872200/",
-   "title": "",
-   "company": "",
-   "location": "",
-   "sector": "",
+   "title": "Senior Platform Engineer - Platform As A Service (Hybrid)",
+   "company": "eDreams ODIGEO",
+   "location": "Barcelona",
+   "sector": "Tecnología, información e internet",
    "first": "2026-12-18T09:15:30Z",
    "last": "2026-12-18T09:15:30Z",
    "count": 1,
@@ -768,10 +765,7 @@
      "last_message": "2026-12-18T09:15:30Z",
      "sig": "cf2057ead859a402"
     }
-   ],
-   "info_err": "view 429, guest 429",
-   "info_tries": 2,
-   "info_next": "2026-12-18T10:07:31Z"
+   ]
   },
   {
    "id": "4458661185",
