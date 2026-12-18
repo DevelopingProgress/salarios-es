@@ -358,7 +358,16 @@ function importLinkedInMail() {
     const scanStart = new Date();
     const last = Date.parse(props.getProperty(SCAN_PROP) || '') || (scanStart.getTime() - 3 * 86400000);
     const after = Math.floor((last - SCAN_MARGIN_MS) / 1000);
-    const found = readCases_(full ? FULL_QUERY : MAIL_QUERY + ' after:' + after);
+    // Si Gmail falla (p. ej. cuota diaria agotada), se sigue igualmente para completar los datos
+    // de las ofertas, que no dependen de Gmail; la próxima ejecución vuelve a leer desde el mismo punto.
+    let found = {};
+    let mailOk = true;
+    try {
+      found = readCases_(full ? FULL_QUERY : MAIL_QUERY + ' after:' + after);
+    } catch (err) {
+      mailOk = false;
+      console.warn('Gmail no disponible: ' + err.message);
+    }
 
     const branch = prop_('GITHUB_BRANCH');
     const before = readFile_(DATA_PATH, branch);
@@ -470,8 +479,10 @@ function importLinkedInMail() {
       const msg = parts.join('; ');
       commitFiles_(branch, files, msg.charAt(0).toUpperCase() + msg.slice(1));
     }
-    if (full) props.setProperty(BACKFILL_PROP, isoZ_(new Date()));
-    props.setProperty(SCAN_PROP, isoZ_(scanStart));
+    if (mailOk) {
+      if (full) props.setProperty(BACKFILL_PROP, isoZ_(new Date()));
+      props.setProperty(SCAN_PROP, isoZ_(scanStart));
+    }
     console.log(Object.keys(found).length + ' casos leídos, ' + newReports + ' denuncias nuevas, ' +
       newJobs.length + ' ofertas nuevas, ' + updatedCases + ' casos actualizados, ' + enriched + ' ofertas completadas.');
   } finally {
