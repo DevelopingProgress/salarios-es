@@ -1,7 +1,150 @@
 {
- "updated": "2026-12-18T07:27:05Z",
- "total": 53,
+ "updated": "2026-12-18T07:32:07Z",
+ "total": 58,
  "jobs": [
+  {
+   "id": "4503482621",
+   "url": "https://www.linkedin.com/jobs/view/4503482621/",
+   "title": "IT Application DevOps Engineer - Linux & Automation",
+   "company": "BME | Bolsas y Mercados Españoles",
+   "location": "Las Rozas de Madrid",
+   "sector": "Banca, Mercados de capitales y Servicios y consultoría de TI",
+   "first": "2026-12-18T07:31:20Z",
+   "last": "2026-12-18T07:31:20Z",
+   "count": 1,
+   "cases": [
+    "6320a4b2ff129260"
+   ],
+   "reports": [
+    {
+     "case": "261218-001522",
+     "reported": "2026-12-18T07:31:20Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T07:31:20Z",
+     "sig": "131c093b70dd82fd"
+    }
+   ]
+  },
+  {
+   "id": "4502055679",
+   "url": "https://www.linkedin.com/jobs/view/4502055679/",
+   "title": "Ingeniero/a de Infraestructura (DevOps y Redes)",
+   "company": "Arquetipo studio",
+   "location": "Madrid",
+   "sector": "Fabricación de productos de defensa y espacio",
+   "first": "2026-12-18T07:30:39Z",
+   "last": "2026-12-18T07:30:39Z",
+   "count": 1,
+   "cases": [
+    "172823e08610572c"
+   ],
+   "reports": [
+    {
+     "case": "261218-001506",
+     "reported": "2026-12-18T07:30:39Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T07:30:39Z",
+     "sig": "b669380fa26f6080"
+    }
+   ]
+  },
+  {
+   "id": "4414918224",
+   "url": "https://www.linkedin.com/jobs/view/4414918224/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-18T07:29:28Z",
+   "last": "2026-12-18T07:29:28Z",
+   "count": 1,
+   "cases": [
+    "c407b9e05a4f22bc"
+   ],
+   "reports": [
+    {
+     "case": "261218-001492",
+     "reported": "2026-12-18T07:29:28Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T07:29:28Z",
+     "sig": "643d8d46ae0a9825"
+    }
+   ],
+   "info_err": "view 429, guest 429",
+   "info_tries": 1,
+   "info_next": "2026-12-18T07:47:05Z"
+  },
+  {
+   "id": "4502452132",
+   "url": "https://www.linkedin.com/jobs/view/4502452132/",
+   "title": "Machine Learning Engineer for AI Engines",
+   "company": "Qonto",
+   "location": "Madrid",
+   "sector": "Servicios financieros",
+   "first": "2026-12-18T07:28:31Z",
+   "last": "2026-12-18T07:28:31Z",
+   "count": 1,
+   "cases": [
+    "cce8b16677d96e85"
+   ],
+   "reports": [
+    {
+     "case": "261218-001472",
+     "reported": "2026-12-18T07:28:31Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T07:28:31Z",
+     "sig": "3bd6344f087fbcb3"
+    }
+   ]
+  },
+  {
+   "id": "4478457251",
+   "url": "https://www.linkedin.com/jobs/view/4478457251/",
+   "title": "Senior Software Engineer, AI-Native Development - Evinova",
+   "company": "AstraZeneca",
+   "location": "Barcelona",
+   "sector": "Fabricación de productos farmacéuticos",
+   "first": "2026-12-18T07:27:35Z",
+   "last": "2026-12-18T07:27:35Z",
+   "count": 1,
+   "cases": [
+    "8ac9f7a5708a2a02"
+   ],
+   "reports": [
+    {
+     "case": "261218-001452",
+     "reported": "2026-12-18T07:27:35Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T07:27:35Z",
+     "sig": "05fccc8d4358067e"
+    }
+   ]
+  },
   {
    "id": "4502430284",
    "url": "https://www.linkedin.com/jobs/view/4502430284/",
