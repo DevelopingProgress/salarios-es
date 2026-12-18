@@ -47,10 +47,15 @@ script. The page shows the number of people who joined next to the button. That 
 where you can see the clicks with their dates.
 
 1. Paste the new `Code.gs` and save.
-2. **Deploy → New deployment** → type **Web app** → *Execute as*: **Me** → *Who has access*:
+2. In the editor pick the function **`setupMeUno`** and press **Run**. Allow the new permission
+   (Google Sheets). This is required: the web app runs with *your* permissions, and Google only
+   asks for a new one when you run a function in the editor. The log shows the sheet's link.
+   If Project Settings → "Show appsscript.json" is on and that file lists `oauthScopes`, add
+   `https://www.googleapis.com/auth/spreadsheets` to that list first.
+3. **Deploy → New deployment** → type **Web app** → *Execute as*: **Me** → *Who has access*:
    **Anyone** → Deploy. Allow the new permission (Google Sheets). Copy the **Web app URL**
    (`https://script.google.com/macros/s/…/exec`).
-3. Put that URL in [`stats-config.js`](../stats-config.js) (`window.STATS_URL = '…'`) and commit.
+4. Put that URL in [`stats-config.js`](../stats-config.js) (`window.STATS_URL = '…'`) and commit.
    Until then the button works but nothing is counted.
 
 When you change `Code.gs` later, use **Deploy → Manage deployments → Edit → New version** so the

@@ -513,6 +513,15 @@ function doPost(e) {
   return json_({ ok: true });
 }
 
+/**
+ * Ejecútalo una vez a mano en el editor después de añadir el contador: pide el permiso de
+ * Hojas de cálculo (la app web usa los permisos de quien la despliega) y crea la hoja.
+ */
+function setupMeUno() {
+  const sh = joinSheet_();
+  Logger.log('Hoja lista: ' + sh.getParent().getUrl() + ' · personas unidas: ' + joinCount_());
+}
+
 /** Número de personas que se han unido (público). */
 function doGet() {
   return json_({ joins: joinCount_() });
