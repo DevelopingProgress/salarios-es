@@ -1,7 +1,209 @@
 {
- "updated": "2026-12-18T09:27:25Z",
- "total": 98,
+ "updated": "2026-12-18T09:32:24Z",
+ "total": 105,
  "jobs": [
+  {
+   "id": "4484104716",
+   "url": "https://www.linkedin.com/jobs/view/4484104716/",
+   "title": "Rail Senior Business Analyst - (Hybrid)",
+   "company": "eDreams ODIGEO",
+   "location": "Barcelona",
+   "sector": "Tecnología, información e internet",
+   "first": "2026-12-18T09:31:13Z",
+   "last": "2026-12-18T09:31:13Z",
+   "count": 1,
+   "cases": [
+    "daf4b0667d174a04"
+   ],
+   "reports": [
+    {
+     "case": "261218-004164",
+     "reported": "2026-12-18T09:31:13Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T09:31:13Z",
+     "sig": "17b17b05b1aa98b4"
+    }
+   ]
+  },
+  {
+   "id": "4453011193",
+   "url": "https://www.linkedin.com/jobs/view/4453011193/",
+   "title": "IT Project Management Team Lead - (Hybrid)",
+   "company": "eDreams ODIGEO",
+   "location": "Barcelona",
+   "sector": "Tecnología, información e internet",
+   "first": "2026-12-18T09:30:32Z",
+   "last": "2026-12-18T09:30:32Z",
+   "count": 1,
+   "cases": [
+    "d00be85ade102f01"
+   ],
+   "reports": [
+    {
+     "case": "261218-004150",
+     "reported": "2026-12-18T09:30:32Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T09:30:32Z",
+     "sig": "e134d81396a4606a"
+    }
+   ]
+  },
+  {
+   "id": "4426025978",
+   "url": "https://www.linkedin.com/jobs/view/4426025978/",
+   "title": "Trading & Pricing Senior Analyst",
+   "company": "eDreams ODIGEO",
+   "location": "Barcelona",
+   "sector": "Tecnología, información e internet",
+   "first": "2026-12-18T09:29:48Z",
+   "last": "2026-12-18T09:29:48Z",
+   "count": 1,
+   "cases": [
+    "179f2560ed5c65e9"
+   ],
+   "reports": [
+    {
+     "case": "261218-004134",
+     "reported": "2026-12-18T09:29:48Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T09:29:48Z",
+     "sig": "19f42ae77749b209"
+    }
+   ]
+  },
+  {
+   "id": "4486790227",
+   "url": "https://www.linkedin.com/jobs/view/4486790227/",
+   "title": "Prime Partnerships Specialist (Hybrid)",
+   "company": "eDreams ODIGEO",
+   "location": "Barcelona",
+   "sector": "Tecnología, información e internet",
+   "first": "2026-12-18T09:29:06Z",
+   "last": "2026-12-18T09:29:06Z",
+   "count": 1,
+   "cases": [
+    "e7b43ae4bc3f2647"
+   ],
+   "reports": [
+    {
+     "case": "261218-004109",
+     "reported": "2026-12-18T09:29:06Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T09:29:06Z",
+     "sig": "abb343d3b58fc986"
+    }
+   ]
+  },
+  {
+   "id": "4461616090",
+   "url": "https://www.linkedin.com/jobs/view/4461616090/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-18T09:28:26Z",
+   "last": "2026-12-18T09:28:26Z",
+   "count": 1,
+   "cases": [
+    "f3d0a59a2a59671a"
+   ],
+   "reports": [
+    {
+     "case": "261218-004097",
+     "reported": "2026-12-18T09:28:26Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T09:28:26Z",
+     "sig": "97df2b82b225edd4"
+    }
+   ],
+   "info_err": "view 429, guest 429",
+   "info_tries": 1,
+   "info_next": "2026-12-18T09:47:22Z"
+  },
+  {
+   "id": "4430431620",
+   "url": "https://www.linkedin.com/jobs/view/4430431620/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-18T09:27:46Z",
+   "last": "2026-12-18T09:27:46Z",
+   "count": 1,
+   "cases": [
+    "57292ffaf1ff3e5d"
+   ],
+   "reports": [
+    {
+     "case": "261218-004076",
+     "reported": "2026-12-18T09:27:46Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T09:27:46Z",
+     "sig": "31a1801fa9bbd789"
+    }
+   ],
+   "info_err": "view 429, guest 429",
+   "info_tries": 1,
+   "info_next": "2026-12-18T09:47:22Z"
+  },
+  {
+   "id": "4482939909",
+   "url": "https://www.linkedin.com/jobs/view/4482939909/",
+   "title": "Pricing Capabilities Manager - (Hybrid)",
+   "company": "eDreams ODIGEO",
+   "location": "Barcelona",
+   "sector": "Tecnología, información e internet",
+   "first": "2026-12-18T09:27:08Z",
+   "last": "2026-12-18T09:27:08Z",
+   "count": 1,
+   "cases": [
+    "8669e4d58e1b2b40"
+   ],
+   "reports": [
+    {
+     "case": "261218-004067",
+     "reported": "2026-12-18T09:27:08Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T09:27:08Z",
+     "sig": "37ddac15c71eff1b"
+    }
+   ]
+  },
   {
    "id": "4462943634",
    "url": "https://www.linkedin.com/jobs/view/4462943634/",
