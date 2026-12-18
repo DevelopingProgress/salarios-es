@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T07:48:13Z",
+ "updated": "2026-12-18T07:52:21Z",
  "total": 73,
  "jobs": [
   {
@@ -188,10 +188,10 @@
   {
    "id": "4501686740",
    "url": "https://www.linkedin.com/jobs/view/4501686740/",
-   "title": "",
-   "company": "",
-   "location": "",
-   "sector": "",
+   "title": "Cloud Engineer AWS",
+   "company": "ToBeIT",
+   "location": "Pozuelo de Alarcón",
+   "sector": "Desarrollo de software",
    "first": "2026-12-18T07:36:11Z",
    "last": "2026-12-18T07:36:11Z",
    "count": 1,
@@ -211,10 +211,7 @@
      "last_message": "2026-12-18T07:36:11Z",
      "sig": "433a5ba801aa5815"
     }
-   ],
-   "info_err": "view 429, guest 429",
-   "info_tries": 1,
-   "info_next": "2026-12-18T07:52:11Z"
+   ]
   },
   {
    "id": "4502022310",
@@ -300,8 +297,8 @@
     }
    ],
    "info_err": "view 429, guest 429",
-   "info_tries": 1,
-   "info_next": "2026-12-18T07:52:10Z"
+   "info_tries": 2,
+   "info_next": "2026-12-18T08:22:20Z"
   },
   {
    "id": "4503477610",
@@ -362,10 +359,10 @@
   {
    "id": "4390348066",
    "url": "https://www.linkedin.com/jobs/view/4390348066/",
-   "title": "",
-   "company": "",
-   "location": "",
-   "sector": "",
+   "title": "UI/UX Designer",
+   "company": "edclub",
+   "location": "Madrid",
+   "sector": "Programas de gestión educativa",
    "first": "2026-12-18T07:32:29Z",
    "last": "2026-12-18T07:32:29Z",
    "count": 1,
@@ -385,10 +382,7 @@
      "last_message": "2026-12-18T07:32:29Z",
      "sig": "30e77e06abcea288"
     }
-   ],
-   "info_err": "view 429, guest 429",
-   "info_tries": 1,
-   "info_next": "2026-12-18T07:52:09Z"
+   ]
   },
   {
    "id": "4503462373",
@@ -418,16 +412,16 @@
     }
    ],
    "info_err": "view 429, guest 429",
-   "info_tries": 1,
-   "info_next": "2026-12-18T07:52:09Z"
+   "info_tries": 2,
+   "info_next": "2026-12-18T08:22:20Z"
   },
   {
    "id": "4501186111",
    "url": "https://www.linkedin.com/jobs/view/4501186111/",
-   "title": "",
-   "company": "",
-   "location": "",
-   "sector": "",
+   "title": "Product Designer for AI",
+   "company": "Verisure",
+   "location": "Pozuelo de Alarcón",
+   "sector": "Industria manufacturera",
    "first": "2026-12-18T07:31:51Z",
    "last": "2026-12-18T07:31:51Z",
    "count": 1,
@@ -447,10 +441,7 @@
      "last_message": "2026-12-18T07:31:51Z",
      "sig": "f534fcfeb12eedef"
     }
-   ],
-   "info_err": "view 429, guest 429",
-   "info_tries": 1,
-   "info_next": "2026-12-18T07:52:09Z"
+   ]
   },
   {
    "id": "4503482621",
