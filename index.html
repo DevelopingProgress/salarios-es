@@ -918,9 +918,10 @@
   // Instalación como aplicación (PWA). Chrome y Edge envían «beforeinstallprompt» (capturado en <head>):
   // entonces el botón de la pestaña #app abre directamente su diálogo de instalación. Sin ese aviso
   // (Safari, Firefox, app ya instalada o aviso cerrado antes) el botón no se muestra y quedan los pasos.
-  // Si la app ya está instalada (se abre como app, o el navegador dice que lo está), la pestaña desaparece.
+  // Si la app ya está instalada (se abre como app, o el navegador dice que lo está), desaparecen la pestaña App y «¡Me uno!».
   let tabsReady = false;
   function hideAppTab() {
+    $('join').hidden = true; // con la app instalada no se muestra «¡Me uno!»
     const i = TABS.indexOf('app');
     if (i < 0) return;
     TABS.splice(i, 1);
