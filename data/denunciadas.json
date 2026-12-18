@@ -1,7 +1,159 @@
 {
- "updated": "2026-12-18T09:12:44Z",
- "total": 78,
+ "updated": "2026-12-18T09:17:23Z",
+ "total": 83,
  "jobs": [
+  {
+   "id": "4426036198",
+   "url": "https://www.linkedin.com/jobs/view/4426036198/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-18T09:16:07Z",
+   "last": "2026-12-18T09:16:07Z",
+   "count": 1,
+   "cases": [
+    "2ad341b14b221f0f"
+   ],
+   "reports": [
+    {
+     "case": "261218-003834",
+     "reported": "2026-12-18T09:16:07Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T09:16:07Z",
+     "sig": "c85ab34fd123c7e9"
+    }
+   ],
+   "info_err": "view 429, guest 429",
+   "info_tries": 1,
+   "info_next": "2026-12-18T09:32:23Z"
+  },
+  {
+   "id": "4425872200",
+   "url": "https://www.linkedin.com/jobs/view/4425872200/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-18T09:15:30Z",
+   "last": "2026-12-18T09:15:30Z",
+   "count": 1,
+   "cases": [
+    "c516d73a24eab007"
+   ],
+   "reports": [
+    {
+     "case": "261218-003820",
+     "reported": "2026-12-18T09:15:30Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T09:15:30Z",
+     "sig": "cf2057ead859a402"
+    }
+   ],
+   "info_err": "view 429, guest 429",
+   "info_tries": 1,
+   "info_next": "2026-12-18T09:32:23Z"
+  },
+  {
+   "id": "4458661185",
+   "url": "https://www.linkedin.com/jobs/view/4458661185/",
+   "title": "Java Senior Software Engineer - CX (Hybrid)",
+   "company": "eDreams ODIGEO",
+   "location": "Barcelona",
+   "sector": "Tecnología, información e internet",
+   "first": "2026-12-18T09:14:44Z",
+   "last": "2026-12-18T09:14:44Z",
+   "count": 1,
+   "cases": [
+    "d04738b8f36505cc"
+   ],
+   "reports": [
+    {
+     "case": "261218-003801",
+     "reported": "2026-12-18T09:14:44Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T09:14:44Z",
+     "sig": "861de3a8fe7b0444"
+    }
+   ]
+  },
+  {
+   "id": "4426042105",
+   "url": "https://www.linkedin.com/jobs/view/4426042105/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-18T09:13:51Z",
+   "last": "2026-12-18T09:13:51Z",
+   "count": 1,
+   "cases": [
+    "cac872c078929ddb"
+   ],
+   "reports": [
+    {
+     "case": "261218-003785",
+     "reported": "2026-12-18T09:13:51Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T09:13:51Z",
+     "sig": "5aab7cb5c50ba192"
+    }
+   ],
+   "info_err": "view 429, guest 429",
+   "info_tries": 1,
+   "info_next": "2026-12-18T09:32:22Z"
+  },
+  {
+   "id": "4437571753",
+   "url": "https://www.linkedin.com/jobs/view/4437571753/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-18T09:13:01Z",
+   "last": "2026-12-18T09:13:01Z",
+   "count": 1,
+   "cases": [
+    "52f7c12598c7ad32"
+   ],
+   "reports": [
+    {
+     "case": "261218-003760",
+     "reported": "2026-12-18T09:13:01Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T09:13:01Z",
+     "sig": "01ac3293d10f804d"
+    }
+   ],
+   "info_err": "view 429, guest 429",
+   "info_tries": 1,
+   "info_next": "2026-12-18T09:32:22Z"
+  },
   {
    "id": "4493624774",
    "url": "https://www.linkedin.com/jobs/view/4493624774/",
