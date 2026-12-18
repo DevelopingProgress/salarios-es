@@ -1,7 +1,184 @@
 {
- "updated": "2026-12-18T10:33:06Z",
- "total": 109,
+ "updated": "2026-12-18T10:37:45Z",
+ "total": 115,
  "jobs": [
+  {
+   "id": "4503974314",
+   "url": "https://www.linkedin.com/jobs/view/4503974314/",
+   "title": "Postdoctoral researcher in Prospective LCA of post-harvest technological pathways for the Sustainability in Biosystems Program",
+   "company": "Institut de Recerca i Tecnologia Agroalimentàries (IRTA)",
+   "location": "Caldes de Montbui",
+   "sector": "Servicios de investigación",
+   "first": "2026-12-18T10:35:47Z",
+   "last": "2026-12-18T10:35:47Z",
+   "count": 1,
+   "cases": [
+    "25825700b9f83e0a"
+   ],
+   "reports": [
+    {
+     "case": "261218-005674",
+     "reported": "2026-12-18T10:35:47Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T10:35:47Z",
+     "sig": "d34fe8f361a6a5ce"
+    }
+   ]
+  },
+  {
+   "id": "4502434776",
+   "url": "https://www.linkedin.com/jobs/view/4502434776/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-18T10:35:08Z",
+   "last": "2026-12-18T10:35:08Z",
+   "count": 1,
+   "cases": [
+    "5c004c80d7343cb0"
+   ],
+   "reports": [
+    {
+     "case": "261218-005661",
+     "reported": "2026-12-18T10:35:08Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T10:35:08Z",
+     "sig": "558ee1928625263f"
+    }
+   ],
+   "info_err": "view 429, guest 429",
+   "info_tries": 1,
+   "info_next": "2026-12-18T10:52:44Z"
+  },
+  {
+   "id": "4503955747",
+   "url": "https://www.linkedin.com/jobs/view/4503955747/",
+   "title": "Automotive Project Engineer - Product Intelligence & Benchmarking",
+   "company": "LUZA Group",
+   "location": "Madrid",
+   "sector": "Servicios de ingeniería",
+   "first": "2026-12-18T10:34:22Z",
+   "last": "2026-12-18T10:34:22Z",
+   "count": 1,
+   "cases": [
+    "44ccd167d97ae729"
+   ],
+   "reports": [
+    {
+     "case": "261218-005637",
+     "reported": "2026-12-18T10:34:22Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T10:34:22Z",
+     "sig": "2b8fb7ed50bef810"
+    }
+   ]
+  },
+  {
+   "id": "4502006647",
+   "url": "https://www.linkedin.com/jobs/view/4502006647/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-18T10:33:09Z",
+   "last": "2026-12-18T10:33:09Z",
+   "count": 1,
+   "cases": [
+    "f4bde730fc69d195"
+   ],
+   "reports": [
+    {
+     "case": "261218-005607",
+     "reported": "2026-12-18T10:33:09Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T10:33:09Z",
+     "sig": "a307d725f323c0c0"
+    }
+   ],
+   "info_err": "view 429, guest 429",
+   "info_tries": 1,
+   "info_next": "2026-12-18T10:52:43Z"
+  },
+  {
+   "id": "4503475422",
+   "url": "https://www.linkedin.com/jobs/view/4503475422/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-18T10:32:33Z",
+   "last": "2026-12-18T10:32:33Z",
+   "count": 1,
+   "cases": [
+    "bcb6e39481ccc63b"
+   ],
+   "reports": [
+    {
+     "case": "261218-005595",
+     "reported": "2026-12-18T10:32:33Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T10:32:33Z",
+     "sig": "218eed87f792161e"
+    }
+   ],
+   "info_err": "view 429, guest 429",
+   "info_tries": 1,
+   "info_next": "2026-12-18T10:52:43Z"
+  },
+  {
+   "id": "4459505992",
+   "url": "https://www.linkedin.com/jobs/view/4459505992/",
+   "title": "Recruiter - Áreas Corporativas",
+   "company": "Deloitte",
+   "location": "Madrid",
+   "sector": "Consultoría y servicios a empresas",
+   "first": "2026-12-18T10:31:53Z",
+   "last": "2026-12-18T10:31:53Z",
+   "count": 1,
+   "cases": [
+    "de77692ec80b5f3f"
+   ],
+   "reports": [
+    {
+     "case": "261218-005583",
+     "reported": "2026-12-18T10:31:53Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T10:31:53Z",
+     "sig": "3e191e59bd07d736"
+    }
+   ]
+  },
   {
    "id": "4502052990",
    "url": "https://www.linkedin.com/jobs/view/4502052990/",
