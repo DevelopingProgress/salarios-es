@@ -1,7 +1,63 @@
 {
- "updated": "2026-12-18T06:37:07Z",
- "total": 45,
+ "updated": "2026-12-18T06:42:03Z",
+ "total": 47,
  "jobs": [
+  {
+   "id": "4489642036",
+   "url": "https://www.linkedin.com/jobs/view/4489642036/",
+   "title": "Product Designer II, International Seller Services",
+   "company": "Amazon",
+   "location": "Madrid",
+   "sector": "Desarrollo de software",
+   "first": "2026-12-18T06:37:56Z",
+   "last": "2026-12-18T06:37:56Z",
+   "count": 1,
+   "cases": [
+    "5fc52b22da5091ae"
+   ],
+   "reports": [
+    {
+     "case": "261218-000598",
+     "reported": "2026-12-18T06:37:56Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T06:37:56Z",
+     "sig": "dc61b8f085e0a4ea"
+    }
+   ]
+  },
+  {
+   "id": "4493624774",
+   "url": "https://www.linkedin.com/jobs/view/4493624774/",
+   "title": "Product Designer",
+   "company": "Azenea",
+   "location": "Madrid",
+   "sector": "Consultoría y servicios a empresas",
+   "first": "2026-12-18T06:37:11Z",
+   "last": "2026-12-18T06:37:11Z",
+   "count": 1,
+   "cases": [
+    "5ab2c2d6e29c732e"
+   ],
+   "reports": [
+    {
+     "case": "261218-000587",
+     "reported": "2026-12-18T06:37:11Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T06:37:11Z",
+     "sig": "10447307f6bb53d8"
+    }
+   ]
+  },
   {
    "id": "4489436712",
    "url": "https://www.linkedin.com/jobs/view/4489436712/",
