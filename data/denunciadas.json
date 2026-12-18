@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T08:07:11Z",
+ "updated": "2026-12-18T08:22:10Z",
  "total": 73,
  "jobs": [
   {
@@ -608,10 +608,10 @@
   {
    "id": "4501692390",
    "url": "https://www.linkedin.com/jobs/view/4501692390/",
-   "title": "",
-   "company": "",
-   "location": "",
-   "sector": "",
+   "title": "Senior Middleware & DevOps Data Integration Administrator | 100% remote Spain",
+   "company": "Decskill España",
+   "location": "España",
+   "sector": "Servicios y consultoría de TI",
    "first": "2026-12-18T07:25:43Z",
    "last": "2026-12-18T07:25:43Z",
    "count": 1,
@@ -631,10 +631,7 @@
      "last_message": "2026-12-18T07:25:43Z",
      "sig": "55e9b5b6740d3f0e"
     }
-   ],
-   "info_err": "view 429, guest 429",
-   "info_tries": 2,
-   "info_next": "2026-12-18T08:18:12Z"
+   ]
   },
   {
    "id": "4501673291",
