@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Salario Claro · LinkedIn job ads without pay reported in Spain</title>
+<meta name="description" content="LinkedIn job ads aimed at Spain reported for not stating the starting pay, with the status of each report and the legal framework.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<style>
+  :root {
+    --bg: #f7f6f3; --card: #fff; --text: #1d1d1b; --muted: #5c5b57;
+    --accent: #0a66c2; --accent-soft: #e8f1fb; --border: #e3e1dc; --warn: #8a5a00; --warn-soft: #fff6e0;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #161615; --card: #1f1f1d; --text: #ecebe7; --muted: #a8a6a0;
+      --accent: #5aa6f0; --accent-soft: #1c2a38; --border: #33322f; --warn: #f0c060; --warn-soft: #2d2616;
+    }
+  }
+  * { box-sizing: border-box; }
+  [hidden] { display: none !important; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+    font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  html { scrollbar-gutter: stable; }
+  main { max-width: 1040px; margin: 0 auto; padding: 48px 28px 80px; }
+  h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 12px; }
+  h2 { font-size: 1.3rem; margin: 40px 0 12px; }
+  p.lead { color: var(--muted); font-size: 1.1rem; margin: 0 0 28px; }
+  a { color: var(--accent); }
+  code, kbd { font: 0.9em ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    background: var(--accent-soft); padding: 1px 6px; border-radius: 4px; }
+  kbd { border: 1px solid var(--border); background: var(--card); }
+  .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 20px 24px; }
+  ol.steps { list-style: none; counter-reset: s; padding: 0; margin: 0; display: grid; gap: 14px; }
+  ol.steps > li { counter-increment: s; position: relative; padding: 18px 20px 18px 64px;
+    background: var(--card); border: 1px solid var(--border); border-radius: 12px; }
+  ol.steps > li::before { content: counter(s); position: absolute; left: 18px; top: 16px;
+    width: 32px; height: 32px; border-radius: 50%; background: var(--accent); color: #fff;
+    display: grid; place-items: center; font-weight: 700; font-size: 15px; }
+  ol.steps h3 { margin: 0 0 6px; font-size: 1.05rem; }
+  ol.steps p { margin: 6px 0; }
+  .browsers { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+  .btn { display: inline-block; padding: 8px 14px; border-radius: 999px; text-decoration: none;
+    border: 1px solid var(--accent); color: var(--accent); font-weight: 600; font-size: 15px; background: none; cursor: pointer; }
+  .btn.primary { background: var(--accent); color: #fff; }
+  blockquote { margin: 0; padding: 14px 18px; border-left: 4px solid var(--accent);
+    background: var(--accent-soft); border-radius: 0 8px 8px 0; }
+  .note { background: var(--warn-soft); color: var(--text); border-radius: 10px; padding: 14px 18px; margin-top: 20px; }
+  .note strong { color: var(--warn); }
+  .note ul { margin: 8px 0 0; padding-left: 20px; }
+  .note li { margin: 4px 0; }
+  video { width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border); background: #000; display: block; }
+  ul.what { padding-left: 20px; margin: 0; }
+  ul.what li { margin: 4px 0; }
+  details { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 12px 18px; margin-top: 10px; }
+  summary { cursor: pointer; font-weight: 600; }
+  .bar { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; margin: 0 0 16px; }
+  .bar input { flex: 1 1 240px; font: inherit; padding: 8px 12px; border-radius: 8px;
+    border: 1px solid var(--border); background: var(--card); color: var(--text); }
+  .count { color: var(--muted); font-size: 15px; }
+  table { width: 100%; border-collapse: collapse; background: var(--card); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; font-size: 15px; }
+  th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
+  th { font-size: 13px; color: var(--muted); font-weight: 600; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  tr:last-child td { border-bottom: none; }
+  .company { color: var(--muted); }
+  .tiles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin: 0 0 20px; }
+  .tile { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px; }
+  .tv { display: block; font-size: 1.8rem; font-weight: 700; line-height: 1.1; font-variant-numeric: tabular-nums; }
+  .tl { color: var(--muted); font-size: 14px; }
+  .filters { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 8px; }
+  .filters input, .filters select { font: inherit; font-size: 15px; padding: 7px 10px; border-radius: 8px;
+    border: 1px solid var(--border); background: var(--card); color: var(--text); max-width: 100%; }
+  .filters input { flex: 1 1 200px; }
+  .filters select { flex: 1 1 150px; width: 0; min-width: 0; text-overflow: ellipsis; }
+  .ranks { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; margin: 16px 0 24px; }
+  .ranks h3 { font-size: 14px; color: var(--muted); margin: 0 0 8px; font-weight: 600; }
+  ol.rank { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: minmax(0, 1fr); gap: 6px; }
+  .ranks > div { min-width: 0; }
+  ol.rank button { all: unset; box-sizing: border-box; cursor: pointer; display: block; width: 100%; overflow: hidden; font-size: 14px; border-radius: 6px; padding: 2px 4px; margin: -2px -4px; }
+  ol.rank button:hover, ol.rank button:focus-visible { background: var(--accent-soft); }
+  ol.rank button[aria-pressed="true"] { font-weight: 700; }
+  .rl { display: flex; justify-content: space-between; gap: 8px; }
+  .rl span:first-child { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .rl span:last-child { color: var(--muted); font-variant-numeric: tabular-nums; }
+  .rb { height: 6px; border-radius: 0 4px 4px 0; background: var(--accent); margin-top: 3px; min-width: 2px; }
+  .empty { color: var(--muted); font-size: 14px; }
+  .muted { color: var(--muted); }
+  .topbar { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 0 0 18px; }
+  .brand { display: inline-flex; align-items: center; gap: 10px; margin: 0; font-size: 1.15rem; font-weight: 800;
+    letter-spacing: -.01em; color: var(--text); text-decoration: none; }
+  .brand img { border-radius: 7px; }
+  .tabs { display: flex; gap: 4px; border-bottom: 1px solid var(--border); margin: 0 0 32px; }
+  .tabs a { padding: 10px 16px; text-decoration: none; color: var(--muted); font-weight: 600;
+    border-bottom: 3px solid transparent; margin-bottom: -1px; }
+  .tabs a[aria-selected="true"] { color: var(--accent); border-bottom-color: var(--accent); }
+  td.votes { white-space: nowrap; text-align: right; }
+  a.vb { display: inline-block; font-size: 14px; padding: 1px 8px; margin-left: 4px; border-radius: 999px; text-decoration: none;
+    border: 1px solid var(--border); color: var(--text); font-variant-numeric: tabular-nums; }
+  a.vb:hover, a.vb:focus-visible { border-color: var(--accent); background: var(--accent-soft); }
+  tr.disputed td { opacity: .6; }
+  .badge { display: inline-block; font-size: 12px; font-weight: 700; color: var(--warn); background: var(--warn-soft);
+    border-radius: 999px; padding: 0 8px; margin-left: 6px; }
+  .disputed-toggle { font-size: 15px; color: var(--muted); margin: 0 0 8px; }
+
+  /* ---------- Responsive: ordenador, tableta y móvil ---------- */
+  img, video { max-width: 100%; }
+  code, ol.steps, .card { overflow-wrap: anywhere; }
+  ol.steps > li { min-width: 0; }
+  .tabs a { white-space: nowrap; }
+  .tab-ico, .tab-s { display: none; }
+
+  /* Móvil y tableta: barra fija arriba con cuatro botones iguales. */
+  @media (max-width: 899px) {
+    main { padding-top: 0; }
+    .topbar { margin: 10px 0 8px; }
+    .brand { font-size: 1.05rem; }
+    .tabs { position: sticky; top: 0; z-index: 20; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0;
+      margin: 0 -28px 24px; padding: 0; background: var(--bg); border-bottom: 1px solid var(--border);
+      box-shadow: 0 2px 8px rgba(0,0,0,.06); }
+    .tabs a { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px;
+      min-height: 56px; padding: 6px 4px; font-size: 13px; line-height: 1.2; text-align: center; white-space: normal;
+      border-bottom-width: 3px; -webkit-tap-highlight-color: transparent; }
+    .tabs a[aria-selected="true"] { background: var(--accent-soft); }
+    .tabs.no-app { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .tab-ico { display: block; font-size: 18px; line-height: 1; }
+    .tab-l { display: none; }
+    .tab-s { display: block; }
+  }
+  .ranks-wrap { margin: 16px 0 24px; padding: 0; border: none; background: none; }
+  .ranks-wrap > summary { font-size: 15px; color: var(--muted); padding: 6px 0; }
+  .ranks-wrap .ranks { margin: 8px 0 0; }
+  .filters button { flex: 0 0 auto; }
+  td.title-cell a { overflow-wrap: anywhere; }
+
+  /* Tableta y móvil: la tabla pasa a tarjetas. */
+  @media (max-width: 899px) {
+    table, thead, tbody, tr, td { display: block; width: 100%; }
+    table { background: none; border: none; border-radius: 0; overflow: visible; }
+    thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+    tbody { display: grid; gap: 10px; }
+    tr { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 12px 14px;
+      display: grid; grid-template-columns: 1fr auto; gap: 2px 12px; }
+    td { padding: 0; border: none; }
+    td:first-child { grid-column: 1 / -1; margin-bottom: 6px; font-size: 16px; }
+    td.loc, td.sec, td.date { grid-column: 1 / -1; font-size: 14px; color: var(--muted); }
+    td.loc::before, td.sec::before, td.date::before { content: attr(data-label) ": "; font-weight: 600; }
+    td.loc.muted, td.sec.muted { display: none; }
+    td.num { grid-column: 1; text-align: left; font-size: 14px; color: var(--muted); margin-top: 6px; align-self: center; }
+    td.num::before { content: attr(data-label) ": "; font-weight: 600; }
+    td.votes { grid-column: 2; grid-row: auto; margin-top: 6px; align-self: center; }
+    a.vb { padding: 6px 12px; font-size: 15px; }
+  }
+  @media (min-width: 900px) { td.date, th.date { white-space: nowrap; } }
+
+  /* Tableta */
+  @media (max-width: 899px) and (min-width: 600px) {
+    .filters input { flex: 1 1 100%; }
+    .filters select { flex: 1 1 calc(33% - 8px); }
+  }
+
+  /* Móvil */
+  @media (max-width: 599px) {
+    body { font-size: 16px; }
+    main { padding: 0 14px 56px; }
+    .tabs { margin: 0 -14px 20px; }
+    h1 { font-size: 1.55rem; }
+    h2 { font-size: 1.2rem; margin-top: 32px; }
+    p.lead { font-size: 1rem; margin-bottom: 20px; }
+    .tiles { gap: 8px; }
+    .tile { padding: 10px 12px; }
+    .tv { font-size: 1.4rem; }
+    .tl { font-size: 13px; }
+    .filters input, .filters select { flex: 1 1 100%; width: 100%; font-size: 16px; padding: 10px 12px; }
+    .filters button { flex: 1 1 100%; }
+    .ranks { grid-template-columns: 1fr; gap: 16px; }
+    .card { padding: 16px; }
+    ol.steps > li { padding: 14px 14px 14px 52px; }
+    ol.steps > li::before { left: 12px; top: 13px; width: 28px; height: 28px; font-size: 14px; }
+    blockquote { padding: 12px 14px; }
+    .note { padding: 12px 14px; }
+    .btn { padding: 10px 16px; }
+    p > .btn { margin: 4px 0; }
+  }
+  .tiles-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  button.cases-btn { font: inherit; font-size: 15px; font-variant-numeric: tabular-nums; cursor: pointer; background: none;
+    border: 1px solid var(--border); color: var(--accent); border-radius: 999px; padding: 2px 10px; white-space: nowrap; }
+  button.cases-btn:hover, button.cases-btn:focus-visible { border-color: var(--accent); background: var(--accent-soft); }
+  button.cases-btn .chev { display: inline-block; transition: transform .15s; }
+  button.cases-btn[aria-expanded="true"] .chev { transform: rotate(180deg); }
+  tr.cases-row > td { background: var(--accent-soft); padding: 12px; }
+  .cases { display: grid; gap: 10px; }
+  .case { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 10px 14px; }
+  .case-head { display: flex; flex-wrap: wrap; gap: 6px 12px; align-items: baseline; margin-bottom: 6px; }
+  .case-id { font: 600 14px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  .st { display: inline-block; font-size: 12px; font-weight: 700; border-radius: 999px; padding: 1px 9px; }
+  .st-recibida { background: var(--border); color: var(--text); }
+  .st-respondida { background: var(--warn-soft); color: var(--warn); }
+  .st-retirada { background: #dff3e4; color: #1d6b34; }
+  .st-rechazada { background: #fbe3e1; color: #9b2c22; }
+  @media (prefers-color-scheme: dark) { .st-retirada { background: #183522; color: #8fdca6; } .st-rechazada { background: #3b1d1a; color: #f2a59c; } }
+  dl.case-facts { display: grid; grid-template-columns: max-content 1fr; gap: 2px 12px; margin: 0 0 8px; font-size: 14px; }
+  dl.case-facts dt { color: var(--muted); }
+  dl.case-facts dd { margin: 0; }
+  .case a.corr { font-size: 14px; font-weight: 600; }
+  @media (max-width: 599px) { .tiles-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); } dl.case-facts { font-size: 13px; gap: 2px 10px; } }
+  @media (max-width: 899px) {
+    tr.cases-row { padding: 0; border: none; background: none; margin-top: -4px; }
+    tr.cases-row > td { border-radius: 12px; padding: 8px; }
+  }
+  .install ol { margin: 8px 0 4px; padding-left: 22px; }
+  .install li { margin: 6px 0; }
+  .muted-s { color: var(--muted); font-size: 14px; margin-top: 14px; }
+  .about-btn { font: inherit; font-size: 14px; font-weight: 600; color: var(--accent); background: none; border: 1px solid var(--border);
+    border-radius: 999px; padding: 6px 12px; cursor: pointer; white-space: nowrap; }
+  .about-btn .ab-s { display: none; }
+  .about-btn:hover, .about-btn:focus-visible { background: var(--accent-soft); border-color: var(--accent); }
+  dialog#intro { width: min(760px, calc(100vw - 24px)); max-height: calc(100dvh - 24px); padding: 0; border: 1px solid var(--border);
+    border-radius: 16px; background: var(--card); color: var(--text); box-shadow: 0 20px 60px rgba(0,0,0,.25); overflow: auto; }
+  dialog#intro::backdrop { background: rgba(15, 20, 30, .55); }
+  .intro-x-wrap { position: sticky; top: 0; display: flex; justify-content: flex-end; height: 0; z-index: 1; }
+  .intro-x { margin: 10px 10px 0 0; width: 40px; height: 40px; border-radius: 999px; border: 1px solid var(--border);
+    background: var(--card); color: var(--text); font-size: 18px; cursor: pointer; }
+  .intro-body { padding: 28px 32px 28px; }
+  .intro-kicker { margin: 0 0 6px; color: var(--accent); font-weight: 700; font-size: 13px; text-transform: uppercase; letter-spacing: .04em; padding-right: 40px; }
+  #intro h2 { margin: 0 0 12px; font-size: 1.5rem; line-height: 1.25; padding-right: 40px; }
+  #intro h3 { margin: 26px 0 8px; font-size: 1.1rem; }
+  .intro-lead { font-size: 1.05rem; }
+  dl.intro-law { margin: 0; }
+  dl.intro-law dt { font-weight: 700; margin-top: 12px; }
+  dl.intro-law dd { margin: 4px 0 0; }
+  #intro ul, #intro ol { padding-left: 22px; }
+  #intro li { margin: 6px 0; }
+  .intro-src { font-size: 14px; }
+  .intro-small { font-size: 13px; color: var(--muted); margin-top: 22px; }
+  .join { margin-top: 26px; padding: 18px 20px; border-radius: 12px; background: var(--accent-soft); }
+  .join h3 { margin-top: 0 !important; }
+  .join-btn { font-size: 1.05rem; padding: 10px 22px; }
+  .join-done { margin-bottom: 0; }
+  .join-count { margin: 10px 0 0; font-weight: 600; color: var(--accent); }
+  .intro-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
+  @media (max-width: 599px) {
+    .intro-body { padding: 22px 18px; }
+    #intro h2 { font-size: 1.3rem; }
+    .about-btn .ab-l { display: none; }
+    .about-btn .ab-s { display: inline; }
+    .about-btn { padding: 5px 10px; }
+  }
+  footer { margin-top: 56px; color: var(--muted); font-size: 14px; }
+  .legal { margin-bottom: 48px; }
+  .legal h2 { margin-top: 32px; }
+  .legal h3 { margin: 22px 0 8px; font-size: 1.1rem; }
+  .legal ul { padding-left: 22px; }
+  .legal li { margin: 6px 0; }
+  .kicker { margin: 0 0 6px; color: var(--accent); font-weight: 700; font-size: 13px; text-transform: uppercase; letter-spacing: .04em; }
+  hr.sep { border: none; border-top: 1px solid var(--border); margin: 48px 0; }
+</style>
+</head>
+<body>
+<main>
+  <div class="topbar">
+    <span class="brand"><img src="icons/icon.svg" alt="" width="28" height="28"> Salario Claro</span>
+  </div>
+  <article class="legal">
+      <p class="kicker">Salario Claro · Information for LinkedIn</p>
+      <h1>A job ad without pay is no longer legal in Spain</h1>
+      <p class="lead">Since <strong>19 November 2026</strong>, every job offer in Spain must state the <strong>starting pay</strong> for the position. Even so, many job ads on LinkedIn still do not say what the job pays. This page lists the job ads that have been reported to LinkedIn for this reason through its illegal-content reporting form, with the status of each report and LinkedIn's decision where there is one.</p>
+
+      <h2>1. EU law: Directive (EU) 2023/970</h2>
+      <p><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023L0970" target="_blank" rel="noopener">Directive (EU) 2023/970</a> of 10 May 2023 strengthens the application of the principle of equal pay for men and women through pay transparency. Its <strong>Article 5</strong> ("Pay transparency prior to employment") provides:</p>
+      <ul>
+        <li><strong>Art. 5(1):</strong> applicants for employment have the right to receive from the prospective employer information about the <strong>initial pay or its range</strong>, based on objective, gender-neutral criteria, and, where applicable, the relevant provisions of the collective agreement. It must be given in a way that ensures an informed and transparent pay negotiation, <strong>such as in a published job vacancy notice</strong>, prior to the job interview or otherwise.</li>
+        <li><strong>Art. 5(2):</strong> employers may not ask applicants about their pay history.</li>
+        <li><strong>Art. 5(3):</strong> job vacancy notices and job titles must be gender-neutral.</li>
+        <li><strong>Art. 34:</strong> Member States had to transpose the Directive by <strong>7 June 2026</strong>.</li>
+      </ul>
+      <p>A directive binds Member States, not companies directly, so what is decisive in Spain is the national law that transposes it.</p>
+
+      <h2>2. Spanish law: Royal Decree-law 39/2026</h2>
+      <p><a href="https://www.boe.es/eli/es/rdl/2026/11/17/39" target="_blank" rel="noopener">Real Decreto-ley 39/2026 of 17 November</a> (Spanish Official Gazette, BOE no. 287, 18 November 2026) transposes the Directive and amends, among others, the Employment Act, the Workers' Statute (including its Art. 28 on equal pay), Royal Decree 902/2020 on equal pay and the Act on Labour and Social Security Infringements and Penalties (LISOS).</p>
+      <ul>
+        <li><strong>New letter (g) of Art. 5 of <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2023-5365" target="_blank" rel="noopener">Employment Act 3/2023</a>:</strong> principle of pay transparency before employment. <strong>Job offers must state the starting pay for the position</strong>, based on objective, gender-neutral criteria, and the applicable collective agreement. Neither companies nor recruitment agencies or intermediaries may ask about current or previous pay, and ads and job titles must be neutral and accessible.</li>
+        <li><strong>Scope:</strong> all offers for jobs in Spain, with no exemption based on company size, and public-sector employment under its own rules.</li>
+        <li><strong>In force:</strong> since <strong>19 November 2026</strong>. Like every royal decree-law, it had to be ratified by the Spanish Congress within 30 days; this happened on 26 November (<a href="https://www.boe.es/boe/dias/2026/11/28/pdfs/BOE-A-2026-25022.pdf" target="_blank" rel="noopener">BOE of 28 November</a>).</li>
+        <li><strong>Penalties (<a href="https://www.boe.es/buscar/act.php?id=BOE-A-2000-15060" target="_blank" rel="noopener">LISOS</a>):</strong> failing to give job applicants, before the contract, the information required by law is a <strong>serious infringement</strong> (Art. 15(1)): <strong>€751 to €7,500</strong>. Asking for prohibited data or setting discriminatory conditions for access to employment is a <strong>very serious infringement</strong> (Art. 16(1)(c)): €7,501 to <strong>€225,018</strong>.</li>
+      </ul>
+      <p>Spanish law refers to "starting pay"; the Directive allows it to be given as an amount or as a range. Either way it must be a concrete figure: "competitive salary", "depending on experience" or "negotiable" do not inform about pay.</p>
+
+      <h2>3. Why the ads are reported to LinkedIn: the Digital Services Act</h2>
+      <p><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022R2065" target="_blank" rel="noopener">Regulation (EU) 2022/2065, the Digital Services Act (DSA)</a>, applies directly throughout the EU:</p>
+      <ul>
+        <li><strong>Art. 3(h):</strong> "illegal content" means any information that is not in compliance with Union law or the law of any Member State. A job ad for work in Spain published without the starting pay breaches Art. 5(g) of the Spanish Employment Act.</li>
+        <li><strong>Art. 6:</strong> LinkedIn is not liable for content posted by others as long as it has no actual knowledge of its illegality; once it has, it must act expeditiously or it loses that exemption.</li>
+        <li><strong>Art. 16:</strong> LinkedIn must provide a notice and action mechanism for illegal content. A sufficiently precise and substantiated notice gives it <strong>actual knowledge</strong> (Art. 16(3)), and it must process notices in a timely, diligent, non-arbitrary and objective manner (Art. 16(6)).</li>
+        <li><strong>Art. 17:</strong> if it removes or restricts the ad, it must give a statement of reasons; the person who sent the notice is informed of the decision (Art. 16(5)).</li>
+        <li><strong>Arts. 20 and 21:</strong> decisions can be challenged through LinkedIn's internal complaint-handling system (within 6 months) and then before a certified out-of-court dispute settlement body.</li>
+        <li><strong>Art. 53:</strong> complaints about non-compliance can be lodged with the Digital Services Coordinator; in Spain this is the <a href="https://www.cnmc.es/prensa/coordinador-servicios-digitales-20240124" target="_blank" rel="noopener">CNMC</a>.</li>
+        <li>LinkedIn has been <a href="https://digital-strategy.ec.europa.eu/en/policies/list-designated-vlops-and-vloses" target="_blank" rel="noopener">designated since April 2023</a> as a very large online platform, under enhanced supervision by the European Commission.</li>
+      </ul>
+      <p>It is the employer offering the job, not LinkedIn, that breaches the Employment Act. Reporting to LinkedIn aims to have the ad corrected or removed and leaves a public record. Fining the employer is for the Spanish Labour Inspectorate, to which complaints can also be <a href="https://www.mites.gob.es/itss/web/en/Atencion_al_Ciudadano/COMO_DENUNCIAR_NEW.html" target="_blank" rel="noopener">submitted</a>.</p>
+
+      <h2>4. What this list contains</h2>
+      <ul>
+        <li>Only LinkedIn job ads <strong>aimed at Spain</strong> whose report LinkedIn has acknowledged by email (with a case number).</li>
+        <li>For each ad: title, company, location, sector, number of reports and, for each report, dates, status and LinkedIn's decision, with the correspondence (personal data removed).</li>
+        <li>A community check (👍/👎) hides as "disputed" the ads that do state the pay.</li>
+        <li>No data about the people who report is published.</li>
+      </ul>
+
+      <p class="count">This is general information, not legal advice. An ad appearing in this list does not mean that LinkedIn or any authority has found it illegal. Article summaries paraphrase the official texts; in case of doubt, the texts published in the BOE and the Official Journal of the EU prevail. The underlying legislation is in Spanish; English versions of EU acts are linked.</p>
+      <h2>Sources</h2>
+      <ul class="intro-src">
+        <li><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023L0970" target="_blank" rel="noopener">Directive (EU) 2023/970</a> on pay transparency (OJ L 132, 17.5.2023).</li>
+        <li><a href="https://www.boe.es/eli/es/rdl/2026/11/17/39" target="_blank" rel="noopener">Real Decreto-ley 39/2026 of 17 November</a> (BOE no. 287, 18.11.2026), in Spanish.</li>
+        <li><a href="https://www.boe.es/boe/dias/2026/11/28/pdfs/BOE-A-2026-25022.pdf" target="_blank" rel="noopener">Resolution ratifying Real Decreto-ley 39/2026</a> (BOE 28.11.2026), in Spanish.</li>
+        <li><a href="https://www.boe.es/buscar/act.php?id=BOE-A-2023-5365" target="_blank" rel="noopener">Ley 3/2023 de Empleo (Employment Act)</a>, consolidated text, in Spanish.</li>
+        <li><a href="https://www.boe.es/buscar/act.php?id=BOE-A-2000-15060" target="_blank" rel="noopener">LISOS (RDLeg. 5/2000), Act on Labour and Social Security Infringements and Penalties</a>, consolidated text, in Spanish.</li>
+        <li><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022R2065" target="_blank" rel="noopener">Regulation (EU) 2022/2065, Digital Services Act</a>.</li>
+        <li><a href="https://digital-strategy.ec.europa.eu/en/policies/list-designated-vlops-and-vloses" target="_blank" rel="noopener">European Commission list of designated very large online platforms</a>.</li>
+        <li><a href="https://www.cnmc.es/prensa/coordinador-servicios-digitales-20240124" target="_blank" rel="noopener">CNMC, Spain's Digital Services Coordinator</a> (in Spanish).</li>
+        <li><a href="https://www.mites.gob.es/itss/web/en/Atencion_al_Ciudadano/COMO_DENUNCIAR_NEW.html" target="_blank" rel="noopener">Spanish Labour Inspectorate: how to file a complaint</a>.</li>
+      </ul>
+  </article>
+  <hr class="sep">
+  <section id="denunciadas">
+  <h2 style="font-size:1.6rem">Job ads reported for not stating pay</h2>
+  <p class="lead">LinkedIn job ads aimed at Spain reported for not showing the starting pay, as required by Royal Decree-law 39/2026. Only reports whose receipt LinkedIn has confirmed by email are listed.</p>
+
+  <div class="tiles">
+    <div class="tile"><span class="tv" id="s-jobs">–</span><span class="tl">job ads</span></div>
+    <div class="tile"><span class="tv" id="s-reports">–</span><span class="tl">reports</span></div>
+    <div class="tile"><span class="tv" id="s-companies">–</span><span class="tl">companies</span></div>
+  </div>
+  <div class="tiles tiles-4" aria-label="LinkedIn decisions">
+    <div class="tile"><span class="tv" id="s-pending">–</span><span class="tl">awaiting decision</span></div>
+    <div class="tile"><span class="tv" id="s-removed">–</span><span class="tl">ads removed</span></div>
+    <div class="tile"><span class="tv" id="s-rejected">–</span><span class="tl">reports rejected</span></div>
+    <div class="tile"><span class="tv" id="s-days">–</span><span class="tl">days to decision (average)</span></div>
+  </div>
+
+  <div class="filters">
+    <input id="q" type="search" placeholder="Search by job title" aria-label="Search by job title">
+    <select id="f-company" aria-label="Company"></select>
+    <select id="f-sector" aria-label="Sector"></select>
+    <select id="f-location" aria-label="Location"></select>
+    <button type="button" class="btn" id="f-reset">Clear filters</button>
+  </div>
+  <p class="count" id="count" aria-live="polite">Loading…</p>
+  <p class="disputed-toggle" id="disputed-wrap" hidden><label><input type="checkbox" id="show-disputed"> Also show <span id="disputed-n"></span> marked as disputed (at least 3 👎 votes and more 👎 than 👍).</label></p>
+
+  <details class="ranks-wrap" id="ranks-wrap">
+  <summary>Summary by company, sector and location</summary>
+  <div class="ranks">
+    <div><h3>Companies</h3><ol class="rank" id="r-company"></ol></div>
+    <div><h3>Sectors</h3><ol class="rank" id="r-sector"></ol></div>
+    <div><h3>Locations</h3><ol class="rank" id="r-location"></ol></div>
+  </div>
+  </details>
+
+  <table>
+    <thead><tr><th>Job ad</th><th class="loc">Location</th><th class="sec">Sector</th><th class="date">Last report</th><th class="num">Reports</th><th class="num" title="Community check on GitHub: is it true that the ad does not state the pay?">No pay?</th></tr></thead>
+    <tbody id="rows"></tbody>
+  </table>
+
+  <p class="note"><strong>Community check:</strong> each ad has a public vote on GitHub. 👍 = the ad really does not state the pay; 👎 = it does, and the report is a mistake. Ads with at least 3 👎 and more 👎 than 👍 are hidden as "disputed".</p>
+  <p class="note"><strong>Tracking:</strong> click the number of reports for an ad to see each report: LinkedIn case number, dates, elapsed time, status, decision and appeal, with a link to the full correspondence (personal data removed; the correspondence itself is in Spanish). The status is derived from LinkedIn's emails; when an email does not make the decision clear, it shows as "LinkedIn replied" and can be read in full.</p>
+  <p class="note"><strong>Important:</strong> the list shows reports received by LinkedIn, not a decision by LinkedIn or any authority. An ad may have been corrected or removed afterwards. No data about the people who report is stored.</p>
+  <p class="count">Raw data: <a id="raw" href="data/denunciadas.json">JSON</a>.<span id="updated"></span></p>
+  </section>
+</main>
+<script>
+  // Lo actualiza apps-script/Code.gs a partir de los correos de confirmación de LinkedIn.
+  const ENDPOINT = 'data/denunciadas.json';
+  // Votos: reacciones en los issues con la etiqueta «votos» que abre .github/workflows/votos.yml.
+  const VOTES_API = 'https://api.github.com/repos/developingprogress/salarios-es/issues?labels=votos&state=all&per_page=100&page=';
+  const VOTES_BOT = 'github-actions[bot]'; // solo cuentan los issues que abre el workflow
+  const DISPUTE_MIN = 3;
+  let votes = {}; // id de oferta -> { url, up, down }
+
+  const $ = (id) => document.getElementById(id);
+  const rowsEl = $('rows');
+  const countEl = $('count');
+  const qEl = $('q');
+  const FILTERS = [
+    { key: 'company', sel: $('f-company'), rank: $('r-company'), all: 'All companies' },
+    { key: 'sector', sel: $('f-sector'), rank: $('r-sector'), all: 'All sectors' },
+    { key: 'location', sel: $('f-location'), rank: $('r-location'), all: 'All locations' },
+  ];
+  const NONE = '__none__';
+  let jobs = [];
+
+  const fmt = new Intl.DateTimeFormat('en-GB', { dateStyle: 'medium' });
+  const nf = new Intl.NumberFormat('en-GB');
+  function el(tag, text, cls) {
+    const e = document.createElement(tag);
+    if (text != null) e.textContent = text;
+    if (cls) e.className = cls;
+    return e;
+  }
+  // Ubicación para agrupar: la ciudad ("Madrid, Comunidad de Madrid, España" -> "Madrid").
+  function place(loc) {
+    if (/remot|remote/i.test(String(loc || ''))) return 'Remote';
+    return String(loc || '').split(',')[0].replace(/\(.*?\)/g, '').trim();
+  }
+  const val = (j, key) => (key === 'location' ? place(j.location) : String(j[key] || '').trim());
+
+  function counts(list, key) {
+    const m = new Map();
+    list.forEach((j) => { const v = val(j, key); if (v) m.set(v, (m.get(v) || 0) + 1); });
+    return Array.from(m.entries()).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], 'es'));
+  }
+
+  function fillSelects() {
+    FILTERS.forEach((f) => {
+      const keep = f.sel.value;
+      const opts = [el('option', f.all)];
+      opts[0].value = '';
+      counts(jobs, f.key).sort((a, b) => a[0].localeCompare(b[0], 'es')).forEach(([v, n]) => {
+        const o = el('option', (v.length > 60 ? v.slice(0, 58) + '…' : v) + ' (' + n + ')');
+        o.value = v;
+        opts.push(o);
+      });
+      if (jobs.some((j) => !val(j, f.key))) {
+        const o = el('option', 'No data');
+        o.value = NONE;
+        opts.push(o);
+      }
+      f.sel.replaceChildren(...opts);
+      f.sel.value = keep;
+      if (f.sel.value !== keep) f.sel.value = '';
+    });
+  }
+
+  function disputed(j) {
+    const v = votes[j.id];
+    return Boolean(v && v.down >= DISPUTE_MIN && v.down > v.up);
+  }
+
+  function filtered(except) {
+    const q = qEl.value.trim().toLowerCase();
+    const showDisputed = $('show-disputed').checked;
+    return jobs.filter((j) => {
+      if (!showDisputed && disputed(j)) return false;
+      if (q && !String(j.title || '').toLowerCase().includes(q)) return false;
+      return FILTERS.every((f) => {
+        if (f.key === except || !f.sel.value) return true;
+        const v = val(j, f.key);
+        return f.sel.value === NONE ? !v : v === f.sel.value;
+      });
+    });
+  }
+
+  function renderRank(f, list) {
+    const top = counts(list, f.key).slice(0, 8);
+    if (!top.length) { f.rank.replaceChildren(el('li', 'No data yet.', 'empty')); return; }
+    const max = top[0][1];
+    f.rank.replaceChildren(...top.map(([v, n]) => {
+      const li = el('li');
+      const b = el('button');
+      b.type = 'button';
+      b.setAttribute('aria-pressed', String(f.sel.value === v));
+      b.title = v + ': ' + n + (n === 1 ? ' ad' : ' ads') + '. Click to filter.';
+      const row = el('span', null, 'rl');
+      row.append(el('span', v), el('span', nf.format(n)));
+      const bar = el('span', null, 'rb');
+      bar.style.display = 'block';
+      bar.style.width = (100 * n / max).toFixed(1) + '%';
+      b.append(row, bar);
+      b.addEventListener('click', () => {
+        f.sel.value = f.sel.value === v ? '' : v;
+        render();
+      });
+      li.append(b);
+      return li;
+    }));
+  }
+
+  function render() {
+    const list = filtered();
+    $('s-jobs').textContent = nf.format(list.length);
+    $('s-reports').textContent = nf.format(list.reduce((s, j) => s + (Number(j.count) || 1), 0));
+    $('s-companies').textContent = nf.format(new Set(list.map((j) => val(j, 'company')).filter(Boolean)).size);
+    FILTERS.forEach((f) => renderRank(f, list));
+    decisionStats(list);
+
+    rowsEl.replaceChildren(...list.map((j) => {
+      const tr = el('tr');
+      const td = el('td');
+      const a = el('a', j.title || 'Job ad ' + j.id);
+      a.href = 'https://www.linkedin.com/jobs/view/' + encodeURIComponent(j.id) + '/';
+      a.target = '_blank';
+      a.rel = 'noopener nofollow';
+      td.append(a);
+      if (disputed(j)) td.append(el('span', 'disputed', 'badge'));
+      if (j.company) { td.append(el('br'), el('span', j.company, 'company')); }
+      const d = new Date(j.last);
+      tr.append(
+        td,
+        el('td', j.location || '—', 'loc' + (j.location ? '' : ' muted')),
+        el('td', j.sector || '—', 'sec' + (j.sector ? '' : ' muted')),
+        el('td', isNaN(d) ? '' : fmt.format(d), 'date'),
+        casesCell(j),
+        voteCell(j)
+      );
+      const labels = ['Job ad', 'Location', 'Sector', 'Last report', 'Reports', 'No pay?'];
+      Array.from(tr.children).forEach((c, i) => c.setAttribute('data-label', labels[i]));
+      if (disputed(j)) tr.className = 'disputed';
+      if (!openJobs.has(j.id)) return tr;
+      const frag = document.createDocumentFragment();
+      frag.append(tr, casesRow(j));
+      return frag;
+    }));
+    const n = (k) => nf.format(k) + (k === 1 ? ' ad' : ' ads');
+    const active = qEl.value.trim() || FILTERS.some((f) => f.sel.value);
+    countEl.textContent = !jobs.length ? 'There are no ads in the list yet.'
+      : list.length !== jobs.length ? 'Showing ' + list.length + ' of ' + n(jobs.length) + '.' : 'Showing ' + n(jobs.length) + '.';
+    $('f-reset').hidden = !active;
+    const nd = jobs.filter(disputed).length;
+    $('disputed-wrap').hidden = !nd;
+    $('disputed-n').textContent = nd === 1 ? '1 ad' : nf.format(nd) + ' ads';
+  }
+
+  // ---- Seguimiento de cada denuncia (caso de LinkedIn) ----
+  const openJobs = new Set();
+  const DAY = 86400000;
+  const STATUS = {
+    recibida: ['Received, no decision', 'st-recibida'],
+    respondida: ['LinkedIn replied', 'st-respondida'],
+    retirada: ['Ad removed', 'st-retirada'],
+    rechazada: ['Report rejected', 'st-rechazada'],
+  };
+  const statusOf = (r) => (r.status === 'resuelta' && STATUS[r.decision] ? r.decision : (STATUS[r.status] ? r.status : 'recibida'));
+  function days(ms) {
+    const d = Math.floor(ms / DAY);
+    if (d < 1) { const h = Math.max(1, Math.round(ms / 3600000)); return h + (h === 1 ? ' hour' : ' hours'); }
+    return d + (d === 1 ? ' day' : ' days');
+  }
+  const fmtDT = new Intl.DateTimeFormat('en-GB', { dateStyle: 'medium', timeStyle: 'short' });
+  const fdt = (iso) => { const d = new Date(iso); return isNaN(d) ? '' : fmtDT.format(d); };
+
+  function casesCell(j) {
+    const td = el('td', null, 'num');
+    const n = Number(j.count) || (j.reports || []).length || 1;
+    const b = el('button', null, 'cases-btn');
+    b.type = 'button';
+    b.setAttribute('aria-expanded', String(openJobs.has(j.id)));
+    b.title = 'Show the reports for this ad';
+    b.append(document.createTextNode(nf.format(n) + ' '), el('span', '▾', 'chev'));
+    b.addEventListener('click', () => {
+      if (openJobs.has(j.id)) openJobs.delete(j.id); else openJobs.add(j.id);
+      render();
+    });
+    td.append(b);
+    return td;
+  }
+
+  function casesRow(j) {
+    const tr = el('tr', null, 'cases-row');
+    const td = el('td');
+    td.colSpan = 6;
+    const box = el('div', null, 'cases');
+    const reps = (j.reports || []).slice().sort((a, b) => (a.reported < b.reported ? -1 : 1));
+    reps.forEach((r) => {
+      const c = el('div', null, 'case');
+      const head = el('div', null, 'case-head');
+      const st = statusOf(r);
+      head.append(el('span', 'Case ' + r.case, 'case-id'), el('span', STATUS[st][0], 'st ' + STATUS[st][1]));
+      const dl = el('dl', null, 'case-facts');
+      const add = (k, v) => { if (v) dl.append(el('dt', k), el('dd', v)); };
+      const t0 = new Date(r.reported).getTime();
+      add('Reported', fdt(r.reported));
+      if (r.decided) {
+        add('Decision', fdt(r.decided));
+        add('Time to decision', days(new Date(r.decided).getTime() - t0));
+      } else {
+        add('Time without decision', days(Date.now() - t0));
+      }
+      if (r.appeal) add('Appeal', fdt(r.appeal) + (r.appeal_result ? ' → ' + STATUS[r.appeal_result][0].toLowerCase() : ' (pending)'));
+      add('Last message', fdt(r.last_message));
+      add('Messages', String(r.messages || 1));
+      const a = el('a', 'Full correspondence (in Spanish) →', 'corr');
+      a.href = 'caso.html?id=' + encodeURIComponent(r.case) + '&from=linkedin';
+      c.append(head, dl, a);
+      box.append(c);
+    });
+    const legacy = (Number(j.count) || 0) - reps.length;
+    if (legacy > 0) box.append(el('p', (legacy === 1 ? '1 earlier report' : legacy + ' earlier reports') +
+      ' without tracking: received before correspondence was stored.', 'muted'));
+    if (!reps.length && legacy <= 0) box.append(el('p', 'No tracking data yet.', 'muted'));
+    td.append(box);
+    tr.append(td);
+    return tr;
+  }
+
+  function decisionStats(list) {
+    const reps = [].concat(...list.map((j) => j.reports || []));
+    const st = reps.map(statusOf);
+    const decided = reps.filter((r) => r.decided);
+    const avg = decided.length ? decided.reduce((s, r) => s + (new Date(r.decided) - new Date(r.reported)), 0) / decided.length / DAY : null;
+    $('s-pending').textContent = nf.format(st.filter((x) => x === 'recibida' || x === 'respondida').length);
+    $('s-removed').textContent = nf.format(st.filter((x) => x === 'retirada').length);
+    $('s-rejected').textContent = nf.format(st.filter((x) => x === 'rechazada').length);
+    $('s-days').textContent = avg === null ? '–' : new Intl.NumberFormat('en-GB', { maximumFractionDigits: 1 }).format(avg);
+  }
+
+  function voteCell(j) {
+    const td = el('td', null, 'votes');
+    const v = votes[j.id];
+    if (!v) { td.append(el('span', '—', 'muted')); td.title = 'The vote opens within an hour.'; return td; }
+    [['👍', v.up, 'Does not state the pay'], ['👎', v.down, 'Does state the pay']].forEach(([icon, n, label]) => {
+      const a = el('a', icon + ' ' + nf.format(n), 'vb');
+      a.href = v.url;
+      a.target = '_blank';
+      a.rel = 'noopener';
+      a.title = label + ': ' + n + '. Vote on GitHub with a reaction.';
+      td.append(a);
+    });
+    return td;
+  }
+
+  // Recuentos desde la API pública de GitHub (60 peticiones/hora por IP: se guardan 5 min).
+  async function loadVotes() {
+    const KEY = 'salarios-votes-v1';
+    try {
+      const c = JSON.parse(sessionStorage.getItem(KEY) || 'null');
+      if (c && Date.now() - c.t < 300000) { votes = c.v; return; }
+    } catch (e) { /* sin caché */ }
+    const out = {};
+    try {
+      for (let page = 1; page <= 20; page++) {
+        const r = await fetch(VOTES_API + page, { headers: { Accept: 'application/vnd.github+json' } });
+        if (!r.ok) throw new Error(r.status);
+        const list = await r.json();
+        list.forEach((is) => {
+          const m = String(is.body || '').match(/<!-- job:(\d{6,20}) -->/);
+          if (!m || !is.user || is.user.login !== VOTES_BOT || out[m[1]]) return;
+          if (!/^https:\/\/github\.com\//.test(is.html_url)) return;
+          const re = is.reactions || {};
+          out[m[1]] = { url: is.html_url, up: Number(re['+1']) || 0, down: Number(re['-1']) || 0 };
+        });
+        if (list.length < 100) break;
+      }
+      votes = out;
+      try { sessionStorage.setItem(KEY, JSON.stringify({ t: Date.now(), v: out })); } catch (e) { /* ignora */ }
+    } catch (e) { /* sin votos: la lista se muestra igual */ }
+  }
+  qEl.addEventListener('input', render);
+  $('show-disputed').addEventListener('change', render);
+  FILTERS.forEach((f) => f.sel.addEventListener('change', render));
+  $('f-reset').addEventListener('click', () => {
+    qEl.value = '';
+    FILTERS.forEach((f) => { f.sel.value = ''; });
+    render();
+  });
+
+  let loaded = false;
+  function loadList() {
+  if (loaded) return;
+  loaded = true;
+  if (!ENDPOINT) {
+    countEl.textContent = 'The list is not connected yet.';
+  } else {
+    document.getElementById('raw').href = ENDPOINT;
+    Promise.all([fetch(ENDPOINT, { cache: 'no-cache' }).then((r) => r.json()), loadVotes()])
+      .then(([data]) => {
+        jobs = (data.jobs || []).filter((j) => /^\d{6,20}$/.test(String(j.id)));
+        fillSelects();
+        render();
+        const u = new Date(data.updated);
+        if (!isNaN(u)) document.getElementById('updated').textContent = ' Updated ' + fmt.format(u) + '.';
+      })
+      .catch(() => { countEl.textContent = 'The list could not be loaded. Please try again later.'; });
+  }
+  }
+
+  // El resumen se abre solo en pantallas anchas; en el móvil queda plegado.
+  if (window.matchMedia('(min-width: 720px)').matches) $('ranks-wrap').open = true;
+  loadList();
+</script>
+</body>
+</html>
