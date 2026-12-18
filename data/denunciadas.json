@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T07:52:21Z",
+ "updated": "2026-12-18T08:02:11Z",
  "total": 73,
  "jobs": [
   {
@@ -61,8 +61,8 @@
     }
    ],
    "info_err": "view 429, guest 429",
-   "info_tries": 1,
-   "info_next": "2026-12-18T07:57:21Z"
+   "info_tries": 2,
+   "info_next": "2026-12-18T08:32:10Z"
   },
   {
    "id": "4477015739",
@@ -120,8 +120,8 @@
     }
    ],
    "info_err": "view 429, guest 429",
-   "info_tries": 1,
-   "info_next": "2026-12-18T07:57:20Z"
+   "info_tries": 2,
+   "info_next": "2026-12-18T08:32:10Z"
   },
   {
    "id": "4502428763",
@@ -151,16 +151,16 @@
     }
    ],
    "info_err": "view 429, guest 429",
-   "info_tries": 1,
-   "info_next": "2026-12-18T07:57:19Z"
+   "info_tries": 2,
+   "info_next": "2026-12-18T08:32:10Z"
   },
   {
    "id": "4478111776",
    "url": "https://www.linkedin.com/jobs/view/4478111776/",
-   "title": "",
-   "company": "",
-   "location": "",
-   "sector": "",
+   "title": "Forward Deployed Engineer — Cloud & Agentic AI",
+   "company": "DXC Technology",
+   "location": "Las Rozas de Madrid",
+   "sector": "Servicios y consultoría de TI",
    "first": "2026-12-18T07:37:03Z",
    "last": "2026-12-18T07:37:03Z",
    "count": 1,
@@ -180,10 +180,7 @@
      "last_message": "2026-12-18T07:37:03Z",
      "sig": "305cf80ca6420402"
     }
-   ],
-   "info_err": "view 429, guest 429",
-   "info_tries": 1,
-   "info_next": "2026-12-18T07:57:19Z"
+   ]
   },
   {
    "id": "4501686740",
