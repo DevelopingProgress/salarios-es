@@ -304,7 +304,6 @@
       <ul>
         <li>Only LinkedIn job ads <strong>aimed at Spain</strong> whose report LinkedIn has acknowledged by email (with a case number).</li>
         <li>For each ad: title, company, location, sector, number of reports and, for each report, dates, status and LinkedIn's decision, with the correspondence (personal data removed).</li>
-        <li>A community check (👍/👎) hides as "disputed" the ads that do state the pay.</li>
         <li>No data about the people who report is published.</li>
       </ul>
 
@@ -347,7 +346,6 @@
     <button type="button" class="btn" id="f-reset">Clear filters</button>
   </div>
   <p class="count" id="count" aria-live="polite">Loading…</p>
-  <p class="disputed-toggle" id="disputed-wrap" hidden><label><input type="checkbox" id="show-disputed"> Also show <span id="disputed-n"></span> marked as disputed (at least 3 👎 votes and more 👎 than 👍).</label></p>
 
   <details class="ranks-wrap" id="ranks-wrap">
   <summary>Summary by company, sector and location</summary>
@@ -359,11 +357,10 @@
   </details>
 
   <table>
-    <thead><tr><th>Job ad</th><th class="loc">Location</th><th class="sec">Sector</th><th class="date">Last report</th><th class="num">Reports</th><th class="num" title="Community check on GitHub: is it true that the ad does not state the pay?">No pay?</th></tr></thead>
+    <thead><tr><th>Job ad</th><th class="loc">Location</th><th class="sec">Sector</th><th class="date">Last report</th><th class="num">Reports</th></tr></thead>
     <tbody id="rows"></tbody>
   </table>
 
-  <p class="note"><strong>Community check:</strong> each ad has a public vote on GitHub. 👍 = the ad really does not state the pay; 👎 = it does, and the report is a mistake. Ads with at least 3 👎 and more 👎 than 👍 are hidden as "disputed".</p>
   <p class="note"><strong>Tracking:</strong> click the number of reports for an ad to see each report: LinkedIn case number, dates, elapsed time, status, decision and appeal, with a link to the full correspondence (personal data removed; the correspondence itself is in Spanish). The status is derived from LinkedIn's emails; when an email does not make the decision clear, it shows as "LinkedIn replied" and can be read in full.</p>
   <p class="note"><strong>Important:</strong> the list shows reports received by LinkedIn, not a decision by LinkedIn or any authority. An ad may have been corrected or removed afterwards. No data about the people who report is stored.</p>
   <p class="count">Raw data: <a id="raw" href="data/denunciadas.json">JSON</a>.<span id="updated"></span></p>
@@ -439,7 +436,7 @@
 
   function filtered(except) {
     const q = qEl.value.trim().toLowerCase();
-    const showDisputed = $('show-disputed').checked;
+    const showDisputed = false;
     return jobs.filter((j) => {
       if (!showDisputed && disputed(j)) return false;
       if (q && !String(j.title || '').toLowerCase().includes(q)) return false;
@@ -500,10 +497,9 @@
         el('td', j.location || '—', 'loc' + (j.location ? '' : ' muted')),
         el('td', j.sector || '—', 'sec' + (j.sector ? '' : ' muted')),
         el('td', isNaN(d) ? '' : fmt.format(d), 'date'),
-        casesCell(j),
-        voteCell(j)
+        casesCell(j)
       );
-      const labels = ['Job ad', 'Location', 'Sector', 'Last report', 'Reports', 'No pay?'];
+      const labels = ['Job ad', 'Location', 'Sector', 'Last report', 'Reports'];
       Array.from(tr.children).forEach((c, i) => c.setAttribute('data-label', labels[i]));
       if (disputed(j)) tr.className = 'disputed';
       if (!openJobs.has(j.id)) return tr;
@@ -516,9 +512,6 @@
     countEl.textContent = !jobs.length ? 'There are no ads in the list yet.'
       : list.length !== jobs.length ? 'Showing ' + list.length + ' of ' + n(jobs.length) + '.' : 'Showing ' + n(jobs.length) + '.';
     $('f-reset').hidden = !active;
-    const nd = jobs.filter(disputed).length;
-    $('disputed-wrap').hidden = !nd;
-    $('disputed-n').textContent = nd === 1 ? '1 ad' : nf.format(nd) + ' ads';
   }
 
   // ---- Seguimiento de cada denuncia (caso de LinkedIn) ----
@@ -558,7 +551,7 @@
   function casesRow(j) {
     const tr = el('tr', null, 'cases-row');
     const td = el('td');
-    td.colSpan = 6;
+    td.colSpan = 5;
     const box = el('div', null, 'cases');
     const reps = (j.reports || []).slice().sort((a, b) => (a.reported < b.reported ? -1 : 1));
     reps.forEach((r) => {
@@ -646,7 +639,6 @@
     } catch (e) { /* sin votos: la lista se muestra igual */ }
   }
   qEl.addEventListener('input', render);
-  $('show-disputed').addEventListener('change', render);
   FILTERS.forEach((f) => f.sel.addEventListener('change', render));
   $('f-reset').addEventListener('click', () => {
     qEl.value = '';
