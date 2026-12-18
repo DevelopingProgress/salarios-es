@@ -1,7 +1,94 @@
 {
- "updated": "2026-12-18T08:22:10Z",
- "total": 73,
+ "updated": "2026-12-18T08:27:12Z",
+ "total": 76,
  "jobs": [
+  {
+   "id": "4489628423",
+   "url": "https://www.linkedin.com/jobs/view/4489628423/",
+   "title": "Senior Product Designer",
+   "company": "Wayflyer",
+   "location": "Espacio Económico Europeo",
+   "sector": "Servicios financieros",
+   "first": "2026-12-18T08:25:59Z",
+   "last": "2026-12-18T08:25:59Z",
+   "count": 1,
+   "cases": [
+    "b5c07ed633016552"
+   ],
+   "reports": [
+    {
+     "case": "261218-002692",
+     "reported": "2026-12-18T08:25:59Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T08:25:59Z",
+     "sig": "d4ebc04e261acec0"
+    }
+   ]
+  },
+  {
+   "id": "4502050910",
+   "url": "https://www.linkedin.com/jobs/view/4502050910/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-18T08:25:12Z",
+   "last": "2026-12-18T08:25:12Z",
+   "count": 1,
+   "cases": [
+    "9c415f3451b0cd8e"
+   ],
+   "reports": [
+    {
+     "case": "261218-002668",
+     "reported": "2026-12-18T08:25:12Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T08:25:12Z",
+     "sig": "4f5653b68da42e25"
+    }
+   ],
+   "info_err": "view 429, guest 429",
+   "info_tries": 1,
+   "info_next": "2026-12-18T08:42:11Z"
+  },
+  {
+   "id": "4499698583",
+   "url": "https://www.linkedin.com/jobs/view/4499698583/",
+   "title": "Staff Designer – Remote-First",
+   "company": "EPI Company",
+   "location": "Madrid",
+   "sector": "Servicios financieros",
+   "first": "2026-12-18T08:24:29Z",
+   "last": "2026-12-18T08:24:29Z",
+   "count": 1,
+   "cases": [
+    "f9a1e8513878bc1f"
+   ],
+   "reports": [
+    {
+     "case": "261218-002639",
+     "reported": "2026-12-18T08:24:29Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T08:24:29Z",
+     "sig": "cddc8e1908a04965"
+    }
+   ]
+  },
   {
    "id": "4481348791",
    "url": "https://www.linkedin.com/jobs/view/4481348791/",
@@ -291,8 +378,8 @@
     }
    ],
    "info_err": "view 429, guest 429",
-   "info_tries": 2,
-   "info_next": "2026-12-18T08:22:20Z"
+   "info_tries": 3,
+   "info_next": "2026-12-18T09:27:12Z"
   },
   {
    "id": "4503477610",
@@ -406,8 +493,8 @@
     }
    ],
    "info_err": "view 429, guest 429",
-   "info_tries": 2,
-   "info_next": "2026-12-18T08:22:20Z"
+   "info_tries": 3,
+   "info_next": "2026-12-18T09:27:12Z"
   },
   {
    "id": "4501186111",
