@@ -6,6 +6,7 @@
 <title>Salario Claro · Ofertas de LinkedIn sin salario denunciadas en España</title>
 <meta name="description" content="Guía para instalar Tampermonkey y el script que rellena la denuncia de ofertas de LinkedIn sin salario en España.">
 <link rel="manifest" href="manifest.webmanifest">
+<script src="stats-config.js"></script>
 <script>
   // Se registra lo antes posible para no perder el aviso de instalación de Chrome/Edge,
   // que puede llegar antes de que cargue el resto de la página.
@@ -228,6 +229,41 @@
   .install ol { margin: 8px 0 4px; padding-left: 22px; }
   .install li { margin: 6px 0; }
   .muted-s { color: var(--muted); font-size: 14px; margin-top: 14px; }
+  .about-btn { font: inherit; font-size: 14px; font-weight: 600; color: var(--accent); background: none; border: 1px solid var(--border);
+    border-radius: 999px; padding: 6px 12px; cursor: pointer; white-space: nowrap; }
+  .about-btn .ab-s { display: none; }
+  .about-btn:hover, .about-btn:focus-visible { background: var(--accent-soft); border-color: var(--accent); }
+  dialog#intro { width: min(760px, calc(100vw - 24px)); max-height: calc(100dvh - 24px); padding: 0; border: 1px solid var(--border);
+    border-radius: 16px; background: var(--card); color: var(--text); box-shadow: 0 20px 60px rgba(0,0,0,.25); overflow: auto; }
+  dialog#intro::backdrop { background: rgba(15, 20, 30, .55); }
+  .intro-x-wrap { position: sticky; top: 0; display: flex; justify-content: flex-end; height: 0; z-index: 1; }
+  .intro-x { margin: 10px 10px 0 0; width: 40px; height: 40px; border-radius: 999px; border: 1px solid var(--border);
+    background: var(--card); color: var(--text); font-size: 18px; cursor: pointer; }
+  .intro-body { padding: 28px 32px 28px; }
+  .intro-kicker { margin: 0 0 6px; color: var(--accent); font-weight: 700; font-size: 13px; text-transform: uppercase; letter-spacing: .04em; padding-right: 40px; }
+  #intro h2 { margin: 0 0 12px; font-size: 1.5rem; line-height: 1.25; padding-right: 40px; }
+  #intro h3 { margin: 26px 0 8px; font-size: 1.1rem; }
+  .intro-lead { font-size: 1.05rem; }
+  dl.intro-law { margin: 0; }
+  dl.intro-law dt { font-weight: 700; margin-top: 12px; }
+  dl.intro-law dd { margin: 4px 0 0; }
+  #intro ul, #intro ol { padding-left: 22px; }
+  #intro li { margin: 6px 0; }
+  .intro-src { font-size: 14px; }
+  .intro-small { font-size: 13px; color: var(--muted); margin-top: 22px; }
+  .join { margin-top: 26px; padding: 18px 20px; border-radius: 12px; background: var(--accent-soft); }
+  .join h3 { margin-top: 0 !important; }
+  .join-btn { font-size: 1.05rem; padding: 10px 22px; }
+  .join-done { margin-bottom: 0; }
+  .join-count { margin: 10px 0 0; font-weight: 600; color: var(--accent); }
+  .intro-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
+  @media (max-width: 599px) {
+    .intro-body { padding: 22px 18px; }
+    #intro h2 { font-size: 1.3rem; }
+    .about-btn .ab-l { display: none; }
+    .about-btn .ab-s { display: inline; }
+    .about-btn { padding: 5px 10px; }
+  }
   footer { margin-top: 56px; color: var(--muted); font-size: 14px; }
 </style>
 </head>
@@ -235,6 +271,7 @@
 <main>
   <div class="topbar">
     <a class="brand" href="#denunciadas"><img src="icons/icon.svg" alt="" width="28" height="28"> Salario Claro</a>
+    <button type="button" class="about-btn" id="about-btn" aria-haspopup="dialog">ℹ️ <span class="ab-l">Qué es y por qué</span><span class="ab-s">¿Qué es?</span></button>
   </div>
   <nav class="tabs" role="tablist">
     <a href="#denunciadas" role="tab" id="t-denunciadas" aria-controls="denunciadas" aria-selected="true"><span class="tab-ico" aria-hidden="true">📋</span><span class="tab-l">Ofertas denunciadas</span><span class="tab-s">Ofertas</span></a>
@@ -459,6 +496,84 @@
     </details>
     <p class="muted-s">Si abriste el enlace desde LinkedIn, WhatsApp, Instagram u otra aplicación, primero ábrelo en el navegador (menú <strong>⋮</strong> o <strong>⋯</strong> → <strong>Abrir en el navegador</strong>): los navegadores integrados en otras aplicaciones no permiten instalarla. Para quitarla, mantén pulsado el icono y elige <strong>Desinstalar</strong> o <strong>Eliminar app</strong>.</p>
   </section>
+
+  <dialog id="intro" aria-labelledby="intro-h">
+    <form method="dialog" class="intro-x-wrap"><button class="intro-x" value="close" aria-label="Cerrar">✕</button></form>
+    <div class="intro-body">
+      <p class="intro-kicker">Bienvenida · Qué es Salario Claro</p>
+      <h2 id="intro-h">Una oferta de empleo sin salario ya no es legal en España</h2>
+      <p class="intro-lead">Desde el <strong>19 de noviembre de 2026</strong>, toda oferta de empleo en España debe indicar la <strong>retribución inicial</strong> del puesto. Aun así, gran parte de las ofertas de LinkedIn siguen sin decir cuánto se paga. Esta web recoge las denuncias que hacemos a LinkedIn por esas ofertas y sigue lo que LinkedIn decide en cada caso.</p>
+
+      <h3>1. La norma europea: Directiva (UE) 2023/970</h3>
+      <p>La <a href="https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32023L0970" target="_blank" rel="noopener">Directiva (UE) 2023/970</a>, de 10 de mayo de 2023, refuerza la igualdad de retribución entre hombres y mujeres mediante la transparencia retributiva. Su <strong>artículo 5</strong> («Transparencia retributiva antes del empleo») establece:</p>
+      <ul>
+        <li><strong>Art. 5.1:</strong> quien solicita un empleo tiene derecho a recibir del futuro empleador información sobre la <strong>retribución inicial o su banda</strong>, basada en criterios objetivos y neutros en cuanto al género, y, en su caso, sobre el convenio colectivo aplicable. Debe darse de forma que permita una negociación informada y transparente, <strong>por ejemplo en el anuncio de vacante publicado</strong>, antes de la entrevista o de otro modo.</li>
+        <li><strong>Art. 5.2:</strong> el empleador no puede preguntar a los candidatos por su historial retributivo.</li>
+        <li><strong>Art. 5.3:</strong> los anuncios de vacantes y las denominaciones de los puestos deben ser neutros en cuanto al género.</li>
+        <li><strong>Art. 34:</strong> los Estados miembros tenían que aplicarla antes del <strong>7 de junio de 2026</strong>.</li>
+      </ul>
+      <p>Una directiva obliga a los Estados, no directamente a las empresas: por eso lo decisivo en España es la norma que la incorpora.</p>
+
+      <h3>2. La norma española: Real Decreto-ley 39/2026</h3>
+      <p>El <a href="https://www.boe.es/eli/es/rdl/2026/11/17/39" target="_blank" rel="noopener">Real Decreto-ley 39/2026, de 17 de noviembre</a> (BOE núm. 287, de 18 de noviembre), incorpora la directiva y modifica, entre otras, la Ley de Empleo, el Estatuto de los Trabajadores (incluido su art. 28, igualdad de remuneración), el Real Decreto 902/2020 de igualdad retributiva y la Ley de Infracciones y Sanciones en el Orden Social (LISOS).</p>
+      <ul>
+        <li><strong>Nueva letra g) del art. 5 de la <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2023-5365" target="_blank" rel="noopener">Ley 3/2023, de Empleo</a>:</strong> principio de transparencia retributiva antes del empleo. Las <strong>ofertas de empleo deben informar de la retribución inicial del puesto</strong>, basada en criterios objetivos y neutros en cuanto al género, y del convenio colectivo aplicable. Ni las empresas ni las agencias o intermediarios pueden preguntar por el salario actual o anterior, y anuncios y denominaciones deben ser neutros y accesibles.</li>
+        <li><strong>A quién se aplica:</strong> a todas las ofertas para trabajar en España, sin excepción por tamaño de empresa, y también al empleo público según sus normas.</li>
+        <li><strong>Desde cuándo:</strong> en vigor desde el <strong>19 de noviembre de 2026</strong>. Como todo real decreto-ley, debía convalidarlo el Congreso en 30 días: lo hizo el 26 de noviembre (<a href="https://www.boe.es/boe/dias/2026/11/28/pdfs/BOE-A-2026-25022.pdf" target="_blank" rel="noopener">BOE de 28 de noviembre</a>).</li>
+        <li><strong>Sanciones (<a href="https://www.boe.es/buscar/act.php?id=BOE-A-2000-15060" target="_blank" rel="noopener">LISOS</a>):</strong> no facilitar a quien solicita un empleo, antes del contrato, la información exigida es <strong>infracción grave</strong> (art. 15.1): de <strong>751 a 7.500 €</strong>. Pedir datos prohibidos o fijar condiciones discriminatorias en el acceso al empleo es <strong>muy grave</strong> (art. 16.1.c): de 7.501 a <strong>225.018 €</strong>.</li>
+      </ul>
+      <p>La ley española habla de «retribución inicial»; la directiva admite indicarla como cifra o como banda. En cualquier caso tiene que ser una cantidad concreta: «salario competitivo», «según valía» o «a negociar» no informan de la retribución.</p>
+
+      <h3>3. Por qué se denuncia a LinkedIn: la Ley de Servicios Digitales</h3>
+      <p>El <a href="https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32022R2065" target="_blank" rel="noopener">Reglamento (UE) 2022/2065 de Servicios Digitales (DSA)</a> se aplica directamente en toda la UE:</p>
+      <ul>
+        <li><strong>Art. 3.h:</strong> es <em>contenido ilícito</em> toda información que no cumpla el Derecho de la Unión o de un Estado miembro. Una oferta para trabajar en España publicada sin retribución inicial incumple el art. 5.g de la Ley de Empleo.</li>
+        <li><strong>Art. 6:</strong> LinkedIn no responde de lo que publican otros mientras no tenga conocimiento efectivo de la ilicitud; si lo tiene y no actúa con prontitud, pierde esa exención.</li>
+        <li><strong>Art. 16:</strong> debe ofrecer un mecanismo para notificar contenido ilícito. Una notificación precisa y fundamentada le da ese <strong>conocimiento efectivo</strong> (art. 16.3), y debe tratarla de manera oportuna, diligente, no arbitraria y objetiva (art. 16.6).</li>
+        <li><strong>Art. 17:</strong> si retira o restringe la oferta, debe explicar los motivos; y a quien notificó le comunica su decisión (art. 16.5).</li>
+        <li><strong>Arts. 20 y 21:</strong> contra la decisión cabe reclamación interna en LinkedIn (durante 6 meses) y después un órgano certificado de resolución extrajudicial de litigios.</li>
+        <li><strong>Art. 53:</strong> si LinkedIn no cumple, se puede reclamar ante el coordinador de servicios digitales; en España es la <a href="https://www.cnmc.es/prensa/coordinador-servicios-digitales-20240124" target="_blank" rel="noopener">CNMC</a>.</li>
+        <li>LinkedIn está <a href="https://digital-strategy.ec.europa.eu/en/policies/list-designated-vlops-and-vloses" target="_blank" rel="noopener">designada desde abril de 2023</a> como plataforma en línea de muy gran tamaño, con supervisión reforzada de la Comisión Europea.</li>
+      </ul>
+      <p>Quien incumple la Ley de Empleo es la empresa que ofrece el puesto, no LinkedIn. La denuncia a LinkedIn sirve para que la oferta se corrija o se retire, y deja constancia pública. La sanción a la empresa corresponde a la Inspección de Trabajo, ante la que también se puede <a href="https://www.mites.gob.es/itss/web/en/Atencion_al_Ciudadano/COMO_DENUNCIAR_NEW.html" target="_blank" rel="noopener">presentar denuncia</a>.</p>
+
+      <h3>4. Cómo funciona esta campaña</h3>
+      <ol>
+        <li>Encuentras en LinkedIn una oferta dirigida a España sin salario.</li>
+        <li>La denuncias con el formulario de contenido ilícito de LinkedIn, <a href="#manual" data-close>a mano</a> o <a href="#instrucciones" data-close>con el script de Tampermonkey</a>, poniendo el correo <code>salarios.es.rangos@gmail.com</code>.</li>
+        <li>LinkedIn confirma la denuncia en ese correo. A partir de ahí, la oferta aparece sola en la <a href="#denunciadas" data-close>lista pública</a>, con el número de caso, las fechas y la decisión de LinkedIn.</li>
+        <li>Con 👍/👎 la comunidad corrige errores: las ofertas que sí indican el salario se ocultan.</li>
+      </ol>
+      <p>No se publica nada sobre quien denuncia. El objetivo no es castigar a nadie, sino que la norma se cumpla y que cada persona sepa cuánto se paga antes de presentarse.</p>
+
+      <p class="intro-small">Esto es información divulgativa, no asesoramiento jurídico. Que una denuncia aparezca en la lista no significa que LinkedIn ni ninguna autoridad haya declarado ilegal la oferta. Al pulsar «¡Me uno!» solo se cuenta el clic, con un identificador aleatorio: sin nombre, sin IP y sin cookies de terceros. Las citas de artículos resumen el texto oficial; en caso de duda, prevalece el BOE o el DOUE.</p>
+      <h3>Fuentes</h3>
+      <ul class="intro-src">
+        <li><a href="https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32023L0970" target="_blank" rel="noopener">Directiva (UE) 2023/970</a>, de transparencia retributiva (DOUE L 132, 17.5.2023).</li>
+        <li><a href="https://www.boe.es/eli/es/rdl/2026/11/17/39" target="_blank" rel="noopener">Real Decreto-ley 39/2026, de 17 de noviembre</a> (BOE núm. 287, 18.11.2026).</li>
+        <li><a href="https://www.boe.es/boe/dias/2026/11/28/pdfs/BOE-A-2026-25022.pdf" target="_blank" rel="noopener">Resolución de convalidación del Real Decreto-ley 39/2026</a> (BOE 28.11.2026).</li>
+        <li><a href="https://www.boe.es/buscar/act.php?id=BOE-A-2023-5365" target="_blank" rel="noopener">Ley 3/2023, de 28 de febrero, de Empleo</a> (texto consolidado).</li>
+        <li><a href="https://www.boe.es/buscar/act.php?id=BOE-A-2000-15060" target="_blank" rel="noopener">Ley sobre Infracciones y Sanciones en el Orden Social (RDLeg. 5/2000)</a> (texto consolidado).</li>
+        <li><a href="https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32022R2065" target="_blank" rel="noopener">Reglamento (UE) 2022/2065, de Servicios Digitales</a>.</li>
+        <li><a href="https://digital-strategy.ec.europa.eu/en/policies/list-designated-vlops-and-vloses" target="_blank" rel="noopener">Lista de plataformas de muy gran tamaño de la Comisión Europea</a>.</li>
+        <li><a href="https://www.cnmc.es/prensa/coordinador-servicios-digitales-20240124" target="_blank" rel="noopener">La CNMC, coordinador de servicios digitales de España</a>.</li>
+        <li><a href="https://www.mites.gob.es/itss/web/en/Atencion_al_Ciudadano/COMO_DENUNCIAR_NEW.html" target="_blank" rel="noopener">Inspección de Trabajo: cómo presentar una denuncia</a>.</li>
+      </ul>
+
+      <form method="dialog" class="intro-actions">
+        <button class="btn" value="list">Ver las ofertas denunciadas</button>
+        <a class="btn" href="#manual" data-close>Denunciar una oferta</a>
+      </form>
+
+      <div class="join" id="join">
+        <h3>¿Te unes?</h3>
+        <p>Cuantas más personas denuncien, antes se cumplirá la norma. Pulsa el botón para sumarte a la campaña: no hace falta registrarse ni dar ningún dato.</p>
+        <button type="button" class="btn primary join-btn" id="join-btn">✊ ¡Me uno!</button>
+        <p class="join-count" id="join-count" hidden></p>
+        <p class="join-done" id="join-done" hidden>✊ <strong>¡Gracias por unirte!</strong> El siguiente paso: <a href="#manual" data-close>denuncia tu primera oferta</a> (2 minutos, desde el móvil o el ordenador).</p>
+      </div>
+    </div>
+  </dialog>
 
   <footer>Adaptación española de <a href="https://github.com/raizer88/fai-impazzire-hr">fai-impazzire-hr</a> (licencia MIT).</footer>
 </main>
@@ -862,6 +977,56 @@
   }
   showTab();
   tabsReady = true;
+
+  // Bienvenida: se abre sola en la primera visita y luego con el botón «Qué es y por qué».
+  (function () {
+    const dlg = $('intro');
+    const KEY = 'intro-vista-v1';
+    const open = () => { if (dlg.showModal) { if (!dlg.open) dlg.showModal(); } else dlg.setAttribute('open', ''); };
+    const close = () => { if (dlg.close) dlg.close(); else dlg.removeAttribute('open'); };
+    dlg.addEventListener('close', () => {
+      try { localStorage.setItem(KEY, '1'); } catch (e) {}
+      if (dlg.returnValue === 'list' && location.hash !== '#denunciadas') location.hash = '#denunciadas';
+    });
+    dlg.querySelectorAll('a[data-close]').forEach((a) => a.addEventListener('click', close));
+    dlg.addEventListener('click', (e) => { if (e.target === dlg) close(); });
+    $('about-btn').addEventListener('click', () => { open(); dlg.scrollTop = 0; });
+    let seen = false;
+    try { seen = localStorage.getItem(KEY) === '1'; } catch (e) { seen = true; }
+    if (!seen) open();
+  })();
+
+  // «¡Me uno!»: se cuenta una vez por navegador (identificador aleatorio, sin datos personales).
+  (function () {
+    const url = window.STATS_URL;
+    let joined = false;
+    try { joined = localStorage.getItem('sc-joined') === '1'; } catch (e) {}
+    const show = () => { $('join-btn').hidden = true; $('join-done').hidden = false; };
+    const setCount = (n) => {
+      if (!(n > 0)) return;
+      $('join-count').textContent = n === 1 ? 'Ya se ha unido 1 persona.' : 'Ya se han unido ' + n.toLocaleString('es-ES') + ' personas.';
+      $('join-count').hidden = false;
+    };
+    let count = 0;
+    if (url) fetch(url).then((r) => r.json()).then((d) => { count = d.joins || 0; setCount(count); }).catch(() => {});
+    if (joined) show();
+    $('join-btn').addEventListener('click', () => {
+      show();
+      if (joined) return;
+      joined = true;
+      try { localStorage.setItem('sc-joined', '1'); } catch (e) {}
+      if (!url) return;
+      const b = new Uint8Array(16); crypto.getRandomValues(b);
+      const id = Array.from(b, (x) => x.toString(16).padStart(2, '0')).join('');
+      const body = JSON.stringify({ id, ev: 'join' });
+      try {
+        if (!(navigator.sendBeacon && navigator.sendBeacon(url, new Blob([body], { type: 'text/plain' })))) {
+          fetch(url, { method: 'POST', mode: 'no-cors', body, keepalive: true }).catch(() => {});
+        }
+      } catch (e) {}
+      setCount(count + 1);
+    });
+  })();
 </script>
 <script>
   if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {

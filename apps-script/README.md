@@ -37,3 +37,21 @@ The first run reads every LinkedIn conversation in the inbox; later runs read th
 which also catches new replies in old cases. To read everything again, delete the script property
 `casos_backfill_v1`. To remove a job from the list, delete it from `data/denunciadas.json` and its
 case files from `data/casos/`.
+
+## Contador de «¡Me uno!»
+
+The welcome screen has a **¡Me uno!** button. Each click is sent once per browser, with a random
+id the browser generates (no IP, no name, no third-party cookies), to this script, which writes it
+to a Google Sheet called *Salario Claro – ¡Me uno!* in the Drive of the account that runs the
+script. The page shows the number of people who joined next to the button. That sheet is also
+where you can see the clicks with their dates.
+
+1. Paste the new `Code.gs` and save.
+2. **Deploy → New deployment** → type **Web app** → *Execute as*: **Me** → *Who has access*:
+   **Anyone** → Deploy. Allow the new permission (Google Sheets). Copy the **Web app URL**
+   (`https://script.google.com/macros/s/…/exec`).
+3. Put that URL in [`stats-config.js`](../stats-config.js) (`window.STATS_URL = '…'`) and commit.
+   Until then the button works but nothing is counted.
+
+When you change `Code.gs` later, use **Deploy → Manage deployments → Edit → New version** so the
+URL stays the same.

@@ -463,3 +463,57 @@ function setup() {
   ScriptApp.newTrigger('importLinkedInMail').timeBased().everyMinutes(15).create();
   importLinkedInMail();
 }
+
+/* ---------- Contador de «¡Me uno!» ----------
+ * La web envía {id, ev:'join'} cuando alguien pulsa «¡Me uno!» en la bienvenida. id es un
+ * identificador aleatorio que genera el navegador (sin IP, nombre ni cookies de terceros).
+ * Se guarda una fila por clic en una hoja de cálculo de esta cuenta; doGet devuelve solo el
+ * número de personas distintas que se han unido, que la web muestra junto al botón.
+ */
+const JOIN_SHEET_PROP = 'STATS_SHEET';
+
+function joinSheet_() {
+  const props = PropertiesService.getScriptProperties();
+  const id = props.getProperty(JOIN_SHEET_PROP);
+  if (id) {
+    try { return SpreadsheetApp.openById(id).getSheets()[0]; } catch (e) { /* borrada: se crea otra */ }
+  }
+  const ss = SpreadsheetApp.create('Salario Claro – ¡Me uno!');
+  const sh = ss.getSheets()[0];
+  sh.appendRow(['fecha', 'id']);
+  sh.setFrozenRows(1);
+  props.setProperty(JOIN_SHEET_PROP, ss.getId());
+  return sh;
+}
+
+function json_(obj) {
+  return ContentService.createTextOutput(JSON.stringify(obj)).setMimeType(ContentService.MimeType.JSON);
+}
+
+function joinCount_() {
+  const rows = joinSheet_().getDataRange().getValues().slice(1);
+  const ids = {};
+  rows.forEach((r) => { if (r[1]) ids[String(r[1])] = true; });
+  return Object.keys(ids).length;
+}
+
+/** Recibe un clic en «¡Me uno!» (navigator.sendBeacon, texto JSON). */
+function doPost(e) {
+  let data = {};
+  try { data = JSON.parse((e && e.postData && e.postData.contents) || '{}'); } catch (err) { data = {}; }
+  const id = String(data.id || '');
+  if (!/^[a-f0-9]{32}$/.test(id) || data.ev !== 'join') return json_({ ok: false });
+  const lock = LockService.getScriptLock();
+  if (!lock.tryLock(10000)) return json_({ ok: false });
+  try {
+    joinSheet_().appendRow([new Date(), id]);
+  } finally {
+    lock.releaseLock();
+  }
+  return json_({ ok: true });
+}
+
+/** Número de personas que se han unido (público). */
+function doGet() {
+  return json_({ joins: joinCount_() });
+}
