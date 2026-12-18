@@ -464,26 +464,25 @@ function setup() {
   importLinkedInMail();
 }
 
-/* ---------- Estadísticas de la web (visitas anónimas y «¡Me uno!») ----------
- * La web envía, como mucho una vez al día por navegador, {id, ev}: id es un identificador
- * aleatorio que el navegador genera y guarda (no hay IP, nombre ni cookies de terceros) y
- * ev es 'visit' o 'join'. Se guarda en una hoja de cálculo de esta cuenta. Las cifras solo
- * se pueden leer con la clave STATS_KEY (estadisticas.html#k=<clave>).
+/* ---------- Contador de «¡Me uno!» ----------
+ * La web envía {id, ev:'join'} cuando alguien pulsa «¡Me uno!» en la bienvenida. id es un
+ * identificador aleatorio que genera el navegador (sin IP, nombre ni cookies de terceros).
+ * Se guarda una fila por clic en una hoja de cálculo de esta cuenta; doGet devuelve solo el
+ * número de personas distintas que se han unido, que la web muestra junto al botón.
  */
-const STATS_SHEET_PROP = 'STATS_SHEET';
-const STATS_EVENTS = ['visit', 'join'];
+const JOIN_SHEET_PROP = 'STATS_SHEET';
 
-function statsSheet_() {
+function joinSheet_() {
   const props = PropertiesService.getScriptProperties();
-  let id = props.getProperty(STATS_SHEET_PROP);
+  const id = props.getProperty(JOIN_SHEET_PROP);
   if (id) {
     try { return SpreadsheetApp.openById(id).getSheets()[0]; } catch (e) { /* borrada: se crea otra */ }
   }
-  const ss = SpreadsheetApp.create('Salario Claro – estadísticas');
+  const ss = SpreadsheetApp.create('Salario Claro – ¡Me uno!');
   const sh = ss.getSheets()[0];
-  sh.appendRow(['fecha', 'dia', 'id', 'evento']);
+  sh.appendRow(['fecha', 'id']);
   sh.setFrozenRows(1);
-  props.setProperty(STATS_SHEET_PROP, ss.getId());
+  props.setProperty(JOIN_SHEET_PROP, ss.getId());
   return sh;
 }
 
@@ -491,72 +490,30 @@ function json_(obj) {
   return ContentService.createTextOutput(JSON.stringify(obj)).setMimeType(ContentService.MimeType.JSON);
 }
 
-/** Recibe los avisos de la web (navigator.sendBeacon, texto JSON). */
+function joinCount_() {
+  const rows = joinSheet_().getDataRange().getValues().slice(1);
+  const ids = {};
+  rows.forEach((r) => { if (r[1]) ids[String(r[1])] = true; });
+  return Object.keys(ids).length;
+}
+
+/** Recibe un clic en «¡Me uno!» (navigator.sendBeacon, texto JSON). */
 function doPost(e) {
   let data = {};
   try { data = JSON.parse((e && e.postData && e.postData.contents) || '{}'); } catch (err) { data = {}; }
   const id = String(data.id || '');
-  const ev = String(data.ev || '');
-  if (!/^[a-f0-9]{32}$/.test(id) || STATS_EVENTS.indexOf(ev) < 0) return json_({ ok: false });
-  const now = new Date();
-  const day = Utilities.formatDate(now, 'Europe/Madrid', 'yyyy-MM-dd');
+  if (!/^[a-f0-9]{32}$/.test(id) || data.ev !== 'join') return json_({ ok: false });
   const lock = LockService.getScriptLock();
   if (!lock.tryLock(10000)) return json_({ ok: false });
   try {
-    statsSheet_().appendRow([now, day, id, ev]);
+    joinSheet_().appendRow([new Date(), id]);
   } finally {
     lock.releaseLock();
   }
   return json_({ ok: true });
 }
 
-/** Devuelve las cifras agregadas, solo con la clave correcta (?k=...). */
-function doGet(e) {
-  const key = prop_('STATS_KEY');
-  if (!key || !e || !e.parameter || e.parameter.k !== key) return json_({ error: 'clave' });
-  return json_(statsSummary_(statsSheet_().getDataRange().getValues().slice(1)));
-}
-
-function statsSummary_(rows) {
-  const today = Utilities.formatDate(new Date(), 'Europe/Madrid', 'yyyy-MM-dd');
-  const dayOf = (v) => (v instanceof Date ? Utilities.formatDate(v, 'Europe/Madrid', 'yyyy-MM-dd') : String(v));
-  const visitors = {};   // id -> Set de días con visita
-  const joined = {};
-  const perDay = {};     // día -> Set de ids
-  rows.forEach((r) => {
-    const day = dayOf(r[1]), id = String(r[2]), ev = String(r[3]);
-    if (!id) return;
-    if (ev === 'join') { joined[id] = joined[id] || day; return; }
-    if (ev !== 'visit') return;
-    (visitors[id] = visitors[id] || {})[day] = true;
-    (perDay[day] = perDay[day] || {})[id] = true;
-  });
-  const days = [];
-  const base = new Date(today + 'T12:00:00Z');
-  for (let i = 29; i >= 0; i--) {
-    const d = new Date(base.getTime() - i * 86400000).toISOString().slice(0, 10);
-    days.push({ day: d, visitors: Object.keys(perDay[d] || {}).length });
-  }
-  const from30 = days[0].day;
-  const avg = (arr) => (arr.length ? Math.round((arr.reduce((a, b) => a + b.visitors, 0) / arr.length) * 10) / 10 : 0);
-  let returning = 0, regular = 0;
-  Object.keys(visitors).forEach((id) => {
-    const recent = Object.keys(visitors[id]).filter((d) => d >= from30).length;
-    if (recent >= 2) returning++;
-    if (recent >= 4) regular++;
-  });
-  const joinDays = {};
-  Object.keys(joined).forEach((id) => { joinDays[joined[id]] = (joinDays[joined[id]] || 0) + 1; });
-  days.forEach((d) => { d.joins = joinDays[d.day] || 0; });
-  return {
-    generated: new Date().toISOString(),
-    unique_visitors: Object.keys(visitors).length,
-    joins: Object.keys(joined).length,
-    today: days[days.length - 1].visitors,
-    avg_daily_7: avg(days.slice(-7)),
-    avg_daily_30: avg(days),
-    returning_30: returning,
-    regular_30: regular,
-    days: days,
-  };
+/** Número de personas que se han unido (público). */
+function doGet() {
+  return json_({ joins: joinCount_() });
 }

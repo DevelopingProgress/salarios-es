@@ -255,6 +255,7 @@
   .join h3 { margin-top: 0 !important; }
   .join-btn { font-size: 1.05rem; padding: 10px 22px; }
   .join-done { margin-bottom: 0; }
+  .join-count { margin: 10px 0 0; font-weight: 600; color: var(--accent); }
   .intro-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
   @media (max-width: 599px) {
     .intro-body { padding: 22px 18px; }
@@ -545,7 +546,7 @@
       </ol>
       <p>No se publica nada sobre quien denuncia. El objetivo no es castigar a nadie, sino que la norma se cumpla y que cada persona sepa cuánto se paga antes de presentarse.</p>
 
-      <p class="intro-small">Esto es información divulgativa, no asesoramiento jurídico. Que una denuncia aparezca en la lista no significa que LinkedIn ni ninguna autoridad haya declarado ilegal la oferta. Para saber cuántas personas visitan la web y se unen, tu navegador guarda un identificador aleatorio y anónimo; no usamos cookies de terceros ni guardamos tu IP, y si tu navegador envía la señal «Global Privacy Control» o «Do Not Track» no se cuenta nada. Las citas de artículos resumen el texto oficial; en caso de duda, prevalece el BOE o el DOUE.</p>
+      <p class="intro-small">Esto es información divulgativa, no asesoramiento jurídico. Que una denuncia aparezca en la lista no significa que LinkedIn ni ninguna autoridad haya declarado ilegal la oferta. Al pulsar «¡Me uno!» solo se cuenta el clic, con un identificador aleatorio: sin nombre, sin IP y sin cookies de terceros. Las citas de artículos resumen el texto oficial; en caso de duda, prevalece el BOE o el DOUE.</p>
       <h3>Fuentes</h3>
       <ul class="intro-src">
         <li><a href="https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32023L0970" target="_blank" rel="noopener">Directiva (UE) 2023/970</a>, de transparencia retributiva (DOUE L 132, 17.5.2023).</li>
@@ -568,6 +569,7 @@
         <h3>¿Te unes?</h3>
         <p>Cuantas más personas denuncien, antes se cumplirá la norma. Pulsa el botón para sumarte a la campaña: no hace falta registrarse ni dar ningún dato.</p>
         <button type="button" class="btn primary join-btn" id="join-btn">✊ ¡Me uno!</button>
+        <p class="join-count" id="join-count" hidden></p>
         <p class="join-done" id="join-done" hidden>✊ <strong>¡Gracias por unirte!</strong> El siguiente paso: <a href="#manual" data-close>denuncia tu primera oferta</a> (2 minutos, desde el móvil o el ordenador).</p>
       </div>
     </div>
@@ -994,42 +996,35 @@
     if (!seen) open();
   })();
 
-  // Estadísticas anónimas: una «visita» al día por navegador y el clic en «¡Me uno!».
-  const stats = (function () {
+  // «¡Me uno!»: se cuenta una vez por navegador (identificador aleatorio, sin datos personales).
+  (function () {
     const url = window.STATS_URL;
-    const optOut = navigator.globalPrivacyControl === true || navigator.doNotTrack === '1' || window.doNotTrack === '1';
-    let id = null;
-    try {
-      id = localStorage.getItem('sc-id');
-      if (!id) {
-        const b = new Uint8Array(16); crypto.getRandomValues(b);
-        id = Array.from(b, (x) => x.toString(16).padStart(2, '0')).join('');
-        localStorage.setItem('sc-id', id);
-      }
-    } catch (e) { id = null; }
-    function send(ev) {
-      if (!url || optOut || !id) return;
-      const body = JSON.stringify({ id, ev });
+    let joined = false;
+    try { joined = localStorage.getItem('sc-joined') === '1'; } catch (e) {}
+    const show = () => { $('join-btn').hidden = true; $('join-done').hidden = false; };
+    const setCount = (n) => {
+      if (!(n > 0)) return;
+      $('join-count').textContent = n === 1 ? 'Ya se ha unido 1 persona.' : 'Ya se han unido ' + n.toLocaleString('es-ES') + ' personas.';
+      $('join-count').hidden = false;
+    };
+    let count = 0;
+    if (url) fetch(url).then((r) => r.json()).then((d) => { count = d.joins || 0; setCount(count); }).catch(() => {});
+    if (joined) show();
+    $('join-btn').addEventListener('click', () => {
+      show();
+      if (joined) return;
+      joined = true;
+      try { localStorage.setItem('sc-joined', '1'); } catch (e) {}
+      if (!url) return;
+      const b = new Uint8Array(16); crypto.getRandomValues(b);
+      const id = Array.from(b, (x) => x.toString(16).padStart(2, '0')).join('');
+      const body = JSON.stringify({ id, ev: 'join' });
       try {
         if (!(navigator.sendBeacon && navigator.sendBeacon(url, new Blob([body], { type: 'text/plain' })))) {
           fetch(url, { method: 'POST', mode: 'no-cors', body, keepalive: true }).catch(() => {});
         }
       } catch (e) {}
-    }
-    const today = new Date().toISOString().slice(0, 10);
-    try { if (localStorage.getItem('sc-day') !== today) { send('visit'); localStorage.setItem('sc-day', today); } } catch (e) {}
-    return { send };
-  })();
-
-  (function () {
-    let joined = false;
-    try { joined = localStorage.getItem('sc-joined') === '1'; } catch (e) {}
-    const show = () => { $('join-btn').hidden = true; $('join-done').hidden = false; };
-    if (joined) show();
-    $('join-btn').addEventListener('click', () => {
-      stats.send('join');
-      try { localStorage.setItem('sc-joined', '1'); } catch (e) {}
-      show();
+      setCount(count + 1);
     });
   })();
 </script>
