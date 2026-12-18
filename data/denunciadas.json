@@ -1,7 +1,100 @@
 {
- "updated": "2026-12-18T07:02:05Z",
- "total": 50,
+ "updated": "2026-12-18T07:27:05Z",
+ "total": 53,
  "jobs": [
+  {
+   "id": "4502430284",
+   "url": "https://www.linkedin.com/jobs/view/4502430284/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-18T07:26:27Z",
+   "last": "2026-12-18T07:26:27Z",
+   "count": 1,
+   "cases": [
+    "f40e2b96b9b976ac"
+   ],
+   "reports": [
+    {
+     "case": "261218-001429",
+     "reported": "2026-12-18T07:26:27Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T07:26:27Z",
+     "sig": "0512afd997f6bf89"
+    }
+   ],
+   "info_err": "view 429, guest 429",
+   "info_tries": 1,
+   "info_next": "2026-12-18T07:42:05Z"
+  },
+  {
+   "id": "4501692390",
+   "url": "https://www.linkedin.com/jobs/view/4501692390/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-18T07:25:43Z",
+   "last": "2026-12-18T07:25:43Z",
+   "count": 1,
+   "cases": [
+    "6cd16000b88bb5fa"
+   ],
+   "reports": [
+    {
+     "case": "261218-001414",
+     "reported": "2026-12-18T07:25:43Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T07:25:43Z",
+     "sig": "55e9b5b6740d3f0e"
+    }
+   ],
+   "info_err": "view 429, guest 429",
+   "info_tries": 1,
+   "info_next": "2026-12-18T07:42:04Z"
+  },
+  {
+   "id": "4501673291",
+   "url": "https://www.linkedin.com/jobs/view/4501673291/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-18T07:23:42Z",
+   "last": "2026-12-18T07:23:42Z",
+   "count": 1,
+   "cases": [
+    "3abbf8312ff632db"
+   ],
+   "reports": [
+    {
+     "case": "261218-001380",
+     "reported": "2026-12-18T07:23:42Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T07:23:42Z",
+     "sig": "8eaf21e2d606a4a4"
+    }
+   ],
+   "info_err": "view 429, guest 429",
+   "info_tries": 1,
+   "info_next": "2026-12-18T07:42:04Z"
+  },
   {
    "id": "4490553288",
    "url": "https://www.linkedin.com/jobs/view/4490553288/",
@@ -61,10 +154,10 @@
   {
    "id": "4489436712",
    "url": "https://www.linkedin.com/jobs/view/4489436712/",
-   "title": "",
-   "company": "",
-   "location": "",
-   "sector": "",
+   "title": "Senior Product Designer",
+   "company": "Nexthink",
+   "location": "Madrid",
+   "sector": "Servicios y consultoría de TI y Desarrollo de software",
    "first": "2026-12-18T06:36:18Z",
    "last": "2026-12-18T06:55:40Z",
    "count": 2,
@@ -97,10 +190,7 @@
      "last_message": "2026-12-18T06:55:40Z",
      "sig": "56d1abeb620c4f3e"
     }
-   ],
-   "info_err": "view 429, guest 429",
-   "info_tries": 2,
-   "info_next": "2026-12-18T07:22:14Z"
+   ]
   },
   {
    "id": "4460763412",
@@ -214,8 +304,8 @@
     }
    ],
    "info_err": "view 429, guest 429",
-   "info_tries": 2,
-   "info_next": "2026-12-18T07:22:15Z"
+   "info_tries": 3,
+   "info_next": "2026-12-18T08:27:05Z"
   },
   {
    "id": "4502010213",
