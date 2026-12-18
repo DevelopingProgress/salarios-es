@@ -1,7 +1,231 @@
 {
- "updated": "2026-12-18T09:17:23Z",
- "total": 83,
+ "updated": "2026-12-18T09:22:24Z",
+ "total": 91,
  "jobs": [
+  {
+   "id": "4491195824",
+   "url": "https://www.linkedin.com/jobs/view/4491195824/",
+   "title": "Head of SEO/GEO content & strategy",
+   "company": "eDreams ODIGEO",
+   "location": "Barcelona",
+   "sector": "Tecnología, información e internet",
+   "first": "2026-12-18T09:21:28Z",
+   "last": "2026-12-18T09:21:28Z",
+   "count": 1,
+   "cases": [
+    "755c4493b2a785ea"
+   ],
+   "reports": [
+    {
+     "case": "261218-003951",
+     "reported": "2026-12-18T09:21:28Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T09:21:28Z",
+     "sig": "7e03eb45baca79c2"
+    }
+   ]
+  },
+  {
+   "id": "4464822080",
+   "url": "https://www.linkedin.com/jobs/view/4464822080/",
+   "title": "Digital Analyst - (Hybrid)",
+   "company": "eDreams ODIGEO",
+   "location": "Barcelona",
+   "sector": "Tecnología, información e internet",
+   "first": "2026-12-18T09:20:49Z",
+   "last": "2026-12-18T09:20:49Z",
+   "count": 1,
+   "cases": [
+    "38633820d594009f"
+   ],
+   "reports": [
+    {
+     "case": "261218-003931",
+     "reported": "2026-12-18T09:20:49Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T09:20:49Z",
+     "sig": "844313be2cbbbd3b"
+    }
+   ]
+  },
+  {
+   "id": "4435445185",
+   "url": "https://www.linkedin.com/jobs/view/4435445185/",
+   "title": "Marketplace Strategy Manager",
+   "company": "eDreams ODIGEO",
+   "location": "Barcelona",
+   "sector": "Tecnología, información e internet",
+   "first": "2026-12-18T09:20:14Z",
+   "last": "2026-12-18T09:20:14Z",
+   "count": 1,
+   "cases": [
+    "2071590298177b60"
+   ],
+   "reports": [
+    {
+     "case": "261218-003924",
+     "reported": "2026-12-18T09:20:14Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T09:20:14Z",
+     "sig": "a4e8b541999236b9"
+    }
+   ]
+  },
+  {
+   "id": "4426027860",
+   "url": "https://www.linkedin.com/jobs/view/4426027860/",
+   "title": "Team Agile Coach",
+   "company": "eDreams ODIGEO",
+   "location": "Madrid",
+   "sector": "Tecnología, información e internet",
+   "first": "2026-12-18T09:19:37Z",
+   "last": "2026-12-18T09:19:37Z",
+   "count": 1,
+   "cases": [
+    "b6817829a87cf892"
+   ],
+   "reports": [
+    {
+     "case": "261218-003906",
+     "reported": "2026-12-18T09:19:37Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T09:19:37Z",
+     "sig": "0dacf2b31a291de1"
+    }
+   ]
+  },
+  {
+   "id": "4499374994",
+   "url": "https://www.linkedin.com/jobs/view/4499374994/",
+   "title": "Accommodation Senior Business Analyst - (Hybrid)",
+   "company": "eDreams ODIGEO",
+   "location": "Barcelona",
+   "sector": "Tecnología, información e internet",
+   "first": "2026-12-18T09:18:58Z",
+   "last": "2026-12-18T09:18:58Z",
+   "count": 1,
+   "cases": [
+    "27b7db90403626b4"
+   ],
+   "reports": [
+    {
+     "case": "261218-003894",
+     "reported": "2026-12-18T09:18:58Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T09:18:58Z",
+     "sig": "216f2c1217d5fad8"
+    }
+   ]
+  },
+  {
+   "id": "4426039142",
+   "url": "https://www.linkedin.com/jobs/view/4426039142/",
+   "title": "Team Agile Coach",
+   "company": "eDreams ODIGEO",
+   "location": "Barcelona",
+   "sector": "Tecnología, información e internet",
+   "first": "2026-12-18T09:18:17Z",
+   "last": "2026-12-18T09:18:17Z",
+   "count": 1,
+   "cases": [
+    "9d0fa586784f62aa"
+   ],
+   "reports": [
+    {
+     "case": "261218-003882",
+     "reported": "2026-12-18T09:18:17Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T09:18:17Z",
+     "sig": "28e79460f6d9b8ab"
+    }
+   ]
+  },
+  {
+   "id": "4449761473",
+   "url": "https://www.linkedin.com/jobs/view/4449761473/",
+   "title": "Senior SEM Specialist",
+   "company": "eDreams ODIGEO",
+   "location": "Barcelona",
+   "sector": "Tecnología, información e internet",
+   "first": "2026-12-18T09:17:34Z",
+   "last": "2026-12-18T09:17:34Z",
+   "count": 1,
+   "cases": [
+    "32339e9b5395a56e"
+   ],
+   "reports": [
+    {
+     "case": "261218-003865",
+     "reported": "2026-12-18T09:17:34Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T09:17:34Z",
+     "sig": "3424c2f10c02610c"
+    }
+   ]
+  },
+  {
+   "id": "4484117045",
+   "url": "https://www.linkedin.com/jobs/view/4484117045/",
+   "title": "Platform Lead (Hybrid)",
+   "company": "eDreams ODIGEO",
+   "location": "Barcelona",
+   "sector": "Tecnología, información e internet",
+   "first": "2026-12-18T09:16:55Z",
+   "last": "2026-12-18T09:16:55Z",
+   "count": 1,
+   "cases": [
+    "c3e79416bc696dd7"
+   ],
+   "reports": [
+    {
+     "case": "261218-003851",
+     "reported": "2026-12-18T09:16:55Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T09:16:55Z",
+     "sig": "118f6a5700793787"
+    }
+   ]
+  },
   {
    "id": "4426036198",
    "url": "https://www.linkedin.com/jobs/view/4426036198/",
