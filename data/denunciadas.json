@@ -1,7 +1,717 @@
 {
- "updated": "2026-12-19T00:10:05Z",
- "total": 120,
+ "updated": "2026-12-19T00:40:51Z",
+ "total": 143,
  "jobs": [
+  {
+   "id": "4502442571",
+   "url": "https://www.linkedin.com/jobs/view/4502442571/",
+   "title": "Técnico/a de Producto",
+   "company": "Fagor Electronica",
+   "location": "Mondragón",
+   "sector": "Fabricación de maquinaria industrial",
+   "first": "2026-12-18T22:36:18Z",
+   "last": "2026-12-18T22:36:18Z",
+   "count": 1,
+   "cases": [
+    "d0fab7444dd1aafc"
+   ],
+   "reports": [
+    {
+     "case": "261218-023328",
+     "reported": "2026-12-18T22:36:18Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T22:36:18Z",
+     "sig": "d00fde935e0c37a3"
+    }
+   ]
+  },
+  {
+   "id": "4503719427",
+   "url": "https://www.linkedin.com/jobs/view/4503719427/",
+   "title": "Responsable de Área Técnica y Calidad",
+   "company": "Paul Marlex",
+   "location": "Vitoria-Gasteiz",
+   "sector": "Servicios de recursos humanos",
+   "first": "2026-12-18T22:35:37Z",
+   "last": "2026-12-18T22:35:37Z",
+   "count": 1,
+   "cases": [
+    "227a82eb944297c6"
+   ],
+   "reports": [
+    {
+     "case": "261218-023318",
+     "reported": "2026-12-18T22:35:37Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T22:35:37Z",
+     "sig": "6735021182185d15"
+    }
+   ]
+  },
+  {
+   "id": "4503964899",
+   "url": "https://www.linkedin.com/jobs/view/4503964899/",
+   "title": "Técnico/a de Gestión de Proyectos de I+D+i",
+   "company": "MAUKE innovation",
+   "location": "Mondragón",
+   "sector": "Servicios de ingeniería",
+   "first": "2026-12-18T22:34:53Z",
+   "last": "2026-12-18T22:34:53Z",
+   "count": 1,
+   "cases": [
+    "794dc8dad0d79deb"
+   ],
+   "reports": [
+    {
+     "case": "261218-023307",
+     "reported": "2026-12-18T22:34:53Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T22:34:53Z",
+     "sig": "5c99aaa5b82f503f"
+    }
+   ]
+  },
+  {
+   "id": "4504128053",
+   "url": "https://www.linkedin.com/jobs/view/4504128053/",
+   "title": "Educador/a Social - Integrador/a Social",
+   "company": "emocional.com",
+   "location": "Vitoria-Gasteiz",
+   "sector": "Desarrollo de software",
+   "first": "2026-12-18T22:33:50Z",
+   "last": "2026-12-18T22:33:50Z",
+   "count": 1,
+   "cases": [
+    "f3a550606a89277c"
+   ],
+   "reports": [
+    {
+     "case": "261218-023285",
+     "reported": "2026-12-18T22:33:50Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T22:33:50Z",
+     "sig": "32d2b3e950331f2e"
+    }
+   ]
+  },
+  {
+   "id": "4502536155",
+   "url": "https://www.linkedin.com/jobs/view/4502536155/",
+   "title": "International Blueberry Sales Manager",
+   "company": "Hays",
+   "location": "España",
+   "sector": "Dotación y selección de personal",
+   "first": "2026-12-18T22:31:34Z",
+   "last": "2026-12-18T22:31:34Z",
+   "count": 1,
+   "cases": [
+    "97ad4e322bba7c70"
+   ],
+   "reports": [
+    {
+     "case": "261218-023255",
+     "reported": "2026-12-18T22:31:34Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T22:31:34Z",
+     "sig": "ea588e62082e8ca6"
+    }
+   ]
+  },
+  {
+   "id": "4502923560",
+   "url": "https://www.linkedin.com/jobs/view/4502923560/",
+   "title": "Operations Manager",
+   "company": "Revolut",
+   "location": "España",
+   "sector": "Servicios financieros",
+   "first": "2026-12-18T22:30:32Z",
+   "last": "2026-12-18T22:30:32Z",
+   "count": 1,
+   "cases": [
+    "49982f0bb98ac49b"
+   ],
+   "reports": [
+    {
+     "case": "261218-023237",
+     "reported": "2026-12-18T22:30:32Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T22:30:32Z",
+     "sig": "db835957c5ff9daf"
+    }
+   ]
+  },
+  {
+   "id": "4504119272",
+   "url": "https://www.linkedin.com/jobs/view/4504119272/",
+   "title": "Director de compras inmobiliarias (WIPs)",
+   "company": "HABITET INVERSIONES SL",
+   "location": "España",
+   "sector": "Bienes inmuebles",
+   "first": "2026-12-18T22:29:37Z",
+   "last": "2026-12-18T22:29:37Z",
+   "count": 1,
+   "cases": [
+    "07428b270b816a3d"
+   ],
+   "reports": [
+    {
+     "case": "261218-023217",
+     "reported": "2026-12-18T22:29:37Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T22:29:37Z",
+     "sig": "c1ffd631d61d2c23"
+    }
+   ]
+  },
+  {
+   "id": "4494492946",
+   "url": "https://www.linkedin.com/jobs/view/4494492946/",
+   "title": "Técnico/a de Calidad de Fabricación – Aeronáutica",
+   "company": "SII Group Spain",
+   "location": "Getafe",
+   "sector": "Servicios y consultoría de TI y Desarrollo de software personalizado de sistemas de TI",
+   "first": "2026-12-18T22:14:25Z",
+   "last": "2026-12-18T22:14:25Z",
+   "count": 1,
+   "cases": [
+    "80ef29c5c946f266"
+   ],
+   "reports": [
+    {
+     "case": "261218-023004",
+     "reported": "2026-12-18T22:14:25Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T22:14:25Z",
+     "sig": "b0167911b8ca6fc0"
+    }
+   ]
+  },
+  {
+   "id": "4479854076",
+   "url": "https://www.linkedin.com/jobs/view/4479854076/",
+   "title": "Desarrollador/a .Net",
+   "company": "SII Group Spain",
+   "location": "Madrid",
+   "sector": "Ingeniería civil y Fabricación de productos de defensa y espacio",
+   "first": "2026-12-18T22:13:44Z",
+   "last": "2026-12-18T22:13:44Z",
+   "count": 1,
+   "cases": [
+    "de56afe89c639686"
+   ],
+   "reports": [
+    {
+     "case": "261218-022992",
+     "reported": "2026-12-18T22:13:44Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T22:13:44Z",
+     "sig": "e03480c3c6f06927"
+    }
+   ]
+  },
+  {
+   "id": "4494667822",
+   "url": "https://www.linkedin.com/jobs/view/4494667822/",
+   "title": "Técnico/a de Montaje Mecánico – Sector Aeronáutico",
+   "company": "SII Group Spain",
+   "location": "Getafe",
+   "sector": "Servicios y consultoría de TI y Desarrollo de software personalizado de sistemas de TI",
+   "first": "2026-12-18T22:12:52Z",
+   "last": "2026-12-18T22:12:52Z",
+   "count": 1,
+   "cases": [
+    "db130244e493e85d"
+   ],
+   "reports": [
+    {
+     "case": "261218-022985",
+     "reported": "2026-12-18T22:12:52Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T22:12:52Z",
+     "sig": "690101e128feaf41"
+    }
+   ]
+  },
+  {
+   "id": "4492428765",
+   "url": "https://www.linkedin.com/jobs/view/4492428765/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-18T22:11:51Z",
+   "last": "2026-12-18T22:11:51Z",
+   "count": 1,
+   "cases": [
+    "327b64afc2c124e8"
+   ],
+   "reports": [
+    {
+     "case": "261218-022970",
+     "reported": "2026-12-18T22:11:51Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T22:11:51Z",
+     "sig": "b46a84aba728e951"
+    }
+   ],
+   "info_err": "view 429, guest 429",
+   "info_tries": 1,
+   "info_next": "2026-12-19T00:55:45Z"
+  },
+  {
+   "id": "4496346681",
+   "url": "https://www.linkedin.com/jobs/view/4496346681/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-18T22:10:42Z",
+   "last": "2026-12-18T22:10:42Z",
+   "count": 1,
+   "cases": [
+    "0ed06227daeb2bd7"
+   ],
+   "reports": [
+    {
+     "case": "261218-022948",
+     "reported": "2026-12-18T22:10:42Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T22:10:42Z",
+     "sig": "14320010238e4de3"
+    }
+   ],
+   "info_err": "view 429, guest 429",
+   "info_tries": 1,
+   "info_next": "2026-12-19T00:55:44Z"
+  },
+  {
+   "id": "4486255624",
+   "url": "https://www.linkedin.com/jobs/view/4486255624/",
+   "title": "Detailed Scheduler",
+   "company": "Beiersdorf",
+   "location": "Tres Cantos",
+   "sector": "Fabricación de productos de cuidado personal",
+   "first": "2026-12-18T17:51:51Z",
+   "last": "2026-12-18T17:51:51Z",
+   "count": 1,
+   "cases": [
+    "5c51114ab1b34268"
+   ],
+   "reports": [
+    {
+     "case": "261218-017413",
+     "reported": "2026-12-18T17:51:51Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T17:51:51Z",
+     "sig": "d85090722416ba2e"
+    }
+   ]
+  },
+  {
+   "id": "4498375555",
+   "url": "https://www.linkedin.com/jobs/view/4498375555/",
+   "title": "Full-stack SW developer",
+   "company": "Airbus Defence and Space",
+   "location": "Getafe",
+   "sector": "Fabricación de productos de defensa y espacio",
+   "first": "2026-12-18T17:34:18Z",
+   "last": "2026-12-18T17:34:18Z",
+   "count": 1,
+   "cases": [
+    "ca5512461a9d1d7e"
+   ],
+   "reports": [
+    {
+     "case": "261218-016962",
+     "reported": "2026-12-18T17:34:18Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T17:34:18Z",
+     "sig": "428dd42c1a719aa1"
+    }
+   ]
+  },
+  {
+   "id": "4488597857",
+   "url": "https://www.linkedin.com/jobs/view/4488597857/",
+   "title": "Full-stack SW developer",
+   "company": "Airbus Defence and Space",
+   "location": "Getafe",
+   "sector": "Fabricación de productos de defensa y espacio",
+   "first": "2026-12-18T17:33:56Z",
+   "last": "2026-12-18T17:33:56Z",
+   "count": 1,
+   "cases": [
+    "702565d53997dd87"
+   ],
+   "reports": [
+    {
+     "case": "261218-016950",
+     "reported": "2026-12-18T17:33:56Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T17:33:56Z",
+     "sig": "7a2f2c732c0b92fe"
+    }
+   ]
+  },
+  {
+   "id": "4500725285",
+   "url": "https://www.linkedin.com/jobs/view/4500725285/",
+   "title": "Simulation Software Engineer",
+   "company": "Airbus Defence and Space",
+   "location": "Getafe",
+   "sector": "Fabricación de productos de defensa y espacio",
+   "first": "2026-12-18T17:33:11Z",
+   "last": "2026-12-18T17:33:11Z",
+   "count": 1,
+   "cases": [
+    "9d1954b09246777c"
+   ],
+   "reports": [
+    {
+     "case": "261218-016937",
+     "reported": "2026-12-18T17:33:11Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T17:33:11Z",
+     "sig": "a7eed86b31fd4041"
+    }
+   ]
+  },
+  {
+   "id": "4501619825",
+   "url": "https://www.linkedin.com/jobs/view/4501619825/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-18T13:48:55Z",
+   "last": "2026-12-18T13:48:55Z",
+   "count": 1,
+   "cases": [
+    "9b225e9957cd921b"
+   ],
+   "reports": [
+    {
+     "case": "261218-010413",
+     "reported": "2026-12-18T13:48:55Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T13:48:55Z",
+     "sig": "e7d9ca64bc53ac1b"
+    }
+   ],
+   "info_err": "view 429, guest 429",
+   "info_tries": 1,
+   "info_next": "2026-12-19T00:55:42Z"
+  },
+  {
+   "id": "4476459966",
+   "url": "https://www.linkedin.com/jobs/view/4476459966/",
+   "title": "Reporting Analyst - Temporary",
+   "company": "PepsiCo",
+   "location": "Vitoria-Gasteiz",
+   "sector": "Industria manufacturera y Servicios de alimentos y bebidas",
+   "first": "2026-12-18T13:48:11Z",
+   "last": "2026-12-18T13:48:11Z",
+   "count": 1,
+   "cases": [
+    "eedda2eb952b66eb"
+   ],
+   "reports": [
+    {
+     "case": "261218-010392",
+     "reported": "2026-12-18T13:48:11Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T13:48:11Z",
+     "sig": "89316700524eadab"
+    }
+   ]
+  },
+  {
+   "id": "4503961656",
+   "url": "https://www.linkedin.com/jobs/view/4503961656/",
+   "title": "Investigador/a en Computación Cuántica",
+   "company": "Mondragon Unibertsitatea",
+   "location": "Mondragón",
+   "sector": "Gestión educativa",
+   "first": "2026-12-18T13:46:37Z",
+   "last": "2026-12-18T13:46:37Z",
+   "count": 1,
+   "cases": [
+    "d080cc090379e2b3"
+   ],
+   "reports": [
+    {
+     "case": "261218-010344",
+     "reported": "2026-12-18T13:46:37Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T13:46:37Z",
+     "sig": "4625ec19bc72c98f"
+    }
+   ]
+  },
+  {
+   "id": "4503974718",
+   "url": "https://www.linkedin.com/jobs/view/4503974718/",
+   "title": "EXPORT MANAGER",
+   "company": "GRUPO TÉCIMAN I Metrología, Ingeniería, Outsourcing & Digital",
+   "location": "Vitoria-Gasteiz",
+   "sector": "Consultoría y servicios a empresas",
+   "first": "2026-12-18T13:44:26Z",
+   "last": "2026-12-18T13:44:26Z",
+   "count": 1,
+   "cases": [
+    "d4f436efdd1fa67e"
+   ],
+   "reports": [
+    {
+     "case": "261218-010284",
+     "reported": "2026-12-18T13:44:26Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T13:44:26Z",
+     "sig": "73b4a6859a5ccf30"
+    }
+   ]
+  },
+  {
+   "id": "4503979948",
+   "url": "https://www.linkedin.com/jobs/view/4503979948/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-18T13:43:36Z",
+   "last": "2026-12-18T13:43:36Z",
+   "count": 1,
+   "cases": [
+    "c6d91a25902eda8c"
+   ],
+   "reports": [
+    {
+     "case": "261218-010261",
+     "reported": "2026-12-18T13:43:36Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T13:43:36Z",
+     "sig": "6899f85e9be2c523"
+    }
+   ],
+   "info_err": "view 429, guest 429",
+   "info_tries": 1,
+   "info_next": "2026-12-19T00:55:41Z"
+  },
+  {
+   "id": "4503724759",
+   "url": "https://www.linkedin.com/jobs/view/4503724759/",
+   "title": "Communication & Marketing Manager",
+   "company": "Getnet Platforms",
+   "location": "Madrid",
+   "sector": "Servicios financieros",
+   "first": "2026-12-18T13:34:50Z",
+   "last": "2026-12-18T13:34:50Z",
+   "count": 1,
+   "cases": [
+    "e2c1f0d4be63b3aa"
+   ],
+   "reports": [
+    {
+     "case": "261218-010058",
+     "reported": "2026-12-18T13:34:50Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T13:34:50Z",
+     "sig": "3b35c44f63dfbe51"
+    }
+   ]
+  },
+  {
+   "id": "4489436712",
+   "url": "https://www.linkedin.com/jobs/view/4489436712/",
+   "title": "Senior Product Designer",
+   "company": "Nexthink",
+   "location": "Madrid",
+   "sector": "Servicios y consultoría de TI y Desarrollo de software",
+   "first": "2026-12-18T06:36:18Z",
+   "last": "2026-12-18T12:28:24Z",
+   "count": 3,
+   "cases": [
+    "033237a6e992e8e6",
+    "977afee49563e113",
+    "80dd07d9d7c0f55a"
+   ],
+   "reports": [
+    {
+     "case": "261218-000566",
+     "reported": "2026-12-18T06:36:18Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T06:36:18Z",
+     "sig": "90aaca00d57d5a45"
+    },
+    {
+     "case": "261218-000898",
+     "reported": "2026-12-18T06:55:40Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T06:55:40Z",
+     "sig": "56d1abeb620c4f3e"
+    },
+    {
+     "case": "261218-008409",
+     "reported": "2026-12-18T12:28:24Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T12:28:24Z",
+     "sig": "1953c83466714c02"
+    }
+   ]
+  },
+  {
+   "id": "4495013898",
+   "url": "https://www.linkedin.com/jobs/view/4495013898/",
+   "title": "2026-080-01 Scientific Research Manager",
+   "company": "Vall d'Hebron Institute of Oncology (VHIO)",
+   "location": "Barcelona",
+   "sector": "Servicios de investigación",
+   "first": "2026-12-18T12:16:17Z",
+   "last": "2026-12-18T12:16:17Z",
+   "count": 1,
+   "cases": [
+    "9338b4d268b1f352"
+   ],
+   "reports": [
+    {
+     "case": "261218-008111",
+     "reported": "2026-12-18T12:16:17Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T12:16:17Z",
+     "sig": "12f9c2fd0f877ba0"
+    }
+   ]
+  },
   {
    "id": "4491197214",
    "url": "https://www.linkedin.com/jobs/view/4491197214/",
@@ -1353,7 +2063,9 @@
      "last_message": "2026-12-18T08:25:59Z",
      "sig": "d4ebc04e261acec0"
     }
-   ]
+   ],
+   "live": "active",
+   "live_since": "2026-12-19T00:40:51Z"
   },
   {
    "id": "4502050910",
@@ -1381,7 +2093,9 @@
      "last_message": "2026-12-18T08:25:12Z",
      "sig": "4f5653b68da42e25"
     }
-   ]
+   ],
+   "live": "active",
+   "live_since": "2026-12-19T00:40:51Z"
   },
   {
    "id": "4499698583",
@@ -1409,7 +2123,9 @@
      "last_message": "2026-12-18T08:24:29Z",
      "sig": "cddc8e1908a04965"
     }
-   ]
+   ],
+   "live": "active",
+   "live_since": "2026-12-19T00:40:51Z"
   },
   {
    "id": "4481348791",
@@ -2111,47 +2827,6 @@
      "messages": 1,
      "last_message": "2026-12-18T06:57:57Z",
      "sig": "379a0fedec49a73b"
-    }
-   ]
-  },
-  {
-   "id": "4489436712",
-   "url": "https://www.linkedin.com/jobs/view/4489436712/",
-   "title": "Senior Product Designer",
-   "company": "Nexthink",
-   "location": "Madrid",
-   "sector": "Servicios y consultoría de TI y Desarrollo de software",
-   "first": "2026-12-18T06:36:18Z",
-   "last": "2026-12-18T06:55:40Z",
-   "count": 2,
-   "cases": [
-    "033237a6e992e8e6",
-    "977afee49563e113"
-   ],
-   "reports": [
-    {
-     "case": "261218-000566",
-     "reported": "2026-12-18T06:36:18Z",
-     "status": "recibida",
-     "decision": "",
-     "decided": "",
-     "appeal": "",
-     "appeal_result": "",
-     "messages": 1,
-     "last_message": "2026-12-18T06:36:18Z",
-     "sig": "90aaca00d57d5a45"
-    },
-    {
-     "case": "261218-000898",
-     "reported": "2026-12-18T06:55:40Z",
-     "status": "recibida",
-     "decision": "",
-     "decided": "",
-     "appeal": "",
-     "appeal_result": "",
-     "messages": 1,
-     "last_message": "2026-12-18T06:55:40Z",
-     "sig": "56d1abeb620c4f3e"
     }
    ]
   },
