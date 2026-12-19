@@ -175,7 +175,7 @@
   /* Tableta */
   @media (max-width: 899px) and (min-width: 600px) {
     .filters input { flex: 1 1 100%; }
-    .filters select { flex: 1 1 calc(33% - 8px); }
+    .filters select { flex: 1 1 calc(50% - 8px); }
   }
 
   /* Móvil */
@@ -302,6 +302,7 @@
     <select id="f-company" aria-label="Empresa"></select>
     <select id="f-sector" aria-label="Sector"></select>
     <select id="f-location" aria-label="Ubicación"></select>
+    <select id="f-state" aria-label="Estado"></select>
     <button type="button" class="btn" id="f-reset">Quitar filtros</button>
   </div>
   <p class="count" id="count" aria-live="polite">Cargando…</p>
@@ -642,7 +643,48 @@
     return Array.from(m.entries()).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], 'es'));
   }
 
+  // Estado de las denuncias (decisión de LinkedIn) y de la oferta en LinkedIn. Una oferta con
+  // varias denuncias puede estar en varios estados a la vez.
+  const STATES = [['Decisión de LinkedIn', [['recibida', 'Sin decisión'], ['respondida', 'LinkedIn ha respondido'], ['retirada', 'Oferta retirada'], ['rechazada', 'Denuncia rechazada'], ['recurso', 'Con recurso']]], ['¿Sigue en LinkedIn?', [['live-active', 'Sigue publicada'], ['said-live', 'Retirada según LinkedIn, pero sigue publicada'], ['live-closed', 'Cerrada en LinkedIn'], ['live-gone', 'Ya no está en LinkedIn'], ['live-none', 'Sin comprobar todavía']]]];
+  function jobStates(j) {
+    const s = new Set();
+    const reps = j.reports || [];
+    reps.forEach((r) => {
+      if (r.status === 'recibida') s.add('recibida');
+      if (r.status === 'respondida') s.add('respondida');
+      if (r.decision === 'retirada' || r.appeal_result === 'retirada') s.add('retirada');
+      if (r.decision === 'rechazada' && r.appeal_result !== 'retirada') s.add('rechazada');
+      if (r.appeal) s.add('recurso');
+    });
+    if (!reps.length) s.add('recibida');
+    s.add(j.live === 'active' || j.live === 'closed' || j.live === 'gone' ? 'live-' + j.live : 'live-none');
+    if (s.has('retirada') && j.live === 'active') s.add('said-live');
+    return s;
+  }
+  function fillStates() {
+    const sel = $('f-state');
+    const keep = sel.value;
+    const all = el('option', 'Todos los estados');
+    all.value = '';
+    const opts = [all];
+    STATES.forEach(([label, items]) => {
+      const g = el('optgroup');
+      g.label = label;
+      items.forEach(([v, text]) => {
+        const n = jobs.filter((j) => jobStates(j).has(v)).length;
+        const o = el('option', text + ' (' + n + ')');
+        o.value = v;
+        g.append(o);
+      });
+      opts.push(g);
+    });
+    sel.replaceChildren(...opts);
+    sel.value = keep;
+    if (sel.value !== keep) sel.value = '';
+  }
+
   function fillSelects() {
+    fillStates();
     FILTERS.forEach((f) => {
       const keep = f.sel.value;
       const opts = [el('option', f.all)];
@@ -674,6 +716,7 @@
     return jobs.filter((j) => {
       if (!showDisputed && disputed(j)) return false;
       if (q && !String(j.title || '').toLowerCase().includes(q)) return false;
+      if ($('f-state').value && !jobStates(j).has($('f-state').value)) return false;
       return FILTERS.every((f) => {
         if (f.key === except || !f.sel.value) return true;
         const v = val(j, f.key);
@@ -763,7 +806,7 @@
       return frag;
     }));
     const n = (k) => nf.format(k) + (k === 1 ? ' oferta' : ' ofertas');
-    const active = qEl.value.trim() || FILTERS.some((f) => f.sel.value);
+    const active = qEl.value.trim() || $('f-state').value || FILTERS.some((f) => f.sel.value);
     countEl.textContent = !jobs.length ? 'Todavía no hay ofertas en la lista.'
       : list.length !== jobs.length ? 'Mostrando ' + list.length + ' de ' + n(jobs.length) + '.' : 'Mostrando ' + n(jobs.length) + '.';
     $('f-reset').hidden = !active;
@@ -899,9 +942,11 @@
   qEl.addEventListener('input', render);
   $('show-disputed').addEventListener('change', render);
   FILTERS.forEach((f) => f.sel.addEventListener('change', render));
+  $('f-state').addEventListener('change', render);
   $('f-reset').addEventListener('click', () => {
     qEl.value = '';
     FILTERS.forEach((f) => { f.sel.value = ''; });
+    $('f-state').value = '';
     render();
   });
 
