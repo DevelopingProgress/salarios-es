@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T05:39:59Z",
+ "updated": "2026-12-19T06:09:59Z",
  "total": 143,
  "jobs": [
   {
@@ -974,15 +974,15 @@
    "reports": [
     {
      "case": "261218-005607",
-     "reported": "2026-12-18T10:33:09Z",
+     "reported": "2026-12-19T05:44:45Z",
      "status": "recibida",
      "decision": "",
      "decided": "",
      "appeal": "",
      "appeal_result": "",
      "messages": 1,
-     "last_message": "2026-12-18T10:33:09Z",
-     "sig": "a307d725f323c0c0"
+     "last_message": "2026-12-19T05:44:45Z",
+     "sig": "02e4b7502eef996c"
     }
    ]
   },
@@ -1002,15 +1002,15 @@
    "reports": [
     {
      "case": "261218-005595",
-     "reported": "2026-12-18T10:32:33Z",
+     "reported": "2026-12-19T05:42:17Z",
      "status": "recibida",
      "decision": "",
      "decided": "",
      "appeal": "",
      "appeal_result": "",
      "messages": 1,
-     "last_message": "2026-12-18T10:32:33Z",
-     "sig": "218eed87f792161e"
+     "last_message": "2026-12-19T05:42:17Z",
+     "sig": "7b2a0a6595f1e095"
     }
    ]
   },
@@ -3235,7 +3235,9 @@
      "last_message": "2026-12-17T17:42:03Z",
      "sig": "9680a7f564a9bf94"
     }
-   ]
+   ],
+   "live": "active",
+   "live_since": "2026-12-19T06:09:58Z"
   },
   {
    "id": "4503481222",
@@ -3263,7 +3265,9 @@
      "last_message": "2026-12-17T17:41:19Z",
      "sig": "4260abe9ef7cfe78"
     }
-   ]
+   ],
+   "live": "active",
+   "live_since": "2026-12-19T06:09:58Z"
   },
   {
    "id": "4503741252",
@@ -3291,7 +3295,9 @@
      "last_message": "2026-12-17T17:40:36Z",
      "sig": "f8ecaf33f3cfd2ef"
     }
-   ]
+   ],
+   "live": "active",
+   "live_since": "2026-12-19T06:09:58Z"
   },
   {
    "id": "4502000365",
@@ -3319,7 +3325,9 @@
      "last_message": "2026-12-17T17:33:06Z",
      "sig": "d428b8cc479459f4"
     }
-   ]
+   ],
+   "live": "active",
+   "live_since": "2026-12-19T06:09:58Z"
   },
   {
    "id": "4502447714",
@@ -3347,7 +3355,9 @@
      "last_message": "2026-12-17T17:32:26Z",
      "sig": "5cd4e9460aee1a52"
     }
-   ]
+   ],
+   "live": "active",
+   "live_since": "2026-12-19T06:09:58Z"
   },
   {
    "id": "4503468168",
