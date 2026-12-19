@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T16:10:18Z",
+ "updated": "2026-12-19T16:40:06Z",
  "total": 201,
  "jobs": [
   {
@@ -65,10 +65,10 @@
   {
    "id": "4495808371",
    "url": "https://www.linkedin.com/jobs/view/4495808371/",
-   "title": "",
-   "company": "",
-   "location": "",
-   "sector": "",
+   "title": "Inspector/a Técnico de Ascensores - Sant Cugat",
+   "company": "OCA GLOBAL",
+   "location": "Cerdanyola del Vallès",
+   "sector": "Consultoría y servicios a empresas",
    "first": "2026-12-19T15:52:37Z",
    "last": "2026-12-19T15:52:37Z",
    "count": 1,
@@ -89,9 +89,6 @@
      "sig": "2411c4a85c61053a"
     }
    ],
-   "info_err": "view 429, guest 429",
-   "info_tries": 1,
-   "info_next": "2026-12-19T16:25:15Z",
    "live": "active",
    "live_since": "2026-12-19T16:10:17Z"
   },
@@ -263,7 +260,9 @@
      "last_message": "2026-12-19T15:48:58Z",
      "sig": "8c0ee3c4b8d0aca4"
     }
-   ]
+   ],
+   "live": "active",
+   "live_since": "2026-12-19T16:40:05Z"
   },
   {
    "id": "4492941194",
@@ -291,7 +290,9 @@
      "last_message": "2026-12-19T15:47:25Z",
      "sig": "c3ca52d2cdbe3127"
     }
-   ]
+   ],
+   "live": "active",
+   "live_since": "2026-12-19T16:40:05Z"
   },
   {
    "id": "4504304985",
@@ -1505,7 +1506,9 @@
      "last_message": "2026-12-19T08:31:17Z",
      "sig": "461d4509cd45b528"
     }
-   ]
+   ],
+   "live": "active",
+   "live_since": "2026-12-19T16:40:05Z"
   },
   {
    "id": "4502953057",
