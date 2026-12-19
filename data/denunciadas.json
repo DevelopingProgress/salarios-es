@@ -1,7 +1,100 @@
 {
- "updated": "2026-12-19T12:40:11Z",
- "total": 173,
+ "updated": "2026-12-19T13:10:05Z",
+ "total": 176,
  "jobs": [
+  {
+   "id": "4493834801",
+   "url": "https://www.linkedin.com/jobs/view/4493834801/",
+   "title": "Software Engineer",
+   "company": "develop",
+   "location": "Madrid y alrededores",
+   "sector": "Servicios y consultoría de TI",
+   "first": "2026-12-19T12:51:34Z",
+   "last": "2026-12-19T12:51:34Z",
+   "count": 1,
+   "cases": [
+    "07211d1289c65351"
+   ],
+   "reports": [
+    {
+     "case": "261219-006182",
+     "reported": "2026-12-19T12:51:34Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T12:51:34Z",
+     "sig": "e7a8fd581437cae8"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-19T13:10:05Z"
+  },
+  {
+   "id": "4492513221",
+   "url": "https://www.linkedin.com/jobs/view/4492513221/",
+   "title": "Senior Software Engineer",
+   "company": "Cubic³",
+   "location": "Madrid",
+   "sector": "Desarrollo de software",
+   "first": "2026-12-19T12:49:21Z",
+   "last": "2026-12-19T12:49:21Z",
+   "count": 1,
+   "cases": [
+    "4e1f0f8c07c49763"
+   ],
+   "reports": [
+    {
+     "case": "261219-006151",
+     "reported": "2026-12-19T12:49:21Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T12:49:21Z",
+     "sig": "53328f1e90acf9a1"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-19T13:10:05Z"
+  },
+  {
+   "id": "3775660878",
+   "url": "https://www.linkedin.com/jobs/view/3775660878/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-19T12:48:33Z",
+   "last": "2026-12-19T12:48:33Z",
+   "count": 1,
+   "cases": [
+    "67bbeb4982475b7e"
+   ],
+   "reports": [
+    {
+     "case": "261219-006136",
+     "reported": "2026-12-19T12:48:33Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T12:48:33Z",
+     "sig": "d7e03187f331ebff"
+    }
+   ],
+   "info_err": "view 429, guest 429",
+   "info_tries": 1,
+   "info_next": "2026-12-19T13:25:03Z",
+   "live": "active",
+   "live_since": "2026-12-19T13:10:04Z"
+  },
   {
    "id": "4495031104",
    "url": "https://www.linkedin.com/jobs/view/4495031104/",
@@ -3407,7 +3500,9 @@
      "last_message": "2026-12-18T07:33:39Z",
      "sig": "e6818be8636d1bb0"
     }
-   ]
+   ],
+   "live": "active",
+   "live_since": "2026-12-19T13:10:05Z"
   },
   {
    "id": "4502448792",
@@ -3465,7 +3560,9 @@
      "last_message": "2026-12-18T07:32:29Z",
      "sig": "30e77e06abcea288"
     }
-   ]
+   ],
+   "live": "active",
+   "live_since": "2026-12-19T13:10:05Z"
   },
   {
    "id": "4503462373",
@@ -3493,7 +3590,9 @@
      "last_message": "2026-12-18T07:32:03Z",
      "sig": "47b74722e71c59ea"
     }
-   ]
+   ],
+   "live": "active",
+   "live_since": "2026-12-19T13:10:05Z"
   },
   {
    "id": "4501186111",
