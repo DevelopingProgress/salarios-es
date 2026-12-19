@@ -158,7 +158,7 @@
   /* Tableta */
   @media (max-width: 899px) and (min-width: 600px) {
     .filters input { flex: 1 1 100%; }
-    .filters select { flex: 1 1 calc(33% - 8px); }
+    .filters select { flex: 1 1 calc(50% - 8px); }
   }
 
   /* Móvil */
@@ -345,6 +345,7 @@
     <select id="f-company" aria-label="Company"></select>
     <select id="f-sector" aria-label="Sector"></select>
     <select id="f-location" aria-label="Location"></select>
+    <select id="f-state" aria-label="Status"></select>
     <button type="button" class="btn" id="f-reset">Clear filters</button>
   </div>
   <p class="count" id="count" aria-live="polite">Loading…</p>
@@ -411,7 +412,48 @@
     return Array.from(m.entries()).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], 'es'));
   }
 
+  // Estado de las denuncias (decisión de LinkedIn) y de la oferta en LinkedIn. Una oferta con
+  // varias denuncias puede estar en varios estados a la vez.
+  const STATES = [['LinkedIn decision', [['recibida', 'No decision yet'], ['respondida', 'LinkedIn replied'], ['retirada', 'Ad removed'], ['rechazada', 'Report rejected'], ['recurso', 'Appealed']]], ['Still on LinkedIn?', [['live-active', 'Still live'], ['said-live', 'Removed per LinkedIn, but still live'], ['live-closed', 'Closed on LinkedIn'], ['live-gone', 'No longer on LinkedIn'], ['live-none', 'Not checked yet']]]];
+  function jobStates(j) {
+    const s = new Set();
+    const reps = j.reports || [];
+    reps.forEach((r) => {
+      if (r.status === 'recibida') s.add('recibida');
+      if (r.status === 'respondida') s.add('respondida');
+      if (r.decision === 'retirada' || r.appeal_result === 'retirada') s.add('retirada');
+      if (r.decision === 'rechazada' && r.appeal_result !== 'retirada') s.add('rechazada');
+      if (r.appeal) s.add('recurso');
+    });
+    if (!reps.length) s.add('recibida');
+    s.add(j.live === 'active' || j.live === 'closed' || j.live === 'gone' ? 'live-' + j.live : 'live-none');
+    if (s.has('retirada') && j.live === 'active') s.add('said-live');
+    return s;
+  }
+  function fillStates() {
+    const sel = $('f-state');
+    const keep = sel.value;
+    const all = el('option', 'All statuses');
+    all.value = '';
+    const opts = [all];
+    STATES.forEach(([label, items]) => {
+      const g = el('optgroup');
+      g.label = label;
+      items.forEach(([v, text]) => {
+        const n = jobs.filter((j) => jobStates(j).has(v)).length;
+        const o = el('option', text + ' (' + n + ')');
+        o.value = v;
+        g.append(o);
+      });
+      opts.push(g);
+    });
+    sel.replaceChildren(...opts);
+    sel.value = keep;
+    if (sel.value !== keep) sel.value = '';
+  }
+
   function fillSelects() {
+    fillStates();
     FILTERS.forEach((f) => {
       const keep = f.sel.value;
       const opts = [el('option', f.all)];
@@ -444,6 +486,7 @@
       if (!showDisputed && disputed(j)) return false;
       if (q && !String(j.title || '').toLowerCase().includes(q) &&
         !(j.reports || []).some((r) => String(r.case || '').toLowerCase().includes(q))) return false;
+      if ($('f-state').value && !jobStates(j).has($('f-state').value)) return false;
       return FILTERS.every((f) => {
         if (f.key === except || !f.sel.value) return true;
         const v = val(j, f.key);
@@ -533,7 +576,7 @@
       return frag;
     }));
     const n = (k) => nf.format(k) + (k === 1 ? ' ad' : ' ads');
-    const active = qEl.value.trim() || FILTERS.some((f) => f.sel.value);
+    const active = qEl.value.trim() || $('f-state').value || FILTERS.some((f) => f.sel.value);
     countEl.textContent = !jobs.length ? 'There are no ads in the list yet.'
       : list.length !== jobs.length ? 'Showing ' + list.length + ' of ' + n(jobs.length) + '.' : 'Showing ' + n(jobs.length) + '.';
     $('f-reset').hidden = !active;
@@ -678,9 +721,11 @@
   }
   qEl.addEventListener('input', render);
   FILTERS.forEach((f) => f.sel.addEventListener('change', render));
+  $('f-state').addEventListener('change', render);
   $('f-reset').addEventListener('click', () => {
     qEl.value = '';
     FILTERS.forEach((f) => { f.sel.value = ''; });
+    $('f-state').value = '';
     render();
   });
 
