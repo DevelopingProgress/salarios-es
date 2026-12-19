@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T05:09:57Z",
+ "updated": "2026-12-19T05:39:59Z",
  "total": 143,
  "jobs": [
   {
@@ -1030,15 +1030,15 @@
    "reports": [
     {
      "case": "261218-005583",
-     "reported": "2026-12-18T10:31:53Z",
+     "reported": "2026-12-19T05:39:34Z",
      "status": "recibida",
      "decision": "",
      "decided": "",
      "appeal": "",
      "appeal_result": "",
      "messages": 1,
-     "last_message": "2026-12-18T10:31:53Z",
-     "sig": "3e191e59bd07d736"
+     "last_message": "2026-12-19T05:39:34Z",
+     "sig": "9d5f7951926ebef3"
     }
    ]
   },
@@ -2530,10 +2530,10 @@
   {
    "id": "4503462373",
    "url": "https://www.linkedin.com/jobs/view/4503462373/",
-   "title": "",
-   "company": "",
-   "location": "",
-   "sector": "",
+   "title": "MLOps Engineer - LLM Inference Optimisation",
+   "company": "European Tech Recruit",
+   "location": "Zaragoza",
+   "sector": "Dotación y selección de personal",
    "first": "2026-12-18T07:32:03Z",
    "last": "2026-12-18T07:32:03Z",
    "count": 1,
@@ -2553,10 +2553,7 @@
      "last_message": "2026-12-18T07:32:03Z",
      "sig": "47b74722e71c59ea"
     }
-   ],
-   "info_err": "view 429, guest 429",
-   "info_tries": 6,
-   "info_next": "2026-12-19T05:10:45Z"
+   ]
   },
   {
    "id": "4501186111",
@@ -3058,7 +3055,9 @@
      "last_message": "2026-12-17T22:31:42Z",
      "sig": "a867967695c23573"
     }
-   ]
+   ],
+   "live": "active",
+   "live_since": "2026-12-19T05:39:58Z"
   },
   {
    "id": "4503704426",
@@ -3086,7 +3085,9 @@
      "last_message": "2026-12-17T22:28:23Z",
      "sig": "d31fafa69910d5a9"
     }
-   ]
+   ],
+   "live": "active",
+   "live_since": "2026-12-19T05:39:58Z"
   },
   {
    "id": "4442548596",
@@ -3114,7 +3115,9 @@
      "last_message": "2026-12-17T22:25:30Z",
      "sig": "fdb17a1fdc460c82"
     }
-   ]
+   ],
+   "live": "active",
+   "live_since": "2026-12-19T05:39:58Z"
   },
   {
    "id": "4447140427",
@@ -3142,7 +3145,9 @@
      "last_message": "2026-12-17T22:24:26Z",
      "sig": "3b7629c689592d38"
     }
-   ]
+   ],
+   "live": "active",
+   "live_since": "2026-12-19T05:39:58Z"
   },
   {
    "id": "4495284675",
@@ -3170,7 +3175,9 @@
      "last_message": "2026-12-17T18:58:17Z",
      "sig": "05aae9d387eb810c"
     }
-   ]
+   ],
+   "live": "active",
+   "live_since": "2026-12-19T05:39:59Z"
   },
   {
    "id": "4503702831",
@@ -3198,7 +3205,9 @@
      "last_message": "2026-12-17T17:42:41Z",
      "sig": "dabbf2d443003b73"
     }
-   ]
+   ],
+   "live": "active",
+   "live_since": "2026-12-19T05:39:59Z"
   },
   {
    "id": "4502417851",
