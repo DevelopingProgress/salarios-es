@@ -117,6 +117,7 @@
     border: 1px solid var(--border); color: var(--text); font-variant-numeric: tabular-nums; }
   a.vb:hover, a.vb:focus-visible { border-color: var(--accent); background: var(--accent-soft); }
   tr.disputed td { opacity: .6; }
+  .arch { font-size: 13px; font-weight: 600; white-space: nowrap; }
   .badge { display: inline-block; font-size: 12px; font-weight: 700; color: var(--warn); background: var(--warn-soft);
     border-radius: 999px; padding: 0 8px; margin-left: 6px; }
   .badge.off { color: var(--muted); background: var(--border); margin: 4px 0 0; }
@@ -789,6 +790,12 @@
       if (disputed(j)) td.append(el('span', 'en duda', 'badge'));
       if (j.company) { td.append(el('br'), el('span', j.company, 'company')); }
       liveBadge(td, j);
+      if (j.archive) {
+        const ar = el('a', 'Archivo', 'arch');
+        ar.href = 'archivo.html?id=' + encodeURIComponent(j.id) + '';
+        ar.title = 'Copia de la oferta guardada al denunciarla';
+        td.append(' ', ar);
+      }
       const d = new Date(j.last);
       tr.append(
         td,

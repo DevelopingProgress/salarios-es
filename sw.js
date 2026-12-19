@@ -1,8 +1,8 @@
 // Service worker mínimo para poder instalar la web como aplicación (PWA).
 // Siempre intenta la red primero, para que la lista esté al día; la copia guardada
 // solo se usa si no hay conexión.
-const CACHE = 'salarios-es-v2';
-const SHELL = ['./', 'index.html', 'caso.html', 'manifest.webmanifest', 'stats-config.js',
+const CACHE = 'salarios-es-v3';
+const SHELL = ['./', 'index.html', 'caso.html', 'archivo.html', 'manifest.webmanifest', 'stats-config.js',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png'];
 
 self.addEventListener('install', (e) => {

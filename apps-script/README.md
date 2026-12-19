@@ -60,3 +60,24 @@ where you can see the clicks with their dates.
 
 When you change `Code.gs` later, use **Deploy → Manage deployments → Edit → New version** so the
 URL stays the same.
+
+## Archivo de las ofertas
+
+Each reported job ad gets a saved copy in `data/archivo/<job id>.json` (title, company, location,
+the salary LinkedIn showed, if any, and the full description), so the evidence stays even if the
+company or LinkedIn deletes the ad. `archivo.html?id=<job id>` shows it, and both list pages link
+to it as **Archivo** / **Archive**. There are two sources:
+
+- **The userscript (2.4.0+)**: when it fills in the report form it copies the ad as the reporter
+  sees it and sends it to this web app (`doPost`, `ev: 'archive'`). Nothing about the reporter is
+  sent. The copy waits in the sheet tab **archivo** of the *Salario Claro – ¡Me uno!* spreadsheet
+  and is published only when LinkedIn confirms by email a report of that ad made between 10 minutes
+  before and 2 days after the copy arrived; the case number is stored with it. Copies without a
+  confirmed report are deleted after 3 days. The first published copy is kept.
+- **LinkedIn's public page**: if no copy came from the userscript, the first availability check
+  (see above) saves the public version of the ad instead. A later userscript copy only replaces it
+  if it was made earlier.
+
+After pasting the new `Code.gs`: **Deploy → Manage deployments → Edit → New version**, so the
+web app accepts the copies at the same URL. No new permissions are needed. Old reports get a copy
+from LinkedIn over the next day, for ads that are still online.
