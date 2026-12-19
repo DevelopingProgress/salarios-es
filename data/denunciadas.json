@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T08:10:01Z",
+ "updated": "2026-12-19T08:11:24Z",
  "total": 143,
  "jobs": [
   {
@@ -935,8 +935,8 @@
    "company": "LUZA Group",
    "location": "Madrid",
    "sector": "Servicios de ingeniería",
-   "first": "2026-12-18T10:34:22Z",
-   "last": "2026-12-18T10:34:22Z",
+   "first": "2026-12-18T10:34:00Z",
+   "last": "2026-12-18T10:34:00Z",
    "count": 1,
    "cases": [
     "44ccd167d97ae729"
@@ -944,7 +944,7 @@
    "reports": [
     {
      "case": "261218-005637",
-     "reported": "2026-12-19T07:11:08Z",
+     "reported": "2026-12-18T10:34:00Z",
      "status": "recibida",
      "decision": "",
      "decided": "",
@@ -965,8 +965,8 @@
    "company": "Drees & Sommer España",
    "location": "Málaga",
    "sector": "Bienes inmuebles",
-   "first": "2026-12-18T10:33:09Z",
-   "last": "2026-12-18T10:33:09Z",
+   "first": "2026-12-18T10:33:00Z",
+   "last": "2026-12-18T10:33:00Z",
    "count": 1,
    "cases": [
     "f4bde730fc69d195"
@@ -974,17 +974,19 @@
    "reports": [
     {
      "case": "261218-005607",
-     "reported": "2026-12-19T05:44:45Z",
-     "status": "recibida",
-     "decision": "",
-     "decided": "",
+     "reported": "2026-12-18T10:33:00Z",
+     "status": "resuelta",
+     "decision": "retirada",
+     "decided": "2026-12-19T05:44:45Z",
      "appeal": "",
      "appeal_result": "",
      "messages": 1,
      "last_message": "2026-12-19T05:44:45Z",
-     "sig": "02e4b7502eef996c"
+     "sig": "0dc8ea76e6fdd50c"
     }
-   ]
+   ],
+   "live": "active",
+   "live_since": "2026-12-19T08:11:23Z"
   },
   {
    "id": "4503475422",
@@ -993,8 +995,8 @@
    "company": "Collective.work",
    "location": "Madrid",
    "sector": "Desarrollo de software",
-   "first": "2026-12-18T10:32:33Z",
-   "last": "2026-12-18T10:32:33Z",
+   "first": "2026-12-18T10:32:00Z",
+   "last": "2026-12-18T10:32:00Z",
    "count": 1,
    "cases": [
     "bcb6e39481ccc63b"
@@ -1002,45 +1004,19 @@
    "reports": [
     {
      "case": "261218-005595",
-     "reported": "2026-12-19T05:42:17Z",
-     "status": "recibida",
-     "decision": "",
-     "decided": "",
+     "reported": "2026-12-18T10:32:00Z",
+     "status": "resuelta",
+     "decision": "retirada",
+     "decided": "2026-12-19T05:42:17Z",
      "appeal": "",
      "appeal_result": "",
      "messages": 1,
      "last_message": "2026-12-19T05:42:17Z",
-     "sig": "7b2a0a6595f1e095"
+     "sig": "079d99c5f4ed5625"
     }
-   ]
-  },
-  {
-   "id": "4459505992",
-   "url": "https://www.linkedin.com/jobs/view/4459505992/",
-   "title": "Recruiter - Áreas Corporativas",
-   "company": "Deloitte",
-   "location": "Madrid",
-   "sector": "Consultoría y servicios a empresas",
-   "first": "2026-12-18T10:31:53Z",
-   "last": "2026-12-18T10:31:53Z",
-   "count": 1,
-   "cases": [
-    "de77692ec80b5f3f"
    ],
-   "reports": [
-    {
-     "case": "261218-005583",
-     "reported": "2026-12-19T05:39:34Z",
-     "status": "recibida",
-     "decision": "",
-     "decided": "",
-     "appeal": "",
-     "appeal_result": "",
-     "messages": 1,
-     "last_message": "2026-12-19T05:39:34Z",
-     "sig": "9d5f7951926ebef3"
-    }
-   ]
+   "live": "active",
+   "live_since": "2026-12-19T08:11:23Z"
   },
   {
    "id": "4502052990",
@@ -1071,6 +1047,34 @@
    ],
    "live": "active",
    "live_since": "2026-12-18T22:10:07Z"
+  },
+  {
+   "id": "4459505992",
+   "url": "https://www.linkedin.com/jobs/view/4459505992/",
+   "title": "Recruiter - Áreas Corporativas",
+   "company": "Deloitte",
+   "location": "Madrid",
+   "sector": "Consultoría y servicios a empresas",
+   "first": "2026-12-18T10:31:00Z",
+   "last": "2026-12-18T10:31:00Z",
+   "count": 1,
+   "cases": [
+    "de77692ec80b5f3f"
+   ],
+   "reports": [
+    {
+     "case": "261218-005583",
+     "reported": "2026-12-18T10:31:00Z",
+     "status": "resuelta",
+     "decision": "retirada",
+     "decided": "2026-12-19T05:39:34Z",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T05:39:34Z",
+     "sig": "45b61d571d0c1cf2"
+    }
+   ]
   },
   {
    "id": "4449395484",
@@ -4164,7 +4168,9 @@
      "last_message": "2026-12-17T01:05:44Z",
      "sig": "ac6ff4a6b47c1c6b"
     }
-   ]
+   ],
+   "live": "active",
+   "live_since": "2026-12-19T08:11:24Z"
   },
   {
    "id": "4501156108",
@@ -4192,7 +4198,9 @@
      "last_message": "2026-12-17T01:04:25Z",
      "sig": "736ffdefe5b5d91d"
     }
-   ]
+   ],
+   "live": "active",
+   "live_since": "2026-12-19T08:11:24Z"
   },
   {
    "id": "4503212501",
@@ -4220,7 +4228,9 @@
      "last_message": "2026-12-17T00:58:03Z",
      "sig": "0c5c76236a9da9ae"
     }
-   ]
+   ],
+   "live": "active",
+   "live_since": "2026-12-19T08:11:24Z"
   },
   {
    "id": "4503231287",
