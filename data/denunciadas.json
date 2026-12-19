@@ -1,7 +1,298 @@
 {
- "updated": "2026-12-19T15:40:05Z",
- "total": 191,
+ "updated": "2026-12-19T16:10:18Z",
+ "total": 201,
  "jobs": [
+  {
+   "id": "4501142592",
+   "url": "https://www.linkedin.com/jobs/view/4501142592/",
+   "title": "Técnico Comercial Sistemas de Precisión con Inglés",
+   "company": "Claire Joster | People first",
+   "location": "Durango",
+   "sector": "Industria manufacturera",
+   "first": "2026-12-19T15:54:09Z",
+   "last": "2026-12-19T15:54:09Z",
+   "count": 1,
+   "cases": [
+    "5bc647a788e5bddb"
+   ],
+   "reports": [
+    {
+     "case": "261219-009487",
+     "reported": "2026-12-19T15:54:09Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T15:54:09Z",
+     "sig": "efd9ab78ddf26ca3"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-19T16:10:17Z"
+  },
+  {
+   "id": "4495845256",
+   "url": "https://www.linkedin.com/jobs/view/4495845256/",
+   "title": "Senior Solutions Engineer",
+   "company": "OneTrust",
+   "location": "Madrid",
+   "sector": "Desarrollo de software",
+   "first": "2026-12-19T15:53:30Z",
+   "last": "2026-12-19T15:53:30Z",
+   "count": 1,
+   "cases": [
+    "53df9036948c3435"
+   ],
+   "reports": [
+    {
+     "case": "261219-009477",
+     "reported": "2026-12-19T15:53:30Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T15:53:30Z",
+     "sig": "1146e63d01bffef9"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-19T16:10:17Z"
+  },
+  {
+   "id": "4495808371",
+   "url": "https://www.linkedin.com/jobs/view/4495808371/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-19T15:52:37Z",
+   "last": "2026-12-19T15:52:37Z",
+   "count": 1,
+   "cases": [
+    "758d730e7abc53f6"
+   ],
+   "reports": [
+    {
+     "case": "261219-009467",
+     "reported": "2026-12-19T15:52:37Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T15:52:37Z",
+     "sig": "2411c4a85c61053a"
+    }
+   ],
+   "info_err": "view 429, guest 429",
+   "info_tries": 1,
+   "info_next": "2026-12-19T16:25:15Z",
+   "live": "active",
+   "live_since": "2026-12-19T16:10:17Z"
+  },
+  {
+   "id": "4495599680",
+   "url": "https://www.linkedin.com/jobs/view/4495599680/",
+   "title": "Consultor/a Comercial B2B Junior",
+   "company": "OCA GLOBAL",
+   "location": "Las Palmas de Gran Canaria",
+   "sector": "Consultoría y servicios a empresas",
+   "first": "2026-12-19T15:52:00Z",
+   "last": "2026-12-19T15:52:00Z",
+   "count": 1,
+   "cases": [
+    "4db943ab50b8bcde"
+   ],
+   "reports": [
+    {
+     "case": "261219-009453",
+     "reported": "2026-12-19T15:52:00Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T15:52:00Z",
+     "sig": "9203efd527a1e3da"
+    }
+   ]
+  },
+  {
+   "id": "4495525555",
+   "url": "https://www.linkedin.com/jobs/view/4495525555/",
+   "title": "Responsable de Proyectos de Alta Tensión - Wind",
+   "company": "RES",
+   "location": "Albacete",
+   "sector": "Servicios para energías renovables",
+   "first": "2026-12-19T15:51:23Z",
+   "last": "2026-12-19T15:51:23Z",
+   "count": 1,
+   "cases": [
+    "069aaf01ca8fd4a5"
+   ],
+   "reports": [
+    {
+     "case": "261219-009441",
+     "reported": "2026-12-19T15:51:23Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T15:51:23Z",
+     "sig": "f177050bcdad43e0"
+    }
+   ]
+  },
+  {
+   "id": "4495090823",
+   "url": "https://www.linkedin.com/jobs/view/4495090823/",
+   "title": "Sales Representative",
+   "company": "Europastry",
+   "location": "Madrid",
+   "sector": "Servicios de alimentos y bebidas",
+   "first": "2026-12-19T15:50:45Z",
+   "last": "2026-12-19T15:50:45Z",
+   "count": 1,
+   "cases": [
+    "8f60cdf9f0569680"
+   ],
+   "reports": [
+    {
+     "case": "261219-009427",
+     "reported": "2026-12-19T15:50:45Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T15:50:45Z",
+     "sig": "f890c866cb05c5ce"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-19T16:10:18Z"
+  },
+  {
+   "id": "4493853248",
+   "url": "https://www.linkedin.com/jobs/view/4493853248/",
+   "title": "Senior Backend Engineer",
+   "company": "Trading 212",
+   "location": "Barcelona",
+   "sector": "Servicios financieros",
+   "first": "2026-12-19T15:50:07Z",
+   "last": "2026-12-19T15:50:07Z",
+   "count": 1,
+   "cases": [
+    "a0b023775916cffc"
+   ],
+   "reports": [
+    {
+     "case": "261219-009420",
+     "reported": "2026-12-19T15:50:07Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T15:50:07Z",
+     "sig": "5bbfce185b93df2f"
+    }
+   ]
+  },
+  {
+   "id": "4493842305",
+   "url": "https://www.linkedin.com/jobs/view/4493842305/",
+   "title": "VIE - Purchasing Barcelona",
+   "company": "OPmobility",
+   "location": "Teià",
+   "sector": "Fabricación de vehículos de motor y Fabricación de productos de plástico",
+   "first": "2026-12-19T15:49:29Z",
+   "last": "2026-12-19T15:49:29Z",
+   "count": 1,
+   "cases": [
+    "d64a20cf6481c8fd"
+   ],
+   "reports": [
+    {
+     "case": "261219-009398",
+     "reported": "2026-12-19T15:49:29Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T15:49:29Z",
+     "sig": "9d542d569d8195fc"
+    }
+   ]
+  },
+  {
+   "id": "4493828703",
+   "url": "https://www.linkedin.com/jobs/view/4493828703/",
+   "title": "Paid Media Specialist",
+   "company": "Puente Romano Marbella",
+   "location": "Marbella",
+   "sector": "Hostelería",
+   "first": "2026-12-19T15:48:58Z",
+   "last": "2026-12-19T15:48:58Z",
+   "count": 1,
+   "cases": [
+    "80ad6c3cf8a8a187"
+   ],
+   "reports": [
+    {
+     "case": "261219-009387",
+     "reported": "2026-12-19T15:48:58Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T15:48:58Z",
+     "sig": "8c0ee3c4b8d0aca4"
+    }
+   ]
+  },
+  {
+   "id": "4492941194",
+   "url": "https://www.linkedin.com/jobs/view/4492941194/",
+   "title": "Retail Consultant",
+   "company": "aRetail",
+   "location": "Valencia/València",
+   "sector": "Bienes inmuebles",
+   "first": "2026-12-19T15:47:25Z",
+   "last": "2026-12-19T15:47:25Z",
+   "count": 1,
+   "cases": [
+    "1a93695bd40e3241"
+   ],
+   "reports": [
+    {
+     "case": "261219-009366",
+     "reported": "2026-12-19T15:47:25Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T15:47:25Z",
+     "sig": "c3ca52d2cdbe3127"
+    }
+   ]
+  },
   {
    "id": "4504304985",
    "url": "https://www.linkedin.com/jobs/view/4504304985/",
