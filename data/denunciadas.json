@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T07:10:08Z",
+ "updated": "2026-12-19T07:39:59Z",
  "total": 143,
  "jobs": [
   {
@@ -944,15 +944,15 @@
    "reports": [
     {
      "case": "261218-005637",
-     "reported": "2026-12-18T10:34:22Z",
+     "reported": "2026-12-19T07:11:08Z",
      "status": "recibida",
      "decision": "",
      "decided": "",
      "appeal": "",
      "appeal_result": "",
      "messages": 1,
-     "last_message": "2026-12-18T10:34:22Z",
-     "sig": "2b8fb7ed50bef810"
+     "last_message": "2026-12-19T07:11:08Z",
+     "sig": "f2e05d71d8b64106"
     }
    ],
    "live": "active",
@@ -3804,7 +3804,9 @@
      "last_message": "2026-12-17T11:17:27Z",
      "sig": "ee307d4693a553c0"
     }
-   ]
+   ],
+   "live": "active",
+   "live_since": "2026-12-19T07:39:58Z"
   },
   {
    "id": "4478906682",
@@ -3832,7 +3834,9 @@
      "last_message": "2026-12-17T11:16:31Z",
      "sig": "61d5cab03d72680f"
     }
-   ]
+   ],
+   "live": "active",
+   "live_since": "2026-12-19T07:39:58Z"
   },
   {
    "id": "4501160360",
@@ -3860,7 +3864,9 @@
      "last_message": "2026-12-17T11:15:26Z",
      "sig": "622fbfcfe20b08a3"
     }
-   ]
+   ],
+   "live": "active",
+   "live_since": "2026-12-19T07:39:58Z"
   },
   {
    "id": "4501163664",
