@@ -1,7 +1,353 @@
 {
- "updated": "2026-12-19T13:40:13Z",
- "total": 176,
+ "updated": "2026-12-19T14:10:10Z",
+ "total": 188,
  "jobs": [
+  {
+   "id": "4491625097",
+   "url": "https://www.linkedin.com/jobs/view/4491625097/",
+   "title": "Especialista de producto – Terapia Ocupacional",
+   "company": "Ianus Legrand",
+   "location": "Valencia/València",
+   "sector": "Fabricación de equipo médico, Servicios de bienestar y mantenimiento físico y Salud y servicios sociales",
+   "first": "2026-12-19T13:56:24Z",
+   "last": "2026-12-19T13:56:24Z",
+   "count": 1,
+   "cases": [
+    "e45f3c393750ffee"
+   ],
+   "reports": [
+    {
+     "case": "261219-007356",
+     "reported": "2026-12-19T13:56:24Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T13:56:24Z",
+     "sig": "2887bd4bf0a5ff7f"
+    }
+   ]
+  },
+  {
+   "id": "4488019229",
+   "url": "https://www.linkedin.com/jobs/view/4488019229/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-19T13:55:43Z",
+   "last": "2026-12-19T13:55:43Z",
+   "count": 1,
+   "cases": [
+    "dfe936ae3a4090e4"
+   ],
+   "reports": [
+    {
+     "case": "261219-007345",
+     "reported": "2026-12-19T13:55:43Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T13:55:43Z",
+     "sig": "3c461ee6f69f7849"
+    }
+   ],
+   "info_err": "view 429, guest 429",
+   "info_tries": 1,
+   "info_next": "2026-12-19T14:25:09Z",
+   "live": "active",
+   "live_since": "2026-12-19T14:10:10Z"
+  },
+  {
+   "id": "4487687333",
+   "url": "https://www.linkedin.com/jobs/view/4487687333/",
+   "title": "Head of AdTech Solutions Engineering",
+   "company": "Opera",
+   "location": "Barcelona",
+   "sector": "Tecnología, información y medios de comunicación",
+   "first": "2026-12-19T13:54:57Z",
+   "last": "2026-12-19T13:54:57Z",
+   "count": 1,
+   "cases": [
+    "388d2603594b0504"
+   ],
+   "reports": [
+    {
+     "case": "261219-007327",
+     "reported": "2026-12-19T13:54:57Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T13:54:57Z",
+     "sig": "eae310bec99ce359"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-19T14:10:10Z"
+  },
+  {
+   "id": "4487350834",
+   "url": "https://www.linkedin.com/jobs/view/4487350834/",
+   "title": "Business Developer France - Account Growth France 🇫🇷",
+   "company": "Qonto",
+   "location": "Barcelona",
+   "sector": "Servicios financieros",
+   "first": "2026-12-19T13:53:23Z",
+   "last": "2026-12-19T13:53:23Z",
+   "count": 1,
+   "cases": [
+    "7d9a46a602c6f177"
+   ],
+   "reports": [
+    {
+     "case": "261219-007308",
+     "reported": "2026-12-19T13:53:23Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T13:53:23Z",
+     "sig": "4a67a92a2c0f0070"
+    }
+   ]
+  },
+  {
+   "id": "4502537033",
+   "url": "https://www.linkedin.com/jobs/view/4502537033/",
+   "title": "GESTOR/A COMERCIAL OFICINA DE HUELVA",
+   "company": "Eurocaja Rural",
+   "location": "Huelva",
+   "sector": "Banca y Servicios financieros",
+   "first": "2026-12-19T13:52:41Z",
+   "last": "2026-12-19T13:52:41Z",
+   "count": 1,
+   "cases": [
+    "858ebec5c049a83f"
+   ],
+   "reports": [
+    {
+     "case": "261219-007295",
+     "reported": "2026-12-19T13:52:41Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T13:52:41Z",
+     "sig": "314b5695c67463b4"
+    }
+   ]
+  },
+  {
+   "id": "4486244931",
+   "url": "https://www.linkedin.com/jobs/view/4486244931/",
+   "title": "Flowable (or other BPM's) Software Engineer - Hybrid Madrid",
+   "company": "UST",
+   "location": "Madrid",
+   "sector": "Servicios y consultoría de TI",
+   "first": "2026-12-19T13:52:02Z",
+   "last": "2026-12-19T13:52:02Z",
+   "count": 1,
+   "cases": [
+    "9e176576a01f1cc2"
+   ],
+   "reports": [
+    {
+     "case": "261219-007286",
+     "reported": "2026-12-19T13:52:02Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T13:52:02Z",
+     "sig": "4aa3cb06343e3d66"
+    }
+   ]
+  },
+  {
+   "id": "4485016045",
+   "url": "https://www.linkedin.com/jobs/view/4485016045/",
+   "title": "Underwriting Operations Technician Digital - Italian and English Speaking (FTC 12 months)",
+   "company": "Chubb",
+   "location": "Madrid",
+   "sector": "Seguros",
+   "first": "2026-12-19T13:51:20Z",
+   "last": "2026-12-19T13:51:20Z",
+   "count": 1,
+   "cases": [
+    "8ed81667b8a7bf51"
+   ],
+   "reports": [
+    {
+     "case": "261219-007273",
+     "reported": "2026-12-19T13:51:20Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T13:51:20Z",
+     "sig": "d40dd080a78abb67"
+    }
+   ]
+  },
+  {
+   "id": "4485014118",
+   "url": "https://www.linkedin.com/jobs/view/4485014118/",
+   "title": "Underwriting Operations Technician Digital- French & English Speaking (FTC 12 months)",
+   "company": "Chubb",
+   "location": "Madrid",
+   "sector": "Seguros",
+   "first": "2026-12-19T13:50:31Z",
+   "last": "2026-12-19T13:50:31Z",
+   "count": 1,
+   "cases": [
+    "dc18b4afb6e5da11"
+   ],
+   "reports": [
+    {
+     "case": "261219-007261",
+     "reported": "2026-12-19T13:50:31Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T13:50:31Z",
+     "sig": "ce3b6fd02d3ef5f6"
+    }
+   ]
+  },
+  {
+   "id": "4476690359",
+   "url": "https://www.linkedin.com/jobs/view/4476690359/",
+   "title": "Internado Rotatorio - AniCura Lauro Hospital Veterinari",
+   "company": "AniCura",
+   "location": "Granollers",
+   "sector": "Servicios veterinarios",
+   "first": "2026-12-19T13:49:36Z",
+   "last": "2026-12-19T13:49:36Z",
+   "count": 1,
+   "cases": [
+    "ac7194a9943dd720"
+   ],
+   "reports": [
+    {
+     "case": "261219-007239",
+     "reported": "2026-12-19T13:49:36Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T13:49:36Z",
+     "sig": "6fed1ec70f420a84"
+    }
+   ]
+  },
+  {
+   "id": "4476675964",
+   "url": "https://www.linkedin.com/jobs/view/4476675964/",
+   "title": "ATV - AniCura Indautxu Hospital Veterinario",
+   "company": "AniCura",
+   "location": "Bilbao",
+   "sector": "Servicios veterinarios",
+   "first": "2026-12-19T13:48:57Z",
+   "last": "2026-12-19T13:48:57Z",
+   "count": 1,
+   "cases": [
+    "3026b3fccc49a1a1"
+   ],
+   "reports": [
+    {
+     "case": "261219-007220",
+     "reported": "2026-12-19T13:48:57Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T13:48:57Z",
+     "sig": "ce1c1d073ee68bbc"
+    }
+   ]
+  },
+  {
+   "id": "4503994717",
+   "url": "https://www.linkedin.com/jobs/view/4503994717/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-19T13:48:43Z",
+   "last": "2026-12-19T13:48:43Z",
+   "count": 1,
+   "cases": [
+    "f2c9d7e2e8d873b7"
+   ],
+   "reports": [
+    {
+     "case": "261219-007216",
+     "reported": "2026-12-19T13:48:43Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T13:48:43Z",
+     "sig": "03b2eea411206105"
+    }
+   ],
+   "info_err": "view 429, guest 429",
+   "info_tries": 1,
+   "info_next": "2026-12-19T14:25:04Z"
+  },
+  {
+   "id": "4487741822",
+   "url": "https://www.linkedin.com/jobs/view/4487741822/",
+   "title": "Sr Regional Marketing Manager, Spain and Italy",
+   "company": "Proofpoint",
+   "location": "Madrid",
+   "sector": "Seguridad de redes y sistemas informáticos y Desarrollo de software",
+   "first": "2026-12-19T13:47:57Z",
+   "last": "2026-12-19T13:47:57Z",
+   "count": 1,
+   "cases": [
+    "711b5ea44b76de90"
+   ],
+   "reports": [
+    {
+     "case": "261219-007201",
+     "reported": "2026-12-19T13:47:57Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T13:47:57Z",
+     "sig": "459b6b4cf0fbe271"
+    }
+   ]
+  },
   {
    "id": "4493834801",
    "url": "https://www.linkedin.com/jobs/view/4493834801/",
