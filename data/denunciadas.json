@@ -1,7 +1,409 @@
 {
- "updated": "2026-12-19T11:10:01Z",
- "total": 155,
+ "updated": "2026-12-19T11:40:13Z",
+ "total": 169,
  "jobs": [
+  {
+   "id": "4502038482",
+   "url": "https://www.linkedin.com/jobs/view/4502038482/",
+   "title": "Service Project Manager",
+   "company": "Vanderlande",
+   "location": "Barcelona",
+   "sector": "Fabricación de maquinaria de automatización y Fabricación de maquinaria industrial",
+   "first": "2026-12-19T11:32:47Z",
+   "last": "2026-12-19T11:32:47Z",
+   "count": 1,
+   "cases": [
+    "31322af65e84d7d7"
+   ],
+   "reports": [
+    {
+     "case": "261219-004949",
+     "reported": "2026-12-19T11:32:47Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:32:47Z",
+     "sig": "fe98b44e11f0fd30"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-19T11:40:12Z"
+  },
+  {
+   "id": "4489005714",
+   "url": "https://www.linkedin.com/jobs/view/4489005714/",
+   "title": "Senior Software Engineer .NET SDK - Language Clients",
+   "company": "ClickHouse",
+   "location": "Madrid",
+   "sector": "Desarrollo de software",
+   "first": "2026-12-19T11:27:26Z",
+   "last": "2026-12-19T11:27:26Z",
+   "count": 1,
+   "cases": [
+    "c2b6ce542a65d833"
+   ],
+   "reports": [
+    {
+     "case": "261219-004885",
+     "reported": "2026-12-19T11:27:26Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:27:26Z",
+     "sig": "240a54c95263bfec"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-19T11:40:12Z"
+  },
+  {
+   "id": "4501124615",
+   "url": "https://www.linkedin.com/jobs/view/4501124615/",
+   "title": "Software Engineer - A400M Mission Planning Systems",
+   "company": "Airbus Defence and Space",
+   "location": "Getafe",
+   "sector": "Fabricación de productos de defensa y espacio",
+   "first": "2026-12-19T11:26:30Z",
+   "last": "2026-12-19T11:26:30Z",
+   "count": 1,
+   "cases": [
+    "a8dff383eaa7c587"
+   ],
+   "reports": [
+    {
+     "case": "261219-004874",
+     "reported": "2026-12-19T11:26:30Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:26:30Z",
+     "sig": "fa44eea320773a12"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-19T11:40:12Z"
+  },
+  {
+   "id": "4502490093",
+   "url": "https://www.linkedin.com/jobs/view/4502490093/",
+   "title": "Data Science and AI Expert",
+   "company": "Vall d’Hebron Institute of Research (VHIR) - Vall d'Hebron Institut de Recerca",
+   "location": "Barcelona",
+   "sector": "Servicios de investigación",
+   "first": "2026-12-19T11:25:19Z",
+   "last": "2026-12-19T11:25:19Z",
+   "count": 1,
+   "cases": [
+    "db05c44ba4ea27c2"
+   ],
+   "reports": [
+    {
+     "case": "261219-004859",
+     "reported": "2026-12-19T11:25:19Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:25:19Z",
+     "sig": "e7887442df47ee49"
+    }
+   ]
+  },
+  {
+   "id": "4501684296",
+   "url": "https://www.linkedin.com/jobs/view/4501684296/",
+   "title": "Senior Software Engineer",
+   "company": "Board",
+   "location": "Madrid",
+   "sector": "Servicios inalámbricos, Telecomunicaciones y Fabricación de equipos de comunicaciones",
+   "first": "2026-12-19T11:24:48Z",
+   "last": "2026-12-19T11:24:48Z",
+   "count": 1,
+   "cases": [
+    "78ae5543cac18a03"
+   ],
+   "reports": [
+    {
+     "case": "261219-004852",
+     "reported": "2026-12-19T11:24:48Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:24:48Z",
+     "sig": "a0b9595a76c8b9f3"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-19T11:40:13Z"
+  },
+  {
+   "id": "4490145049",
+   "url": "https://www.linkedin.com/jobs/view/4490145049/",
+   "title": "Senior Software Engineer – Developer Platform",
+   "company": "Alpaca",
+   "location": "Madrid",
+   "sector": "Servicios financieros",
+   "first": "2026-12-19T11:23:22Z",
+   "last": "2026-12-19T11:23:22Z",
+   "count": 1,
+   "cases": [
+    "fa5e1d1466d9799e"
+   ],
+   "reports": [
+    {
+     "case": "261219-004825",
+     "reported": "2026-12-19T11:23:22Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:23:22Z",
+     "sig": "849885818cae7a83"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-19T11:40:13Z"
+  },
+  {
+   "id": "4492189924",
+   "url": "https://www.linkedin.com/jobs/view/4492189924/",
+   "title": "Senior .Net Developer",
+   "company": "Wizeline",
+   "location": "España",
+   "sector": "Tecnología, información y medios de comunicación y Desarrollo de software personalizado de sistemas de TI",
+   "first": "2026-12-19T11:22:34Z",
+   "last": "2026-12-19T11:22:34Z",
+   "count": 1,
+   "cases": [
+    "4c87f8e965586164"
+   ],
+   "reports": [
+    {
+     "case": "261219-004813",
+     "reported": "2026-12-19T11:22:34Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:22:34Z",
+     "sig": "7120e859f24c64a1"
+    }
+   ]
+  },
+  {
+   "id": "4492732325",
+   "url": "https://www.linkedin.com/jobs/view/4492732325/",
+   "title": ".NET Developer",
+   "company": "Wizeline",
+   "location": "España",
+   "sector": "Servicios y consultoría de TI",
+   "first": "2026-12-19T11:20:45Z",
+   "last": "2026-12-19T11:20:45Z",
+   "count": 1,
+   "cases": [
+    "03645711a0941bbf"
+   ],
+   "reports": [
+    {
+     "case": "261219-004786",
+     "reported": "2026-12-19T11:20:45Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:20:45Z",
+     "sig": "a20a8efc80372d98"
+    }
+   ]
+  },
+  {
+   "id": "4495805582",
+   "url": "https://www.linkedin.com/jobs/view/4495805582/",
+   "title": "Software Engineer .NET (f/m/d)",
+   "company": "Axpo Iberia",
+   "location": "Madrid",
+   "sector": "Servicios públicos",
+   "first": "2026-12-19T11:20:05Z",
+   "last": "2026-12-19T11:20:05Z",
+   "count": 1,
+   "cases": [
+    "20c5a381ee281315"
+   ],
+   "reports": [
+    {
+     "case": "261219-004777",
+     "reported": "2026-12-19T11:20:05Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:20:05Z",
+     "sig": "519c0ba6ab325ef5"
+    }
+   ]
+  },
+  {
+   "id": "4486585657",
+   "url": "https://www.linkedin.com/jobs/view/4486585657/",
+   "title": "Senior Backend Developer",
+   "company": "Lodgify",
+   "location": "España",
+   "sector": "Desarrollo de software",
+   "first": "2026-12-19T11:19:16Z",
+   "last": "2026-12-19T11:19:16Z",
+   "count": 1,
+   "cases": [
+    "788c1a20be1048d9"
+   ],
+   "reports": [
+    {
+     "case": "261219-004766",
+     "reported": "2026-12-19T11:19:16Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:19:16Z",
+     "sig": "561ff29790752ef4"
+    }
+   ]
+  },
+  {
+   "id": "4496774457",
+   "url": "https://www.linkedin.com/jobs/view/4496774457/",
+   "title": "Senior Backend Engineer III (.NET)",
+   "company": "M-KOPA",
+   "location": "Madrid",
+   "sector": "Servicios financieros",
+   "first": "2026-12-19T11:18:19Z",
+   "last": "2026-12-19T11:18:19Z",
+   "count": 1,
+   "cases": [
+    "273c77dc751dddde"
+   ],
+   "reports": [
+    {
+     "case": "261219-004755",
+     "reported": "2026-12-19T11:18:19Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:18:19Z",
+     "sig": "5f9368eeba847e3e"
+    }
+   ]
+  },
+  {
+   "id": "4496769686",
+   "url": "https://www.linkedin.com/jobs/view/4496769686/",
+   "title": "Senior Backend Engineer II (.NET)",
+   "company": "M-KOPA",
+   "location": "Madrid",
+   "sector": "Servicios financieros",
+   "first": "2026-12-19T11:17:38Z",
+   "last": "2026-12-19T11:17:38Z",
+   "count": 1,
+   "cases": [
+    "4f457e18dc9a89e6"
+   ],
+   "reports": [
+    {
+     "case": "261219-004741",
+     "reported": "2026-12-19T11:17:38Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:17:38Z",
+     "sig": "0fd5e9d3edf0ea84"
+    }
+   ]
+  },
+  {
+   "id": "4504316515",
+   "url": "https://www.linkedin.com/jobs/view/4504316515/",
+   "title": "Software Engineer",
+   "company": "SKIDATA AG",
+   "location": "Alcobendas",
+   "sector": "Servicios y consultoría de TI",
+   "first": "2026-12-19T11:15:53Z",
+   "last": "2026-12-19T11:15:53Z",
+   "count": 1,
+   "cases": [
+    "8cad496b0fa2f01e"
+   ],
+   "reports": [
+    {
+     "case": "261219-004715",
+     "reported": "2026-12-19T11:15:53Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:15:53Z",
+     "sig": "107a98753f9c9739"
+    }
+   ]
+  },
+  {
+   "id": "4454244852",
+   "url": "https://www.linkedin.com/jobs/view/4454244852/",
+   "title": "Senior MLOps Engineer - Edge",
+   "company": "Hudl",
+   "location": "Barcelona y alrededores",
+   "sector": "Desarrollo de software",
+   "first": "2026-12-19T11:11:10Z",
+   "last": "2026-12-19T11:11:10Z",
+   "count": 1,
+   "cases": [
+    "5a180df03f3fb12d"
+   ],
+   "reports": [
+    {
+     "case": "261219-004658",
+     "reported": "2026-12-19T11:11:10Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:11:10Z",
+     "sig": "740d9d1b5b58e51b"
+    }
+   ]
+  },
   {
    "id": "4496940878",
    "url": "https://www.linkedin.com/jobs/view/4496940878/",
