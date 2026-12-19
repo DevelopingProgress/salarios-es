@@ -1,7 +1,263 @@
 {
- "updated": "2026-12-19T08:11:24Z",
- "total": 143,
+ "updated": "2026-12-19T08:33:49Z",
+ "total": 152,
  "jobs": [
+  {
+   "id": "4495293459",
+   "url": "https://www.linkedin.com/jobs/view/4495293459/",
+   "title": "Senior Data & MLOps Engineer",
+   "company": "ING Hubs Spain",
+   "location": "Madrid y alrededores",
+   "sector": "Tecnología, información e internet",
+   "first": "2026-12-19T08:32:07Z",
+   "last": "2026-12-19T08:32:07Z",
+   "count": 1,
+   "cases": [
+    "c75f4e39835b504f"
+   ],
+   "reports": [
+    {
+     "case": "261219-002180",
+     "reported": "2026-12-19T08:32:07Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T08:32:07Z",
+     "sig": "7c80e361dd809e0c"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-19T08:33:48Z"
+  },
+  {
+   "id": "4478154322",
+   "url": "https://www.linkedin.com/jobs/view/4478154322/",
+   "title": "Senior ML Platform Engineer (Agentic Platform)",
+   "company": "Preply",
+   "location": "Barcelona",
+   "sector": "Tecnología, información e internet",
+   "first": "2026-12-19T08:31:17Z",
+   "last": "2026-12-19T08:31:17Z",
+   "count": 1,
+   "cases": [
+    "78c96f36f58ea327"
+   ],
+   "reports": [
+    {
+     "case": "261219-002160",
+     "reported": "2026-12-19T08:31:17Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T08:31:17Z",
+     "sig": "461d4509cd45b528"
+    }
+   ]
+  },
+  {
+   "id": "4502953057",
+   "url": "https://www.linkedin.com/jobs/view/4502953057/",
+   "title": "AI Compute Infrastructure Engineer II",
+   "company": "Payward",
+   "location": "España",
+   "sector": "Servicios financieros",
+   "first": "2026-12-19T08:30:37Z",
+   "last": "2026-12-19T08:30:37Z",
+   "count": 1,
+   "cases": [
+    "fb855365efeebb67"
+   ],
+   "reports": [
+    {
+     "case": "261219-002150",
+     "reported": "2026-12-19T08:30:37Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T08:30:37Z",
+     "sig": "4c5ea6772b9cca7f"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-19T08:33:49Z"
+  },
+  {
+   "id": "4478154326",
+   "url": "https://www.linkedin.com/jobs/view/4478154326/",
+   "title": "Senior ML Platform Engineer (GenAI Platform)",
+   "company": "Preply",
+   "location": "Barcelona",
+   "sector": "Tecnología, información e internet",
+   "first": "2026-12-19T08:29:46Z",
+   "last": "2026-12-19T08:29:46Z",
+   "count": 1,
+   "cases": [
+    "a9bd523f76a03cf3"
+   ],
+   "reports": [
+    {
+     "case": "261219-002135",
+     "reported": "2026-12-19T08:29:46Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T08:29:46Z",
+     "sig": "10fc251e68fbdea0"
+    }
+   ]
+  },
+  {
+   "id": "4504172578",
+   "url": "https://www.linkedin.com/jobs/view/4504172578/",
+   "title": "IS Monitoring Framework Lead",
+   "company": "ABB",
+   "location": "Sant Quirze del Vallès",
+   "sector": "Fabricación de electrodomésticos y productos eléctricos y electrónicos",
+   "first": "2026-12-19T08:28:50Z",
+   "last": "2026-12-19T08:28:50Z",
+   "count": 1,
+   "cases": [
+    "dacae14313866477"
+   ],
+   "reports": [
+    {
+     "case": "261219-002122",
+     "reported": "2026-12-19T08:28:50Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T08:28:50Z",
+     "sig": "7a792931825972cf"
+    }
+   ]
+  },
+  {
+   "id": "4503987498",
+   "url": "https://www.linkedin.com/jobs/view/4503987498/",
+   "title": "Senior AI Platform Engineer (Spain Only)",
+   "company": "Technosylva",
+   "location": "España",
+   "sector": "Desarrollo de software",
+   "first": "2026-12-19T08:27:58Z",
+   "last": "2026-12-19T08:27:58Z",
+   "count": 1,
+   "cases": [
+    "504ecbeff4aafe1e"
+   ],
+   "reports": [
+    {
+     "case": "261219-002105",
+     "reported": "2026-12-19T08:27:58Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T08:27:58Z",
+     "sig": "d851be917bed78ef"
+    }
+   ]
+  },
+  {
+   "id": "4495287669",
+   "url": "https://www.linkedin.com/jobs/view/4495287669/",
+   "title": "Platform Engineer (f/m/d)",
+   "company": "Axpo Group",
+   "location": "Madrid",
+   "sector": "Servicios públicos",
+   "first": "2026-12-19T08:27:14Z",
+   "last": "2026-12-19T08:27:14Z",
+   "count": 1,
+   "cases": [
+    "9c713c0afb96f03d"
+   ],
+   "reports": [
+    {
+     "case": "261219-002097",
+     "reported": "2026-12-19T08:27:14Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T08:27:14Z",
+     "sig": "71c38f20f962d5c6"
+    }
+   ]
+  },
+  {
+   "id": "4504121556",
+   "url": "https://www.linkedin.com/jobs/view/4504121556/",
+   "title": "Senior Platform Engineer - AI Developer Experience",
+   "company": "Adevinta",
+   "location": "Barcelona",
+   "sector": "Plataformas de comercio en internet",
+   "first": "2026-12-19T08:26:38Z",
+   "last": "2026-12-19T08:26:38Z",
+   "count": 1,
+   "cases": [
+    "7bef725141a1bc5e"
+   ],
+   "reports": [
+    {
+     "case": "261219-002089",
+     "reported": "2026-12-19T08:26:38Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T08:26:38Z",
+     "sig": "84b35da3a08f8c54"
+    }
+   ]
+  },
+  {
+   "id": "4497543164",
+   "url": "https://www.linkedin.com/jobs/view/4497543164/",
+   "title": "Senior DevOps and Infrastructure Engineer",
+   "company": "Smartcat",
+   "location": "España",
+   "sector": "Construcción, Desarrollo de software y Servicios y consultoría de TI",
+   "first": "2026-12-19T08:25:28Z",
+   "last": "2026-12-19T08:25:28Z",
+   "count": 1,
+   "cases": [
+    "46c471e28f064c1f"
+   ],
+   "reports": [
+    {
+     "case": "261219-002072",
+     "reported": "2026-12-19T08:25:28Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T08:25:28Z",
+     "sig": "d4df981adf3cca6b"
+    }
+   ]
+  },
   {
    "id": "4502442571",
    "url": "https://www.linkedin.com/jobs/view/4502442571/",
@@ -1074,7 +1330,9 @@
      "last_message": "2026-12-19T05:39:34Z",
      "sig": "45b61d571d0c1cf2"
     }
-   ]
+   ],
+   "live": "active",
+   "live_since": "2026-12-19T08:33:48Z"
   },
   {
    "id": "4449395484",
@@ -4258,7 +4516,9 @@
      "last_message": "2026-12-17T00:50:12Z",
      "sig": "c6d909a0e6cf4d25"
     }
-   ]
+   ],
+   "live": "active",
+   "live_since": "2026-12-19T08:33:48Z"
   },
   {
    "id": "4499383729",
@@ -4286,7 +4546,9 @@
      "last_message": "2026-12-17T00:41:06Z",
      "sig": "b46e2b2760d12c4c"
     }
-   ]
+   ],
+   "live": "active",
+   "live_since": "2026-12-19T08:33:48Z"
   }
  ]
 }
