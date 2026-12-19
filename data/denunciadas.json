@@ -1,7 +1,97 @@
 {
- "updated": "2026-12-19T10:40:01Z",
- "total": 152,
+ "updated": "2026-12-19T11:10:01Z",
+ "total": 155,
  "jobs": [
+  {
+   "id": "4496940878",
+   "url": "https://www.linkedin.com/jobs/view/4496940878/",
+   "title": "Director - AI Transformation & Analytics, Europe Supply Chain",
+   "company": "Schneider Electric",
+   "location": "Barcelona",
+   "sector": "Fabricación de maquinaria de automatización",
+   "first": "2026-12-19T11:06:55Z",
+   "last": "2026-12-19T11:06:55Z",
+   "count": 1,
+   "cases": [
+    "f1b1374395106876"
+   ],
+   "reports": [
+    {
+     "case": "261219-004559",
+     "reported": "2026-12-19T11:06:55Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:06:55Z",
+     "sig": "d094418283fdc88c"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-19T11:10:00Z"
+  },
+  {
+   "id": "4494662544",
+   "url": "https://www.linkedin.com/jobs/view/4494662544/",
+   "title": "Office Coordinator",
+   "company": "NDT Global",
+   "location": "Barcelona",
+   "sector": "Tecnología energética",
+   "first": "2026-12-19T10:47:30Z",
+   "last": "2026-12-19T10:47:30Z",
+   "count": 1,
+   "cases": [
+    "d95540e63176e3c6"
+   ],
+   "reports": [
+    {
+     "case": "261219-004244",
+     "reported": "2026-12-19T10:47:30Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T10:47:30Z",
+     "sig": "8baf403dbf96d5d1"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-19T11:10:00Z"
+  },
+  {
+   "id": "4494203067",
+   "url": "https://www.linkedin.com/jobs/view/4494203067/",
+   "title": "Product Engineer - Cloud & Edge",
+   "company": "MTG",
+   "location": "Barcelona",
+   "sector": "Minería",
+   "first": "2026-12-19T10:45:02Z",
+   "last": "2026-12-19T10:45:02Z",
+   "count": 1,
+   "cases": [
+    "bcca7079b078b197"
+   ],
+   "reports": [
+    {
+     "case": "261219-004197",
+     "reported": "2026-12-19T10:45:02Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T10:45:02Z",
+     "sig": "17a16e56422aa020"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-19T11:10:00Z"
+  },
   {
    "id": "4495293459",
    "url": "https://www.linkedin.com/jobs/view/4495293459/",
@@ -862,7 +952,9 @@
      "last_message": "2026-12-18T13:44:26Z",
      "sig": "73b4a6859a5ccf30"
     }
-   ]
+   ],
+   "live": "active",
+   "live_since": "2026-12-19T11:10:00Z"
   },
   {
    "id": "4503979948",
@@ -1006,7 +1098,9 @@
      "last_message": "2026-12-18T12:16:17Z",
      "sig": "12f9c2fd0f877ba0"
     }
-   ]
+   ],
+   "live": "active",
+   "live_since": "2026-12-19T11:10:00Z"
   },
   {
    "id": "4491197214",
@@ -2541,7 +2635,9 @@
      "last_message": "2026-12-18T07:40:16Z",
      "sig": "d0a35ef78f86761b"
     }
-   ]
+   ],
+   "live": "active",
+   "live_since": "2026-12-19T11:10:00Z"
   },
   {
    "id": "4501670727",
