@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T01:09:59Z",
+ "updated": "2026-12-19T01:39:58Z",
  "total": 143,
  "jobs": [
   {
@@ -202,7 +202,9 @@
      "last_message": "2026-12-18T22:29:37Z",
      "sig": "c1ffd631d61d2c23"
     }
-   ]
+   ],
+   "live": "active",
+   "live_since": "2026-12-19T01:39:57Z"
   },
   {
    "id": "4494492946",
@@ -230,7 +232,9 @@
      "last_message": "2026-12-18T22:14:25Z",
      "sig": "b0167911b8ca6fc0"
     }
-   ]
+   ],
+   "live": "active",
+   "live_since": "2026-12-19T01:39:57Z"
   },
   {
    "id": "4479854076",
@@ -286,15 +290,17 @@
      "last_message": "2026-12-18T22:12:52Z",
      "sig": "690101e128feaf41"
     }
-   ]
+   ],
+   "live": "active",
+   "live_since": "2026-12-19T01:39:57Z"
   },
   {
    "id": "4492428765",
    "url": "https://www.linkedin.com/jobs/view/4492428765/",
-   "title": "",
-   "company": "",
-   "location": "",
-   "sector": "",
+   "title": "Ingeniero/a de Apoyo Normativo en Seguridad Operacional ATM/ANS",
+   "company": "SII Group Spain",
+   "location": "Madrid",
+   "sector": "Ingeniería civil y Fabricación de productos de defensa y espacio",
    "first": "2026-12-18T22:11:51Z",
    "last": "2026-12-18T22:11:51Z",
    "count": 1,
@@ -314,10 +320,7 @@
      "last_message": "2026-12-18T22:11:51Z",
      "sig": "b46a84aba728e951"
     }
-   ],
-   "info_err": "view 429, guest 429",
-   "info_tries": 2,
-   "info_next": "2026-12-19T01:39:56Z"
+   ]
   },
   {
    "id": "4496346681",
@@ -345,7 +348,9 @@
      "last_message": "2026-12-18T22:10:42Z",
      "sig": "14320010238e4de3"
     }
-   ]
+   ],
+   "live": "active",
+   "live_since": "2026-12-19T01:39:58Z"
   },
   {
    "id": "4486255624",
