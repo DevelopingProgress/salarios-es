@@ -1,7 +1,119 @@
 {
- "updated": "2026-12-19T11:40:13Z",
- "total": 169,
+ "updated": "2026-12-19T12:10:06Z",
+ "total": 173,
  "jobs": [
+  {
+   "id": "4495031104",
+   "url": "https://www.linkedin.com/jobs/view/4495031104/",
+   "title": "Embedded SW Developer",
+   "company": "Giesecke+Devrient",
+   "location": "Sant Joan Despí",
+   "sector": "Servicios y consultoría de TI",
+   "first": "2026-12-19T12:05:42Z",
+   "last": "2026-12-19T12:05:42Z",
+   "count": 1,
+   "cases": [
+    "19a718adba0e8c8f"
+   ],
+   "reports": [
+    {
+     "case": "261219-005481",
+     "reported": "2026-12-19T12:05:42Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T12:05:42Z",
+     "sig": "89fda272e99b8411"
+    }
+   ]
+  },
+  {
+   "id": "4460973361",
+   "url": "https://www.linkedin.com/jobs/view/4460973361/",
+   "title": "Configuration Management Engineer",
+   "company": "Giesecke+Devrient",
+   "location": "Sant Joan Despí",
+   "sector": "Servicios y consultoría de TI",
+   "first": "2026-12-19T12:04:44Z",
+   "last": "2026-12-19T12:04:44Z",
+   "count": 1,
+   "cases": [
+    "ef8b326c38f58bb3"
+   ],
+   "reports": [
+    {
+     "case": "261219-005452",
+     "reported": "2026-12-19T12:04:44Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T12:04:44Z",
+     "sig": "8abbda08635185c9"
+    }
+   ]
+  },
+  {
+   "id": "4494868241",
+   "url": "https://www.linkedin.com/jobs/view/4494868241/",
+   "title": "Ingeniero/a Innovación Digital",
+   "company": "ACCIONA",
+   "location": "Barcelona",
+   "sector": "Construcción y Ingeniería civil",
+   "first": "2026-12-19T11:56:06Z",
+   "last": "2026-12-19T11:56:06Z",
+   "count": 1,
+   "cases": [
+    "d42bbb0955dccfb7"
+   ],
+   "reports": [
+    {
+     "case": "261219-005311",
+     "reported": "2026-12-19T11:56:06Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:56:06Z",
+     "sig": "c17e32d79d03ea6d"
+    }
+   ]
+  },
+  {
+   "id": "4489331726",
+   "url": "https://www.linkedin.com/jobs/view/4489331726/",
+   "title": "GTM & Strategy - French Speaking",
+   "company": "THEKER Robotics",
+   "location": "Barcelona",
+   "sector": "Fabricación de robots",
+   "first": "2026-12-19T11:45:12Z",
+   "last": "2026-12-19T11:45:12Z",
+   "count": 1,
+   "cases": [
+    "aad8ed649037f783"
+   ],
+   "reports": [
+    {
+     "case": "261219-005145",
+     "reported": "2026-12-19T11:45:12Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:45:12Z",
+     "sig": "76c145a2c26e1672"
+    }
+   ]
+  },
   {
    "id": "4502038482",
    "url": "https://www.linkedin.com/jobs/view/4502038482/",
@@ -206,7 +318,9 @@
      "last_message": "2026-12-19T11:22:34Z",
      "sig": "7120e859f24c64a1"
     }
-   ]
+   ],
+   "live": "active",
+   "live_since": "2026-12-19T12:10:05Z"
   },
   {
    "id": "4492732325",
@@ -234,7 +348,9 @@
      "last_message": "2026-12-19T11:20:45Z",
      "sig": "a20a8efc80372d98"
     }
-   ]
+   ],
+   "live": "active",
+   "live_since": "2026-12-19T12:10:05Z"
   },
   {
    "id": "4495805582",
@@ -262,7 +378,9 @@
      "last_message": "2026-12-19T11:20:05Z",
      "sig": "519c0ba6ab325ef5"
     }
-   ]
+   ],
+   "live": "active",
+   "live_since": "2026-12-19T12:10:05Z"
   },
   {
    "id": "4486585657",
@@ -290,7 +408,9 @@
      "last_message": "2026-12-19T11:19:16Z",
      "sig": "561ff29790752ef4"
     }
-   ]
+   ],
+   "live": "active",
+   "live_since": "2026-12-19T12:10:05Z"
   },
   {
    "id": "4496774457",
@@ -318,7 +438,9 @@
      "last_message": "2026-12-19T11:18:19Z",
      "sig": "5f9368eeba847e3e"
     }
-   ]
+   ],
+   "live": "active",
+   "live_since": "2026-12-19T12:10:05Z"
   },
   {
    "id": "4496769686",
