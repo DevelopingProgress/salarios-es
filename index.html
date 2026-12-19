@@ -322,7 +322,7 @@
   </table>
 
   <p class="note"><strong>Votos:</strong> cada oferta tiene una votación en GitHub. Pulsa 👍 o 👎 en la fila para abrirla y vota con una reacción (hace falta una cuenta de GitHub, una por persona). 👍 = la oferta de verdad no indica el salario; 👎 = sí lo indica y la denuncia es un error. Las ofertas con al menos 3 👎 y más 👎 que 👍 se ocultan como «en duda».</p>
-  <p class="note"><strong>¿Sigue publicada?</strong> Cada oferta se comprueba en LinkedIn una vez al día. «Cerrada en LinkedIn» = ya no acepta solicitudes; «Ya no está en LinkedIn» = la oferta se ha eliminado (la haya retirado LinkedIn o la empresa).</p>
+  <p class="note"><strong>¿Sigue publicada?</strong> Cada oferta se comprueba en LinkedIn una vez al día. «Cerrada en LinkedIn» = ya no acepta solicitudes; «Ya no está en LinkedIn» = la oferta se ha eliminado (la haya retirado LinkedIn o la empresa). Cuando LinkedIn comunica que ha retirado una oferta, se comprueba cada 6 horas si de verdad ya no está publicada; si sigue, aparece «Retirada según LinkedIn, pero sigue publicada».</p>
   <p class="note"><strong>Seguimiento:</strong> pulsa el número de denuncias de una oferta para ver cada denuncia: número de caso de LinkedIn, fechas, tiempo transcurrido, estado, decisión y recurso, con un enlace a toda la correspondencia (sin datos personales). El estado se deduce de los correos de LinkedIn; si un correo no deja clara la decisión, aparece como «LinkedIn ha respondido» y puedes leerlo entero.</p>
   <p class="note"><strong>Importante:</strong> la lista recoge denuncias recibidas por LinkedIn, no una decisión de LinkedIn ni de ninguna autoridad. Una oferta puede haberse corregido o retirado después. No se guarda ningún dato de quien denuncia.</p>
   <p><a class="btn primary" href="#manual">Denunciar una oferta</a> <a class="btn" href="#instrucciones">Instalar el script automático</a></p>
@@ -710,6 +710,14 @@
   // ¿Sigue publicada en LinkedIn? Lo comprueba apps-script/Code.gs una vez al día.
   const LIVE = { closed: ['Cerrada en LinkedIn', 'LinkedIn indica «Ya no se aceptan solicitudes»'], gone: ['Ya no está en LinkedIn', 'La oferta ya no existe en LinkedIn'] };
   function liveBadge(td, j) {
+    const said = (j.reports || []).some((r) => r.decision === 'retirada' || r.appeal_result === 'retirada');
+    if (said && j.live === 'active') {
+      const w = el('span', 'Retirada según LinkedIn, pero sigue publicada', 'badge');
+      w.title = 'LinkedIn ha comunicado que retiró la oferta, pero en la última comprobación seguía publicada' + '.';
+      w.style.marginLeft = '0';
+      td.append(el('br'), w);
+      return;
+    }
     if (!LIVE[j.live]) return;
     const b = el('span', LIVE[j.live][0], 'badge off');
     const since = new Date(j.live_since);

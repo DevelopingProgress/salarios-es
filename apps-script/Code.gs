@@ -29,6 +29,7 @@ const SCAN_PROP = 'gmail_ultima_lectura';
 const SCAN_MARGIN_MS = 2 * 60 * 60 * 1000;
 const FULL_QUERY = '(from:cs.linkedin.com OR to:cs.linkedin.com)';
 const BACKFILL_PROP = 'casos_backfill_v1';
+const RECLASS_PROP = 'casos_reclasificados_v2';
 const REPORT_EMAIL = 'salarios.es.rangos@gmail.com';
 const COUNTRY = /^(spain|españa|espana)\b/;
 
@@ -203,6 +204,7 @@ const LIVE_PROP = 'linkedin_comprobadas';
 const LIVE_PER_RUN = 6;
 const LIVE_EVERY_H = 24;
 const LIVE_EVERY_OFF_H = 7 * 24;
+const LIVE_EVERY_REMOVED_H = 6; // LinkedIn dice que la ha retirado: se confirma cada 6 h hasta verlo
 const LIVE_RECHECK_H = 1;
 const RE_CLOSED = /closed-job|no longer accepting applications|ya no se aceptan solicitudes/i;
 
@@ -242,18 +244,24 @@ function writeLiveMap_(props, m) {
 }
 
 /** Comprueba unas pocas ofertas; devuelve cuántas han cambiado de estado. */
+function saidRemoved_(j) {
+  return (j.reports || []).some((r) => r.decision === 'retirada' || r.appeal_result === 'retirada') ? 1 : 0;
+}
+
 function checkLive_(jobs, props) {
   const nowH = Math.floor(Date.now() / 3600000);
   const map = readLiveMap_(props);
   const due = (j) => {
     const c = map[j.id];
     if (!c) return true;
-    const every = c.g ? LIVE_RECHECK_H : (j.live && j.live !== 'active' ? LIVE_EVERY_OFF_H : LIVE_EVERY_H);
+    const every = c.g ? LIVE_RECHECK_H : (j.live && j.live !== 'active' ? LIVE_EVERY_OFF_H
+      : saidRemoved_(j) ? LIVE_EVERY_REMOVED_H : LIVE_EVERY_H);
     return nowH - c.h >= every;
   };
   let changed = 0;
   jobs.filter(due)
-    .sort((a, b) => ((map[a.id] || { h: 0 }).h - (map[b.id] || { h: 0 }).h))
+    // Primero las que LinkedIn dice haber retirado: así se confirma pronto si de verdad ya no están.
+    .sort((a, b) => (saidRemoved_(b) - saidRemoved_(a)) || ((map[a.id] || { h: 0 }).h - (map[b.id] || { h: 0 }).h))
     .slice(0, LIVE_PER_RUN)
     .forEach((j) => {
       const st = liveCheck_(j.id);
@@ -279,8 +287,8 @@ function checkLive_(jobs, props) {
 const RE_AUTO = /auto-?response|respuesta autom[aá]tica|we['’]ve received your report|hemos recibido tu denuncia|thank you for contacting linkedin|gracias por ponerte en contacto/i;
 // Decisión de LinkedIn. Reglas por palabras clave (inglés y español); si un correo de LinkedIn
 // no encaja en ninguna, el caso queda como «respondida (sin clasificar)» y se puede leer entero.
-const RE_REMOVED = /(we|we['’]ve|we have|hemos)\s+(removed|taken down|restricted|eliminado|retirado|restringido|suprimido)|(has been|was|ha sido|fue)\s+(removed|taken down|restricted|eliminad[ao]|retirad[ao]|restringid[ao])|(took|taken|tomado|adoptado)\s+(action|medidas)|no longer (available|visible)|ya no (est[aá] disponible|es visible)/i;
-const RE_REJECTED = /(does not|doesn['’]t|did not|didn['’]t)\s+(violate|go against|breach|find)|no\s+(infringe|incumple|viola|vulnera|contraviene)|no hemos (encontrado|detectado|podido confirmar)|not (be )?taking (any )?action|no (vamos a tomar|tomaremos|adoptaremos|podemos tomar) (ninguna )?medida|unable to take action|no action (will be|was) taken|isn['’]t illegal|no es ilegal|not illegal/i;
+const RE_REMOVED = /(we|we['’]ve|we have|hemos)\s+(removed|taken down|restricted|eliminado|retirado|restringido|suprimido)|(has been|was|ha sido|fue)\s+(removed|taken down|restricted|eliminad[ao]|retirad[ao]|restringid[ao])|(took|taken|tomado|adoptado)\s+(action|medidas)|no longer (available|visible)|ya no (est[aá] disponible|es visible)|\b(and|y)\s+(removed|eliminado|retirado|retiramos|eliminamos)\b|\bremoved (it|the (reported )?(content|post|posting|job))\b|\blo (hemos )?(eliminado|retirado)\b/i;
+const RE_REJECTED = /(does not|doesn['’]t|did not|didn['’]t)\s+(violate|go against|breach|find)|no\s+(infringe|incumple|viola|vulnera|contraviene)|no hemos (encontrado|detectado|podido confirmar)|not (be )?taking (any )?action|no (vamos a tomar|tomaremos|adoptaremos|podemos tomar) (ninguna )?medida|unable to take action|no action (will be|was) taken|isn['’]t illegal|no es ilegal|not illegal|(isn['’]t|is not|wasn['’]t|was not) in violation|no (infringe|incumple|vulnera) (nuestras|las)/i;
 
 function caseFromSubject_(subject) {
   const m = String(subject || '').match(/(?:Case|Caso|Incidente)\s*:?\s*#?\s*([\d][\d-]{4,})/i);
@@ -329,6 +337,56 @@ function redact_(text, extraNames) {
 }
 
 /** Estado y decisión de un caso a partir de sus mensajes (ordenados por fecha). */
+/**
+ * Los correos de LinkedIn con una respuesta traen la conversación entera («Hilo de discusión» /
+ * «Discussion Thread»), de la más nueva a la más antigua, incluida la respuesta automática.
+ * Devuelve las respuestas de personas de LinkedIn (la más nueva primero) y la fecha de la denuncia.
+ */
+const RE_DIGEST_HEAD = /^[ \t]*(Respuesta autom[aá]tica|Auto-Response|Respuesta|Response|Miembro|Member)\b[^\n]*?(\d{1,2})\/(\d{1,2})\/(\d{4})[ \t]+(\d{1,2}):(\d{2})[^\n]*$/gim;
+
+function digest_(text) {
+  const t = String(text || '');
+  const heads = [];
+  let m;
+  RE_DIGEST_HEAD.lastIndex = 0;
+  while ((m = RE_DIGEST_HEAD.exec(t))) heads.push({ m: m, start: m.index, end: m.index + m[0].length });
+  if (!heads.length) return null;
+  const replies = [];
+  let member = '';
+  heads.forEach((h, i) => {
+    const kind = h.m[1].toLowerCase();
+    const body = t.slice(h.end, i + 1 < heads.length ? heads[i + 1].start : t.length);
+    if (/^(respuesta|response)$/.test(kind)) replies.push(body.trim());
+    if (/^(miembro|member)$/.test(kind)) {
+      // Español: dd/mm/aaaa; inglés: mm/dd/aaaa. LinkedIn indica la hora en CST (UTC-6).
+      const es = kind === 'miembro';
+      const day = Number(es ? h.m[2] : h.m[3]);
+      const mon = Number(es ? h.m[3] : h.m[2]);
+      const d = new Date(Date.UTC(Number(h.m[4]), mon - 1, day, Number(h.m[5]) + 6, Number(h.m[6])));
+      if (!isNaN(d)) member = isoZ_(d);
+    }
+  });
+  return { replies: replies, member: member };
+}
+
+/** Texto en el que buscar la decisión: la última respuesta de una persona de LinkedIn. */
+function replyText_(m) {
+  const dg = digest_(m.text);
+  if (!dg) return { text: m.text, auto: m.auto };
+  return { text: dg.replies[0] || '', auto: !dg.replies.length };
+}
+
+/** Fecha de la denuncia: el primer correo o, si es anterior, la fecha que figura en la conversación. */
+function reportedDate_(msgs) {
+  let d = msgs[0].date;
+  msgs.forEach((m) => {
+    const dg = m.from === 'linkedin' ? digest_(m.text) : null;
+    // Solo si es claramente anterior (la fecha de la conversación no lleva segundos).
+    if (dg && dg.member && Date.parse(dg.member) < Date.parse(d) - 10 * 60000) d = dg.member;
+  });
+  return d;
+}
+
 function classify_(msgs) {
   const out = { status: 'recibida', decision: '', decided: '', appeal: '', appeal_result: '' };
   msgs.forEach((m) => {
@@ -336,15 +394,16 @@ function classify_(msgs) {
       if (out.decision === 'rechazada' && !out.appeal) out.appeal = m.date;
       return;
     }
-    const removed = RE_REMOVED.test(m.text);
-    const rejected = !removed && RE_REJECTED.test(m.text);
+    const r = replyText_(m);
+    const removed = RE_REMOVED.test(r.text);
+    const rejected = !removed && RE_REJECTED.test(r.text);
     if (removed || rejected) {
       const d = removed ? 'retirada' : 'rechazada';
       if (out.appeal && m.date > out.appeal) out.appeal_result = d;
       out.status = 'resuelta';
       out.decision = d;
       out.decided = m.date;
-    } else if (!m.auto && out.status !== 'resuelta') {
+    } else if (!r.auto && out.status !== 'resuelta') {
       out.status = 'respondida';
     }
   });
@@ -387,7 +446,7 @@ function readCases_(query) {
           date: isoZ_(msg.getDate()),
           from: linkedin ? 'linkedin' : 'denunciante',
           subject: redact_(subject, [toName, fromName]).slice(0, 200),
-          auto: linkedin && RE_AUTO.test(body),
+          auto: linkedin && (digest_(body) ? !digest_(body).replies.length : RE_AUTO.test(body)),
           text: redact_(body, [toName, fromName]),
         });
       });
@@ -462,6 +521,7 @@ function importLinkedInMail() {
 
     const files = {};
     let newReports = 0;
+    let reclassed = false;
     let updatedCases = 0;
     const newJobs = [];
     Object.keys(found).forEach((caseNo) => {
@@ -472,7 +532,7 @@ function importLinkedInMail() {
       // Sin confirmación de LinkedIn (salvo que el caso ya se conozca: la confirmación estará en otro hilo).
       if (!c.msgs.some((m) => m.from === 'linkedin') && !caseJob[caseNo]) return;
       let j = jobs[jobId];
-      const first = c.msgs[0].date;
+      const first = reportedDate_(c.msgs);
       if (!j) {
         j = jobs[jobId] = {
           id: jobId, url: 'https://www.linkedin.com/jobs/view/' + jobId + '/',
@@ -513,7 +573,7 @@ function importLinkedInMail() {
       const st = classify_(c.msgs);
       const rep = {
         case: caseNo,
-        reported: c.msgs[0].date,
+        reported: reportedDate_(c.msgs),
         status: st.status,
         decision: st.decision,
         decided: st.decided,
@@ -541,6 +601,39 @@ function importLinkedInMail() {
         updatedCases++;
       }
     });
+
+    // Una vez: vuelve a clasificar los casos ya publicados con las reglas actuales (p. ej. correos
+    // «We reviewed the reported content and removed it» que antes quedaban como «recibida»).
+    if (!props.getProperty(RECLASS_PROP)) {
+      Object.keys(jobs).forEach((id) => {
+        const j = jobs[id];
+        (j.reports || []).forEach((rep) => {
+          if (files[CASES_DIR + rep.case + '.json']) return; // ya actualizado arriba
+          const raw = readFile_(CASES_DIR + rep.case + '.json', branch);
+          if (!raw) return;
+          const corr = JSON.parse(raw);
+          const msgs = corr.messages || [];
+          if (!msgs.length) return;
+          msgs.forEach((m) => { if (m.from === 'linkedin') m.auto = replyText_(m).auto; });
+          const st = classify_(msgs);
+          const reported = reportedDate_(msgs);
+          const before = JSON.stringify(corr);
+          Object.assign(corr, { reported: reported }, st);
+          Object.assign(rep, { reported: reported }, st);
+          rep.sig = hash_(JSON.stringify(msgs.map((m) => ({ date: m.date, from: m.from, auto: m.auto, subject: m.subject, text: m.text }))) + rep.status + rep.decision);
+          if (JSON.stringify(corr) !== before) {
+            files[CASES_DIR + rep.case + '.json'] = JSON.stringify(corr, null, 1) + '\n';
+            updatedCases++;
+          }
+        });
+        if (j.reports && j.reports.length) {
+          j.reports.sort((a, b) => (a.reported < b.reported ? -1 : 1));
+          if (j.reports[0].reported < j.first) j.first = j.reports[0].reported;
+          if (j.reports.length === j.count) j.last = j.reports[j.reports.length - 1].reported;
+        }
+      });
+      reclassed = true;
+    }
 
     // Datos de la oferta: nuevas y, poco a poco, las antiguas sin datos cuyo próximo intento
     // ya toca (5 por ejecución, para no saturar LinkedIn).
@@ -570,6 +663,7 @@ function importLinkedInMail() {
       const msg = parts.join('; ');
       commitFiles_(branch, files, msg.charAt(0).toUpperCase() + msg.slice(1));
     }
+    if (reclassed) props.setProperty(RECLASS_PROP, isoZ_(new Date()));
     if (mailOk) {
       if (full) props.setProperty(BACKFILL_PROP, isoZ_(new Date()));
       props.setProperty(SCAN_PROP, isoZ_(scanStart));
