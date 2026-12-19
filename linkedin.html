@@ -363,7 +363,7 @@
     <tbody id="rows"></tbody>
   </table>
 
-  <p class="note"><strong>Still live?</strong> Each ad is checked on LinkedIn once a day. "Closed on LinkedIn" = no longer accepting applications; "No longer on LinkedIn" = the ad has been deleted (by LinkedIn or by the company).</p>
+  <p class="note"><strong>Still live?</strong> Each ad is checked on LinkedIn once a day. "Closed on LinkedIn" = no longer accepting applications; "No longer on LinkedIn" = the ad has been deleted (by LinkedIn or by the company). When LinkedIn says it has removed an ad, it is checked every 6 hours to confirm that it is really gone; if it is still live, it is marked "Removed per LinkedIn, but still live".</p>
   <p class="note"><strong>Tracking:</strong> click the number of reports for an ad to see each report: LinkedIn case number, dates, elapsed time, status, decision and appeal, with a link to the full correspondence (personal data removed; the correspondence itself is in Spanish). The status is derived from LinkedIn's emails; when an email does not make the decision clear, it shows as "LinkedIn replied" and can be read in full.</p>
   <p class="note"><strong>Important:</strong> the list shows reports received by LinkedIn, not a decision by LinkedIn or any authority. An ad may have been corrected or removed afterwards. No data about the people who report is stored.</p>
   <p class="count">Raw data: <a id="raw" href="data/denunciadas.json">JSON</a>.<span id="updated"></span></p>
@@ -480,6 +480,14 @@
   // ¿Sigue publicada en LinkedIn? Lo comprueba apps-script/Code.gs una vez al día.
   const LIVE = { closed: ['Closed on LinkedIn', 'LinkedIn shows "No longer accepting applications"'], gone: ['No longer on LinkedIn', 'The ad no longer exists on LinkedIn'] };
   function liveBadge(td, j) {
+    const said = (j.reports || []).some((r) => r.decision === 'retirada' || r.appeal_result === 'retirada');
+    if (said && j.live === 'active') {
+      const w = el('span', 'Removed per LinkedIn, but still live', 'badge');
+      w.title = 'LinkedIn said it removed the ad, but it was still live at the last check' + '.';
+      w.style.marginLeft = '0';
+      td.append(el('br'), w);
+      return;
+    }
     if (!LIVE[j.live]) return;
     const b = el('span', LIVE[j.live][0], 'badge off');
     const since = new Date(j.live_since);
