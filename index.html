@@ -298,7 +298,7 @@
   </div>
 
   <div class="filters">
-    <input id="q" type="search" placeholder="Buscar por puesto" aria-label="Buscar por puesto">
+    <input id="q" type="search" placeholder="Buscar por puesto o n.º de caso" aria-label="Buscar por puesto o número de caso">
     <select id="f-company" aria-label="Empresa"></select>
     <select id="f-sector" aria-label="Sector"></select>
     <select id="f-location" aria-label="Ubicación"></select>
@@ -715,7 +715,8 @@
     const showDisputed = $('show-disputed').checked;
     return jobs.filter((j) => {
       if (!showDisputed && disputed(j)) return false;
-      if (q && !String(j.title || '').toLowerCase().includes(q)) return false;
+      if (q && !String(j.title || '').toLowerCase().includes(q) &&
+        !(j.reports || []).some((r) => String(r.case || '').toLowerCase().includes(q))) return false;
       if ($('f-state').value && !jobStates(j).has($('f-state').value)) return false;
       return FILTERS.every((f) => {
         if (f.key === except || !f.sel.value) return true;
