@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T00:40:51Z",
+ "updated": "2026-12-19T01:09:59Z",
  "total": 143,
  "jobs": [
   {
@@ -56,7 +56,9 @@
      "last_message": "2026-12-18T22:35:37Z",
      "sig": "6735021182185d15"
     }
-   ]
+   ],
+   "live": "active",
+   "live_since": "2026-12-19T01:09:59Z"
   },
   {
    "id": "4503964899",
@@ -84,7 +86,9 @@
      "last_message": "2026-12-18T22:34:53Z",
      "sig": "5c99aaa5b82f503f"
     }
-   ]
+   ],
+   "live": "active",
+   "live_since": "2026-12-19T01:09:59Z"
   },
   {
    "id": "4504128053",
@@ -112,7 +116,9 @@
      "last_message": "2026-12-18T22:33:50Z",
      "sig": "32d2b3e950331f2e"
     }
-   ]
+   ],
+   "live": "active",
+   "live_since": "2026-12-19T01:09:59Z"
   },
   {
    "id": "4502536155",
@@ -310,16 +316,16 @@
     }
    ],
    "info_err": "view 429, guest 429",
-   "info_tries": 1,
-   "info_next": "2026-12-19T00:55:45Z"
+   "info_tries": 2,
+   "info_next": "2026-12-19T01:39:56Z"
   },
   {
    "id": "4496346681",
    "url": "https://www.linkedin.com/jobs/view/4496346681/",
-   "title": "",
-   "company": "",
-   "location": "",
-   "sector": "",
+   "title": "Técnico/a Junior de Compras y Digitalización | Sector naval",
+   "company": "SII Group Spain",
+   "location": "Rota",
+   "sector": "Consultoría y servicios a empresas",
    "first": "2026-12-18T22:10:42Z",
    "last": "2026-12-18T22:10:42Z",
    "count": 1,
@@ -339,10 +345,7 @@
      "last_message": "2026-12-18T22:10:42Z",
      "sig": "14320010238e4de3"
     }
-   ],
-   "info_err": "view 429, guest 429",
-   "info_tries": 1,
-   "info_next": "2026-12-19T00:55:44Z"
+   ]
   },
   {
    "id": "4486255624",
@@ -459,10 +462,10 @@
   {
    "id": "4501619825",
    "url": "https://www.linkedin.com/jobs/view/4501619825/",
-   "title": "",
-   "company": "",
-   "location": "",
-   "sector": "",
+   "title": "Back Office Distribuidores Coordinator (TEMPORAL)",
+   "company": "PepsiCo",
+   "location": "Vitoria-Gasteiz",
+   "sector": "Industria manufacturera y Servicios de alimentos y bebidas",
    "first": "2026-12-18T13:48:55Z",
    "last": "2026-12-18T13:48:55Z",
    "count": 1,
@@ -482,10 +485,7 @@
      "last_message": "2026-12-18T13:48:55Z",
      "sig": "e7d9ca64bc53ac1b"
     }
-   ],
-   "info_err": "view 429, guest 429",
-   "info_tries": 1,
-   "info_next": "2026-12-19T00:55:42Z"
+   ]
   },
   {
    "id": "4476459966",
@@ -574,10 +574,10 @@
   {
    "id": "4503979948",
    "url": "https://www.linkedin.com/jobs/view/4503979948/",
-   "title": "",
-   "company": "",
-   "location": "",
-   "sector": "",
+   "title": "Técnico/a de compras",
+   "company": "MAUKE innovation",
+   "location": "Mondragón",
+   "sector": "Servicios de ingeniería",
    "first": "2026-12-18T13:43:36Z",
    "last": "2026-12-18T13:43:36Z",
    "count": 1,
@@ -597,10 +597,7 @@
      "last_message": "2026-12-18T13:43:36Z",
      "sig": "6899f85e9be2c523"
     }
-   ],
-   "info_err": "view 429, guest 429",
-   "info_tries": 1,
-   "info_next": "2026-12-19T00:55:41Z"
+   ]
   },
   {
    "id": "4503724759",
