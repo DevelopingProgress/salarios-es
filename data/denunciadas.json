@@ -1,7 +1,155 @@
 {
- "updated": "2026-12-19T19:09:59Z",
- "total": 201,
+ "updated": "2026-12-19T19:40:02Z",
+ "total": 206,
  "jobs": [
+  {
+   "id": "4479140421",
+   "url": "https://www.linkedin.com/jobs/view/4479140421/",
+   "title": "Cloud Platform Engineer - Rail Signalling",
+   "company": "Siemens",
+   "location": "Tres Cantos",
+   "sector": "Fabricación de maquinaria de automatización",
+   "first": "2026-12-19T19:34:41Z",
+   "last": "2026-12-19T19:34:41Z",
+   "count": 1,
+   "cases": [
+    "d325001774eb9243"
+   ],
+   "reports": [
+    {
+     "case": "261219-013296",
+     "reported": "2026-12-19T19:34:41Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T19:34:41Z",
+     "sig": "87c212cafabb664e"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-19T19:40:01Z"
+  },
+  {
+   "id": "4486207490",
+   "url": "https://www.linkedin.com/jobs/view/4486207490/",
+   "title": "Machine Learning Engineer (MLOps & AI Integration)",
+   "company": "Airbus Helicopters",
+   "location": "Albacete",
+   "sector": "Fabricación de componentes aeroespaciales y de aviación",
+   "first": "2026-12-19T19:33:26Z",
+   "last": "2026-12-19T19:33:26Z",
+   "count": 1,
+   "cases": [
+    "ab9155a470d19e23"
+   ],
+   "reports": [
+    {
+     "case": "261219-013270",
+     "reported": "2026-12-19T19:33:26Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T19:33:26Z",
+     "sig": "9a6d72326deaba84"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-19T19:40:01Z"
+  },
+  {
+   "id": "4470996416",
+   "url": "https://www.linkedin.com/jobs/view/4470996416/",
+   "title": "Senior Software Engineer",
+   "company": "New Relic",
+   "location": "Barcelona",
+   "sector": "Desarrollo de software",
+   "first": "2026-12-19T19:32:27Z",
+   "last": "2026-12-19T19:32:27Z",
+   "count": 1,
+   "cases": [
+    "3e4da9108a13371f"
+   ],
+   "reports": [
+    {
+     "case": "261219-013258",
+     "reported": "2026-12-19T19:32:27Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T19:32:27Z",
+     "sig": "cbb5b1c40e390d49"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-19T19:40:01Z"
+  },
+  {
+   "id": "4440465203",
+   "url": "https://www.linkedin.com/jobs/view/4440465203/",
+   "title": "Cloud Observability Engineer",
+   "company": "Deloitte",
+   "location": "Madrid",
+   "sector": "Consultoría y servicios a empresas",
+   "first": "2026-12-19T19:31:32Z",
+   "last": "2026-12-19T19:31:32Z",
+   "count": 1,
+   "cases": [
+    "c3d97eee6c826ba9"
+   ],
+   "reports": [
+    {
+     "case": "261219-013238",
+     "reported": "2026-12-19T19:31:32Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T19:31:32Z",
+     "sig": "0f43f84b159db770"
+    }
+   ]
+  },
+  {
+   "id": "4488187691",
+   "url": "https://www.linkedin.com/jobs/view/4488187691/",
+   "title": "Observability DevOps Engineer - RDT Digital Operations and Reliability",
+   "company": "Roche",
+   "location": "Madrid",
+   "sector": "Fabricación de productos farmacéuticos, Investigación biotecnológica y Fabricación de equipo médico",
+   "first": "2026-12-19T19:30:45Z",
+   "last": "2026-12-19T19:30:45Z",
+   "count": 1,
+   "cases": [
+    "74f23966534816f1"
+   ],
+   "reports": [
+    {
+     "case": "261219-013227",
+     "reported": "2026-12-19T19:30:45Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T19:30:45Z",
+     "sig": "7ff1b7868298b851"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-19T19:40:01Z"
+  },
   {
    "id": "4501142592",
    "url": "https://www.linkedin.com/jobs/view/4501142592/",
