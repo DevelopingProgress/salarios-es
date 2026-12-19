@@ -304,6 +304,7 @@
       <h2>4. What this list contains</h2>
       <ul>
         <li>Only LinkedIn job ads <strong>aimed at Spain</strong> whose report LinkedIn has acknowledged by email (with a case number).</li>
+        <li>Only reports <strong>verified in two steps</strong>: after LinkedIn acknowledges the report, members of the community check the ad and confirm that it does not state the pay. Ads appear here once they have at least one confirmation and more confirmations than objections.</li>
         <li>For each ad: title, company, location, sector, number of reports and, for each report, dates, status and LinkedIn's decision, with the correspondence (personal data removed).</li>
         <li>No data about the people who report is published.</li>
       </ul>
@@ -367,7 +368,7 @@
   <p class="note"><strong>Still live?</strong> Each ad is checked on LinkedIn once a day. "Closed on LinkedIn" = no longer accepting applications; "No longer on LinkedIn" = the ad has been deleted (by LinkedIn or by the company). When LinkedIn says it has removed an ad, it is checked every 6 hours to confirm that it is really gone; if it is still live, it is marked "Removed per LinkedIn, but still live".</p>
   <p class="note"><strong>Tracking:</strong> click the number of reports for an ad to see each report: LinkedIn case number, dates, elapsed time, status, decision and appeal, with a link to the full correspondence (personal data removed; the correspondence itself is in Spanish). The status is derived from LinkedIn's emails; when an email does not make the decision clear, it shows as "LinkedIn replied" and can be read in full.</p>
   <p class="note"><strong>Important:</strong> the list shows reports received by LinkedIn, not a decision by LinkedIn or any authority. An ad may have been corrected or removed afterwards. No data about the people who report is stored.</p>
-  <p class="count">Raw data: <a id="raw" href="data/denunciadas.json">JSON</a>.<span id="updated"></span></p>
+  <p class="count"><span id="updated"></span></p>
   </section>
 </main>
 <script>
@@ -378,6 +379,9 @@
   const VOTES_BOT = 'github-actions[bot]'; // solo cuentan los issues que abre el workflow
   const DISPUTE_MIN = 3;
   let votes = {}; // id de oferta -> { url, up, down }
+  let votesOk = false;
+  // Solo se muestran las ofertas verificadas por la comunidad: al menos un 👍 y más 👍 que 👎.
+  const verified = (j) => { const v = votes[j.id]; return Boolean(v && v.up > 0 && v.up > v.down); };
 
   const $ = (id) => document.getElementById(id);
   const rowsEl = $('rows');
@@ -698,7 +702,7 @@
     const KEY = 'salarios-votes-v1';
     try {
       const c = JSON.parse(sessionStorage.getItem(KEY) || 'null');
-      if (c && Date.now() - c.t < 300000) { votes = c.v; return; }
+      if (c && Date.now() - c.t < 300000) { votes = c.v; votesOk = true; return; }
     } catch (e) { /* sin caché */ }
     const out = {};
     try {
@@ -716,6 +720,7 @@
         if (list.length < 100) break;
       }
       votes = out;
+      votesOk = true;
       try { sessionStorage.setItem(KEY, JSON.stringify({ t: Date.now(), v: out })); } catch (e) { /* ignora */ }
     } catch (e) { /* sin votos: la lista se muestra igual */ }
   }
@@ -736,10 +741,13 @@
   if (!ENDPOINT) {
     countEl.textContent = 'The list is not connected yet.';
   } else {
-    document.getElementById('raw').href = ENDPOINT;
     Promise.all([fetch(ENDPOINT, { cache: 'no-cache' }).then((r) => r.json()), loadVotes()])
       .then(([data]) => {
-        jobs = (data.jobs || []).filter((j) => /^\d{6,20}$/.test(String(j.id)));
+        if (!votesOk) {
+          countEl.textContent = 'The community verification could not be loaded from GitHub. Please try again in a few minutes.';
+          return;
+        }
+        jobs = (data.jobs || []).filter((j) => /^\d{6,20}$/.test(String(j.id)) && verified(j));
         fillSelects();
         render();
         const u = new Date(data.updated);
