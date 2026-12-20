@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-20T10:40:03Z",
- "total": 228,
+ "updated": "2026-12-20T11:10:03Z",
+ "total": 229,
  "jobs": [
+  {
+   "id": "4494335579",
+   "url": "https://www.linkedin.com/jobs/view/4494335579/",
+   "title": "Backend Engineer",
+   "company": "idealista",
+   "location": "Madrid",
+   "sector": "Desarrollo de software",
+   "first": "2026-12-20T10:46:15Z",
+   "last": "2026-12-20T10:46:15Z",
+   "count": 1,
+   "cases": [
+    "8ca89f04e5f8cf82"
+   ],
+   "reports": [
+    {
+     "case": "261220-003744",
+     "reported": "2026-12-20T10:46:15Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-20T10:46:15Z",
+     "sig": "149932b39fddf5a4"
+    }
+   ]
+  },
   {
    "id": "4489772604",
    "url": "https://www.linkedin.com/jobs/view/4489772604/",
