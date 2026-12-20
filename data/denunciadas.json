@@ -1,7 +1,125 @@
 {
- "updated": "2026-12-20T18:39:59Z",
- "total": 243,
+ "updated": "2026-12-20T19:10:02Z",
+ "total": 247,
  "jobs": [
+  {
+   "id": "4502916202",
+   "url": "https://www.linkedin.com/jobs/view/4502916202/",
+   "title": "Product Designer, Europe",
+   "company": "Rollstack",
+   "location": "España",
+   "sector": "Infraestructura y análisis de datos",
+   "first": "2026-12-20T19:09:11Z",
+   "last": "2026-12-20T19:09:11Z",
+   "count": 1,
+   "cases": [
+    "feff5f98b5e36da3"
+   ],
+   "reports": [
+    {
+     "case": "261220-011968",
+     "reported": "2026-12-20T19:09:11Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-20T19:09:11Z",
+     "sig": "9d738930a6ade1df"
+    }
+   ]
+  },
+  {
+   "id": "4485507940",
+   "url": "https://www.linkedin.com/jobs/view/4485507940/",
+   "title": "Senior Product Designer",
+   "company": "Deel",
+   "location": "España",
+   "sector": "Servicios de recursos humanos",
+   "first": "2026-12-20T19:08:13Z",
+   "last": "2026-12-20T19:08:13Z",
+   "count": 1,
+   "cases": [
+    "8ee5fb1e1f3bdd71"
+   ],
+   "reports": [
+    {
+     "case": "261220-011946",
+     "reported": "2026-12-20T19:08:13Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-20T19:08:13Z",
+     "sig": "a87d6449df545c96"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-20T19:10:01Z"
+  },
+  {
+   "id": "4497055972",
+   "url": "https://www.linkedin.com/jobs/view/4497055972/",
+   "title": "Senior Product Designer",
+   "company": "Finom",
+   "location": "España",
+   "sector": "Servicios financieros",
+   "first": "2026-12-20T19:07:22Z",
+   "last": "2026-12-20T19:07:22Z",
+   "count": 1,
+   "cases": [
+    "456b66e9cae3d299"
+   ],
+   "reports": [
+    {
+     "case": "261220-011937",
+     "reported": "2026-12-20T19:07:22Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-20T19:07:22Z",
+     "sig": "a1f5d07221a225a0"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-20T19:10:01Z"
+  },
+  {
+   "id": "4495829949",
+   "url": "https://www.linkedin.com/jobs/view/4495829949/",
+   "title": "Marketing Manager Spain (f/m/d)",
+   "company": "Aufinity",
+   "location": "Madrid",
+   "sector": "Servicios financieros",
+   "first": "2026-12-20T19:06:07Z",
+   "last": "2026-12-20T19:06:07Z",
+   "count": 1,
+   "cases": [
+    "58a4ca3031402315"
+   ],
+   "reports": [
+    {
+     "case": "261220-011909",
+     "reported": "2026-12-20T19:06:07Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-20T19:06:07Z",
+     "sig": "9fa5d7dbbb6447bc"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-20T19:10:01Z"
+  },
   {
    "id": "4500734685",
    "url": "https://www.linkedin.com/jobs/view/4500734685/",
