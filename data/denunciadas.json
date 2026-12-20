@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T14:10:10Z",
+ "updated": "2026-12-20T14:40:02Z",
  "total": 243,
  "jobs": [
   {
@@ -118,7 +118,9 @@
      "last_message": "2026-12-20T13:49:01Z",
      "sig": "e5108a94c364e0a0"
     }
-   ]
+   ],
+   "live": "active",
+   "live_since": "2026-12-20T14:40:02Z"
   },
   {
    "id": "4497619725",
@@ -146,7 +148,9 @@
      "last_message": "2026-12-20T13:48:01Z",
      "sig": "bd1098dd53640efe"
     }
-   ]
+   ],
+   "live": "active",
+   "live_since": "2026-12-20T14:40:02Z"
   },
   {
    "id": "4490751516",
@@ -174,15 +178,17 @@
      "last_message": "2026-12-20T13:46:44Z",
      "sig": "63d5aa1bb537be43"
     }
-   ]
+   ],
+   "live": "active",
+   "live_since": "2026-12-20T14:40:02Z"
   },
   {
    "id": "4490752473",
    "url": "https://www.linkedin.com/jobs/view/4490752473/",
-   "title": "",
-   "company": "",
-   "location": "",
-   "sector": "",
+   "title": "Arquitecto/a Python & Data",
+   "company": "Cognodata",
+   "location": "Madrid",
+   "sector": "Consultoría y servicios a empresas",
    "first": "2026-12-20T13:45:38Z",
    "last": "2026-12-20T13:45:38Z",
    "count": 1,
@@ -202,10 +208,7 @@
      "last_message": "2026-12-20T13:45:38Z",
      "sig": "1be16003f3cfc475"
     }
-   ],
-   "info_err": "view 429, guest 429",
-   "info_tries": 1,
-   "info_next": "2026-12-20T14:25:06Z"
+   ]
   },
   {
    "id": "4495478305",
