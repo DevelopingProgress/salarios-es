@@ -1,7 +1,125 @@
 {
- "updated": "2026-12-20T01:10:01Z",
- "total": 208,
+ "updated": "2026-12-20T04:40:02Z",
+ "total": 212,
  "jobs": [
+  {
+   "id": "4488134778",
+   "url": "https://www.linkedin.com/jobs/view/4488134778/",
+   "title": "Técnico/a Informático/a Mantenimiento, Soporte y Explotación de Datos.",
+   "company": "Magtel",
+   "location": "Sevilla",
+   "sector": "Fabricación de electrodomésticos y productos eléctricos y electrónicos",
+   "first": "2026-12-20T04:17:41Z",
+   "last": "2026-12-20T04:17:41Z",
+   "count": 1,
+   "cases": [
+    "d8c5a219b8bd6e06"
+   ],
+   "reports": [
+    {
+     "case": "261219-018506",
+     "reported": "2026-12-20T04:17:41Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-20T04:17:41Z",
+     "sig": "e14638391b91fa6f"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-20T04:40:01Z"
+  },
+  {
+   "id": "4502592822",
+   "url": "https://www.linkedin.com/jobs/view/4502592822/",
+   "title": "QA Engineer (Software)",
+   "company": "Verisure",
+   "location": "Alicante/Alacant",
+   "sector": "Industria manufacturera",
+   "first": "2026-12-20T04:16:23Z",
+   "last": "2026-12-20T04:16:23Z",
+   "count": 1,
+   "cases": [
+    "a75a3666fd5e2581"
+   ],
+   "reports": [
+    {
+     "case": "261219-018500",
+     "reported": "2026-12-20T04:16:23Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-20T04:16:23Z",
+     "sig": "de6fa4ce1e720db8"
+    }
+   ]
+  },
+  {
+   "id": "4503386342",
+   "url": "https://www.linkedin.com/jobs/view/4503386342/",
+   "title": "Junior Project Assurance Engineer - Rail Mobility",
+   "company": "workog",
+   "location": "Tres Cantos",
+   "sector": "Tecnología, información e internet",
+   "first": "2026-12-20T04:14:27Z",
+   "last": "2026-12-20T04:14:27Z",
+   "count": 1,
+   "cases": [
+    "137f07380b6138b3"
+   ],
+   "reports": [
+    {
+     "case": "261219-018481",
+     "reported": "2026-12-20T04:14:27Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-20T04:14:27Z",
+     "sig": "cf74d0cad2e0778d"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-20T04:40:02Z"
+  },
+  {
+   "id": "4494209405",
+   "url": "https://www.linkedin.com/jobs/view/4494209405/",
+   "title": "FULLREMOTE - QA Automation",
+   "company": "Capitole",
+   "location": "España",
+   "sector": "Servicios y consultoría de TI",
+   "first": "2026-12-20T04:12:49Z",
+   "last": "2026-12-20T04:12:49Z",
+   "count": 1,
+   "cases": [
+    "000bfb3428831191"
+   ],
+   "reports": [
+    {
+     "case": "261219-018469",
+     "reported": "2026-12-20T04:12:49Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-20T04:12:49Z",
+     "sig": "34d7cb93c26a083f"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-20T04:40:02Z"
+  },
   {
    "id": "4503367437",
    "url": "https://www.linkedin.com/jobs/view/4503367437/",
