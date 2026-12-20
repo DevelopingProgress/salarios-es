@@ -1,0 +1,24 @@
+{
+ "case": "261220-002949",
+ "job": {
+  "id": "4494041500",
+  "url": "https://www.linkedin.com/jobs/view/4494041500/",
+  "title": "",
+  "company": ""
+ },
+ "reported": "2026-12-20T09:54:45Z",
+ "status": "recibida",
+ "decision": "",
+ "decided": "",
+ "appeal": "",
+ "appeal_result": "",
+ "messages": [
+  {
+   "date": "2026-12-20T09:54:45Z",
+   "from": "linkedin",
+   "auto": true,
+   "subject": "Report Illegal Content [Case: 261220-002949]",
+   "text": "LinkedIn\n\n[enlace]\n\nSubject: Report Illegal Content[261220-002949]\n\nDiscussion Thread\n---------------------------------------------------------------\n\nAuto-Response 12/20/2026 03:54 CST\nThank you for contacting LinkedIn. We’ve received your report. If you’d like to share any files (e.g., PDF documents) in support of your report, you can do that by replying to this email.\n\nLinkedIn Regulatory Escalations\n\nMember 12/20/2026 03:54 CST\nURL of the content: https://www.linkedin.com/jobs/view/4494041500/\nWhere is this illegal?: Spain\nSelect the category of illegal content: Other\nAre there other details you think we should know?: Esta oferta está dirigida a España y no muestra el rango salarial ni la retribución inicial. Desde el 19 de noviembre de 2026, el Real Decreto-ley 39/2026 (que modifica el art. 5.g de la Ley 3/2023, de Empleo y el art. 28 del Estatuto de los Trabajadores) exige transparencia salarial previa al empleo en España. Solicito su revisión por posible contenido ilegal en España.\nBy checking this box, I confirm that my allegations are accurate and complete*: Yes\n\n© 2017 LinkedIn Corporation, 1000 West Maude Avenue, Sunnyvale, CA 94085.\nLinkedIn and the LinkedIn logo are registered trademarks of LinkedIn.\n\n[---002:001094:37201---]"
+  }
+ ]
+}

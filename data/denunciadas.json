@@ -1,7 +1,341 @@
 {
- "updated": "2026-12-20T09:40:00Z",
- "total": 218,
+ "updated": "2026-12-20T10:10:11Z",
+ "total": 228,
  "jobs": [
+  {
+   "id": "4489772604",
+   "url": "https://www.linkedin.com/jobs/view/4489772604/",
+   "title": "Backend Engineer (They/She/He)",
+   "company": "Glovo",
+   "location": "Barcelona",
+   "sector": "Desarrollo de software y Servicios y consultoría de TI",
+   "first": "2026-12-20T09:57:09Z",
+   "last": "2026-12-20T09:57:09Z",
+   "count": 1,
+   "cases": [
+    "2d9ec8fa0faa511b"
+   ],
+   "reports": [
+    {
+     "case": "261220-002974",
+     "reported": "2026-12-20T09:57:09Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-20T09:57:09Z",
+     "sig": "82c2abae26e575bd"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-20T10:10:10Z"
+  },
+  {
+   "id": "4495562312",
+   "url": "https://www.linkedin.com/jobs/view/4495562312/",
+   "title": "Fullstack Software Engineer (x/f/m) - Mo Medical",
+   "company": "Alan",
+   "location": "España",
+   "sector": "Seguros",
+   "first": "2026-12-20T09:55:51Z",
+   "last": "2026-12-20T09:55:51Z",
+   "count": 1,
+   "cases": [
+    "2bac6e1be57681ab"
+   ],
+   "reports": [
+    {
+     "case": "261220-002957",
+     "reported": "2026-12-20T09:55:51Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-20T09:55:51Z",
+     "sig": "8c0aaacb1a707098"
+    }
+   ]
+  },
+  {
+   "id": "4494041500",
+   "url": "https://www.linkedin.com/jobs/view/4494041500/",
+   "title": "Forward Deployed Software Engineer - Spain",
+   "company": "Palantir Technologies",
+   "location": "Madrid",
+   "sector": "Desarrollo de software",
+   "first": "2026-12-20T09:54:45Z",
+   "last": "2026-12-20T09:54:45Z",
+   "count": 1,
+   "cases": [
+    "a42c7aa3538885eb"
+   ],
+   "reports": [
+    {
+     "case": "261220-002949",
+     "reported": "2026-12-20T09:54:45Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-20T09:54:45Z",
+     "sig": "d981147f49dc782f"
+    }
+   ]
+  },
+  {
+   "id": "4469171394",
+   "url": "https://www.linkedin.com/jobs/view/4469171394/",
+   "title": "Java Software Engineer",
+   "company": "Marfeel",
+   "location": "España",
+   "sector": "Desarrollo de software",
+   "first": "2026-12-20T09:53:48Z",
+   "last": "2026-12-20T09:53:48Z",
+   "count": 1,
+   "cases": [
+    "ce848add0d39c176"
+   ],
+   "reports": [
+    {
+     "case": "261220-002937",
+     "reported": "2026-12-20T09:53:48Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-20T09:53:48Z",
+     "sig": "91b21a20d9b08e09"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-20T10:10:11Z"
+  },
+  {
+   "id": "4474376047",
+   "url": "https://www.linkedin.com/jobs/view/4474376047/",
+   "title": "Full-Stack Engineer",
+   "company": "ElevenLabs",
+   "location": "España",
+   "sector": "Servicios de investigación",
+   "first": "2026-12-20T09:52:16Z",
+   "last": "2026-12-20T09:52:16Z",
+   "count": 1,
+   "cases": [
+    "9916dcb5c8432014"
+   ],
+   "reports": [
+    {
+     "case": "261220-002915",
+     "reported": "2026-12-20T09:52:16Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-20T09:52:16Z",
+     "sig": "860cea845c450ea3"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-20T10:10:11Z"
+  },
+  {
+   "id": "4489737855",
+   "url": "https://www.linkedin.com/jobs/view/4489737855/",
+   "title": "Software Engineer (Backend)",
+   "company": "Maisa",
+   "location": "España",
+   "sector": "Desarrollo de software",
+   "first": "2026-12-20T09:51:18Z",
+   "last": "2026-12-20T09:51:18Z",
+   "count": 1,
+   "cases": [
+    "81044755a8b0b5c6"
+   ],
+   "reports": [
+    {
+     "case": "261220-002900",
+     "reported": "2026-12-20T09:51:18Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-20T09:51:18Z",
+     "sig": "a0a969de0fec22f4"
+    }
+   ]
+  },
+  {
+   "id": "4481382933",
+   "url": "https://www.linkedin.com/jobs/view/4481382933/",
+   "title": "Software Engineer (Python)",
+   "company": "Revolut",
+   "location": "España",
+   "sector": "Servicios financieros",
+   "first": "2026-12-20T09:49:32Z",
+   "last": "2026-12-20T09:49:32Z",
+   "count": 1,
+   "cases": [
+    "73fd13922fc53c75"
+   ],
+   "reports": [
+    {
+     "case": "261220-002872",
+     "reported": "2026-12-20T09:49:32Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-20T09:49:32Z",
+     "sig": "e988dc7cd6b03a88"
+    }
+   ]
+  },
+  {
+   "id": "3083001906",
+   "url": "https://www.linkedin.com/jobs/view/3083001906/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-20T09:48:47Z",
+   "last": "2026-12-20T09:48:47Z",
+   "count": 1,
+   "cases": [
+    "a6f50bc3c020f601"
+   ],
+   "reports": [
+    {
+     "case": "261220-002865",
+     "reported": "2026-12-20T09:48:47Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-20T09:48:47Z",
+     "sig": "de4d92ad6eb41150"
+    }
+   ],
+   "info_err": "view 429, guest 429",
+   "info_tries": 1,
+   "info_next": "2026-12-20T10:25:05Z",
+   "live": "active",
+   "live_since": "2026-12-20T10:10:10Z"
+  },
+  {
+   "id": "4492125282",
+   "url": "https://www.linkedin.com/jobs/view/4492125282/",
+   "title": "Language Engineer (Mexican Spanish), Global Siri",
+   "company": "Apple",
+   "location": "Barcelona",
+   "sector": "Fabricación de ordenadores, periféricos y artículos electrónicos",
+   "first": "2026-12-20T09:47:49Z",
+   "last": "2026-12-20T09:47:49Z",
+   "count": 1,
+   "cases": [
+    "73baddff613d288b"
+   ],
+   "reports": [
+    {
+     "case": "261220-002845",
+     "reported": "2026-12-20T09:47:49Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-20T09:47:49Z",
+     "sig": "c38d5bbf51a03dd5"
+    }
+   ]
+  },
+  {
+   "id": "4466872018",
+   "url": "https://www.linkedin.com/jobs/view/4466872018/",
+   "title": "Language Engineer (Spanish), Global Siri",
+   "company": "Apple",
+   "location": "Barcelona",
+   "sector": "Fabricación de ordenadores, periféricos y artículos electrónicos",
+   "first": "2026-12-20T09:46:51Z",
+   "last": "2026-12-20T09:46:51Z",
+   "count": 1,
+   "cases": [
+    "1638a6a0199df6db"
+   ],
+   "reports": [
+    {
+     "case": "261220-002833",
+     "reported": "2026-12-20T09:46:51Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-20T09:46:51Z",
+     "sig": "ee3664561b548da8"
+    }
+   ]
+  },
+  {
+   "id": "4493834801",
+   "url": "https://www.linkedin.com/jobs/view/4493834801/",
+   "title": "Software Engineer",
+   "company": "develop",
+   "location": "Madrid y alrededores",
+   "sector": "Servicios y consultoría de TI",
+   "first": "2026-12-19T12:51:34Z",
+   "last": "2026-12-20T09:45:49Z",
+   "count": 2,
+   "cases": [
+    "07211d1289c65351",
+    "f0ee6a8cd78d4ec5"
+   ],
+   "reports": [
+    {
+     "case": "261219-006182",
+     "reported": "2026-12-19T12:51:34Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T12:51:34Z",
+     "sig": "e7a8fd581437cae8"
+    },
+    {
+     "case": "261220-002814",
+     "reported": "2026-12-20T09:45:49Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-20T09:45:49Z",
+     "sig": "f076dc7a2f67ad45"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-19T13:10:05Z"
+  },
   {
    "id": "4491323181",
    "url": "https://www.linkedin.com/jobs/view/4491323181/",
@@ -1262,36 +1596,6 @@
    ],
    "live": "active",
    "live_since": "2026-12-19T15:40:04Z"
-  },
-  {
-   "id": "4493834801",
-   "url": "https://www.linkedin.com/jobs/view/4493834801/",
-   "title": "Software Engineer",
-   "company": "develop",
-   "location": "Madrid y alrededores",
-   "sector": "Servicios y consultoría de TI",
-   "first": "2026-12-19T12:51:34Z",
-   "last": "2026-12-19T12:51:34Z",
-   "count": 1,
-   "cases": [
-    "07211d1289c65351"
-   ],
-   "reports": [
-    {
-     "case": "261219-006182",
-     "reported": "2026-12-19T12:51:34Z",
-     "status": "recibida",
-     "decision": "",
-     "decided": "",
-     "appeal": "",
-     "appeal_result": "",
-     "messages": 1,
-     "last_message": "2026-12-19T12:51:34Z",
-     "sig": "e7a8fd581437cae8"
-    }
-   ],
-   "live": "active",
-   "live_since": "2026-12-19T13:10:05Z"
   },
   {
    "id": "4492513221",
