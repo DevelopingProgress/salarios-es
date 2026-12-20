@@ -1,7 +1,67 @@
 {
- "updated": "2026-12-20T19:10:02Z",
- "total": 247,
+ "updated": "2026-12-20T19:40:00Z",
+ "total": 249,
  "jobs": [
+  {
+   "id": "4493657649",
+   "url": "https://www.linkedin.com/jobs/view/4493657649/",
+   "title": "Product Designer",
+   "company": "Fuse Energy",
+   "location": "España",
+   "sector": "Servicios para energías renovables",
+   "first": "2026-12-20T19:14:12Z",
+   "last": "2026-12-20T19:14:12Z",
+   "count": 1,
+   "cases": [
+    "22efc8d47f711e08"
+   ],
+   "reports": [
+    {
+     "case": "261220-012051",
+     "reported": "2026-12-20T19:14:12Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-20T19:14:12Z",
+     "sig": "7bc02a07741dfe0e"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-20T19:39:59Z"
+  },
+  {
+   "id": "4502473805",
+   "url": "https://www.linkedin.com/jobs/view/4502473805/",
+   "title": "MANAGER UX/UI DESIGN & RESEARCH",
+   "company": "Vueling",
+   "location": "Viladecans",
+   "sector": "Aeronáutica y aviación",
+   "first": "2026-12-20T19:09:59Z",
+   "last": "2026-12-20T19:09:59Z",
+   "count": 1,
+   "cases": [
+    "7f1e3ae327f3d3c4"
+   ],
+   "reports": [
+    {
+     "case": "261220-011978",
+     "reported": "2026-12-20T19:09:59Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-20T19:09:59Z",
+     "sig": "f8f4f80942d65b9f"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-20T19:40:00Z"
+  },
   {
    "id": "4502916202",
    "url": "https://www.linkedin.com/jobs/view/4502916202/",
