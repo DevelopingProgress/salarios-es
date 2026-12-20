@@ -1,7 +1,63 @@
 {
- "updated": "2026-12-19T22:09:58Z",
- "total": 206,
+ "updated": "2026-12-20T01:10:01Z",
+ "total": 208,
  "jobs": [
+  {
+   "id": "4503367437",
+   "url": "https://www.linkedin.com/jobs/view/4503367437/",
+   "title": "Local Clinical Project Manager",
+   "company": "IQVIA",
+   "location": "Barcelona",
+   "sector": "Hospitales y atención sanitaria",
+   "first": "2026-12-20T01:01:12Z",
+   "last": "2026-12-20T01:01:12Z",
+   "count": 1,
+   "cases": [
+    "78de99fee0bbe407"
+   ],
+   "reports": [
+    {
+     "case": "261219-016992",
+     "reported": "2026-12-20T01:01:12Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-20T01:01:12Z",
+     "sig": "59797577347b4136"
+    }
+   ]
+  },
+  {
+   "id": "4500173722",
+   "url": "https://www.linkedin.com/jobs/view/4500173722/",
+   "title": "Translation Project Manager – Linguistic Validation and eCOA",
+   "company": "IQVIA",
+   "location": "Barcelona",
+   "sector": "Hospitales y atención sanitaria",
+   "first": "2026-12-20T00:56:51Z",
+   "last": "2026-12-20T00:56:51Z",
+   "count": 1,
+   "cases": [
+    "dad8809945e99455"
+   ],
+   "reports": [
+    {
+     "case": "261219-016966",
+     "reported": "2026-12-20T00:56:51Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-20T00:56:51Z",
+     "sig": "7daab574ecec38e3"
+    }
+   ]
+  },
   {
    "id": "4479140421",
    "url": "https://www.linkedin.com/jobs/view/4479140421/",
