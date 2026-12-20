@@ -1,7 +1,37 @@
 {
- "updated": "2026-12-20T07:10:01Z",
- "total": 212,
+ "updated": "2026-12-20T07:39:58Z",
+ "total": 213,
  "jobs": [
+  {
+   "id": "4491404170",
+   "url": "https://www.linkedin.com/jobs/view/4491404170/",
+   "title": "Partner Sales Executive Iberia",
+   "company": "Siemens Digital Industries Software",
+   "location": "Tres Cantos",
+   "sector": "Desarrollo de software",
+   "first": "2026-12-20T07:27:16Z",
+   "last": "2026-12-20T07:27:16Z",
+   "count": 1,
+   "cases": [
+    "4e22d9c55a9d5106"
+   ],
+   "reports": [
+    {
+     "case": "261220-000968",
+     "reported": "2026-12-20T07:27:16Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-20T07:27:16Z",
+     "sig": "c7772c3ded138408"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-20T07:39:57Z"
+  },
   {
    "id": "4488134778",
    "url": "https://www.linkedin.com/jobs/view/4488134778/",
