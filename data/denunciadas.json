@@ -1,7 +1,67 @@
 {
- "updated": "2026-12-20T11:10:03Z",
- "total": 229,
+ "updated": "2026-12-20T13:39:59Z",
+ "total": 231,
  "jobs": [
+  {
+   "id": "4427051052",
+   "url": "https://www.linkedin.com/jobs/view/4427051052/",
+   "title": "Senior AI/ML Engineer - BCN/MAD",
+   "company": "AILY LABS",
+   "location": "Madrid y alrededores",
+   "sector": "Tecnología, información e internet",
+   "first": "2026-12-20T13:39:16Z",
+   "last": "2026-12-20T13:39:16Z",
+   "count": 1,
+   "cases": [
+    "b267b51fa76122cc"
+   ],
+   "reports": [
+    {
+     "case": "261220-006380",
+     "reported": "2026-12-20T13:39:16Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-20T13:39:16Z",
+     "sig": "a48b22e1c827305b"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-20T13:39:59Z"
+  },
+  {
+   "id": "4497694558",
+   "url": "https://www.linkedin.com/jobs/view/4497694558/",
+   "title": "Applied AI Strategist",
+   "company": "AILY LABS",
+   "location": "Barcelona",
+   "sector": "Tecnología, información e internet",
+   "first": "2026-12-20T13:37:47Z",
+   "last": "2026-12-20T13:37:47Z",
+   "count": 1,
+   "cases": [
+    "1aaf3d9c5067487e"
+   ],
+   "reports": [
+    {
+     "case": "261220-006349",
+     "reported": "2026-12-20T13:37:47Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-20T13:37:47Z",
+     "sig": "52b6ad40ed100707"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-20T13:39:59Z"
+  },
   {
    "id": "4494335579",
    "url": "https://www.linkedin.com/jobs/view/4494335579/",
