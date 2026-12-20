@@ -1,14 +1,45 @@
 {
- "updated": "2026-12-20T09:10:05Z",
- "total": 217,
+ "updated": "2026-12-20T09:40:00Z",
+ "total": 218,
  "jobs": [
   {
-   "id": "4410990662",
-   "url": "https://www.linkedin.com/jobs/view/4410990662/",
+   "id": "4491323181",
+   "url": "https://www.linkedin.com/jobs/view/4491323181/",
    "title": "",
    "company": "",
    "location": "",
    "sector": "",
+   "first": "2026-12-20T09:11:16Z",
+   "last": "2026-12-20T09:11:16Z",
+   "count": 1,
+   "cases": [
+    "d793f49f962ec59c"
+   ],
+   "reports": [
+    {
+     "case": "261220-002279",
+     "reported": "2026-12-20T09:11:16Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-20T09:11:16Z",
+     "sig": "47a0322608485c67"
+    }
+   ],
+   "info_err": "view 429, guest 429",
+   "info_tries": 1,
+   "info_next": "2026-12-20T09:54:58Z"
+  },
+  {
+   "id": "4410990662",
+   "url": "https://www.linkedin.com/jobs/view/4410990662/",
+   "title": "Cybersecurity Engineer - Monitoring & Incident Response",
+   "company": "Roche",
+   "location": "Madrid",
+   "sector": "Fabricación de productos farmacéuticos, Investigación biotecnológica y Fabricación de equipo médico",
    "first": "2026-12-20T09:09:37Z",
    "last": "2026-12-20T09:09:37Z",
    "count": 1,
@@ -29,9 +60,6 @@
      "sig": "3e2b5585e5d28095"
     }
    ],
-   "info_err": "view 429, guest 429",
-   "info_tries": 1,
-   "info_next": "2026-12-20T09:25:04Z",
    "live": "active",
    "live_since": "2026-12-20T09:10:04Z"
   },
@@ -68,10 +96,10 @@
   {
    "id": "4479916583",
    "url": "https://www.linkedin.com/jobs/view/4479916583/",
-   "title": "",
-   "company": "",
-   "location": "",
-   "sector": "",
+   "title": "Tech_Consultor/a Next-Gen SIEM - CrowdStrike",
+   "company": "Telefónica",
+   "location": "Madrid",
+   "sector": "Telecomunicaciones",
    "first": "2026-12-20T09:06:08Z",
    "last": "2026-12-20T09:06:08Z",
    "count": 1,
@@ -92,9 +120,6 @@
      "sig": "f8d5bcc5d9cb5332"
     }
    ],
-   "info_err": "view 429, guest 429",
-   "info_tries": 1,
-   "info_next": "2026-12-20T09:25:03Z",
    "live": "active",
    "live_since": "2026-12-20T09:10:04Z"
   },
