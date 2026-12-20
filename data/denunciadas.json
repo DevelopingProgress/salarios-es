@@ -1,7 +1,352 @@
 {
- "updated": "2026-12-20T13:39:59Z",
- "total": 231,
+ "updated": "2026-12-20T14:10:10Z",
+ "total": 243,
  "jobs": [
+  {
+   "id": "4500734685",
+   "url": "https://www.linkedin.com/jobs/view/4500734685/",
+   "title": "Responsable de Crédito y Cobros",
+   "company": "Visalia",
+   "location": "Castelldefels",
+   "sector": "Fabricación de semiconductores de energías renovables y Petróleo y gas",
+   "first": "2026-12-20T13:58:23Z",
+   "last": "2026-12-20T13:58:23Z",
+   "count": 1,
+   "cases": [
+    "07764228f69880fe"
+   ],
+   "reports": [
+    {
+     "case": "261220-006700",
+     "reported": "2026-12-20T13:58:23Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-20T13:58:23Z",
+     "sig": "ebf595109fcb1711"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-20T14:10:10Z"
+  },
+  {
+   "id": "4495550637",
+   "url": "https://www.linkedin.com/jobs/view/4495550637/",
+   "title": "Administrativo/a power bi (presencial)",
+   "company": "Cognodata",
+   "location": "Madrid",
+   "sector": "Consultoría y servicios a empresas",
+   "first": "2026-12-20T13:50:59Z",
+   "last": "2026-12-20T13:50:59Z",
+   "count": 1,
+   "cases": [
+    "f8d645a6ff99b1d3"
+   ],
+   "reports": [
+    {
+     "case": "261220-006587",
+     "reported": "2026-12-20T13:50:59Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-20T13:50:59Z",
+     "sig": "02224bfeaea400e6"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-20T14:10:10Z"
+  },
+  {
+   "id": "4494871635",
+   "url": "https://www.linkedin.com/jobs/view/4494871635/",
+   "title": "Data Scientist GenAI",
+   "company": "Cognodata",
+   "location": "Madrid",
+   "sector": "Tecnología, información y medios de comunicación y Banca",
+   "first": "2026-12-20T13:49:55Z",
+   "last": "2026-12-20T13:49:55Z",
+   "count": 1,
+   "cases": [
+    "37dadfb0f4a3d6f6"
+   ],
+   "reports": [
+    {
+     "case": "261220-006571",
+     "reported": "2026-12-20T13:49:55Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-20T13:49:55Z",
+     "sig": "f744232d2956a5fb"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-20T14:10:10Z"
+  },
+  {
+   "id": "4497841883",
+   "url": "https://www.linkedin.com/jobs/view/4497841883/",
+   "title": "AI Engineer – AWS",
+   "company": "Cognodata",
+   "location": "Madrid",
+   "sector": "Consultoría y servicios a empresas",
+   "first": "2026-12-20T13:49:01Z",
+   "last": "2026-12-20T13:49:01Z",
+   "count": 1,
+   "cases": [
+    "218048b1bd07b82c"
+   ],
+   "reports": [
+    {
+     "case": "261220-006552",
+     "reported": "2026-12-20T13:49:01Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-20T13:49:01Z",
+     "sig": "e5108a94c364e0a0"
+    }
+   ]
+  },
+  {
+   "id": "4497619725",
+   "url": "https://www.linkedin.com/jobs/view/4497619725/",
+   "title": "Arquitecto/a Banca PostgreSQL y GCP",
+   "company": "Cognodata",
+   "location": "Madrid",
+   "sector": "Consultoría y servicios a empresas",
+   "first": "2026-12-20T13:48:01Z",
+   "last": "2026-12-20T13:48:01Z",
+   "count": 1,
+   "cases": [
+    "248a523df6097507"
+   ],
+   "reports": [
+    {
+     "case": "261220-006535",
+     "reported": "2026-12-20T13:48:01Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-20T13:48:01Z",
+     "sig": "bd1098dd53640efe"
+    }
+   ]
+  },
+  {
+   "id": "4490751516",
+   "url": "https://www.linkedin.com/jobs/view/4490751516/",
+   "title": "Data Engineer Senior PostgreSQL",
+   "company": "Cognodata",
+   "location": "Madrid",
+   "sector": "Consultoría y servicios a empresas",
+   "first": "2026-12-20T13:46:44Z",
+   "last": "2026-12-20T13:46:44Z",
+   "count": 1,
+   "cases": [
+    "1b9abcdf43dd716f"
+   ],
+   "reports": [
+    {
+     "case": "261220-006514",
+     "reported": "2026-12-20T13:46:44Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-20T13:46:44Z",
+     "sig": "63d5aa1bb537be43"
+    }
+   ]
+  },
+  {
+   "id": "4490752473",
+   "url": "https://www.linkedin.com/jobs/view/4490752473/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-20T13:45:38Z",
+   "last": "2026-12-20T13:45:38Z",
+   "count": 1,
+   "cases": [
+    "d477fa6d446004d8"
+   ],
+   "reports": [
+    {
+     "case": "261220-006487",
+     "reported": "2026-12-20T13:45:38Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-20T13:45:38Z",
+     "sig": "1be16003f3cfc475"
+    }
+   ],
+   "info_err": "view 429, guest 429",
+   "info_tries": 1,
+   "info_next": "2026-12-20T14:25:06Z"
+  },
+  {
+   "id": "4495478305",
+   "url": "https://www.linkedin.com/jobs/view/4495478305/",
+   "title": "PostgreSQL / Data Engineer",
+   "company": "Cognodata",
+   "location": "Madrid",
+   "sector": "Banca",
+   "first": "2026-12-20T13:43:44Z",
+   "last": "2026-12-20T13:43:44Z",
+   "count": 1,
+   "cases": [
+    "abae00bbba2fe07e"
+   ],
+   "reports": [
+    {
+     "case": "261220-006455",
+     "reported": "2026-12-20T13:43:44Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-20T13:43:44Z",
+     "sig": "a71cfdee8c43ea88"
+    }
+   ]
+  },
+  {
+   "id": "4490740868",
+   "url": "https://www.linkedin.com/jobs/view/4490740868/",
+   "title": "Backend Python Senior – FastAPI & APIs",
+   "company": "Cognodata",
+   "location": "Madrid",
+   "sector": "Consultoría y servicios a empresas",
+   "first": "2026-12-20T13:43:11Z",
+   "last": "2026-12-20T13:43:11Z",
+   "count": 1,
+   "cases": [
+    "bad9dec7dc14c4ae"
+   ],
+   "reports": [
+    {
+     "case": "261220-006445",
+     "reported": "2026-12-20T13:43:11Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-20T13:43:11Z",
+     "sig": "2702a9b9467e4d91"
+    }
+   ]
+  },
+  {
+   "id": "4488936305",
+   "url": "https://www.linkedin.com/jobs/view/4488936305/",
+   "title": "Internship - Data Engineer",
+   "company": "Astrafy",
+   "location": "Madrid",
+   "sector": "Desarrollo de software",
+   "first": "2026-12-20T13:41:34Z",
+   "last": "2026-12-20T13:41:34Z",
+   "count": 1,
+   "cases": [
+    "59873c37aa655ea2"
+   ],
+   "reports": [
+    {
+     "case": "261220-006419",
+     "reported": "2026-12-20T13:41:34Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-20T13:41:34Z",
+     "sig": "e84f4431c962c94f"
+    }
+   ]
+  },
+  {
+   "id": "4488922869",
+   "url": "https://www.linkedin.com/jobs/view/4488922869/",
+   "title": "Analytics Engineer – Power BI & Microsoft Fabric",
+   "company": "Astrafy",
+   "location": "Madrid",
+   "sector": "Desarrollo de software",
+   "first": "2026-12-20T13:41:07Z",
+   "last": "2026-12-20T13:41:07Z",
+   "count": 1,
+   "cases": [
+    "97cd192bb03c6687"
+   ],
+   "reports": [
+    {
+     "case": "261220-006411",
+     "reported": "2026-12-20T13:41:07Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-20T13:41:07Z",
+     "sig": "fda0b539e1fac32c"
+    }
+   ]
+  },
+  {
+   "id": "4492621000",
+   "url": "https://www.linkedin.com/jobs/view/4492621000/",
+   "title": "Senior Data Engineer",
+   "company": "Astrafy",
+   "location": "España",
+   "sector": "Desarrollo de software",
+   "first": "2026-12-20T13:40:35Z",
+   "last": "2026-12-20T13:40:35Z",
+   "count": 1,
+   "cases": [
+    "96c123178713bddb"
+   ],
+   "reports": [
+    {
+     "case": "261220-006398",
+     "reported": "2026-12-20T13:40:35Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-20T13:40:35Z",
+     "sig": "b4ca0c05bc374a98"
+    }
+   ]
+  },
   {
    "id": "4427051052",
    "url": "https://www.linkedin.com/jobs/view/4427051052/",
