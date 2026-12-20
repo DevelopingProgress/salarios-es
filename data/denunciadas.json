@@ -1,7 +1,37 @@
 {
- "updated": "2026-12-20T07:39:58Z",
- "total": 213,
+ "updated": "2026-12-20T08:39:59Z",
+ "total": 214,
  "jobs": [
+  {
+   "id": "4497300573",
+   "url": "https://www.linkedin.com/jobs/view/4497300573/",
+   "title": "Field Service Engineer",
+   "company": "Werfen",
+   "location": "Madrid y alrededores",
+   "sector": "Fabricación de equipo médico",
+   "first": "2026-12-20T08:36:47Z",
+   "last": "2026-12-20T08:36:47Z",
+   "count": 1,
+   "cases": [
+    "bb16ab33acd573dc"
+   ],
+   "reports": [
+    {
+     "case": "261220-001802",
+     "reported": "2026-12-20T08:36:47Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-20T08:36:47Z",
+     "sig": "614f3bcf9332134f"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-20T08:39:58Z"
+  },
   {
    "id": "4491404170",
    "url": "https://www.linkedin.com/jobs/view/4491404170/",
