@@ -1,7 +1,153 @@
 {
- "updated": "2026-12-21T14:11:19Z",
- "total": 269,
+ "updated": "2026-12-21T15:23:31Z",
+ "total": 274,
  "jobs": [
+  {
+   "id": "4495095506",
+   "url": "https://www.linkedin.com/jobs/view/4495095506/",
+   "title": "Technical Delivery Manager – Veeva Vault CRM",
+   "company": "Beenable",
+   "location": "España",
+   "sector": "Desarrollo de software",
+   "first": "2026-12-21T14:59:14Z",
+   "last": "2026-12-21T14:59:14Z",
+   "count": 1,
+   "cases": [
+    "019058fb5990b1e5"
+   ],
+   "reports": [
+    {
+     "case": "261221-012733",
+     "reported": "2026-12-21T14:59:14Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-21T14:59:14Z",
+     "sig": "6d3d02c1acf4b5bd"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-21T15:23:30Z"
+  },
+  {
+   "id": "4502363710",
+   "url": "https://www.linkedin.com/jobs/view/4502363710/",
+   "title": "Customer Support & Automation Manager",
+   "company": "Jobgether",
+   "location": "España",
+   "sector": "Plataformas de comercio en internet",
+   "first": "2026-12-21T14:57:57Z",
+   "last": "2026-12-21T14:57:57Z",
+   "count": 1,
+   "cases": [
+    "964df406fc70ab1f"
+   ],
+   "reports": [
+    {
+     "case": "261221-012679",
+     "reported": "2026-12-21T14:57:57Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-21T14:57:57Z",
+     "sig": "658fcc3581939f89"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-21T15:23:30Z"
+  },
+  {
+   "id": "4500061634",
+   "url": "https://www.linkedin.com/jobs/view/4500061634/",
+   "title": "IT Operations Manager",
+   "company": "Joko",
+   "location": "Madrid",
+   "sector": "Tecnología, información e internet",
+   "first": "2026-12-21T14:56:21Z",
+   "last": "2026-12-21T14:56:21Z",
+   "count": 1,
+   "cases": [
+    "3814768d50e00047"
+   ],
+   "reports": [
+    {
+     "case": "261221-012615",
+     "reported": "2026-12-21T14:56:21Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-21T14:56:21Z",
+     "sig": "7ad734a4e5049e2e"
+    }
+   ]
+  },
+  {
+   "id": "4503463142",
+   "url": "https://www.linkedin.com/jobs/view/4503463142/",
+   "title": "Consultor Funcional Senior de proyectos web y móviles",
+   "company": "FIDESOL",
+   "location": "El Prat de Llobregat",
+   "sector": "Servicios y consultoría de TI",
+   "first": "2026-12-21T14:31:55Z",
+   "last": "2026-12-21T14:31:55Z",
+   "count": 1,
+   "cases": [
+    "c527618fc0cc075f"
+   ],
+   "reports": [
+    {
+     "case": "261221-011851",
+     "reported": "2026-12-21T14:31:55Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-21T14:31:55Z",
+     "sig": "691be9da05d55753"
+    }
+   ]
+  },
+  {
+   "id": "4497632679",
+   "url": "https://www.linkedin.com/jobs/view/4497632679/",
+   "title": "Service Delivery Manager",
+   "company": "Recodme",
+   "location": "España",
+   "sector": "Servicios y consultoría de TI",
+   "first": "2026-12-21T14:26:07Z",
+   "last": "2026-12-21T14:26:07Z",
+   "count": 1,
+   "cases": [
+    "a3f7d5a103cfe810"
+   ],
+   "reports": [
+    {
+     "case": "261221-011674",
+     "reported": "2026-12-21T14:26:07Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-21T14:26:07Z",
+     "sig": "cf54eb69692f22eb"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-21T15:23:31Z"
+  },
   {
    "id": "4444585662",
    "url": "https://www.linkedin.com/jobs/view/4444585662/",
@@ -112,7 +258,9 @@
      "last_message": "2026-12-21T13:23:23Z",
      "sig": "1aa336b0f438d463"
     }
-   ]
+   ],
+   "live": "active",
+   "live_since": "2026-12-21T15:23:30Z"
   },
   {
    "id": "4502050910",
