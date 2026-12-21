@@ -1,7 +1,95 @@
 {
- "updated": "2026-12-21T00:10:00Z",
- "total": 249,
+ "updated": "2026-12-21T04:40:15Z",
+ "total": 252,
  "jobs": [
+  {
+   "id": "4502359730",
+   "url": "https://www.linkedin.com/jobs/view/4502359730/",
+   "title": "Full Stack .NET Developer | C# & Vue.js",
+   "company": "KRIMDA",
+   "location": "Madrid y alrededores",
+   "sector": "Servicios y consultoría de TI",
+   "first": "2026-12-21T04:18:49Z",
+   "last": "2026-12-21T04:18:49Z",
+   "count": 1,
+   "cases": [
+    "c73f6083fdaddff3"
+   ],
+   "reports": [
+    {
+     "case": "261220-018573",
+     "reported": "2026-12-21T04:18:49Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-21T04:18:49Z",
+     "sig": "604146ccf9d121fb"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-21T04:40:13Z"
+  },
+  {
+   "id": "4499183140",
+   "url": "https://www.linkedin.com/jobs/view/4499183140/",
+   "title": "Senior Full Stack Developer with .NET & Angular (Hybrid - Madrid)",
+   "company": "UST",
+   "location": "Madrid",
+   "sector": "Servicios y consultoría de TI",
+   "first": "2026-12-21T04:17:45Z",
+   "last": "2026-12-21T04:17:45Z",
+   "count": 1,
+   "cases": [
+    "8ac6fc8456c3a250"
+   ],
+   "reports": [
+    {
+     "case": "261220-018565",
+     "reported": "2026-12-21T04:17:45Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-21T04:17:45Z",
+     "sig": "96173e3a5b9c54b4"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-21T04:40:13Z"
+  },
+  {
+   "id": "4492639121",
+   "url": "https://www.linkedin.com/jobs/view/4492639121/",
+   "title": "Fullstack .NET Developer (Hybrid Madrid)",
+   "company": "UST",
+   "location": "Madrid",
+   "sector": "Servicios y consultoría de TI",
+   "first": "2026-12-21T04:16:49Z",
+   "last": "2026-12-21T04:16:49Z",
+   "count": 1,
+   "cases": [
+    "f35987346e8c1d21"
+   ],
+   "reports": [
+    {
+     "case": "261220-018558",
+     "reported": "2026-12-21T04:16:49Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-21T04:16:49Z",
+     "sig": "8492fe18513a37d2"
+    }
+   ]
+  },
   {
    "id": "4493657649",
    "url": "https://www.linkedin.com/jobs/view/4493657649/",
