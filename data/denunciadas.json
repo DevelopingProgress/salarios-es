@@ -1,7 +1,67 @@
 {
- "updated": "2026-12-21T09:11:56Z",
- "total": 252,
+ "updated": "2026-12-21T10:30:13Z",
+ "total": 254,
  "jobs": [
+  {
+   "id": "4502816483",
+   "url": "https://www.linkedin.com/jobs/view/4502816483/",
+   "title": "Senior Product Designer",
+   "company": "011h",
+   "location": "Barcelona",
+   "sector": "Construcción",
+   "first": "2026-12-21T09:52:32Z",
+   "last": "2026-12-21T09:52:32Z",
+   "count": 1,
+   "cases": [
+    "bc4bb9b251cd575b"
+   ],
+   "reports": [
+    {
+     "case": "261221-004720",
+     "reported": "2026-12-21T09:52:32Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-21T09:52:32Z",
+     "sig": "05f6a444e3d86983"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-21T10:30:12Z"
+  },
+  {
+   "id": "4502539733",
+   "url": "https://www.linkedin.com/jobs/view/4502539733/",
+   "title": "DevSecOps",
+   "company": "Capitole",
+   "location": "España",
+   "sector": "Servicios y consultoría de TI",
+   "first": "2026-12-21T09:28:05Z",
+   "last": "2026-12-21T09:28:05Z",
+   "count": 1,
+   "cases": [
+    "04971519cb6880fd"
+   ],
+   "reports": [
+    {
+     "case": "261221-004156",
+     "reported": "2026-12-21T09:28:05Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-21T09:28:05Z",
+     "sig": "e7985a5f3ed26c02"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-21T10:30:12Z"
+  },
   {
    "id": "4502359730",
    "url": "https://www.linkedin.com/jobs/view/4502359730/",
