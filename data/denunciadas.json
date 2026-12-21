@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-21T11:40:07Z",
- "total": 264,
+ "updated": "2026-12-21T12:12:19Z",
+ "total": 265,
  "jobs": [
+  {
+   "id": "4459176128",
+   "url": "https://www.linkedin.com/jobs/view/4459176128/",
+   "title": "DevOps / SRE Engineer",
+   "company": "Axpe Consulting",
+   "location": "España",
+   "sector": "Banca y Servicios y consultoría de TI",
+   "first": "2026-12-21T11:43:31Z",
+   "last": "2026-12-21T11:43:31Z",
+   "count": 1,
+   "cases": [
+    "64d1dd66d09e7a96"
+   ],
+   "reports": [
+    {
+     "case": "261221-007334",
+     "reported": "2026-12-21T11:43:31Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-21T11:43:31Z",
+     "sig": "928a112e7b402fc0"
+    }
+   ]
+  },
   {
    "id": "4460763412",
    "url": "https://www.linkedin.com/jobs/view/4460763412/",
@@ -245,15 +273,17 @@
      "last_message": "2026-12-21T11:05:23Z",
      "sig": "33c8a8b5a09cf71b"
     }
-   ]
+   ],
+   "live": "active",
+   "live_since": "2026-12-21T12:12:18Z"
   },
   {
    "id": "4501977655",
    "url": "https://www.linkedin.com/jobs/view/4501977655/",
-   "title": "",
-   "company": "",
-   "location": "",
-   "sector": "",
+   "title": "Platform Engineer",
+   "company": "Joko",
+   "location": "Barcelona",
+   "sector": "Tecnología, información e internet",
    "first": "2026-12-21T11:03:51Z",
    "last": "2026-12-21T11:03:51Z",
    "count": 1,
@@ -274,9 +304,8 @@
      "sig": "b2675c83adee08c0"
     }
    ],
-   "info_err": "view 429, guest 429",
-   "info_tries": 1,
-   "info_next": "2026-12-21T11:55:02Z"
+   "live": "active",
+   "live_since": "2026-12-21T12:12:18Z"
   },
   {
    "id": "4502657298",
@@ -304,15 +333,17 @@
      "last_message": "2026-12-21T11:02:25Z",
      "sig": "6138d7704899a13b"
     }
-   ]
+   ],
+   "live": "active",
+   "live_since": "2026-12-21T12:12:18Z"
   },
   {
    "id": "4502653513",
    "url": "https://www.linkedin.com/jobs/view/4502653513/",
-   "title": "",
-   "company": "",
-   "location": "",
-   "sector": "",
+   "title": "Site Reliability Engineer (SRE) - Permanent",
+   "company": "Collective.work",
+   "location": "Barcelona",
+   "sector": "Desarrollo de software",
    "first": "2026-12-21T11:01:37Z",
    "last": "2026-12-21T11:01:37Z",
    "count": 1,
@@ -333,9 +364,8 @@
      "sig": "94aaf2aff542be1c"
     }
    ],
-   "info_err": "view 429, guest 429",
-   "info_tries": 1,
-   "info_next": "2026-12-21T11:55:01Z"
+   "live": "active",
+   "live_since": "2026-12-21T12:12:18Z"
   },
   {
    "id": "4502816483",
