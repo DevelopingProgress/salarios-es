@@ -1,155 +1,7 @@
 {
- "updated": "2026-12-21T20:40:05Z",
+ "updated": "2026-12-21T21:10:06Z",
  "total": 278,
  "jobs": [
-  {
-   "id": "4498481839",
-   "url": "https://www.linkedin.com/jobs/view/4498481839/",
-   "title": "Senior Executive & Personal Assistant",
-   "company": "Multiverse Computing",
-   "location": "Donostia-San Sebastián",
-   "sector": "Desarrollo de software",
-   "first": "2026-12-21T20:28:04Z",
-   "last": "2026-12-21T20:28:04Z",
-   "count": 1,
-   "cases": [
-    "d192881f2fa36dc9"
-   ],
-   "reports": [
-    {
-     "case": "261221-022071",
-     "reported": "2026-12-21T20:28:04Z",
-     "status": "recibida",
-     "decision": "",
-     "decided": "",
-     "appeal": "",
-     "appeal_result": "",
-     "messages": 1,
-     "last_message": "2026-12-21T20:28:04Z",
-     "sig": "dcee584dc7a29d6c"
-    }
-   ],
-   "live": "active",
-   "live_since": "2026-12-21T20:40:03Z"
-  },
-  {
-   "id": "4503096051",
-   "url": "https://www.linkedin.com/jobs/view/4503096051/",
-   "title": "Chief of Staff",
-   "company": "Nixtla",
-   "location": "España",
-   "sector": "Desarrollo de software",
-   "first": "2026-12-21T20:24:21Z",
-   "last": "2026-12-21T20:24:21Z",
-   "count": 1,
-   "cases": [
-    "5ac0be15490d7e4a"
-   ],
-   "reports": [
-    {
-     "case": "261221-021984",
-     "reported": "2026-12-21T20:24:21Z",
-     "status": "recibida",
-     "decision": "",
-     "decided": "",
-     "appeal": "",
-     "appeal_result": "",
-     "messages": 1,
-     "last_message": "2026-12-21T20:24:21Z",
-     "sig": "5c05e028723f5b2f"
-    }
-   ]
-  },
-  {
-   "id": "4503668251",
-   "url": "https://www.linkedin.com/jobs/view/4503668251/",
-   "title": "Secretaria/o de Dirección (Group Chief AI Officer)",
-   "company": "Sanitas",
-   "location": "Madrid",
-   "sector": "Servicios de bienestar y mantenimiento físico",
-   "first": "2026-12-21T20:10:19Z",
-   "last": "2026-12-21T20:10:19Z",
-   "count": 1,
-   "cases": [
-    "3b0702b8e38bf873"
-   ],
-   "reports": [
-    {
-     "case": "261221-021669",
-     "reported": "2026-12-21T20:10:19Z",
-     "status": "recibida",
-     "decision": "",
-     "decided": "",
-     "appeal": "",
-     "appeal_result": "",
-     "messages": 1,
-     "last_message": "2026-12-21T20:10:19Z",
-     "sig": "4a72da0a4d044af6"
-    }
-   ],
-   "live": "active",
-   "live_since": "2026-12-21T20:40:04Z"
-  },
-  {
-   "id": "4498521878",
-   "url": "https://www.linkedin.com/jobs/view/4498521878/",
-   "title": "Manager de comunicación",
-   "company": "Harmon",
-   "location": "Madrid",
-   "sector": "Servicios de relaciones públicas y comunicaciones",
-   "first": "2026-12-21T16:02:25Z",
-   "last": "2026-12-21T16:02:25Z",
-   "count": 1,
-   "cases": [
-    "07c0eba38b5e6a57"
-   ],
-   "reports": [
-    {
-     "case": "261221-014618",
-     "reported": "2026-12-21T16:02:25Z",
-     "status": "recibida",
-     "decision": "",
-     "decided": "",
-     "appeal": "",
-     "appeal_result": "",
-     "messages": 1,
-     "last_message": "2026-12-21T16:02:25Z",
-     "sig": "3ad114cded182aa3"
-    }
-   ],
-   "live": "active",
-   "live_since": "2026-12-21T16:09:59Z"
-  },
-  {
-   "id": "4495095506",
-   "url": "https://www.linkedin.com/jobs/view/4495095506/",
-   "title": "Technical Delivery Manager – Veeva Vault CRM",
-   "company": "Beenable",
-   "location": "España",
-   "sector": "Desarrollo de software",
-   "first": "2026-12-21T14:59:14Z",
-   "last": "2026-12-21T14:59:14Z",
-   "count": 1,
-   "cases": [
-    "019058fb5990b1e5"
-   ],
-   "reports": [
-    {
-     "case": "261221-012733",
-     "reported": "2026-12-21T14:59:14Z",
-     "status": "recibida",
-     "decision": "",
-     "decided": "",
-     "appeal": "",
-     "appeal_result": "",
-     "messages": 1,
-     "last_message": "2026-12-21T14:59:14Z",
-     "sig": "6d3d02c1acf4b5bd"
-    }
-   ],
-   "live": "active",
-   "live_since": "2026-12-21T15:23:30Z"
-  },
   {
    "id": "4502363710",
    "url": "https://www.linkedin.com/jobs/view/4502363710/",
@@ -158,10 +10,11 @@
    "location": "España",
    "sector": "Plataformas de comercio en internet",
    "first": "2026-12-21T14:57:57Z",
-   "last": "2026-12-21T14:57:57Z",
-   "count": 1,
+   "last": "2026-12-21T21:06:06Z",
+   "count": 2,
    "cases": [
-    "964df406fc70ab1f"
+    "964df406fc70ab1f",
+    "06e1769571fd6619"
    ],
    "reports": [
     {
@@ -175,10 +28,235 @@
      "messages": 1,
      "last_message": "2026-12-21T14:57:57Z",
      "sig": "658fcc3581939f89"
+    },
+    {
+     "case": "261221-022915",
+     "reported": "2026-12-21T21:06:06Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-21T21:06:06Z",
+     "sig": "b35383c5491501e7"
     }
    ],
    "live": "active",
    "live_since": "2026-12-21T15:23:30Z"
+  },
+  {
+   "id": "4495095506",
+   "url": "https://www.linkedin.com/jobs/view/4495095506/",
+   "title": "Technical Delivery Manager – Veeva Vault CRM",
+   "company": "Beenable",
+   "location": "España",
+   "sector": "Desarrollo de software",
+   "first": "2026-12-21T14:59:14Z",
+   "last": "2026-12-21T21:05:00Z",
+   "count": 2,
+   "cases": [
+    "019058fb5990b1e5",
+    "2b33f716e5f0b6dc"
+   ],
+   "reports": [
+    {
+     "case": "261221-012733",
+     "reported": "2026-12-21T14:59:14Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-21T14:59:14Z",
+     "sig": "6d3d02c1acf4b5bd"
+    },
+    {
+     "case": "261221-022888",
+     "reported": "2026-12-21T21:05:00Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-21T21:05:00Z",
+     "sig": "b01eab746298c2d9"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-21T15:23:30Z"
+  },
+  {
+   "id": "4498521878",
+   "url": "https://www.linkedin.com/jobs/view/4498521878/",
+   "title": "Manager de comunicación",
+   "company": "Harmon",
+   "location": "Madrid",
+   "sector": "Servicios de relaciones públicas y comunicaciones",
+   "first": "2026-12-21T16:02:25Z",
+   "last": "2026-12-21T21:04:04Z",
+   "count": 2,
+   "cases": [
+    "07c0eba38b5e6a57",
+    "f0f83d185ba8412f"
+   ],
+   "reports": [
+    {
+     "case": "261221-014618",
+     "reported": "2026-12-21T16:02:25Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-21T16:02:25Z",
+     "sig": "3ad114cded182aa3"
+    },
+    {
+     "case": "261221-022862",
+     "reported": "2026-12-21T21:04:04Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-21T21:04:04Z",
+     "sig": "a3e00e612b495fc7"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-21T16:09:59Z"
+  },
+  {
+   "id": "4503668251",
+   "url": "https://www.linkedin.com/jobs/view/4503668251/",
+   "title": "Secretaria/o de Dirección (Group Chief AI Officer)",
+   "company": "Sanitas",
+   "location": "Madrid",
+   "sector": "Servicios de bienestar y mantenimiento físico",
+   "first": "2026-12-21T20:10:19Z",
+   "last": "2026-12-21T21:03:12Z",
+   "count": 2,
+   "cases": [
+    "3b0702b8e38bf873",
+    "ef4f5c47bc8ebf01"
+   ],
+   "reports": [
+    {
+     "case": "261221-021669",
+     "reported": "2026-12-21T20:10:19Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-21T20:10:19Z",
+     "sig": "4a72da0a4d044af6"
+    },
+    {
+     "case": "261221-022842",
+     "reported": "2026-12-21T21:03:12Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-21T21:03:12Z",
+     "sig": "6fe360767a9e58f8"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-21T20:40:04Z"
+  },
+  {
+   "id": "4503096051",
+   "url": "https://www.linkedin.com/jobs/view/4503096051/",
+   "title": "Chief of Staff",
+   "company": "Nixtla",
+   "location": "España",
+   "sector": "Desarrollo de software",
+   "first": "2026-12-21T20:24:21Z",
+   "last": "2026-12-21T21:02:16Z",
+   "count": 2,
+   "cases": [
+    "5ac0be15490d7e4a",
+    "85a7ce140dd629e1"
+   ],
+   "reports": [
+    {
+     "case": "261221-021984",
+     "reported": "2026-12-21T20:24:21Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-21T20:24:21Z",
+     "sig": "5c05e028723f5b2f"
+    },
+    {
+     "case": "261221-022822",
+     "reported": "2026-12-21T21:02:16Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-21T21:02:16Z",
+     "sig": "bb977bf418a5f578"
+    }
+   ]
+  },
+  {
+   "id": "4498481839",
+   "url": "https://www.linkedin.com/jobs/view/4498481839/",
+   "title": "Senior Executive & Personal Assistant",
+   "company": "Multiverse Computing",
+   "location": "Donostia-San Sebastián",
+   "sector": "Desarrollo de software",
+   "first": "2026-12-21T20:28:04Z",
+   "last": "2026-12-21T21:00:04Z",
+   "count": 2,
+   "cases": [
+    "d192881f2fa36dc9",
+    "2dd7d06621cc2889"
+   ],
+   "reports": [
+    {
+     "case": "261221-022071",
+     "reported": "2026-12-21T20:28:04Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-21T20:28:04Z",
+     "sig": "dcee584dc7a29d6c"
+    },
+    {
+     "case": "261221-022777",
+     "reported": "2026-12-21T21:00:04Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-21T21:00:04Z",
+     "sig": "db5164c59010a597"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-21T20:40:03Z"
   },
   {
    "id": "4500061634",
