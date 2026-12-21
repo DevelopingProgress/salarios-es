@@ -1,7 +1,173 @@
 {
- "updated": "2026-12-21T21:10:06Z",
+ "updated": "2026-12-21T21:40:03Z",
  "total": 278,
  "jobs": [
+  {
+   "id": "4444585662",
+   "url": "https://www.linkedin.com/jobs/view/4444585662/",
+   "title": "Senior Product Designer",
+   "company": "Aircall",
+   "location": "Madrid",
+   "sector": "Desarrollo de software",
+   "first": "2026-12-21T13:39:30Z",
+   "last": "2026-12-21T21:13:25Z",
+   "count": 2,
+   "cases": [
+    "a9493be2f8d26bcf",
+    "81393259ef0df7cc"
+   ],
+   "reports": [
+    {
+     "case": "261221-010355",
+     "reported": "2026-12-21T13:39:30Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-21T13:39:30Z",
+     "sig": "ce6e18cdfdf9a7bc"
+    },
+    {
+     "case": "261221-023096",
+     "reported": "2026-12-21T21:13:25Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-21T21:13:25Z",
+     "sig": "c4e0e4177d94214c"
+    }
+   ]
+  },
+  {
+   "id": "4497632679",
+   "url": "https://www.linkedin.com/jobs/view/4497632679/",
+   "title": "Service Delivery Manager",
+   "company": "Recodme",
+   "location": "España",
+   "sector": "Servicios y consultoría de TI",
+   "first": "2026-12-21T14:26:07Z",
+   "last": "2026-12-21T21:12:24Z",
+   "count": 2,
+   "cases": [
+    "a3f7d5a103cfe810",
+    "b9737c940e7eb86d"
+   ],
+   "reports": [
+    {
+     "case": "261221-011674",
+     "reported": "2026-12-21T14:26:07Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-21T14:26:07Z",
+     "sig": "cf54eb69692f22eb"
+    },
+    {
+     "case": "261221-023067",
+     "reported": "2026-12-21T21:12:24Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-21T21:12:24Z",
+     "sig": "8c3ede0b1cdbb38f"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-21T15:23:31Z"
+  },
+  {
+   "id": "4503463142",
+   "url": "https://www.linkedin.com/jobs/view/4503463142/",
+   "title": "Consultor Funcional Senior de proyectos web y móviles",
+   "company": "FIDESOL",
+   "location": "El Prat de Llobregat",
+   "sector": "Servicios y consultoría de TI",
+   "first": "2026-12-21T14:31:55Z",
+   "last": "2026-12-21T21:11:29Z",
+   "count": 2,
+   "cases": [
+    "c527618fc0cc075f",
+    "ea2e8dda8d5ff636"
+   ],
+   "reports": [
+    {
+     "case": "261221-011851",
+     "reported": "2026-12-21T14:31:55Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-21T14:31:55Z",
+     "sig": "691be9da05d55753"
+    },
+    {
+     "case": "261221-023045",
+     "reported": "2026-12-21T21:11:29Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-21T21:11:29Z",
+     "sig": "e0bec78260232ebc"
+    }
+   ]
+  },
+  {
+   "id": "4500061634",
+   "url": "https://www.linkedin.com/jobs/view/4500061634/",
+   "title": "IT Operations Manager",
+   "company": "Joko",
+   "location": "Madrid",
+   "sector": "Tecnología, información e internet",
+   "first": "2026-12-21T14:56:21Z",
+   "last": "2026-12-21T21:10:22Z",
+   "count": 2,
+   "cases": [
+    "3814768d50e00047",
+    "a36e27ddabf65bdc"
+   ],
+   "reports": [
+    {
+     "case": "261221-012615",
+     "reported": "2026-12-21T14:56:21Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-21T14:56:21Z",
+     "sig": "7ad734a4e5049e2e"
+    },
+    {
+     "case": "261221-023016",
+     "reported": "2026-12-21T21:10:22Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-21T21:10:22Z",
+     "sig": "8ad73e6227ff979e"
+    }
+   ]
+  },
   {
    "id": "4502363710",
    "url": "https://www.linkedin.com/jobs/view/4502363710/",
@@ -259,120 +425,6 @@
    "live_since": "2026-12-21T20:40:03Z"
   },
   {
-   "id": "4500061634",
-   "url": "https://www.linkedin.com/jobs/view/4500061634/",
-   "title": "IT Operations Manager",
-   "company": "Joko",
-   "location": "Madrid",
-   "sector": "Tecnología, información e internet",
-   "first": "2026-12-21T14:56:21Z",
-   "last": "2026-12-21T14:56:21Z",
-   "count": 1,
-   "cases": [
-    "3814768d50e00047"
-   ],
-   "reports": [
-    {
-     "case": "261221-012615",
-     "reported": "2026-12-21T14:56:21Z",
-     "status": "recibida",
-     "decision": "",
-     "decided": "",
-     "appeal": "",
-     "appeal_result": "",
-     "messages": 1,
-     "last_message": "2026-12-21T14:56:21Z",
-     "sig": "7ad734a4e5049e2e"
-    }
-   ]
-  },
-  {
-   "id": "4503463142",
-   "url": "https://www.linkedin.com/jobs/view/4503463142/",
-   "title": "Consultor Funcional Senior de proyectos web y móviles",
-   "company": "FIDESOL",
-   "location": "El Prat de Llobregat",
-   "sector": "Servicios y consultoría de TI",
-   "first": "2026-12-21T14:31:55Z",
-   "last": "2026-12-21T14:31:55Z",
-   "count": 1,
-   "cases": [
-    "c527618fc0cc075f"
-   ],
-   "reports": [
-    {
-     "case": "261221-011851",
-     "reported": "2026-12-21T14:31:55Z",
-     "status": "recibida",
-     "decision": "",
-     "decided": "",
-     "appeal": "",
-     "appeal_result": "",
-     "messages": 1,
-     "last_message": "2026-12-21T14:31:55Z",
-     "sig": "691be9da05d55753"
-    }
-   ]
-  },
-  {
-   "id": "4497632679",
-   "url": "https://www.linkedin.com/jobs/view/4497632679/",
-   "title": "Service Delivery Manager",
-   "company": "Recodme",
-   "location": "España",
-   "sector": "Servicios y consultoría de TI",
-   "first": "2026-12-21T14:26:07Z",
-   "last": "2026-12-21T14:26:07Z",
-   "count": 1,
-   "cases": [
-    "a3f7d5a103cfe810"
-   ],
-   "reports": [
-    {
-     "case": "261221-011674",
-     "reported": "2026-12-21T14:26:07Z",
-     "status": "recibida",
-     "decision": "",
-     "decided": "",
-     "appeal": "",
-     "appeal_result": "",
-     "messages": 1,
-     "last_message": "2026-12-21T14:26:07Z",
-     "sig": "cf54eb69692f22eb"
-    }
-   ],
-   "live": "active",
-   "live_since": "2026-12-21T15:23:31Z"
-  },
-  {
-   "id": "4444585662",
-   "url": "https://www.linkedin.com/jobs/view/4444585662/",
-   "title": "Senior Product Designer",
-   "company": "Aircall",
-   "location": "Madrid",
-   "sector": "Desarrollo de software",
-   "first": "2026-12-21T13:39:30Z",
-   "last": "2026-12-21T13:39:30Z",
-   "count": 1,
-   "cases": [
-    "a9493be2f8d26bcf"
-   ],
-   "reports": [
-    {
-     "case": "261221-010355",
-     "reported": "2026-12-21T13:39:30Z",
-     "status": "recibida",
-     "decision": "",
-     "decided": "",
-     "appeal": "",
-     "appeal_result": "",
-     "messages": 1,
-     "last_message": "2026-12-21T13:39:30Z",
-     "sig": "ce6e18cdfdf9a7bc"
-    }
-   ]
-  },
-  {
    "id": "4501927924",
    "url": "https://www.linkedin.com/jobs/view/4501927924/",
    "title": "Digital Experience Senior Specialist",
@@ -628,7 +680,9 @@
      "last_message": "2026-12-21T11:09:19Z",
      "sig": "9ef5992820f0cf14"
     }
-   ]
+   ],
+   "live": "active",
+   "live_since": "2026-12-21T21:40:02Z"
   },
   {
    "id": "4444705748",
@@ -656,7 +710,9 @@
      "last_message": "2026-12-21T11:08:42Z",
      "sig": "8689abb667b77c02"
     }
-   ]
+   ],
+   "live": "active",
+   "live_since": "2026-12-21T21:40:02Z"
   },
   {
    "id": "4470369853",
@@ -684,7 +740,9 @@
      "last_message": "2026-12-21T11:07:37Z",
      "sig": "484888d413dc995a"
     }
-   ]
+   ],
+   "live": "active",
+   "live_since": "2026-12-21T21:40:02Z"
   },
   {
    "id": "4494091004",
