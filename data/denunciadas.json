@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T22:40:03Z",
+ "updated": "2026-12-21T23:10:07Z",
  "total": 280,
  "jobs": [
   {
@@ -35,10 +35,10 @@
   {
    "id": "4499466524",
    "url": "https://www.linkedin.com/jobs/view/4499466524/",
-   "title": "",
-   "company": "",
-   "location": "",
-   "sector": "",
+   "title": "Head of Global Procurement",
+   "company": "AGROVISION Corp",
+   "location": "España",
+   "sector": "Alimentación y bebidas",
    "first": "2026-12-21T22:27:42Z",
    "last": "2026-12-21T22:27:42Z",
    "count": 1,
@@ -58,10 +58,7 @@
      "last_message": "2026-12-21T22:27:42Z",
      "sig": "0a4c147b6fe32bc5"
     }
-   ],
-   "info_err": "view 429, guest 429",
-   "info_tries": 1,
-   "info_next": "2026-12-21T22:55:01Z"
+   ]
   },
   {
    "id": "4444585662",
