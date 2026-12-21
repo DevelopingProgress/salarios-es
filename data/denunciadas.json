@@ -1,7 +1,68 @@
 {
- "updated": "2026-12-21T22:10:02Z",
- "total": 278,
+ "updated": "2026-12-21T22:40:03Z",
+ "total": 280,
  "jobs": [
+  {
+   "id": "4504816195",
+   "url": "https://www.linkedin.com/jobs/view/4504816195/",
+   "title": "Content Marketing Manager (SEO)",
+   "company": "Runware",
+   "location": "España",
+   "sector": "Servicios y consultoría de TI",
+   "first": "2026-12-21T22:27:57Z",
+   "last": "2026-12-21T22:27:57Z",
+   "count": 1,
+   "cases": [
+    "31fe444d19d63889"
+   ],
+   "reports": [
+    {
+     "case": "261221-024497",
+     "reported": "2026-12-21T22:27:57Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-21T22:27:57Z",
+     "sig": "d4139ab0373838e3"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-21T22:40:02Z"
+  },
+  {
+   "id": "4499466524",
+   "url": "https://www.linkedin.com/jobs/view/4499466524/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-21T22:27:42Z",
+   "last": "2026-12-21T22:27:42Z",
+   "count": 1,
+   "cases": [
+    "be14b9424227e583"
+   ],
+   "reports": [
+    {
+     "case": "261221-024492",
+     "reported": "2026-12-21T22:27:42Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-21T22:27:42Z",
+     "sig": "0a4c147b6fe32bc5"
+    }
+   ],
+   "info_err": "view 429, guest 429",
+   "info_tries": 1,
+   "info_next": "2026-12-21T22:55:01Z"
+  },
   {
    "id": "4444585662",
    "url": "https://www.linkedin.com/jobs/view/4444585662/",
