@@ -1,7 +1,342 @@
 {
- "updated": "2026-12-21T10:30:13Z",
- "total": 254,
+ "updated": "2026-12-21T11:40:07Z",
+ "total": 264,
  "jobs": [
+  {
+   "id": "4460763412",
+   "url": "https://www.linkedin.com/jobs/view/4460763412/",
+   "title": "Product Design Lead",
+   "company": "Fever",
+   "location": "Madrid",
+   "sector": "Desarrollo de software",
+   "first": "2026-12-18T06:54:34Z",
+   "last": "2026-12-21T11:37:37Z",
+   "count": 2,
+   "cases": [
+    "1e0e97bd3ec4cd39",
+    "7d782095c1d64a67"
+   ],
+   "reports": [
+    {
+     "case": "261218-000878",
+     "reported": "2026-12-18T06:54:34Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T06:54:34Z",
+     "sig": "247161d9877c71dd"
+    },
+    {
+     "case": "261221-007204",
+     "reported": "2026-12-21T11:37:37Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-21T11:37:37Z",
+     "sig": "c0e30c24d295c4af"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-19T05:09:57Z"
+  },
+  {
+   "id": "4504537777",
+   "url": "https://www.linkedin.com/jobs/view/4504537777/",
+   "title": "MLOps Engineer",
+   "company": "GamblingCareers.com",
+   "location": "Barcelona",
+   "sector": "Casinos y centros de apuestas",
+   "first": "2026-12-21T11:10:00Z",
+   "last": "2026-12-21T11:10:00Z",
+   "count": 1,
+   "cases": [
+    "c7472b93504b56fc"
+   ],
+   "reports": [
+    {
+     "case": "261221-006584",
+     "reported": "2026-12-21T11:10:00Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-21T11:10:00Z",
+     "sig": "6018acccdd3ef985"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-21T11:40:06Z"
+  },
+  {
+   "id": "4480399741",
+   "url": "https://www.linkedin.com/jobs/view/4480399741/",
+   "title": "Senior Platform Engineer",
+   "company": "Scopely",
+   "location": "Barcelona",
+   "sector": "Proveedores de entretenimiento",
+   "first": "2026-12-21T11:09:19Z",
+   "last": "2026-12-21T11:09:19Z",
+   "count": 1,
+   "cases": [
+    "d947df10ad5c9c15"
+   ],
+   "reports": [
+    {
+     "case": "261221-006570",
+     "reported": "2026-12-21T11:09:19Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-21T11:09:19Z",
+     "sig": "9ef5992820f0cf14"
+    }
+   ]
+  },
+  {
+   "id": "4444705748",
+   "url": "https://www.linkedin.com/jobs/view/4444705748/",
+   "title": "Site Reliability Engineer (Guardicore AI Platform) - Remote",
+   "company": "Akamai Technologies",
+   "location": "Madrid",
+   "sector": "Tecnología, información e internet",
+   "first": "2026-12-21T11:08:42Z",
+   "last": "2026-12-21T11:08:42Z",
+   "count": 1,
+   "cases": [
+    "54afe661aabc2a58"
+   ],
+   "reports": [
+    {
+     "case": "261221-006551",
+     "reported": "2026-12-21T11:08:42Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-21T11:08:42Z",
+     "sig": "8689abb667b77c02"
+    }
+   ]
+  },
+  {
+   "id": "4470369853",
+   "url": "https://www.linkedin.com/jobs/view/4470369853/",
+   "title": "Senior DevOps Engineer",
+   "company": "Incode",
+   "location": "España",
+   "sector": "Desarrollo de software",
+   "first": "2026-12-21T11:07:37Z",
+   "last": "2026-12-21T11:07:37Z",
+   "count": 1,
+   "cases": [
+    "ba3d97b1144a6c45"
+   ],
+   "reports": [
+    {
+     "case": "261221-006524",
+     "reported": "2026-12-21T11:07:37Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-21T11:07:37Z",
+     "sig": "484888d413dc995a"
+    }
+   ]
+  },
+  {
+   "id": "4494091004",
+   "url": "https://www.linkedin.com/jobs/view/4494091004/",
+   "title": "Customer Reliability Engineers",
+   "company": "Maisa",
+   "location": "Barcelona",
+   "sector": "Desarrollo de software",
+   "first": "2026-12-21T11:07:02Z",
+   "last": "2026-12-21T11:07:02Z",
+   "count": 1,
+   "cases": [
+    "05c91f5379b95897"
+   ],
+   "reports": [
+    {
+     "case": "261221-006506",
+     "reported": "2026-12-21T11:07:02Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-21T11:07:02Z",
+     "sig": "d7a21b4f545c20f1"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-21T11:40:07Z"
+  },
+  {
+   "id": "4494088141",
+   "url": "https://www.linkedin.com/jobs/view/4494088141/",
+   "title": "Customer Reliability Engineers",
+   "company": "Maisa",
+   "location": "Andalucía, España",
+   "sector": "Desarrollo de software",
+   "first": "2026-12-21T11:06:19Z",
+   "last": "2026-12-21T11:06:19Z",
+   "count": 1,
+   "cases": [
+    "32b31320811005da"
+   ],
+   "reports": [
+    {
+     "case": "261221-006487",
+     "reported": "2026-12-21T11:06:19Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-21T11:06:19Z",
+     "sig": "c148ff6c49a9d495"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-21T11:40:07Z"
+  },
+  {
+   "id": "4502630401",
+   "url": "https://www.linkedin.com/jobs/view/4502630401/",
+   "title": "Platform Engineer / SRE",
+   "company": "Scalian Spain",
+   "location": "España",
+   "sector": "Servicios y consultoría de TI",
+   "first": "2026-12-21T11:05:23Z",
+   "last": "2026-12-21T11:05:23Z",
+   "count": 1,
+   "cases": [
+    "64ac25388201c064"
+   ],
+   "reports": [
+    {
+     "case": "261221-006465",
+     "reported": "2026-12-21T11:05:23Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-21T11:05:23Z",
+     "sig": "33c8a8b5a09cf71b"
+    }
+   ]
+  },
+  {
+   "id": "4501977655",
+   "url": "https://www.linkedin.com/jobs/view/4501977655/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-21T11:03:51Z",
+   "last": "2026-12-21T11:03:51Z",
+   "count": 1,
+   "cases": [
+    "1e48687a065c56d2"
+   ],
+   "reports": [
+    {
+     "case": "261221-006432",
+     "reported": "2026-12-21T11:03:51Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-21T11:03:51Z",
+     "sig": "b2675c83adee08c0"
+    }
+   ],
+   "info_err": "view 429, guest 429",
+   "info_tries": 1,
+   "info_next": "2026-12-21T11:55:02Z"
+  },
+  {
+   "id": "4502657298",
+   "url": "https://www.linkedin.com/jobs/view/4502657298/",
+   "title": "DevOps Engineer - Permanent",
+   "company": "Collective.work",
+   "location": "Barcelona",
+   "sector": "Desarrollo de software",
+   "first": "2026-12-21T11:02:25Z",
+   "last": "2026-12-21T11:02:25Z",
+   "count": 1,
+   "cases": [
+    "1ad8949d7c045c16"
+   ],
+   "reports": [
+    {
+     "case": "261221-006392",
+     "reported": "2026-12-21T11:02:25Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-21T11:02:25Z",
+     "sig": "6138d7704899a13b"
+    }
+   ]
+  },
+  {
+   "id": "4502653513",
+   "url": "https://www.linkedin.com/jobs/view/4502653513/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-21T11:01:37Z",
+   "last": "2026-12-21T11:01:37Z",
+   "count": 1,
+   "cases": [
+    "9e0d7c1de623e8e7"
+   ],
+   "reports": [
+    {
+     "case": "261221-006370",
+     "reported": "2026-12-21T11:01:37Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-21T11:01:37Z",
+     "sig": "94aaf2aff542be1c"
+    }
+   ],
+   "info_err": "view 429, guest 429",
+   "info_tries": 1,
+   "info_next": "2026-12-21T11:55:01Z"
+  },
   {
    "id": "4502816483",
    "url": "https://www.linkedin.com/jobs/view/4502816483/",
@@ -6291,36 +6626,6 @@
    ],
    "live": "active",
    "live_since": "2026-12-19T05:09:56Z"
-  },
-  {
-   "id": "4460763412",
-   "url": "https://www.linkedin.com/jobs/view/4460763412/",
-   "title": "Product Design Lead",
-   "company": "Fever",
-   "location": "Madrid",
-   "sector": "Desarrollo de software",
-   "first": "2026-12-18T06:54:34Z",
-   "last": "2026-12-18T06:54:34Z",
-   "count": 1,
-   "cases": [
-    "1e0e97bd3ec4cd39"
-   ],
-   "reports": [
-    {
-     "case": "261218-000878",
-     "reported": "2026-12-18T06:54:34Z",
-     "status": "recibida",
-     "decision": "",
-     "decided": "",
-     "appeal": "",
-     "appeal_result": "",
-     "messages": 1,
-     "last_message": "2026-12-18T06:54:34Z",
-     "sig": "247161d9877c71dd"
-    }
-   ],
-   "live": "active",
-   "live_since": "2026-12-19T05:09:57Z"
   },
   {
    "id": "4489642036",
