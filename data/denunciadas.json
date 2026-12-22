@@ -1,7 +1,96 @@
 {
- "updated": "2026-12-22T17:40:03Z",
- "total": 363,
+ "updated": "2026-12-22T18:10:05Z",
+ "total": 366,
  "jobs": [
+  {
+   "id": "4494794918",
+   "url": "https://www.linkedin.com/jobs/view/4494794918/",
+   "title": "Clinical Research Associate I",
+   "company": "ICON plc",
+   "location": "Madrid",
+   "sector": "Investigación biotecnológica",
+   "first": "2026-12-22T18:02:50Z",
+   "last": "2026-12-22T18:02:50Z",
+   "count": 1,
+   "cases": [
+    "b5c002936ec178d8"
+   ],
+   "reports": [
+    {
+     "case": "261222-017445",
+     "reported": "2026-12-22T18:02:50Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T18:02:50Z",
+     "sig": "2ee990ebc8b9b9c5"
+    }
+   ]
+  },
+  {
+   "id": "4504459052",
+   "url": "https://www.linkedin.com/jobs/view/4504459052/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-22T18:01:11Z",
+   "last": "2026-12-22T18:01:11Z",
+   "count": 1,
+   "cases": [
+    "a7012165a9c68261"
+   ],
+   "reports": [
+    {
+     "case": "261222-017402",
+     "reported": "2026-12-22T18:01:11Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T18:01:11Z",
+     "sig": "631166257c06e8f1"
+    }
+   ],
+   "info_err": "view 429, guest 429",
+   "info_tries": 1,
+   "info_next": "2026-12-22T18:25:03Z"
+  },
+  {
+   "id": "4503667723",
+   "url": "https://www.linkedin.com/jobs/view/4503667723/",
+   "title": "Team Lead, Language Services",
+   "company": "ICON plc",
+   "location": "Reading, Inglaterra, Reino Unido",
+   "sector": "Investigación biotecnológica",
+   "first": "2026-12-22T17:58:02Z",
+   "last": "2026-12-22T17:58:02Z",
+   "count": 1,
+   "cases": [
+    "46f3ea7066254c14"
+   ],
+   "reports": [
+    {
+     "case": "261222-017315",
+     "reported": "2026-12-22T17:58:02Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T17:58:02Z",
+     "sig": "260b65fcb6656aca"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-22T18:10:05Z"
+  },
   {
    "id": "4504019646",
    "url": "https://www.linkedin.com/jobs/view/4504019646/",
@@ -35,10 +124,10 @@
   {
    "id": "4504807207",
    "url": "https://www.linkedin.com/jobs/view/4504807207/",
-   "title": "",
-   "company": "",
-   "location": "",
-   "sector": "",
+   "title": "Inspector/a de soldadura",
+   "company": "TRIGO Aerospace Defense & Rail",
+   "location": "Vitoria-Gasteiz",
+   "sector": "Fabricación de componentes aeroespaciales y de aviación",
    "first": "2026-12-22T17:35:26Z",
    "last": "2026-12-22T17:35:26Z",
    "count": 1,
@@ -59,9 +148,6 @@
      "sig": "61a7d6b2e0aeaf61"
     }
    ],
-   "info_err": "view 429, guest 429",
-   "info_tries": 1,
-   "info_next": "2026-12-22T17:55:01Z",
    "live": "active",
    "live_since": "2026-12-22T17:40:02Z"
   },
