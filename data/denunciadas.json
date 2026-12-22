@@ -1,7 +1,93 @@
 {
- "updated": "2026-12-22T20:10:08Z",
- "total": 385,
+ "updated": "2026-12-22T21:40:00Z",
+ "total": 388,
  "jobs": [
+  {
+   "id": "4493802345",
+   "url": "https://www.linkedin.com/jobs/view/4493802345/",
+   "title": "Senior DevOps / Platform Engineer",
+   "company": "Heymondo",
+   "location": "España",
+   "sector": "Seguros",
+   "first": "2026-12-22T21:30:33Z",
+   "last": "2026-12-22T21:30:33Z",
+   "count": 1,
+   "cases": [
+    "74f4b080761981b1"
+   ],
+   "reports": [
+    {
+     "case": "261222-022176",
+     "reported": "2026-12-22T21:30:33Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T21:30:33Z",
+     "sig": "da901af63aff9b98"
+    }
+   ]
+  },
+  {
+   "id": "4493621417",
+   "url": "https://www.linkedin.com/jobs/view/4493621417/",
+   "title": "SysOps (100% Teletrabajo)",
+   "company": "BCNC GROUP",
+   "location": "España",
+   "sector": "Servicios y consultoría de TI y Servicios de ingeniería",
+   "first": "2026-12-22T21:28:18Z",
+   "last": "2026-12-22T21:28:18Z",
+   "count": 1,
+   "cases": [
+    "5f4b7c5e5a22411f"
+   ],
+   "reports": [
+    {
+     "case": "261222-022133",
+     "reported": "2026-12-22T21:28:18Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T21:28:18Z",
+     "sig": "3f90d074cc7865b5"
+    }
+   ]
+  },
+  {
+   "id": "4501334957",
+   "url": "https://www.linkedin.com/jobs/view/4501334957/",
+   "title": "Platform Engineer",
+   "company": "Realnaut",
+   "location": "España",
+   "sector": "Servicios y consultoría de TI",
+   "first": "2026-12-22T21:20:31Z",
+   "last": "2026-12-22T21:20:31Z",
+   "count": 1,
+   "cases": [
+    "4fc423d4a14749d8"
+   ],
+   "reports": [
+    {
+     "case": "261222-021950",
+     "reported": "2026-12-22T21:20:31Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T21:20:31Z",
+     "sig": "e53259b5670870e2"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-22T21:40:00Z"
+  },
   {
    "id": "4505433339",
    "url": "https://www.linkedin.com/jobs/view/4505433339/",
