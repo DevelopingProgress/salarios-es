@@ -1,7 +1,97 @@
 {
- "updated": "2026-12-22T12:40:00Z",
- "total": 350,
+ "updated": "2026-12-22T13:40:04Z",
+ "total": 353,
  "jobs": [
+  {
+   "id": "4503111275",
+   "url": "https://www.linkedin.com/jobs/view/4503111275/",
+   "title": "Product Designer - Mobile & Web",
+   "company": "Heymondo",
+   "location": "España",
+   "sector": "Seguros",
+   "first": "2026-12-22T13:37:48Z",
+   "last": "2026-12-22T13:37:48Z",
+   "count": 1,
+   "cases": [
+    "df6e75ea9d76a164"
+   ],
+   "reports": [
+    {
+     "case": "261222-010053",
+     "reported": "2026-12-22T13:37:48Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T13:37:48Z",
+     "sig": "6cc61ee5721176c0"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-22T13:40:03Z"
+  },
+  {
+   "id": "4483070023",
+   "url": "https://www.linkedin.com/jobs/view/4483070023/",
+   "title": "Senior Power Platform - EY GDS Spain - Hybrid",
+   "company": "EY",
+   "location": "Málaga",
+   "sector": "Servicios profesionales",
+   "first": "2026-12-22T13:27:42Z",
+   "last": "2026-12-22T13:27:42Z",
+   "count": 1,
+   "cases": [
+    "9d2bc676bdb3be5c"
+   ],
+   "reports": [
+    {
+     "case": "261222-009814",
+     "reported": "2026-12-22T13:27:42Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T13:27:42Z",
+     "sig": "81fdfbae749f82d0"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-22T13:40:03Z"
+  },
+  {
+   "id": "4459964348",
+   "url": "https://www.linkedin.com/jobs/view/4459964348/",
+   "title": "Senior Power Platform - Senior - EY GDS Spain - Hybrid",
+   "company": "EY",
+   "location": "Málaga",
+   "sector": "Servicios profesionales",
+   "first": "2026-12-22T13:25:56Z",
+   "last": "2026-12-22T13:25:56Z",
+   "count": 1,
+   "cases": [
+    "0f051b01587e4a69"
+   ],
+   "reports": [
+    {
+     "case": "261222-009769",
+     "reported": "2026-12-22T13:25:56Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T13:25:56Z",
+     "sig": "13561d973bd98c06"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-22T13:40:03Z"
+  },
   {
    "id": "4397916777",
    "url": "https://www.linkedin.com/jobs/view/4397916777/",
