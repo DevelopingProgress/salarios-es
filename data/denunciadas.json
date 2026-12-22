@@ -1,7 +1,329 @@
 {
- "updated": "2026-12-22T01:09:58Z",
- "total": 280,
+ "updated": "2026-12-22T05:10:08Z",
+ "total": 291,
  "jobs": [
+  {
+   "id": "4503731510",
+   "url": "https://www.linkedin.com/jobs/view/4503731510/",
+   "title": "Analista Programador/a .Net",
+   "company": "IZERTIS",
+   "location": "Madrid",
+   "sector": "Comercio al por mayor de equipos informáticos",
+   "first": "2026-12-22T05:09:51Z",
+   "last": "2026-12-22T05:09:51Z",
+   "count": 1,
+   "cases": [
+    "23e0a6f4b3efa994"
+   ],
+   "reports": [
+    {
+     "case": "261221-029698",
+     "reported": "2026-12-22T05:09:51Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T05:09:51Z",
+     "sig": "572928db52ea41b0"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-22T05:10:07Z"
+  },
+  {
+   "id": "4501944792",
+   "url": "https://www.linkedin.com/jobs/view/4501944792/",
+   "title": "Consultor/a de Observabilidad",
+   "company": "IZERTIS",
+   "location": "Madrid",
+   "sector": "Servicios de gestión estratégica",
+   "first": "2026-12-22T05:09:44Z",
+   "last": "2026-12-22T05:09:44Z",
+   "count": 1,
+   "cases": [
+    "65c6758d75013b79"
+   ],
+   "reports": [
+    {
+     "case": "261221-029695",
+     "reported": "2026-12-22T05:09:44Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T05:09:44Z",
+     "sig": "fcb550284714c4e3"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-22T05:10:07Z"
+  },
+  {
+   "id": "4500272224",
+   "url": "https://www.linkedin.com/jobs/view/4500272224/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-22T05:09:29Z",
+   "last": "2026-12-22T05:09:29Z",
+   "count": 1,
+   "cases": [
+    "0957865317dd3548"
+   ],
+   "reports": [
+    {
+     "case": "261221-029691",
+     "reported": "2026-12-22T05:09:29Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T05:09:29Z",
+     "sig": "e22e4c6e34d2d351"
+    }
+   ],
+   "info_err": "view 429, guest 429",
+   "info_tries": 1,
+   "info_next": "2026-12-22T05:25:06Z",
+   "live": "active",
+   "live_since": "2026-12-22T05:10:07Z"
+  },
+  {
+   "id": "4499279707",
+   "url": "https://www.linkedin.com/jobs/view/4499279707/",
+   "title": "Ingeniero/a de desarrollo de Firmware",
+   "company": "IZERTIS",
+   "location": "Madrid",
+   "sector": "Servicios de gestión estratégica",
+   "first": "2026-12-22T05:09:17Z",
+   "last": "2026-12-22T05:09:17Z",
+   "count": 1,
+   "cases": [
+    "dab3b9fc86644714"
+   ],
+   "reports": [
+    {
+     "case": "261221-029689",
+     "reported": "2026-12-22T05:09:17Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T05:09:17Z",
+     "sig": "b2ce51a724cb66c0"
+    }
+   ]
+  },
+  {
+   "id": "4500846970",
+   "url": "https://www.linkedin.com/jobs/view/4500846970/",
+   "title": "QA funcional manual",
+   "company": "IZERTIS",
+   "location": "Vitoria-Gasteiz",
+   "sector": "Arquitectura y planificación",
+   "first": "2026-12-22T05:06:53Z",
+   "last": "2026-12-22T05:06:53Z",
+   "count": 1,
+   "cases": [
+    "1e349f05cbda0505"
+   ],
+   "reports": [
+    {
+     "case": "261221-029661",
+     "reported": "2026-12-22T05:06:53Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T05:06:53Z",
+     "sig": "d9fe58e08c87eed7"
+    }
+   ]
+  },
+  {
+   "id": "4484371488",
+   "url": "https://www.linkedin.com/jobs/view/4484371488/",
+   "title": "QA Automation Tester",
+   "company": "IZERTIS",
+   "location": "Madrid",
+   "sector": "Servicios de gestión estratégica",
+   "first": "2026-12-22T05:06:47Z",
+   "last": "2026-12-22T05:06:47Z",
+   "count": 1,
+   "cases": [
+    "3bfd75e0ca7d999a"
+   ],
+   "reports": [
+    {
+     "case": "261221-029657",
+     "reported": "2026-12-22T05:06:47Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T05:06:47Z",
+     "sig": "1153eed04e5ba890"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-22T05:10:08Z"
+  },
+  {
+   "id": "4504828707",
+   "url": "https://www.linkedin.com/jobs/view/4504828707/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-22T05:06:40Z",
+   "last": "2026-12-22T05:06:40Z",
+   "count": 1,
+   "cases": [
+    "b7187097e9344bf1"
+   ],
+   "reports": [
+    {
+     "case": "261221-029655",
+     "reported": "2026-12-22T05:06:40Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T05:06:40Z",
+     "sig": "e78ecef36f0b4dcf"
+    }
+   ],
+   "info_err": "view 429, guest 429",
+   "info_tries": 1,
+   "info_next": "2026-12-22T05:25:02Z"
+  },
+  {
+   "id": "4504841127",
+   "url": "https://www.linkedin.com/jobs/view/4504841127/",
+   "title": "QA Automation Junior",
+   "company": "IZERTIS",
+   "location": "Vitoria-Gasteiz",
+   "sector": "Servicios de gestión estratégica",
+   "first": "2026-12-22T05:06:35Z",
+   "last": "2026-12-22T05:06:35Z",
+   "count": 1,
+   "cases": [
+    "8302791550498194"
+   ],
+   "reports": [
+    {
+     "case": "261221-029651",
+     "reported": "2026-12-22T05:06:35Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T05:06:35Z",
+     "sig": "bd9e2a7a3182781a"
+    }
+   ]
+  },
+  {
+   "id": "4504822953",
+   "url": "https://www.linkedin.com/jobs/view/4504822953/",
+   "title": "QA Automation Tester - Web & Backend",
+   "company": "IZERTIS",
+   "location": "Vitoria-Gasteiz",
+   "sector": "Servicios de gestión estratégica",
+   "first": "2026-12-22T05:04:13Z",
+   "last": "2026-12-22T05:04:13Z",
+   "count": 1,
+   "cases": [
+    "bd8037ed61d595c9"
+   ],
+   "reports": [
+    {
+     "case": "261221-029615",
+     "reported": "2026-12-22T05:04:13Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T05:04:13Z",
+     "sig": "18bcd7827c47c470"
+    }
+   ]
+  },
+  {
+   "id": "4505109192",
+   "url": "https://www.linkedin.com/jobs/view/4505109192/",
+   "title": "Analista de Asset Servicing / Corporate Actions",
+   "company": "IZERTIS",
+   "location": "Madrid",
+   "sector": "Banca",
+   "first": "2026-12-22T05:01:06Z",
+   "last": "2026-12-22T05:01:06Z",
+   "count": 1,
+   "cases": [
+    "42055ff81c80b92d"
+   ],
+   "reports": [
+    {
+     "case": "261221-029572",
+     "reported": "2026-12-22T05:01:06Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T05:01:06Z",
+     "sig": "c44707f3ad475bac"
+    }
+   ]
+  },
+  {
+   "id": "4504894895",
+   "url": "https://www.linkedin.com/jobs/view/4504894895/",
+   "title": "Analista de Back Office de Valores y Notas Estructuradas (Securities Settlement)",
+   "company": "IZERTIS",
+   "location": "Madrid",
+   "sector": "Banca",
+   "first": "2026-12-22T04:58:36Z",
+   "last": "2026-12-22T04:58:36Z",
+   "count": 1,
+   "cases": [
+    "fa516ce4b4a9956c"
+   ],
+   "reports": [
+    {
+     "case": "261221-029545",
+     "reported": "2026-12-22T04:58:36Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T04:58:36Z",
+     "sig": "bab55a443771037e"
+    }
+   ]
+  },
   {
    "id": "4504816195",
    "url": "https://www.linkedin.com/jobs/view/4504816195/",
