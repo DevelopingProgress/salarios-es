@@ -1,7 +1,293 @@
 {
- "updated": "2026-12-22T05:40:30Z",
- "total": 323,
+ "updated": "2026-12-22T06:10:28Z",
+ "total": 333,
  "jobs": [
+  {
+   "id": "4488504380",
+   "url": "https://www.linkedin.com/jobs/view/4488504380/",
+   "title": "Técnico/a de Cuentas a Cobrar",
+   "company": "IZERTIS",
+   "location": "Madrid",
+   "sector": "Servicios y consultoría de TI",
+   "first": "2026-12-22T05:54:27Z",
+   "last": "2026-12-22T05:54:27Z",
+   "count": 1,
+   "cases": [
+    "de4366b91bc6c9cd"
+   ],
+   "reports": [
+    {
+     "case": "261221-030362",
+     "reported": "2026-12-22T05:54:27Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T05:54:27Z",
+     "sig": "36071dc2ef40c15d"
+    }
+   ]
+  },
+  {
+   "id": "4502502151",
+   "url": "https://www.linkedin.com/jobs/view/4502502151/",
+   "title": "Especialista Senior en Sistemas de Información Geográfica (SIG)",
+   "company": "IZERTIS",
+   "location": "Madrid",
+   "sector": "Servicios y consultoría de TI",
+   "first": "2026-12-22T05:54:24Z",
+   "last": "2026-12-22T05:54:24Z",
+   "count": 1,
+   "cases": [
+    "aea14c5a2379fe05"
+   ],
+   "reports": [
+    {
+     "case": "261221-030361",
+     "reported": "2026-12-22T05:54:24Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T05:54:24Z",
+     "sig": "172678b3e014d59b"
+    }
+   ]
+  },
+  {
+   "id": "4491605313",
+   "url": "https://www.linkedin.com/jobs/view/4491605313/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-22T05:54:21Z",
+   "last": "2026-12-22T05:54:21Z",
+   "count": 1,
+   "cases": [
+    "6b5c0afb70f710f0"
+   ],
+   "reports": [
+    {
+     "case": "261221-030360",
+     "reported": "2026-12-22T05:54:21Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T05:54:21Z",
+     "sig": "41e70caaac91ca3d"
+    }
+   ],
+   "info_err": "view 429, guest 429",
+   "info_tries": 1,
+   "info_next": "2026-12-22T06:25:25Z"
+  },
+  {
+   "id": "4492620089",
+   "url": "https://www.linkedin.com/jobs/view/4492620089/",
+   "title": "Agile Coach",
+   "company": "IZERTIS",
+   "location": "Madrid",
+   "sector": "Servicios y consultoría de TI",
+   "first": "2026-12-22T05:54:18Z",
+   "last": "2026-12-22T05:54:18Z",
+   "count": 1,
+   "cases": [
+    "bf28b76f392ce27e"
+   ],
+   "reports": [
+    {
+     "case": "261221-030358",
+     "reported": "2026-12-22T05:54:18Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T05:54:18Z",
+     "sig": "2ec32349255521c5"
+    }
+   ]
+  },
+  {
+   "id": "4496371744",
+   "url": "https://www.linkedin.com/jobs/view/4496371744/",
+   "title": "Tecnico/a Soporte N2",
+   "company": "IZERTIS",
+   "location": "Donostia-San Sebastián",
+   "sector": "Comercio al por mayor de equipos informáticos",
+   "first": "2026-12-22T05:54:16Z",
+   "last": "2026-12-22T05:54:16Z",
+   "count": 1,
+   "cases": [
+    "a2b2e86586260623"
+   ],
+   "reports": [
+    {
+     "case": "261221-030357",
+     "reported": "2026-12-22T05:54:16Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T05:54:16Z",
+     "sig": "135a0794d2721049"
+    }
+   ]
+  },
+  {
+   "id": "4500435153",
+   "url": "https://www.linkedin.com/jobs/view/4500435153/",
+   "title": "Consultor/a Salesforce Sales Cloud",
+   "company": "IZERTIS",
+   "location": "Madrid",
+   "sector": "Servicios y consultoría de TI",
+   "first": "2026-12-22T05:54:12Z",
+   "last": "2026-12-22T05:54:12Z",
+   "count": 1,
+   "cases": [
+    "84459c0d145ade31"
+   ],
+   "reports": [
+    {
+     "case": "261221-030354",
+     "reported": "2026-12-22T05:54:12Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T05:54:12Z",
+     "sig": "4b2cb60d824011ba"
+    }
+   ]
+  },
+  {
+   "id": "4491702272",
+   "url": "https://www.linkedin.com/jobs/view/4491702272/",
+   "title": "Técnico/a de GRC en Ciberseguridad",
+   "company": "IZERTIS",
+   "location": "Madrid",
+   "sector": "Servicios de gestión estratégica",
+   "first": "2026-12-22T05:54:10Z",
+   "last": "2026-12-22T05:54:10Z",
+   "count": 1,
+   "cases": [
+    "8440f66843777ba3"
+   ],
+   "reports": [
+    {
+     "case": "261221-030353",
+     "reported": "2026-12-22T05:54:10Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T05:54:10Z",
+     "sig": "342c21314cbfac8a"
+    }
+   ]
+  },
+  {
+   "id": "4503741251",
+   "url": "https://www.linkedin.com/jobs/view/4503741251/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-22T05:54:07Z",
+   "last": "2026-12-22T05:54:07Z",
+   "count": 1,
+   "cases": [
+    "e91a65054ed1b371"
+   ],
+   "reports": [
+    {
+     "case": "261221-030352",
+     "reported": "2026-12-22T05:54:07Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T05:54:07Z",
+     "sig": "aab9a81825313798"
+    }
+   ],
+   "info_err": "view 429, guest 429",
+   "info_tries": 1,
+   "info_next": "2026-12-22T06:25:23Z"
+  },
+  {
+   "id": "4502521439",
+   "url": "https://www.linkedin.com/jobs/view/4502521439/",
+   "title": "Consultor/a especialista en análisis económico del sector energético",
+   "company": "IZERTIS",
+   "location": "Madrid",
+   "sector": "Servicios y consultoría de TI",
+   "first": "2026-12-22T05:54:04Z",
+   "last": "2026-12-22T05:54:04Z",
+   "count": 1,
+   "cases": [
+    "031649c26a7fff87"
+   ],
+   "reports": [
+    {
+     "case": "261221-030349",
+     "reported": "2026-12-22T05:54:04Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T05:54:04Z",
+     "sig": "ff757083a103c5d4"
+    }
+   ]
+  },
+  {
+   "id": "4493639026",
+   "url": "https://www.linkedin.com/jobs/view/4493639026/",
+   "title": "Consultor/a Técnico/a Senior Atlassian",
+   "company": "IZERTIS",
+   "location": "Madrid",
+   "sector": "Arquitectura y planificación",
+   "first": "2026-12-22T05:54:01Z",
+   "last": "2026-12-22T05:54:01Z",
+   "count": 1,
+   "cases": [
+    "e323933d30e74701"
+   ],
+   "reports": [
+    {
+     "case": "261221-030346",
+     "reported": "2026-12-22T05:54:01Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T05:54:01Z",
+     "sig": "3c72dba1a9d9cbe7"
+    }
+   ]
+  },
   {
    "id": "4502526076",
    "url": "https://www.linkedin.com/jobs/view/4502526076/",
@@ -58,7 +344,9 @@
      "last_message": "2026-12-22T05:38:25Z",
      "sig": "772f6ba9add26871"
     }
-   ]
+   ],
+   "live": "active",
+   "live_since": "2026-12-22T06:10:27Z"
   },
   {
    "id": "4501147924",
@@ -86,7 +374,9 @@
      "last_message": "2026-12-22T05:38:20Z",
      "sig": "cab2d8ee9b9f77bc"
     }
-   ]
+   ],
+   "live": "active",
+   "live_since": "2026-12-22T06:10:27Z"
   },
   {
    "id": "4493089963",
