@@ -375,6 +375,91 @@ function archiveSheet_() {
   return sh;
 }
 
+// Capturas de pantalla (userscript 2.5.0+): JPEG del panel de la oferta con una franja de datos.
+// Se guardan en una carpeta PRIVADA de Google Drive de esta cuenta (pueden verse cosas de la
+// cuenta de quien denuncia que el script no haya sabido tapar); en la web solo se publica su
+// SHA-256 y sus datos, para poder demostrar ante un juzgado o la Inspección que no se han tocado.
+const SHOTS_FOLDER_PROP = 'CAPTURAS_FOLDER';
+const SHOT_MAX_BYTES = 5 * 1024 * 1024;
+
+function shotsFolder_() {
+  const props = PropertiesService.getScriptProperties();
+  const id = props.getProperty(SHOTS_FOLDER_PROP);
+  if (id) {
+    try { return DriveApp.getFolderById(id); } catch (e) { /* borrada: se crea otra */ }
+  }
+  const f = DriveApp.createFolder('Salario Claro – capturas de ofertas (privado)');
+  props.setProperty(SHOTS_FOLDER_PROP, f.getId());
+  return f;
+}
+
+const hex_ = (bytes) => bytes.map((b) => ('0' + (b & 0xff).toString(16)).slice(-2)).join('');
+const stamp_ = (d) => Utilities.formatDate(d, 'UTC', "yyyyMMdd'T'HHmmss'Z'");
+
+function saveShot_(id, shot, got) {
+  const b64 = String(shot.image || '');
+  if (!/^\/9j\//.test(b64)) throw new Error('no es un JPEG');
+  const bytes = Utilities.base64Decode(b64);
+  if (bytes.length > SHOT_MAX_BYTES) throw new Error('demasiado grande');
+  const sha = hex_(Utilities.computeDigest(Utilities.DigestAlgorithm.SHA_256, bytes));
+  const m = shot.meta || {};
+  const meta = {
+    job_id: id,
+    received: isoZ_(got),
+    sha256: sha,
+    sha256_client: cut_(m.image_sha256, 64),
+    bytes: bytes.length,
+    width: Number(m.width) || 0,
+    height: Number(m.height) || 0,
+    captured_client: cut_(m.captured_client, 40),
+    tz: cut_(m.tz, 60),
+    utc_offset_min: Number(m.utc_offset_min) || 0,
+    page_url: cut_(m.page_url, 300),
+    user_agent: cut_(m.user_agent, 300),
+    viewport: cut_(m.viewport, 40),
+    script: cut_(m.script, 30),
+    text_sha256: cut_(m.text_sha256, 64),
+  };
+  const file = shotsFolder_().createFile(
+    Utilities.newBlob(bytes, 'image/jpeg', id + '_pendiente_' + stamp_(got) + '.jpg'));
+  file.setDescription(JSON.stringify(meta));
+  meta.file = file.getId();
+  return meta;
+}
+
+/** Lo que se publica de una captura: nunca el archivo, solo su huella y sus datos. */
+function shotPublic_(m) {
+  return {
+    sha256: m.sha256,
+    sha256_match: m.sha256 === m.sha256_client,
+    bytes: m.bytes, width: m.width, height: m.height,
+    received: m.received, captured_client: m.captured_client, tz: m.tz,
+    text_sha256: m.text_sha256,
+  };
+}
+
+function shotFile_(m) {
+  try { return m && m.file ? DriveApp.getFileById(m.file) : null; } catch (e) { return null; }
+}
+
+/** Denuncia confirmada: el nombre del archivo y su descripción llevan el número de caso. */
+function shotConfirm_(m, caseNo) {
+  const f = shotFile_(m);
+  if (!f) return;
+  f.setName(m.job_id + '_caso-' + caseNo + '_' + stamp_(new Date(m.received)) + '.jpg');
+  f.setDescription(JSON.stringify(Object.assign({}, m, { file: undefined, case: caseNo })));
+}
+
+function shotTrash_(m) {
+  const f = shotFile_(m);
+  if (f) f.setTrashed(true);
+}
+
+/** Ejecútalo una vez a mano tras pegar este Code.gs: pide el permiso de Google Drive y crea la carpeta. */
+function setupCapturas() {
+  Logger.log('Carpeta de capturas: ' + shotsFolder_().getUrl());
+}
+
 /** Copia enviada por el userscript: se valida y se deja pendiente en la hoja. */
 function archiveReceive_(data) {
   const job = data.job || {};
@@ -399,7 +484,18 @@ function archiveReceive_(data) {
     // Como mucho 3 copias pendientes por oferta (reintentos, varias personas).
     const ids = rows > 0 ? sh.getRange(2, 2, rows, 1).getValues() : [];
     if (ids.filter((r) => String(r[0]) === id).length >= 3) return json_({ ok: true });
-    sh.appendRow([new Date(), "'" + id, JSON.stringify(rec)]);
+    const got = new Date();
+    if (job.shot && job.shot.image) {
+      try {
+        rec.shot = saveShot_(id, job.shot, got);
+      } catch (err) {
+        rec.shot_err = cut_(err.message || err, 200);
+        console.warn('Captura de ' + id + ': ' + rec.shot_err);
+      }
+    } else if (job.shot && job.shot.err) {
+      rec.shot_err = cut_(job.shot.err, 200);
+    }
+    sh.appendRow([got, "'" + id, JSON.stringify(rec)]);
   } finally {
     lock.releaseLock();
   }
@@ -410,7 +506,7 @@ function archiveReceive_(data) {
  * Publica las copias del userscript cuya denuncia ya ha confirmado LinkedIn. Sustituye una copia
  * «linkedin» (posterior) pero nunca otra «denunciante». Borra de la hoja lo publicado y lo caducado.
  */
-function publishPendingArchives_(jobs, arch) {
+function publishPendingArchives_(jobs, arch, branch) {
   const sh = archiveSheet_();
   const n = sh.getLastRow() - 1;
   if (n < 1) return;
@@ -421,33 +517,52 @@ function publishPendingArchives_(jobs, arch) {
     const id = String(r[1]).replace(/^'/, '');
     const j = jobs[id];
     const t = got.getTime();
+    let rec = null;
+    try { rec = JSON.parse(r[2]); } catch (e) { rec = null; }
     const rep = j && (j.reports || []).slice().sort((a, b) => (a.reported < b.reported ? -1 : 1)).find((x) => {
       const d = Date.parse(x.reported);
       return d >= t - ARCHIVE_BEFORE_MS && d <= t + ARCHIVE_AFTER_MS;
     });
-    if (rep && (!j.archive || (j.archive.source === 'linkedin' && t < Date.parse(j.archive.captured)))) {
-      let rec = null;
-      try { rec = JSON.parse(r[2]); } catch (e) { rec = null; }
-      if (rec) {
-        putArchive_(arch, j, {
-          id: id,
-          url: 'https://www.linkedin.com/jobs/view/' + id + '/',
-          source: 'denunciante',
-          captured: isoZ_(got),
-          case: rep.case,
-          // Puesto/empresa/ubicación ya conocidos (correo o LinkedIn) mandan; lo del userscript es el respaldo.
-          title: j.title || rec.title || '',
-          company: j.company || rec.company || '',
-          location: j.location || rec.location || '',
-          salary: rec.salary || '',
-          criteria: [],
-          description: rec.description,
-        });
+    if (!rep || !rec) {
+      if (Date.now() - t > ARCHIVE_KEEP_MS || isNaN(t) || !rec) {
+        if (rec && rec.shot) { try { shotTrash_(rec.shot); } catch (e) { /* nada */ } }
+        drop.push(i);
       }
-      drop.push(i);
-    } else if ((j && j.archive && j.archive.source === 'denunciante') || Date.now() - t > ARCHIVE_KEEP_MS || isNaN(t)) {
-      drop.push(i);
+      return;
     }
+    if (rec.shot) { try { shotConfirm_(rec.shot, rep.case); } catch (e) { console.warn('Captura ' + id + ': ' + e.message); } }
+    const path = ARCHIVE_DIR + id + '.json';
+    if (!j.archive || (j.archive.source === 'linkedin' && t < Date.parse(j.archive.captured))) {
+      const a = {
+        id: id,
+        url: 'https://www.linkedin.com/jobs/view/' + id + '/',
+        source: 'denunciante',
+        captured: isoZ_(got),
+        case: rep.case,
+        // Puesto/empresa/ubicación ya conocidos (correo o LinkedIn) mandan; lo del userscript es el respaldo.
+        title: j.title || rec.title || '',
+        company: j.company || rec.company || '',
+        location: j.location || rec.location || '',
+        salary: rec.salary || '',
+        criteria: [],
+        description: rec.description,
+      };
+      if (rec.shot) a.screenshot = Object.assign(shotPublic_(rec.shot), { case: rep.case });
+      putArchive_(arch, j, a);
+      if (a.screenshot) j.archive.shot = true;
+    } else if (rec.shot && !j.archive.shot) {
+      // Ya hay copia del texto, pero sin captura: se le añade esta.
+      const raw = arch.files[path] || readFile_(path, branch);
+      if (raw) {
+        const a = JSON.parse(raw);
+        a.screenshot = Object.assign(shotPublic_(rec.shot), { case: rep.case });
+        arch.files[path] = JSON.stringify(a, null, 1) + '\n';
+        j.archive.shot = true;
+        arch.n++;
+      }
+    }
+    // Las demás capturas de denuncias confirmadas se quedan en Drive (con su caso) como prueba extra.
+    drop.push(i);
   });
   // De abajo arriba para que no se muevan las filas que quedan por borrar.
   drop.reverse().forEach((i) => sh.deleteRow(i + 2));
@@ -820,7 +935,7 @@ function importLinkedInMail() {
     // que archiva la versión de LinkedIn solo si no hay otra).
     const arch = { files: files, n: 0 };
     try {
-      publishPendingArchives_(jobs, arch);
+      publishPendingArchives_(jobs, arch, branch);
     } catch (err) {
       console.warn('Archivo (copias del userscript): ' + err.message);
     }

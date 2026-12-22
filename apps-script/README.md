@@ -81,3 +81,24 @@ to it as **Archivo** / **Archive**. There are two sources:
 After pasting the new `Code.gs`: **Deploy → Manage deployments → Edit → New version**, so the
 web app accepts the copies at the same URL. No new permissions are needed. Old reports get a copy
 from LinkedIn over the next day, for ads that are still online.
+
+### Capturas de pantalla (userscript 2.5.0+)
+
+With each copy the userscript also sends a JPEG of the job ad panel (header and full
+description) with a footer that states the job URL, capture time (UTC and local, with time zone),
+browser, window size, script version and the SHA-256 of the ad text. Before drawing it hides
+photos, LinkedIn's personalised notices (connections, Premium, "your profile") and the reporter's
+name as shown in LinkedIn's top bar. The ad description itself is never altered.
+
+The image is **not public**: it goes to the Drive folder *Salario Claro – capturas de ofertas
+(privado)* of this account, named `<job id>_caso-<case>_<time>.jpg` once LinkedIn confirms the
+report (`<job id>_pendiente_…` until then; unconfirmed ones go to the trash after 3 days). Each
+file's Drive description holds its metadata. `data/archivo/<id>.json` publishes only
+`screenshot.sha256` and the metadata, so the commit history proves the image existed unchanged on
+that date. To check a file: `sha256sum <file>.jpg` must equal that value.
+
+Setup once: paste the new `Code.gs`, pick the function **`setupCapturas`** and press **Run**, and
+allow Google Drive (if `appsscript.json` lists `oauthScopes`, add
+`https://www.googleapis.com/auth/drive` first). Then **Deploy → Manage deployments → Edit → New
+version**. Without the Drive permission the text copy still works; the screenshot is skipped and
+the reason is stored in the sheet as `shot_err`.

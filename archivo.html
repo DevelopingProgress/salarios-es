@@ -75,7 +75,7 @@
   <h2 id="desc-h" hidden>Descripción de la oferta</h2>
   <div class="card" id="desc-card" hidden><p class="desc" id="desc"></p></div>
   <p class="muted" id="status" aria-live="polite">Cargando…</p>
-  <p class="note">Copia del texto de la oferta guardada al denunciarla, para que siga disponible aunque la empresa o LinkedIn la borren. No incluye nada de quien la denunció. El enlace a LinkedIn puede dejar de funcionar; esta copia no.</p>
+  <p class="note">Copia del texto de la oferta guardada al denunciarla, para que siga disponible aunque la empresa o LinkedIn la borren. No incluye nada de quien la denunció. El enlace a LinkedIn puede dejar de funcionar; esta copia no. Si hay captura de pantalla, la imagen no se publica (podría mostrar algo de la cuenta de quien denunció); aquí aparece su huella SHA-256, que permite comprobar que la imagen entregada es exactamente la que se guardó ese día.</p>
 </main>
 <script>
   if (new URLSearchParams(location.search).get('from') === 'linkedin') document.getElementById('back').href = 'linkedin.html';
@@ -112,6 +112,14 @@
           const c = el('a', a.case);
           c.href = 'caso.html?id=' + encodeURIComponent(a.case) + from;
           add('Denuncia', c);
+        }
+        if (a.screenshot && a.screenshot.sha256) {
+          const sc = a.screenshot;
+          const code = el('code', sc.sha256);
+          code.style.overflowWrap = 'anywhere';
+          add('Captura de pantalla', 'Guardada en privado' + (sc.width ? ' (' + sc.width + ' × ' + sc.height + ' px)' : '') +
+            ', recibida el ' + fdt(sc.received) + '. Se entrega a un juzgado o a la Inspección de Trabajo si la piden.');
+          add('SHA-256 de la captura', code);
         }
         $('src').textContent = a.source === 'denunciante'
           ? 'Copiada del navegador de quien denunció, en el momento de rellenar la denuncia.'
