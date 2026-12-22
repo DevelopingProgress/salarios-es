@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22T13:40:04Z",
- "total": 353,
+ "updated": "2026-12-22T14:10:04Z",
+ "total": 354,
  "jobs": [
   {
    "id": "4503111275",
@@ -10,10 +10,11 @@
    "location": "España",
    "sector": "Seguros",
    "first": "2026-12-22T13:37:48Z",
-   "last": "2026-12-22T13:37:48Z",
-   "count": 1,
+   "last": "2026-12-22T14:05:11Z",
+   "count": 2,
    "cases": [
-    "df6e75ea9d76a164"
+    "df6e75ea9d76a164",
+    "2c6b4c4357c26513"
    ],
    "reports": [
     {
@@ -27,6 +28,18 @@
      "messages": 1,
      "last_message": "2026-12-22T13:37:48Z",
      "sig": "6cc61ee5721176c0"
+    },
+    {
+     "case": "261222-010817",
+     "reported": "2026-12-22T14:05:11Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T14:05:11Z",
+     "sig": "e4fe5872bb1aa17e"
     }
    ],
    "live": "active",
@@ -40,10 +53,11 @@
    "location": "Málaga",
    "sector": "Servicios profesionales",
    "first": "2026-12-22T13:27:42Z",
-   "last": "2026-12-22T13:27:42Z",
-   "count": 1,
+   "last": "2026-12-22T14:04:11Z",
+   "count": 2,
    "cases": [
-    "9d2bc676bdb3be5c"
+    "9d2bc676bdb3be5c",
+    "806b119b235ef1d3"
    ],
    "reports": [
     {
@@ -57,6 +71,18 @@
      "messages": 1,
      "last_message": "2026-12-22T13:27:42Z",
      "sig": "81fdfbae749f82d0"
+    },
+    {
+     "case": "261222-010790",
+     "reported": "2026-12-22T14:04:11Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T14:04:11Z",
+     "sig": "ec2c4ddb1cca87dd"
     }
    ],
    "live": "active",
@@ -70,10 +96,11 @@
    "location": "Málaga",
    "sector": "Servicios profesionales",
    "first": "2026-12-22T13:25:56Z",
-   "last": "2026-12-22T13:25:56Z",
-   "count": 1,
+   "last": "2026-12-22T14:03:04Z",
+   "count": 2,
    "cases": [
-    "0f051b01587e4a69"
+    "0f051b01587e4a69",
+    "2a2234d07b332ce8"
    ],
    "reports": [
     {
@@ -87,10 +114,52 @@
      "messages": 1,
      "last_message": "2026-12-22T13:25:56Z",
      "sig": "13561d973bd98c06"
+    },
+    {
+     "case": "261222-010766",
+     "reported": "2026-12-22T14:03:04Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T14:03:04Z",
+     "sig": "e538751530953702"
     }
    ],
    "live": "active",
    "live_since": "2026-12-22T13:40:03Z"
+  },
+  {
+   "id": "4503125135",
+   "url": "https://www.linkedin.com/jobs/view/4503125135/",
+   "title": "Director/a de Estrategia y Operaciones",
+   "company": "Pilatus",
+   "location": "Madrid",
+   "sector": "Servicios de publicidad",
+   "first": "2026-12-22T13:56:26Z",
+   "last": "2026-12-22T13:56:26Z",
+   "count": 1,
+   "cases": [
+    "efbd5441862eaf5d"
+   ],
+   "reports": [
+    {
+     "case": "261222-010597",
+     "reported": "2026-12-22T13:56:26Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T13:56:26Z",
+     "sig": "411f727ad3705f79"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-22T14:10:03Z"
   },
   {
    "id": "4397916777",
@@ -100,10 +169,11 @@
    "location": "España",
    "sector": "Consultoría y servicios a empresas, Servicios y consultoría de TI y Servicios de información",
    "first": "2026-12-22T12:03:59Z",
-   "last": "2026-12-22T12:03:59Z",
-   "count": 1,
+   "last": "2026-12-22T13:50:34Z",
+   "count": 2,
    "cases": [
-    "471396474691fe55"
+    "471396474691fe55",
+    "47f9b67925ce09dd"
    ],
    "reports": [
     {
@@ -117,6 +187,18 @@
      "messages": 1,
      "last_message": "2026-12-22T12:03:59Z",
      "sig": "350d5f762ebd2234"
+    },
+    {
+     "case": "261222-010433",
+     "reported": "2026-12-22T13:50:34Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T13:50:34Z",
+     "sig": "2b8ff95e372ae545"
     }
    ],
    "live": "active",
@@ -130,10 +212,11 @@
    "location": "España",
    "sector": "Servicios y consultoría de TI",
    "first": "2026-12-22T12:02:12Z",
-   "last": "2026-12-22T12:02:12Z",
-   "count": 1,
+   "last": "2026-12-22T13:49:06Z",
+   "count": 2,
    "cases": [
-    "636e71dfd6bf13aa"
+    "636e71dfd6bf13aa",
+    "92c2833a739688c1"
    ],
    "reports": [
     {
@@ -147,6 +230,18 @@
      "messages": 1,
      "last_message": "2026-12-22T12:02:12Z",
      "sig": "9a8ac47adb95935a"
+    },
+    {
+     "case": "261222-010395",
+     "reported": "2026-12-22T13:49:06Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T13:49:06Z",
+     "sig": "b14baeb12c424054"
     }
    ],
    "live": "active",
@@ -160,10 +255,11 @@
    "location": "Madrid",
    "sector": "Servicios financieros",
    "first": "2026-12-22T11:54:19Z",
-   "last": "2026-12-22T11:54:19Z",
-   "count": 1,
+   "last": "2026-12-22T13:47:58Z",
+   "count": 2,
    "cases": [
-    "4114de8b1b239f90"
+    "4114de8b1b239f90",
+    "10a9e0e57f104c69"
    ],
    "reports": [
     {
@@ -177,6 +273,18 @@
      "messages": 1,
      "last_message": "2026-12-22T11:54:19Z",
      "sig": "def7c0d9d4b18d77"
+    },
+    {
+     "case": "261222-010351",
+     "reported": "2026-12-22T13:47:58Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T13:47:58Z",
+     "sig": "75795b990a42f7cf"
     }
    ],
    "live": "active",
@@ -190,10 +298,11 @@
    "location": "Madrid y alrededores",
    "sector": "Comercio al por mayor",
    "first": "2026-12-22T11:53:28Z",
-   "last": "2026-12-22T11:53:28Z",
-   "count": 1,
+   "last": "2026-12-22T13:46:36Z",
+   "count": 2,
    "cases": [
-    "734343699e261e96"
+    "734343699e261e96",
+    "590dd137ab00e614"
    ],
    "reports": [
     {
@@ -207,6 +316,18 @@
      "messages": 1,
      "last_message": "2026-12-22T11:53:28Z",
      "sig": "689135829d37c365"
+    },
+    {
+     "case": "261222-010302",
+     "reported": "2026-12-22T13:46:36Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T13:46:36Z",
+     "sig": "8e7b4f55ae9684e3"
     }
    ],
    "live": "active",
@@ -220,10 +341,11 @@
    "location": "Madrid",
    "sector": "Desarrollo de software",
    "first": "2026-12-22T11:52:25Z",
-   "last": "2026-12-22T11:52:25Z",
-   "count": 1,
+   "last": "2026-12-22T13:45:22Z",
+   "count": 2,
    "cases": [
-    "34764152aead9f55"
+    "34764152aead9f55",
+    "8ecd60e612b96cb9"
    ],
    "reports": [
     {
@@ -237,6 +359,18 @@
      "messages": 1,
      "last_message": "2026-12-22T11:52:25Z",
      "sig": "d19a5439e5c6944c"
+    },
+    {
+     "case": "261222-010272",
+     "reported": "2026-12-22T13:45:22Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T13:45:22Z",
+     "sig": "1d69a8eb5ad7c14b"
     }
    ],
    "live": "active",
@@ -250,10 +384,11 @@
    "location": "Esplugues de Llobregat",
    "sector": "Servicios de alimentos y bebidas",
    "first": "2026-12-22T11:51:06Z",
-   "last": "2026-12-22T11:51:06Z",
-   "count": 1,
+   "last": "2026-12-22T13:44:19Z",
+   "count": 2,
    "cases": [
-    "e378b2a0b453b79b"
+    "e378b2a0b453b79b",
+    "bc82316a2995d731"
    ],
    "reports": [
     {
@@ -267,6 +402,18 @@
      "messages": 1,
      "last_message": "2026-12-22T11:51:06Z",
      "sig": "0a7b127353578c60"
+    },
+    {
+     "case": "261222-010235",
+     "reported": "2026-12-22T13:44:19Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T13:44:19Z",
+     "sig": "81b00b068893d50d"
     }
    ],
    "live": "active",
