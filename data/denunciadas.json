@@ -1,7 +1,246 @@
 {
- "updated": "2026-12-22T18:10:05Z",
- "total": 366,
+ "updated": "2026-12-22T18:40:09Z",
+ "total": 374,
  "jobs": [
+  {
+   "id": "4491635315",
+   "url": "https://www.linkedin.com/jobs/view/4491635315/",
+   "title": "Salesforce Solution Engineer",
+   "company": "Fever",
+   "location": "Madrid",
+   "sector": "Desarrollo de software",
+   "first": "2026-12-22T18:38:03Z",
+   "last": "2026-12-22T18:38:03Z",
+   "count": 1,
+   "cases": [
+    "30f06ec372894951"
+   ],
+   "reports": [
+    {
+     "case": "261222-018398",
+     "reported": "2026-12-22T18:38:03Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T18:38:03Z",
+     "sig": "58334bf8fb1a991f"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-22T18:40:08Z"
+  },
+  {
+   "id": "4494488096",
+   "url": "https://www.linkedin.com/jobs/view/4494488096/",
+   "title": "Salesforce Solution Architect, User Experience and Release",
+   "company": "The Duracell Company",
+   "location": "Barcelona",
+   "sector": "Industria manufacturera",
+   "first": "2026-12-22T18:34:35Z",
+   "last": "2026-12-22T18:34:35Z",
+   "count": 1,
+   "cases": [
+    "aa76af18550472bd"
+   ],
+   "reports": [
+    {
+     "case": "261222-018294",
+     "reported": "2026-12-22T18:34:35Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T18:34:35Z",
+     "sig": "75d56ed503d4fb68"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-22T18:40:08Z"
+  },
+  {
+   "id": "4481369760",
+   "url": "https://www.linkedin.com/jobs/view/4481369760/",
+   "title": "Puestos vacantes: Tech Lead Salesforce (10062)",
+   "company": "SEIDOR",
+   "location": "Barcelona",
+   "sector": "Servicios y consultoría de TI",
+   "first": "2026-12-22T18:33:39Z",
+   "last": "2026-12-22T18:33:39Z",
+   "count": 1,
+   "cases": [
+    "f5f13e8dcf248384"
+   ],
+   "reports": [
+    {
+     "case": "261222-018274",
+     "reported": "2026-12-22T18:33:39Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T18:33:39Z",
+     "sig": "645b72d15d6961c2"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-22T18:40:08Z"
+  },
+  {
+   "id": "4504430375",
+   "url": "https://www.linkedin.com/jobs/view/4504430375/",
+   "title": "Salesforce Developer I Senior I Valencia I Proyecto Internacional",
+   "company": "modern&gt;TALENT HUB",
+   "location": "Barcelona",
+   "sector": "Desarrollo de software",
+   "first": "2026-12-22T18:29:53Z",
+   "last": "2026-12-22T18:29:53Z",
+   "count": 1,
+   "cases": [
+    "4fbf215254fed1a2"
+   ],
+   "reports": [
+    {
+     "case": "261222-018164",
+     "reported": "2026-12-22T18:29:53Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T18:29:53Z",
+     "sig": "8198d83f26c31a54"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-22T18:40:09Z"
+  },
+  {
+   "id": "4476905398",
+   "url": "https://www.linkedin.com/jobs/view/4476905398/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-22T18:28:44Z",
+   "last": "2026-12-22T18:28:44Z",
+   "count": 1,
+   "cases": [
+    "7a5cd676850650ea"
+   ],
+   "reports": [
+    {
+     "case": "261222-018132",
+     "reported": "2026-12-22T18:28:44Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T18:28:44Z",
+     "sig": "57d833a6095a3c0c"
+    }
+   ],
+   "info_err": "view 429, guest 429",
+   "info_tries": 1,
+   "info_next": "2026-12-22T18:55:05Z",
+   "live": "active",
+   "live_since": "2026-12-22T18:40:09Z"
+  },
+  {
+   "id": "4497968177",
+   "url": "https://www.linkedin.com/jobs/view/4497968177/",
+   "title": "Salesforce B2B Commerce Engineer (Backend / Full Stack)",
+   "company": "apeirum",
+   "location": "Barcelona",
+   "sector": "Desarrollo de software",
+   "first": "2026-12-22T18:27:06Z",
+   "last": "2026-12-22T18:27:06Z",
+   "count": 1,
+   "cases": [
+    "f59ea7102372a409"
+   ],
+   "reports": [
+    {
+     "case": "261222-018090",
+     "reported": "2026-12-22T18:27:06Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T18:27:06Z",
+     "sig": "b3246ac122478eb4"
+    }
+   ]
+  },
+  {
+   "id": "4275339196",
+   "url": "https://www.linkedin.com/jobs/view/4275339196/",
+   "title": "Developer Salesforce Barcelona",
+   "company": "Konozca Consulting",
+   "location": "Barcelona",
+   "sector": "Consultoría y servicios a empresas",
+   "first": "2026-12-22T18:26:21Z",
+   "last": "2026-12-22T18:26:21Z",
+   "count": 1,
+   "cases": [
+    "15f471e91744fc5d"
+   ],
+   "reports": [
+    {
+     "case": "261222-018065",
+     "reported": "2026-12-22T18:26:21Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T18:26:21Z",
+     "sig": "31f3159040b7370e"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-22T18:40:08Z"
+  },
+  {
+   "id": "4491167794",
+   "url": "https://www.linkedin.com/jobs/view/4491167794/",
+   "title": "Salesforce Development | Service Cloud",
+   "company": "Lawrence Harvey",
+   "location": "Barcelona y alrededores",
+   "sector": "Tecnología, información y medios de comunicación",
+   "first": "2026-12-22T18:25:13Z",
+   "last": "2026-12-22T18:25:13Z",
+   "count": 1,
+   "cases": [
+    "ce08b9344eb47673"
+   ],
+   "reports": [
+    {
+     "case": "261222-018022",
+     "reported": "2026-12-22T18:25:13Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T18:25:13Z",
+     "sig": "699187e165614166"
+    }
+   ]
+  },
   {
    "id": "4494794918",
    "url": "https://www.linkedin.com/jobs/view/4494794918/",
