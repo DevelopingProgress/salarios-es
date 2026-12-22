@@ -1,7 +1,78 @@
 {
- "updated": "2026-12-22T07:40:13Z",
- "total": 333,
+ "updated": "2026-12-22T08:10:04Z",
+ "total": 334,
  "jobs": [
+  {
+   "id": "4479196646",
+   "url": "https://www.linkedin.com/jobs/view/4479196646/",
+   "title": "Compute Engineer",
+   "company": "Revolut",
+   "location": "España",
+   "sector": "Servicios financieros",
+   "first": "2026-12-19T14:35:57Z",
+   "last": "2026-12-22T08:00:29Z",
+   "count": 2,
+   "cases": [
+    "388c8ab217b6ffa9",
+    "5064e3d8cb20bd93"
+   ],
+   "reports": [
+    {
+     "case": "261219-008112",
+     "reported": "2026-12-19T14:35:57Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T14:35:57Z",
+     "sig": "16c516dea27ca9e3"
+    },
+    {
+     "case": "261222-002231",
+     "reported": "2026-12-22T08:00:29Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T08:00:29Z",
+     "sig": "cea528a38d0b94ea"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-19T15:10:17Z"
+  },
+  {
+   "id": "4503978714",
+   "url": "https://www.linkedin.com/jobs/view/4503978714/",
+   "title": "Ingenieros/as - Nuevas oportunidades profesionales en Endesa",
+   "company": "Endesa",
+   "location": "España",
+   "sector": "Servicios públicos",
+   "first": "2026-12-22T07:54:17Z",
+   "last": "2026-12-22T07:54:17Z",
+   "count": 1,
+   "cases": [
+    "f1b257ca67f5e9d0"
+   ],
+   "reports": [
+    {
+     "case": "261222-002116",
+     "reported": "2026-12-22T07:54:17Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T07:54:17Z",
+     "sig": "a62284e712eaf6d1"
+    }
+   ]
+  },
   {
    "id": "4488504380",
    "url": "https://www.linkedin.com/jobs/view/4488504380/",
@@ -850,7 +921,9 @@
      "last_message": "2026-12-22T05:27:41Z",
      "sig": "9b6b7cd360024dbf"
     }
-   ]
+   ],
+   "live": "active",
+   "live_since": "2026-12-22T08:10:04Z"
   },
   {
    "id": "4498552940",
@@ -878,7 +951,9 @@
      "last_message": "2026-12-22T05:27:37Z",
      "sig": "301eeec1121ea611"
     }
-   ]
+   ],
+   "live": "active",
+   "live_since": "2026-12-22T08:10:04Z"
   },
   {
    "id": "4503969805",
@@ -906,7 +981,9 @@
      "last_message": "2026-12-22T05:27:33Z",
      "sig": "956cd4e44250f1c6"
     }
-   ]
+   ],
+   "live": "active",
+   "live_since": "2026-12-22T08:10:04Z"
   },
   {
    "id": "4487795439",
@@ -1023,10 +1100,10 @@
   {
    "id": "4502520513",
    "url": "https://www.linkedin.com/jobs/view/4502520513/",
-   "title": "",
-   "company": "",
-   "location": "",
-   "sector": "",
+   "title": "Técnico/a Informático/a Junior",
+   "company": "IZERTIS",
+   "location": "Madrid",
+   "sector": "Servicios y consultoría de TI",
    "first": "2026-12-22T05:19:52Z",
    "last": "2026-12-22T05:19:52Z",
    "count": 1,
@@ -1046,10 +1123,7 @@
      "last_message": "2026-12-22T05:19:52Z",
      "sig": "7028a4b058b4f352"
     }
-   ],
-   "info_err": "view 429, guest 429",
-   "info_tries": 2,
-   "info_next": "2026-12-22T07:40:32Z"
+   ]
   },
   {
    "id": "4504830609",
@@ -4515,36 +4589,6 @@
      "messages": 1,
      "last_message": "2026-12-19T14:36:50Z",
      "sig": "b6ad34258f03b9b5"
-    }
-   ],
-   "live": "active",
-   "live_since": "2026-12-19T15:10:17Z"
-  },
-  {
-   "id": "4479196646",
-   "url": "https://www.linkedin.com/jobs/view/4479196646/",
-   "title": "Compute Engineer",
-   "company": "Revolut",
-   "location": "España",
-   "sector": "Servicios financieros",
-   "first": "2026-12-19T14:35:57Z",
-   "last": "2026-12-19T14:35:57Z",
-   "count": 1,
-   "cases": [
-    "388c8ab217b6ffa9"
-   ],
-   "reports": [
-    {
-     "case": "261219-008112",
-     "reported": "2026-12-19T14:35:57Z",
-     "status": "recibida",
-     "decision": "",
-     "decided": "",
-     "appeal": "",
-     "appeal_result": "",
-     "messages": 1,
-     "last_message": "2026-12-19T14:35:57Z",
-     "sig": "16c516dea27ca9e3"
     }
    ],
    "live": "active",
