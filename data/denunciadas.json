@@ -1,7 +1,150 @@
 {
- "updated": "2026-12-22T08:40:02Z",
- "total": 335,
+ "updated": "2026-12-22T09:10:06Z",
+ "total": 340,
  "jobs": [
+  {
+   "id": "4494832345",
+   "url": "https://www.linkedin.com/jobs/view/4494832345/",
+   "title": "Director de Operaciones y Procesos Industriales Interim",
+   "company": "Wyser",
+   "location": "Zaragoza",
+   "sector": "Fabricación de productos químicos",
+   "first": "2026-12-22T09:03:22Z",
+   "last": "2026-12-22T09:03:22Z",
+   "count": 1,
+   "cases": [
+    "b811afc596420f5b"
+   ],
+   "reports": [
+    {
+     "case": "261222-003647",
+     "reported": "2026-12-22T09:03:22Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T09:03:22Z",
+     "sig": "0526a84af9d27173"
+    }
+   ]
+  },
+  {
+   "id": "4503086499",
+   "url": "https://www.linkedin.com/jobs/view/4503086499/",
+   "title": "Director de Operaciones",
+   "company": "Page Executive",
+   "location": "Madrid",
+   "sector": "Servicios de contratación de directivos",
+   "first": "2026-12-22T08:47:24Z",
+   "last": "2026-12-22T08:47:24Z",
+   "count": 1,
+   "cases": [
+    "6a58b15331b98bfc"
+   ],
+   "reports": [
+    {
+     "case": "261222-003311",
+     "reported": "2026-12-22T08:47:24Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T08:47:24Z",
+     "sig": "5741e013c5008d47"
+    }
+   ]
+  },
+  {
+   "id": "4494714478",
+   "url": "https://www.linkedin.com/jobs/view/4494714478/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-22T08:44:45Z",
+   "last": "2026-12-22T08:44:45Z",
+   "count": 1,
+   "cases": [
+    "c9e417607568e13f"
+   ],
+   "reports": [
+    {
+     "case": "261222-003246",
+     "reported": "2026-12-22T08:44:45Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T08:44:45Z",
+     "sig": "fcdaa050ad7bbfef"
+    }
+   ],
+   "info_err": "view 429, guest 429",
+   "info_tries": 1,
+   "info_next": "2026-12-22T09:25:03Z"
+  },
+  {
+   "id": "4503232362",
+   "url": "https://www.linkedin.com/jobs/view/4503232362/",
+   "title": "Regional Manufacturing Excellence Manager",
+   "company": "Mondelēz International",
+   "location": "Madrid y alrededores",
+   "sector": "Fabricación de alimentos y bebidas, Servicios de alimentos y bebidas y Industria manufacturera",
+   "first": "2026-12-22T08:40:56Z",
+   "last": "2026-12-22T08:40:56Z",
+   "count": 1,
+   "cases": [
+    "8a44c90aaac97fc0"
+   ],
+   "reports": [
+    {
+     "case": "261222-003152",
+     "reported": "2026-12-22T08:40:56Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T08:40:56Z",
+     "sig": "6d01630faeed49fd"
+    }
+   ]
+  },
+  {
+   "id": "4485612760",
+   "url": "https://www.linkedin.com/jobs/view/4485612760/",
+   "title": "Senior Global Continuous Improvement Lead",
+   "company": "Eurofragance SLU",
+   "location": "Rubí",
+   "sector": "Fabricación de productos químicos",
+   "first": "2026-12-22T08:39:58Z",
+   "last": "2026-12-22T08:39:58Z",
+   "count": 1,
+   "cases": [
+    "f196e0320b519e1e"
+   ],
+   "reports": [
+    {
+     "case": "261222-003129",
+     "reported": "2026-12-22T08:39:58Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T08:39:58Z",
+     "sig": "75bc836738d9b281"
+    }
+   ]
+  },
   {
    "id": "4502516324",
    "url": "https://www.linkedin.com/jobs/view/4502516324/",
@@ -41,7 +184,9 @@
      "last_message": "2026-12-22T08:21:47Z",
      "sig": "b08eb6e640a3458c"
     }
-   ]
+   ],
+   "live": "active",
+   "live_since": "2026-12-22T09:10:05Z"
   },
   {
    "id": "4503731510",
@@ -448,7 +593,9 @@
      "last_message": "2026-12-22T08:10:36Z",
      "sig": "fc94ce139752df78"
     }
-   ]
+   ],
+   "live": "active",
+   "live_since": "2026-12-22T09:10:05Z"
   },
   {
    "id": "4479196646",
@@ -1577,7 +1724,9 @@
      "last_message": "2026-12-22T05:19:52Z",
      "sig": "7028a4b058b4f352"
     }
-   ]
+   ],
+   "live": "active",
+   "live_since": "2026-12-22T09:10:05Z"
   },
   {
    "id": "4504830609",
@@ -1605,7 +1754,9 @@
      "last_message": "2026-12-22T05:19:50Z",
      "sig": "5938d668b77e7aef"
     }
-   ]
+   ],
+   "live": "active",
+   "live_since": "2026-12-22T09:10:05Z"
   },
   {
    "id": "4502706850",
@@ -1661,7 +1812,9 @@
      "last_message": "2026-12-22T05:15:24Z",
      "sig": "241e2f2060707dd7"
     }
-   ]
+   ],
+   "live": "active",
+   "live_since": "2026-12-22T09:10:06Z"
   },
   {
    "id": "4494558182",
