@@ -1,7 +1,158 @@
 {
- "updated": "2026-12-22T16:10:04Z",
- "total": 358,
+ "updated": "2026-12-22T17:40:03Z",
+ "total": 363,
  "jobs": [
+  {
+   "id": "4504019646",
+   "url": "https://www.linkedin.com/jobs/view/4504019646/",
+   "title": "IT Infrastructures Technician",
+   "company": "Aernnova Aerospace",
+   "location": "Vitoria-Gasteiz",
+   "sector": "Fabricación de componentes aeroespaciales y de aviación",
+   "first": "2026-12-22T17:36:54Z",
+   "last": "2026-12-22T17:36:54Z",
+   "count": 1,
+   "cases": [
+    "91fdcf8ea054f544"
+   ],
+   "reports": [
+    {
+     "case": "261222-016754",
+     "reported": "2026-12-22T17:36:54Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T17:36:54Z",
+     "sig": "4069b1c50cd7b7c1"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-22T17:40:02Z"
+  },
+  {
+   "id": "4504807207",
+   "url": "https://www.linkedin.com/jobs/view/4504807207/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-22T17:35:26Z",
+   "last": "2026-12-22T17:35:26Z",
+   "count": 1,
+   "cases": [
+    "7c3a979e427240b9"
+   ],
+   "reports": [
+    {
+     "case": "261222-016709",
+     "reported": "2026-12-22T17:35:26Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T17:35:26Z",
+     "sig": "61a7d6b2e0aeaf61"
+    }
+   ],
+   "info_err": "view 429, guest 429",
+   "info_tries": 1,
+   "info_next": "2026-12-22T17:55:01Z",
+   "live": "active",
+   "live_since": "2026-12-22T17:40:02Z"
+  },
+  {
+   "id": "4504488015",
+   "url": "https://www.linkedin.com/jobs/view/4504488015/",
+   "title": "Técnico/a de Relaciones Internacionales",
+   "company": "Enpresagintza Fakultatea/Facultad de Empresariales - Mondragon Unibertsitatea",
+   "location": "Oñati",
+   "sector": "Enseñanza superior",
+   "first": "2026-12-22T17:34:37Z",
+   "last": "2026-12-22T17:34:37Z",
+   "count": 1,
+   "cases": [
+    "9e1dc83b31d6304b"
+   ],
+   "reports": [
+    {
+     "case": "261222-016684",
+     "reported": "2026-12-22T17:34:37Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T17:34:37Z",
+     "sig": "198ed5fb03614b2d"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-22T17:40:02Z"
+  },
+  {
+   "id": "4505433339",
+   "url": "https://www.linkedin.com/jobs/view/4505433339/",
+   "title": "Supplier Quality Manager (Aerospace Industry)",
+   "company": "Scalian",
+   "location": "Vitoria-Gasteiz",
+   "sector": "Servicios y consultoría de TI",
+   "first": "2026-12-22T17:33:24Z",
+   "last": "2026-12-22T17:33:24Z",
+   "count": 1,
+   "cases": [
+    "546b88b523ae143a"
+   ],
+   "reports": [
+    {
+     "case": "261222-016655",
+     "reported": "2026-12-22T17:33:24Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T17:33:24Z",
+     "sig": "b76ab3a858731eb8"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-22T17:40:02Z"
+  },
+  {
+   "id": "4483036161",
+   "url": "https://www.linkedin.com/jobs/view/4483036161/",
+   "title": "Purchasing supervisor",
+   "company": "Tenneco",
+   "location": "Ermua",
+   "sector": "Fabricación de vehículos de motor",
+   "first": "2026-12-22T17:32:30Z",
+   "last": "2026-12-22T17:32:30Z",
+   "count": 1,
+   "cases": [
+    "cdbf45625ff52575"
+   ],
+   "reports": [
+    {
+     "case": "261222-016629",
+     "reported": "2026-12-22T17:32:30Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T17:32:30Z",
+     "sig": "a95198da6c9d9abd"
+    }
+   ]
+  },
   {
    "id": "4502542537",
    "url": "https://www.linkedin.com/jobs/view/4502542537/",
