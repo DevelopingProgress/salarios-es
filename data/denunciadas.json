@@ -1,7 +1,122 @@
 {
- "updated": "2026-12-22T09:10:06Z",
- "total": 340,
+ "updated": "2026-12-22T09:40:06Z",
+ "total": 344,
  "jobs": [
+  {
+   "id": "4502524127",
+   "url": "https://www.linkedin.com/jobs/view/4502524127/",
+   "title": "Director de operaciones",
+   "company": "Claire Joster | People first",
+   "location": "Viveiro",
+   "sector": "Dotación y selección de personal",
+   "first": "2026-12-22T09:39:14Z",
+   "last": "2026-12-22T09:39:14Z",
+   "count": 1,
+   "cases": [
+    "b60d25bfe8c726c5"
+   ],
+   "reports": [
+    {
+     "case": "261222-004477",
+     "reported": "2026-12-22T09:39:14Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T09:39:14Z",
+     "sig": "2fe4bb1aab2f4648"
+    }
+   ]
+  },
+  {
+   "id": "4503677229",
+   "url": "https://www.linkedin.com/jobs/view/4503677229/",
+   "title": "Director/a Global de Supply Chain",
+   "company": "LHH",
+   "location": "Badalona",
+   "sector": "Servicios de recursos humanos",
+   "first": "2026-12-22T09:37:59Z",
+   "last": "2026-12-22T09:37:59Z",
+   "count": 1,
+   "cases": [
+    "f329a049a12c6d24"
+   ],
+   "reports": [
+    {
+     "case": "261222-004432",
+     "reported": "2026-12-22T09:37:59Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T09:37:59Z",
+     "sig": "81398e7361b8efa3"
+    }
+   ]
+  },
+  {
+   "id": "4503499184",
+   "url": "https://www.linkedin.com/jobs/view/4503499184/",
+   "title": "Director/a de Operaciones",
+   "company": "Mur&Partners",
+   "location": "Vallés Oriental",
+   "sector": "Recursos humanos",
+   "first": "2026-12-22T09:35:27Z",
+   "last": "2026-12-22T09:35:27Z",
+   "count": 1,
+   "cases": [
+    "387b96eafc993f5c"
+   ],
+   "reports": [
+    {
+     "case": "261222-004383",
+     "reported": "2026-12-22T09:35:27Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T09:35:27Z",
+     "sig": "e14f7cdb28416ee4"
+    }
+   ]
+  },
+  {
+   "id": "4501371194",
+   "url": "https://www.linkedin.com/jobs/view/4501371194/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-22T09:33:26Z",
+   "last": "2026-12-22T09:33:26Z",
+   "count": 1,
+   "cases": [
+    "ec31d7e90c8e560d"
+   ],
+   "reports": [
+    {
+     "case": "261222-004332",
+     "reported": "2026-12-22T09:33:26Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T09:33:26Z",
+     "sig": "2baa44c5667513ad"
+    }
+   ],
+   "info_err": "view 429, guest 429",
+   "info_tries": 1,
+   "info_next": "2026-12-22T09:55:03Z"
+  },
   {
    "id": "4494832345",
    "url": "https://www.linkedin.com/jobs/view/4494832345/",
@@ -61,10 +176,10 @@
   {
    "id": "4494714478",
    "url": "https://www.linkedin.com/jobs/view/4494714478/",
-   "title": "",
-   "company": "",
-   "location": "",
-   "sector": "",
+   "title": "Junior Account Manager - Madrid",
+   "company": "Glovo",
+   "location": "Madrid",
+   "sector": "Desarrollo de software y Servicios y consultoría de TI",
    "first": "2026-12-22T08:44:45Z",
    "last": "2026-12-22T08:44:45Z",
    "count": 1,
@@ -84,10 +199,7 @@
      "last_message": "2026-12-22T08:44:45Z",
      "sig": "fcdaa050ad7bbfef"
     }
-   ],
-   "info_err": "view 429, guest 429",
-   "info_tries": 1,
-   "info_next": "2026-12-22T09:25:03Z"
+   ]
   },
   {
    "id": "4503232362",
@@ -115,7 +227,9 @@
      "last_message": "2026-12-22T08:40:56Z",
      "sig": "6d01630faeed49fd"
     }
-   ]
+   ],
+   "live": "active",
+   "live_since": "2026-12-22T09:40:06Z"
   },
   {
    "id": "4485612760",
@@ -143,7 +257,9 @@
      "last_message": "2026-12-22T08:39:58Z",
      "sig": "75bc836738d9b281"
     }
-   ]
+   ],
+   "live": "active",
+   "live_since": "2026-12-22T09:40:06Z"
   },
   {
    "id": "4502516324",
@@ -1842,7 +1958,9 @@
      "last_message": "2026-12-22T05:15:22Z",
      "sig": "9238fa04212717b0"
     }
-   ]
+   ],
+   "live": "active",
+   "live_since": "2026-12-22T09:40:06Z"
   },
   {
    "id": "4493629688",
