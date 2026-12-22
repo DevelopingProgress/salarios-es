@@ -60,3 +60,45 @@ where you can see the clicks with their dates.
 
 When you change `Code.gs` later, use **Deploy → Manage deployments → Edit → New version** so the
 URL stays the same.
+
+## Archivo de las ofertas
+
+Each reported job ad gets a saved copy in `data/archivo/<job id>.json` (title, company, location,
+the salary LinkedIn showed, if any, and the full description), so the evidence stays even if the
+company or LinkedIn deletes the ad. `archivo.html?id=<job id>` shows it, and both list pages link
+to it as **Archivo** / **Archive**. There are two sources:
+
+- **The userscript (2.4.0+)**: when it fills in the report form it copies the ad as the reporter
+  sees it and sends it to this web app (`doPost`, `ev: 'archive'`). Nothing about the reporter is
+  sent. The copy waits in the sheet tab **archivo** of the *Salario Claro – ¡Me uno!* spreadsheet
+  and is published only when LinkedIn confirms by email a report of that ad made between 10 minutes
+  before and 2 days after the copy arrived; the case number is stored with it. Copies without a
+  confirmed report are deleted after 3 days. The first published copy is kept.
+- **LinkedIn's public page**: if no copy came from the userscript, the first availability check
+  (see above) saves the public version of the ad instead. A later userscript copy only replaces it
+  if it was made earlier.
+
+After pasting the new `Code.gs`: **Deploy → Manage deployments → Edit → New version**, so the
+web app accepts the copies at the same URL. No new permissions are needed. Old reports get a copy
+from LinkedIn over the next day, for ads that are still online.
+
+### Capturas de pantalla (userscript 2.5.0+)
+
+With each copy the userscript also sends a JPEG of the job ad panel (header and full
+description) with a footer that states the job URL, capture time (UTC and local, with time zone),
+browser, window size, script version and the SHA-256 of the ad text. Before drawing it hides
+photos, LinkedIn's personalised notices (connections, Premium, "your profile") and the reporter's
+name as shown in LinkedIn's top bar. The ad description itself is never altered.
+
+The image is **not public**: it goes to the Drive folder *Salario Claro – capturas de ofertas
+(privado)* of this account, named `<job id>_caso-<case>_<time>.jpg` once LinkedIn confirms the
+report (`<job id>_pendiente_…` until then; unconfirmed ones go to the trash after 3 days). Each
+file's Drive description holds its metadata. `data/archivo/<id>.json` publishes only
+`screenshot.sha256` and the metadata, so the commit history proves the image existed unchanged on
+that date. To check a file: `sha256sum <file>.jpg` must equal that value.
+
+Setup once: paste the new `Code.gs`, pick the function **`setupCapturas`** and press **Run**, and
+allow Google Drive (if `appsscript.json` lists `oauthScopes`, add
+`https://www.googleapis.com/auth/drive` first). Then **Deploy → Manage deployments → Edit → New
+version**. Without the Drive permission the text copy still works; the screenshot is skipped and
+the reason is stored in the sheet as `shot_err`.
