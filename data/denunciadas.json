@@ -1,7 +1,91 @@
 {
- "updated": "2026-12-22T10:10:07Z",
+ "updated": "2026-12-22T11:10:08Z",
  "total": 344,
  "jobs": [
+  {
+   "id": "4453011193",
+   "url": "https://www.linkedin.com/jobs/view/4453011193/",
+   "title": "IT Project Management Team Lead - (Hybrid)",
+   "company": "eDreams ODIGEO",
+   "location": "Barcelona",
+   "sector": "Tecnología, información e internet",
+   "first": "2026-12-18T09:30:32Z",
+   "last": "2026-12-22T11:01:07Z",
+   "count": 2,
+   "cases": [
+    "d00be85ade102f01",
+    "0307008afbf6bb58"
+   ],
+   "reports": [
+    {
+     "case": "261218-004150",
+     "reported": "2026-12-18T09:30:32Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T09:30:32Z",
+     "sig": "e134d81396a4606a"
+    },
+    {
+     "case": "261222-006463",
+     "reported": "2026-12-22T11:01:07Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T11:01:07Z",
+     "sig": "a6a41e6fbd2d77a2"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-18T22:40:09Z"
+  },
+  {
+   "id": "4494714478",
+   "url": "https://www.linkedin.com/jobs/view/4494714478/",
+   "title": "Junior Account Manager - Madrid",
+   "company": "Glovo",
+   "location": "Madrid",
+   "sector": "Desarrollo de software y Servicios y consultoría de TI",
+   "first": "2026-12-22T08:44:45Z",
+   "last": "2026-12-22T10:59:43Z",
+   "count": 2,
+   "cases": [
+    "c9e417607568e13f",
+    "3f79029941cb6d80"
+   ],
+   "reports": [
+    {
+     "case": "261222-003246",
+     "reported": "2026-12-22T08:44:45Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T08:44:45Z",
+     "sig": "fcdaa050ad7bbfef"
+    },
+    {
+     "case": "261222-006431",
+     "reported": "2026-12-22T10:59:43Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T10:59:43Z",
+     "sig": "3a5ed2a3000a3684"
+    }
+   ]
+  },
   {
    "id": "4502524127",
    "url": "https://www.linkedin.com/jobs/view/4502524127/",
@@ -173,34 +257,6 @@
      "messages": 1,
      "last_message": "2026-12-22T08:47:24Z",
      "sig": "5741e013c5008d47"
-    }
-   ]
-  },
-  {
-   "id": "4494714478",
-   "url": "https://www.linkedin.com/jobs/view/4494714478/",
-   "title": "Junior Account Manager - Madrid",
-   "company": "Glovo",
-   "location": "Madrid",
-   "sector": "Desarrollo de software y Servicios y consultoría de TI",
-   "first": "2026-12-22T08:44:45Z",
-   "last": "2026-12-22T08:44:45Z",
-   "count": 1,
-   "cases": [
-    "c9e417607568e13f"
-   ],
-   "reports": [
-    {
-     "case": "261222-003246",
-     "reported": "2026-12-22T08:44:45Z",
-     "status": "recibida",
-     "decision": "",
-     "decided": "",
-     "appeal": "",
-     "appeal_result": "",
-     "messages": 1,
-     "last_message": "2026-12-22T08:44:45Z",
-     "sig": "fcdaa050ad7bbfef"
     }
    ]
   },
@@ -7607,36 +7663,6 @@
    ],
    "live": "active",
    "live_since": "2026-12-18T22:40:08Z"
-  },
-  {
-   "id": "4453011193",
-   "url": "https://www.linkedin.com/jobs/view/4453011193/",
-   "title": "IT Project Management Team Lead - (Hybrid)",
-   "company": "eDreams ODIGEO",
-   "location": "Barcelona",
-   "sector": "Tecnología, información e internet",
-   "first": "2026-12-18T09:30:32Z",
-   "last": "2026-12-18T09:30:32Z",
-   "count": 1,
-   "cases": [
-    "d00be85ade102f01"
-   ],
-   "reports": [
-    {
-     "case": "261218-004150",
-     "reported": "2026-12-18T09:30:32Z",
-     "status": "recibida",
-     "decision": "",
-     "decided": "",
-     "appeal": "",
-     "appeal_result": "",
-     "messages": 1,
-     "last_message": "2026-12-18T09:30:32Z",
-     "sig": "e134d81396a4606a"
-    }
-   ],
-   "live": "active",
-   "live_since": "2026-12-18T22:40:09Z"
   },
   {
    "id": "4426025978",
