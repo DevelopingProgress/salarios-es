@@ -1,7 +1,370 @@
 {
- "updated": "2026-12-22T18:40:09Z",
- "total": 374,
+ "updated": "2026-12-22T19:10:26Z",
+ "total": 385,
  "jobs": [
+  {
+   "id": "4505433339",
+   "url": "https://www.linkedin.com/jobs/view/4505433339/",
+   "title": "Supplier Quality Manager (Aerospace Industry)",
+   "company": "Scalian",
+   "location": "Vitoria-Gasteiz",
+   "sector": "Servicios y consultoría de TI",
+   "first": "2026-12-22T17:33:24Z",
+   "last": "2026-12-22T19:00:07Z",
+   "count": 2,
+   "cases": [
+    "546b88b523ae143a",
+    "f7aea956c1e8b1e5"
+   ],
+   "reports": [
+    {
+     "case": "261222-016655",
+     "reported": "2026-12-22T17:33:24Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T17:33:24Z",
+     "sig": "b76ab3a858731eb8"
+    },
+    {
+     "case": "261222-018961",
+     "reported": "2026-12-22T19:00:07Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T19:00:07Z",
+     "sig": "30fa98f18af2aa16"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-22T17:40:02Z"
+  },
+  {
+   "id": "4500988202",
+   "url": "https://www.linkedin.com/jobs/view/4500988202/",
+   "title": "Tech Lead - Salesforce CORE (Multinacional)",
+   "company": "VISEO",
+   "location": "Madrid",
+   "sector": "Servicios y consultoría de TI",
+   "first": "2026-12-22T18:58:25Z",
+   "last": "2026-12-22T18:58:25Z",
+   "count": 1,
+   "cases": [
+    "042466d6ee3ef959"
+   ],
+   "reports": [
+    {
+     "case": "261222-018919",
+     "reported": "2026-12-22T18:58:25Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T18:58:25Z",
+     "sig": "4b14cb8e96f6611a"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-22T19:10:25Z"
+  },
+  {
+   "id": "4499966294",
+   "url": "https://www.linkedin.com/jobs/view/4499966294/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-22T18:57:30Z",
+   "last": "2026-12-22T18:57:30Z",
+   "count": 1,
+   "cases": [
+    "cdf1ea7c2f69e099"
+   ],
+   "reports": [
+    {
+     "case": "261222-018901",
+     "reported": "2026-12-22T18:57:30Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T18:57:30Z",
+     "sig": "67e5f3d152bbe328"
+    }
+   ],
+   "info_err": "view 429, guest 429",
+   "info_tries": 1,
+   "info_next": "2026-12-22T19:25:23Z",
+   "live": "active",
+   "live_since": "2026-12-22T19:10:25Z"
+  },
+  {
+   "id": "4497402591",
+   "url": "https://www.linkedin.com/jobs/view/4497402591/",
+   "title": "Salesforce Expert Developer (Senior / Lead / Principal)",
+   "company": "Nubestic",
+   "location": "Bilbao",
+   "sector": "Desarrollo de software",
+   "first": "2026-12-22T18:56:39Z",
+   "last": "2026-12-22T18:56:39Z",
+   "count": 1,
+   "cases": [
+    "0f0c28a44b82255f"
+   ],
+   "reports": [
+    {
+     "case": "261222-018886",
+     "reported": "2026-12-22T18:56:39Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T18:56:39Z",
+     "sig": "16e6637544f4fdc4"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-22T19:10:25Z"
+  },
+  {
+   "id": "4495515229",
+   "url": "https://www.linkedin.com/jobs/view/4495515229/",
+   "title": "Salesforce Technical Lead",
+   "company": "GFT Technologies España",
+   "location": "Martorell",
+   "sector": "Desarrollo de software y Servicios y consultoría de TI",
+   "first": "2026-12-22T18:54:35Z",
+   "last": "2026-12-22T18:54:35Z",
+   "count": 1,
+   "cases": [
+    "103df8d56a3785de"
+   ],
+   "reports": [
+    {
+     "case": "261222-018830",
+     "reported": "2026-12-22T18:54:35Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T18:54:35Z",
+     "sig": "d65167856e31be46"
+    }
+   ]
+  },
+  {
+   "id": "4502108893",
+   "url": "https://www.linkedin.com/jobs/view/4502108893/",
+   "title": "Puestos vacantes: Salesforce Architect (10192)",
+   "company": "SEIDOR",
+   "location": "Barcelona",
+   "sector": "Servicios y consultoría de TI",
+   "first": "2026-12-22T18:53:32Z",
+   "last": "2026-12-22T18:53:32Z",
+   "count": 1,
+   "cases": [
+    "b1d914aca43c77c4"
+   ],
+   "reports": [
+    {
+     "case": "261222-018798",
+     "reported": "2026-12-22T18:53:32Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T18:53:32Z",
+     "sig": "8bb9835df048a678"
+    }
+   ]
+  },
+  {
+   "id": "4492964320",
+   "url": "https://www.linkedin.com/jobs/view/4492964320/",
+   "title": "Senior Automation and AI Engineer, Agentforce and Slack",
+   "company": "The Duracell Company",
+   "location": "Barcelona",
+   "sector": "Industria manufacturera",
+   "first": "2026-12-22T18:52:29Z",
+   "last": "2026-12-22T18:52:29Z",
+   "count": 1,
+   "cases": [
+    "c08d43b3334e9d2f"
+   ],
+   "reports": [
+    {
+     "case": "261222-018779",
+     "reported": "2026-12-22T18:52:29Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T18:52:29Z",
+     "sig": "244a97cade914277"
+    }
+   ]
+  },
+  {
+   "id": "4505157774",
+   "url": "https://www.linkedin.com/jobs/view/4505157774/",
+   "title": "Salesforce Engineer | Barcelona",
+   "company": "Talent-C",
+   "location": "Barcelona",
+   "sector": "Seguros",
+   "first": "2026-12-22T18:50:46Z",
+   "last": "2026-12-22T18:50:46Z",
+   "count": 1,
+   "cases": [
+    "38ba3e792959378c"
+   ],
+   "reports": [
+    {
+     "case": "261222-018745",
+     "reported": "2026-12-22T18:50:46Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T18:50:46Z",
+     "sig": "627a950d478fbfe2"
+    }
+   ]
+  },
+  {
+   "id": "4503978531",
+   "url": "https://www.linkedin.com/jobs/view/4503978531/",
+   "title": "Salesforce Engineer (m/f/d) 1",
+   "company": "Schwarz Digits",
+   "location": "Barcelona",
+   "sector": "Servicios y consultoría de TI",
+   "first": "2026-12-22T18:45:23Z",
+   "last": "2026-12-22T18:45:23Z",
+   "count": 1,
+   "cases": [
+    "1390ff4dcf7d8209"
+   ],
+   "reports": [
+    {
+     "case": "261222-018588",
+     "reported": "2026-12-22T18:45:23Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T18:45:23Z",
+     "sig": "34c93a99bb034242"
+    }
+   ]
+  },
+  {
+   "id": "4448865321",
+   "url": "https://www.linkedin.com/jobs/view/4448865321/",
+   "title": "Salesforce Platform Architect_3181",
+   "company": "Allianz Technology",
+   "location": "Barcelona",
+   "sector": "Servicios financieros y Seguros",
+   "first": "2026-12-22T18:43:57Z",
+   "last": "2026-12-22T18:43:57Z",
+   "count": 1,
+   "cases": [
+    "2501da45f4bd0a98"
+   ],
+   "reports": [
+    {
+     "case": "261222-018543",
+     "reported": "2026-12-22T18:43:57Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T18:43:57Z",
+     "sig": "8019b7f48427ff0b"
+    }
+   ]
+  },
+  {
+   "id": "4484700097",
+   "url": "https://www.linkedin.com/jobs/view/4484700097/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-22T18:41:57Z",
+   "last": "2026-12-22T18:41:57Z",
+   "count": 1,
+   "cases": [
+    "a0ebe17ecffef439"
+   ],
+   "reports": [
+    {
+     "case": "261222-018505",
+     "reported": "2026-12-22T18:41:57Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T18:41:57Z",
+     "sig": "00d0de6e36ec4ebf"
+    }
+   ],
+   "info_err": "view 429, guest 429",
+   "info_tries": 1,
+   "info_next": "2026-12-22T19:25:16Z"
+  },
+  {
+   "id": "4413949787",
+   "url": "https://www.linkedin.com/jobs/view/4413949787/",
+   "title": "(SENIOR) TECHNICAL ARCHITECT - SALESFORCE SERVICE CLOUD (M/F/D)",
+   "company": "Canyon",
+   "location": "Barcelona",
+   "sector": "Fabricación de artículos de deporte",
+   "first": "2026-12-22T18:41:12Z",
+   "last": "2026-12-22T18:41:12Z",
+   "count": 1,
+   "cases": [
+    "97632692c27b0476"
+   ],
+   "reports": [
+    {
+     "case": "261222-018483",
+     "reported": "2026-12-22T18:41:12Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T18:41:12Z",
+     "sig": "7cecd2d90d4aa926"
+    }
+   ]
+  },
   {
    "id": "4491635315",
    "url": "https://www.linkedin.com/jobs/view/4491635315/",
@@ -181,7 +544,9 @@
      "last_message": "2026-12-22T18:27:06Z",
      "sig": "b3246ac122478eb4"
     }
-   ]
+   ],
+   "live": "active",
+   "live_since": "2026-12-22T19:10:24Z"
   },
   {
    "id": "4275339196",
@@ -415,36 +780,6 @@
      "messages": 1,
      "last_message": "2026-12-22T17:34:37Z",
      "sig": "198ed5fb03614b2d"
-    }
-   ],
-   "live": "active",
-   "live_since": "2026-12-22T17:40:02Z"
-  },
-  {
-   "id": "4505433339",
-   "url": "https://www.linkedin.com/jobs/view/4505433339/",
-   "title": "Supplier Quality Manager (Aerospace Industry)",
-   "company": "Scalian",
-   "location": "Vitoria-Gasteiz",
-   "sector": "Servicios y consultoría de TI",
-   "first": "2026-12-22T17:33:24Z",
-   "last": "2026-12-22T17:33:24Z",
-   "count": 1,
-   "cases": [
-    "546b88b523ae143a"
-   ],
-   "reports": [
-    {
-     "case": "261222-016655",
-     "reported": "2026-12-22T17:33:24Z",
-     "status": "recibida",
-     "decision": "",
-     "decided": "",
-     "appeal": "",
-     "appeal_result": "",
-     "messages": 1,
-     "last_message": "2026-12-22T17:33:24Z",
-     "sig": "b76ab3a858731eb8"
     }
    ],
    "live": "active",
