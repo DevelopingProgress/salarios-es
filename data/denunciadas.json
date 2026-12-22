@@ -1,7 +1,187 @@
 {
- "updated": "2026-12-22T11:10:08Z",
- "total": 344,
+ "updated": "2026-12-22T12:10:05Z",
+ "total": 350,
  "jobs": [
+  {
+   "id": "4397916777",
+   "url": "https://www.linkedin.com/jobs/view/4397916777/",
+   "title": "Senior Data Consultant",
+   "company": "SDG Group España",
+   "location": "España",
+   "sector": "Consultoría y servicios a empresas, Servicios y consultoría de TI y Servicios de información",
+   "first": "2026-12-22T12:03:59Z",
+   "last": "2026-12-22T12:03:59Z",
+   "count": 1,
+   "cases": [
+    "471396474691fe55"
+   ],
+   "reports": [
+    {
+     "case": "261222-007903",
+     "reported": "2026-12-22T12:03:59Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T12:03:59Z",
+     "sig": "350d5f762ebd2234"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-22T12:10:04Z"
+  },
+  {
+   "id": "4477145735",
+   "url": "https://www.linkedin.com/jobs/view/4477145735/",
+   "title": "🚀 Senior Data Engineer | Master Data | Remoto",
+   "company": "BCNC GROUP",
+   "location": "España",
+   "sector": "Servicios y consultoría de TI",
+   "first": "2026-12-22T12:02:12Z",
+   "last": "2026-12-22T12:02:12Z",
+   "count": 1,
+   "cases": [
+    "636e71dfd6bf13aa"
+   ],
+   "reports": [
+    {
+     "case": "261222-007870",
+     "reported": "2026-12-22T12:02:12Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T12:02:12Z",
+     "sig": "9a8ac47adb95935a"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-22T12:10:04Z"
+  },
+  {
+   "id": "4470995367",
+   "url": "https://www.linkedin.com/jobs/view/4470995367/",
+   "title": "Santander AI Lab - Frontier Agentic AI Engineer",
+   "company": "Santander",
+   "location": "Madrid",
+   "sector": "Servicios financieros",
+   "first": "2026-12-22T11:54:19Z",
+   "last": "2026-12-22T11:54:19Z",
+   "count": 1,
+   "cases": [
+    "4114de8b1b239f90"
+   ],
+   "reports": [
+    {
+     "case": "261222-007713",
+     "reported": "2026-12-22T11:54:19Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T11:54:19Z",
+     "sig": "def7c0d9d4b18d77"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-22T12:10:04Z"
+  },
+  {
+   "id": "4493418037",
+   "url": "https://www.linkedin.com/jobs/view/4493418037/",
+   "title": "Ingeniero/a de Inteligencia Artificial Generativa",
+   "company": "El Corte Inglés",
+   "location": "Madrid y alrededores",
+   "sector": "Comercio al por mayor",
+   "first": "2026-12-22T11:53:28Z",
+   "last": "2026-12-22T11:53:28Z",
+   "count": 1,
+   "cases": [
+    "734343699e261e96"
+   ],
+   "reports": [
+    {
+     "case": "261222-007694",
+     "reported": "2026-12-22T11:53:28Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T11:53:28Z",
+     "sig": "689135829d37c365"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-22T12:10:05Z"
+  },
+  {
+   "id": "4488959137",
+   "url": "https://www.linkedin.com/jobs/view/4488959137/",
+   "title": "Analytics Engineer",
+   "company": "Make",
+   "location": "Madrid",
+   "sector": "Desarrollo de software",
+   "first": "2026-12-22T11:52:25Z",
+   "last": "2026-12-22T11:52:25Z",
+   "count": 1,
+   "cases": [
+    "34764152aead9f55"
+   ],
+   "reports": [
+    {
+     "case": "261222-007664",
+     "reported": "2026-12-22T11:52:25Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T11:52:25Z",
+     "sig": "d19a5439e5c6944c"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-22T12:10:05Z"
+  },
+  {
+   "id": "4495849149",
+   "url": "https://www.linkedin.com/jobs/view/4495849149/",
+   "title": "Data Engineer",
+   "company": "Nestlé",
+   "location": "Esplugues de Llobregat",
+   "sector": "Servicios de alimentos y bebidas",
+   "first": "2026-12-22T11:51:06Z",
+   "last": "2026-12-22T11:51:06Z",
+   "count": 1,
+   "cases": [
+    "e378b2a0b453b79b"
+   ],
+   "reports": [
+    {
+     "case": "261222-007623",
+     "reported": "2026-12-22T11:51:06Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T11:51:06Z",
+     "sig": "0a7b127353578c60"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-22T12:10:05Z"
+  },
   {
    "id": "4453011193",
    "url": "https://www.linkedin.com/jobs/view/4453011193/",
