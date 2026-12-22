@@ -1,7 +1,1009 @@
 {
- "updated": "2026-12-22T05:10:08Z",
- "total": 291,
+ "updated": "2026-12-22T05:40:30Z",
+ "total": 323,
  "jobs": [
+  {
+   "id": "4502526076",
+   "url": "https://www.linkedin.com/jobs/view/4502526076/",
+   "title": "Técnico/a de modelado de sistemas energéticos",
+   "company": "IZERTIS",
+   "location": "Madrid",
+   "sector": "Servicios y consultoría de TI",
+   "first": "2026-12-22T05:38:29Z",
+   "last": "2026-12-22T05:38:29Z",
+   "count": 1,
+   "cases": [
+    "764b1452769ed25e"
+   ],
+   "reports": [
+    {
+     "case": "261221-030109",
+     "reported": "2026-12-22T05:38:29Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T05:38:29Z",
+     "sig": "e103345175c26f6c"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-22T05:40:30Z"
+  },
+  {
+   "id": "4502513843",
+   "url": "https://www.linkedin.com/jobs/view/4502513843/",
+   "title": "Analista Programador/a Java - Angular",
+   "company": "IZERTIS",
+   "location": "Madrid",
+   "sector": "Servicios y consultoría de TI",
+   "first": "2026-12-22T05:38:25Z",
+   "last": "2026-12-22T05:38:25Z",
+   "count": 1,
+   "cases": [
+    "4bba09f45703940b"
+   ],
+   "reports": [
+    {
+     "case": "261221-030106",
+     "reported": "2026-12-22T05:38:25Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T05:38:25Z",
+     "sig": "772f6ba9add26871"
+    }
+   ]
+  },
+  {
+   "id": "4501147924",
+   "url": "https://www.linkedin.com/jobs/view/4501147924/",
+   "title": "Senior Manager - Director/a Martech",
+   "company": "IZERTIS",
+   "location": "Madrid",
+   "sector": "Servicios y consultoría de TI",
+   "first": "2026-12-22T05:38:20Z",
+   "last": "2026-12-22T05:38:20Z",
+   "count": 1,
+   "cases": [
+    "81f9b54b2ba79960"
+   ],
+   "reports": [
+    {
+     "case": "261221-030104",
+     "reported": "2026-12-22T05:38:20Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T05:38:20Z",
+     "sig": "cab2d8ee9b9f77bc"
+    }
+   ]
+  },
+  {
+   "id": "4493089963",
+   "url": "https://www.linkedin.com/jobs/view/4493089963/",
+   "title": "Analista Programador/a Java Senior",
+   "company": "IZERTIS",
+   "location": "Madrid",
+   "sector": "Servicios y consultoría de TI",
+   "first": "2026-12-22T05:38:16Z",
+   "last": "2026-12-22T05:38:16Z",
+   "count": 1,
+   "cases": [
+    "3de0cf7d96475313"
+   ],
+   "reports": [
+    {
+     "case": "261221-030103",
+     "reported": "2026-12-22T05:38:16Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T05:38:16Z",
+     "sig": "b17b3fb8b47cdac3"
+    }
+   ]
+  },
+  {
+   "id": "4503737325",
+   "url": "https://www.linkedin.com/jobs/view/4503737325/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-22T05:35:49Z",
+   "last": "2026-12-22T05:35:49Z",
+   "count": 1,
+   "cases": [
+    "00edb39dbe5a80b9"
+   ],
+   "reports": [
+    {
+     "case": "261221-030069",
+     "reported": "2026-12-22T05:35:49Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T05:35:49Z",
+     "sig": "86c890fabe25d3f9"
+    }
+   ],
+   "info_err": "view 429, guest 429",
+   "info_tries": 1,
+   "info_next": "2026-12-22T05:55:27Z"
+  },
+  {
+   "id": "4502520332",
+   "url": "https://www.linkedin.com/jobs/view/4502520332/",
+   "title": "Consultor/a Jefe/a de Proyecto | Java & Spring",
+   "company": "IZERTIS",
+   "location": "Madrid",
+   "sector": "Servicios y consultoría de TI",
+   "first": "2026-12-22T05:35:27Z",
+   "last": "2026-12-22T05:35:27Z",
+   "count": 1,
+   "cases": [
+    "5729d3557efdfff4"
+   ],
+   "reports": [
+    {
+     "case": "261221-030065",
+     "reported": "2026-12-22T05:35:27Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T05:35:27Z",
+     "sig": "5bf9e675b8bc21f5"
+    }
+   ]
+  },
+  {
+   "id": "4490282853",
+   "url": "https://www.linkedin.com/jobs/view/4490282853/",
+   "title": "Senior Consultant Genesys Cloud CX",
+   "company": "IZERTIS",
+   "location": "Sant Cugat del Vallès",
+   "sector": "Servicios y consultoría de TI",
+   "first": "2026-12-22T05:35:19Z",
+   "last": "2026-12-22T05:35:19Z",
+   "count": 1,
+   "cases": [
+    "6a7bc0d6d0a46f15"
+   ],
+   "reports": [
+    {
+     "case": "261221-030064",
+     "reported": "2026-12-22T05:35:19Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T05:35:19Z",
+     "sig": "9d9a870ac31dd91e"
+    }
+   ]
+  },
+  {
+   "id": "4492606123",
+   "url": "https://www.linkedin.com/jobs/view/4492606123/",
+   "title": "Consultor/a de Innovación y Desarrollo de Negocio",
+   "company": "IZERTIS",
+   "location": "Madrid",
+   "sector": "Servicios y consultoría de TI",
+   "first": "2026-12-22T05:35:12Z",
+   "last": "2026-12-22T05:35:12Z",
+   "count": 1,
+   "cases": [
+    "6c78767697861356"
+   ],
+   "reports": [
+    {
+     "case": "261221-030062",
+     "reported": "2026-12-22T05:35:12Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T05:35:12Z",
+     "sig": "f52808acfba24e30"
+    }
+   ]
+  },
+  {
+   "id": "4505109192",
+   "url": "https://www.linkedin.com/jobs/view/4505109192/",
+   "title": "Analista de Asset Servicing / Corporate Actions",
+   "company": "IZERTIS",
+   "location": "Madrid",
+   "sector": "Banca",
+   "first": "2026-12-22T05:01:06Z",
+   "last": "2026-12-22T05:35:09Z",
+   "count": 2,
+   "cases": [
+    "42055ff81c80b92d",
+    "deafc9f01c74ae62"
+   ],
+   "reports": [
+    {
+     "case": "261221-029572",
+     "reported": "2026-12-22T05:01:06Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T05:01:06Z",
+     "sig": "c44707f3ad475bac"
+    },
+    {
+     "case": "261221-030061",
+     "reported": "2026-12-22T05:35:09Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T05:35:09Z",
+     "sig": "8419f06b259e40a9"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-22T05:40:30Z"
+  },
+  {
+   "id": "4504894895",
+   "url": "https://www.linkedin.com/jobs/view/4504894895/",
+   "title": "Analista de Back Office de Valores y Notas Estructuradas (Securities Settlement)",
+   "company": "IZERTIS",
+   "location": "Madrid",
+   "sector": "Banca",
+   "first": "2026-12-22T04:58:36Z",
+   "last": "2026-12-22T05:34:37Z",
+   "count": 2,
+   "cases": [
+    "fa516ce4b4a9956c",
+    "f0f50f2cb355c5c2"
+   ],
+   "reports": [
+    {
+     "case": "261221-029545",
+     "reported": "2026-12-22T04:58:36Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T04:58:36Z",
+     "sig": "bab55a443771037e"
+    },
+    {
+     "case": "261221-030053",
+     "reported": "2026-12-22T05:34:37Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T05:34:37Z",
+     "sig": "f3d7e69533c16f28"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-22T05:40:30Z"
+  },
+  {
+   "id": "4495523353",
+   "url": "https://www.linkedin.com/jobs/view/4495523353/",
+   "title": "Analista Funcional Seguros Autos",
+   "company": "IZERTIS",
+   "location": "Barcelona",
+   "sector": "Seguros",
+   "first": "2026-12-22T05:28:12Z",
+   "last": "2026-12-22T05:28:12Z",
+   "count": 1,
+   "cases": [
+    "388d52092c4c6b7a"
+   ],
+   "reports": [
+    {
+     "case": "261221-029967",
+     "reported": "2026-12-22T05:28:12Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T05:28:12Z",
+     "sig": "29f55cda3d2db346"
+    }
+   ]
+  },
+  {
+   "id": "4504134312",
+   "url": "https://www.linkedin.com/jobs/view/4504134312/",
+   "title": "Formador/a TIC",
+   "company": "IZERTIS",
+   "location": "Madrid",
+   "sector": "Servicios de gestión estratégica",
+   "first": "2026-12-22T05:28:08Z",
+   "last": "2026-12-22T05:28:08Z",
+   "count": 1,
+   "cases": [
+    "4b1c6f9e49338aa3"
+   ],
+   "reports": [
+    {
+     "case": "261221-029966",
+     "reported": "2026-12-22T05:28:08Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T05:28:08Z",
+     "sig": "8d896bc1c86bc192"
+    }
+   ]
+  },
+  {
+   "id": "4501729307",
+   "url": "https://www.linkedin.com/jobs/view/4501729307/",
+   "title": "Jefe/a de Proyecto Técnico IT | Soporte y Gestión de Servicios",
+   "company": "IZERTIS",
+   "location": "Barcelona",
+   "sector": "Seguros",
+   "first": "2026-12-22T05:28:04Z",
+   "last": "2026-12-22T05:28:04Z",
+   "count": 1,
+   "cases": [
+    "bd80d94baa1f19a8"
+   ],
+   "reports": [
+    {
+     "case": "261221-029965",
+     "reported": "2026-12-22T05:28:04Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T05:28:04Z",
+     "sig": "12facb83292e9261"
+    }
+   ]
+  },
+  {
+   "id": "4487787807",
+   "url": "https://www.linkedin.com/jobs/view/4487787807/",
+   "title": "Consultor/a Experto de Sistemas y Ciberseguridad",
+   "company": "IZERTIS",
+   "location": "Madrid",
+   "sector": "Servicios de gestión estratégica",
+   "first": "2026-12-22T05:28:00Z",
+   "last": "2026-12-22T05:28:00Z",
+   "count": 1,
+   "cases": [
+    "2e6df425df986887"
+   ],
+   "reports": [
+    {
+     "case": "261221-029962",
+     "reported": "2026-12-22T05:28:00Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T05:28:00Z",
+     "sig": "2bb045f8cefc1ef2"
+    }
+   ]
+  },
+  {
+   "id": "4486897937",
+   "url": "https://www.linkedin.com/jobs/view/4486897937/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-22T05:27:55Z",
+   "last": "2026-12-22T05:27:55Z",
+   "count": 1,
+   "cases": [
+    "4be89674b6b26118"
+   ],
+   "reports": [
+    {
+     "case": "261221-029960",
+     "reported": "2026-12-22T05:27:55Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T05:27:55Z",
+     "sig": "50cde553810b05b1"
+    }
+   ],
+   "info_err": "view 429, guest 429",
+   "info_tries": 1,
+   "info_next": "2026-12-22T05:55:24Z"
+  },
+  {
+   "id": "4497845890",
+   "url": "https://www.linkedin.com/jobs/view/4497845890/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-22T05:27:51Z",
+   "last": "2026-12-22T05:27:51Z",
+   "count": 1,
+   "cases": [
+    "462f944af99be244"
+   ],
+   "reports": [
+    {
+     "case": "261221-029957",
+     "reported": "2026-12-22T05:27:51Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T05:27:51Z",
+     "sig": "30230d10ae7a09d5"
+    }
+   ],
+   "info_err": "view 429, guest 429",
+   "info_tries": 1,
+   "info_next": "2026-12-22T05:55:23Z"
+  },
+  {
+   "id": "4503970919",
+   "url": "https://www.linkedin.com/jobs/view/4503970919/",
+   "title": "Analista Programador/a Front-End",
+   "company": "IZERTIS",
+   "location": "Madrid",
+   "sector": "Servicios de información",
+   "first": "2026-12-22T05:27:46Z",
+   "last": "2026-12-22T05:27:46Z",
+   "count": 1,
+   "cases": [
+    "6f42f4c1649a9d04"
+   ],
+   "reports": [
+    {
+     "case": "261221-029956",
+     "reported": "2026-12-22T05:27:46Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T05:27:46Z",
+     "sig": "7fd052f00be80a3b"
+    }
+   ]
+  },
+  {
+   "id": "4502720084",
+   "url": "https://www.linkedin.com/jobs/view/4502720084/",
+   "title": "Consultor/a Senior de Procesos y Organización.",
+   "company": "IZERTIS",
+   "location": "Barcelona",
+   "sector": "Servicios de información",
+   "first": "2026-12-22T05:27:41Z",
+   "last": "2026-12-22T05:27:41Z",
+   "count": 1,
+   "cases": [
+    "459dcd3ad2aafff2"
+   ],
+   "reports": [
+    {
+     "case": "261221-029954",
+     "reported": "2026-12-22T05:27:41Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T05:27:41Z",
+     "sig": "9b6b7cd360024dbf"
+    }
+   ]
+  },
+  {
+   "id": "4498552940",
+   "url": "https://www.linkedin.com/jobs/view/4498552940/",
+   "title": "DevOps Cloud Engineer",
+   "company": "IZERTIS",
+   "location": "Madrid",
+   "sector": "Banca",
+   "first": "2026-12-22T05:27:37Z",
+   "last": "2026-12-22T05:27:37Z",
+   "count": 1,
+   "cases": [
+    "766ed8cdad8818d9"
+   ],
+   "reports": [
+    {
+     "case": "261221-029951",
+     "reported": "2026-12-22T05:27:37Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T05:27:37Z",
+     "sig": "301eeec1121ea611"
+    }
+   ]
+  },
+  {
+   "id": "4503969805",
+   "url": "https://www.linkedin.com/jobs/view/4503969805/",
+   "title": "Programador/a Fullstack",
+   "company": "IZERTIS",
+   "location": "Madrid",
+   "sector": "Comercio al por mayor de equipos informáticos",
+   "first": "2026-12-22T05:27:33Z",
+   "last": "2026-12-22T05:27:33Z",
+   "count": 1,
+   "cases": [
+    "7e5cbed1e8345046"
+   ],
+   "reports": [
+    {
+     "case": "261221-029950",
+     "reported": "2026-12-22T05:27:33Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T05:27:33Z",
+     "sig": "956cd4e44250f1c6"
+    }
+   ]
+  },
+  {
+   "id": "4487795439",
+   "url": "https://www.linkedin.com/jobs/view/4487795439/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-22T05:20:12Z",
+   "last": "2026-12-22T05:20:12Z",
+   "count": 1,
+   "cases": [
+    "8a35c75ec446a428"
+   ],
+   "reports": [
+    {
+     "case": "261221-029845",
+     "reported": "2026-12-22T05:20:12Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T05:20:12Z",
+     "sig": "bd3aefb45c96b663"
+    }
+   ],
+   "info_err": "view 429, guest 429",
+   "info_tries": 1,
+   "info_next": "2026-12-22T05:55:21Z"
+  },
+  {
+   "id": "4492951718",
+   "url": "https://www.linkedin.com/jobs/view/4492951718/",
+   "title": "Analista Programador/a Senior SharePoint y .NET",
+   "company": "IZERTIS",
+   "location": "Barcelona",
+   "sector": "Servicios y consultoría de TI",
+   "first": "2026-12-22T05:20:07Z",
+   "last": "2026-12-22T05:20:07Z",
+   "count": 1,
+   "cases": [
+    "1c3fee674d6c4832"
+   ],
+   "reports": [
+    {
+     "case": "261221-029839",
+     "reported": "2026-12-22T05:20:07Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T05:20:07Z",
+     "sig": "a3bd312f13c57e93"
+    }
+   ]
+  },
+  {
+   "id": "4504121729",
+   "url": "https://www.linkedin.com/jobs/view/4504121729/",
+   "title": "Desarrollador/a Fullstack",
+   "company": "IZERTIS",
+   "location": "Madrid",
+   "sector": "Administración pública",
+   "first": "2026-12-22T05:20:05Z",
+   "last": "2026-12-22T05:20:05Z",
+   "count": 1,
+   "cases": [
+    "c192e0992d84cacc"
+   ],
+   "reports": [
+    {
+     "case": "261221-029838",
+     "reported": "2026-12-22T05:20:05Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T05:20:05Z",
+     "sig": "014227eb8122a1c8"
+    }
+   ]
+  },
+  {
+   "id": "4496793021",
+   "url": "https://www.linkedin.com/jobs/view/4496793021/",
+   "title": "Analista Funcional - Vida (Unit Link)",
+   "company": "IZERTIS",
+   "location": "Madrid",
+   "sector": "Seguros",
+   "first": "2026-12-22T05:19:54Z",
+   "last": "2026-12-22T05:19:54Z",
+   "count": 1,
+   "cases": [
+    "0e3b7be90512ddcb"
+   ],
+   "reports": [
+    {
+     "case": "261221-029835",
+     "reported": "2026-12-22T05:19:54Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T05:19:54Z",
+     "sig": "653780cb88112b6e"
+    }
+   ]
+  },
+  {
+   "id": "4502520513",
+   "url": "https://www.linkedin.com/jobs/view/4502520513/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-22T05:19:52Z",
+   "last": "2026-12-22T05:19:52Z",
+   "count": 1,
+   "cases": [
+    "d13fde36eecc4aa6"
+   ],
+   "reports": [
+    {
+     "case": "261221-029834",
+     "reported": "2026-12-22T05:19:52Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T05:19:52Z",
+     "sig": "7028a4b058b4f352"
+    }
+   ],
+   "info_err": "view 429, guest 429",
+   "info_tries": 1,
+   "info_next": "2026-12-22T05:55:19Z"
+  },
+  {
+   "id": "4504830609",
+   "url": "https://www.linkedin.com/jobs/view/4504830609/",
+   "title": "Analista KYC QC",
+   "company": "IZERTIS",
+   "location": "Madrid",
+   "sector": "Banca",
+   "first": "2026-12-22T05:19:50Z",
+   "last": "2026-12-22T05:19:50Z",
+   "count": 1,
+   "cases": [
+    "b00625f851455df4"
+   ],
+   "reports": [
+    {
+     "case": "261221-029832",
+     "reported": "2026-12-22T05:19:50Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T05:19:50Z",
+     "sig": "5938d668b77e7aef"
+    }
+   ]
+  },
+  {
+   "id": "4502706850",
+   "url": "https://www.linkedin.com/jobs/view/4502706850/",
+   "title": "Ingeniero de Ciberseguridad especializado en Redes e Infraestructura",
+   "company": "IZERTIS",
+   "location": "Madrid",
+   "sector": "Servicios de información",
+   "first": "2026-12-22T05:15:28Z",
+   "last": "2026-12-22T05:15:28Z",
+   "count": 1,
+   "cases": [
+    "e6c803f9b13d26e6"
+   ],
+   "reports": [
+    {
+     "case": "261221-029778",
+     "reported": "2026-12-22T05:15:28Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T05:15:28Z",
+     "sig": "adeaa37ff82eb6b6"
+    }
+   ]
+  },
+  {
+   "id": "4491146624",
+   "url": "https://www.linkedin.com/jobs/view/4491146624/",
+   "title": "Analista Funcional (Sector Autos)",
+   "company": "IZERTIS",
+   "location": "Barcelona",
+   "sector": "Servicios y consultoría de TI",
+   "first": "2026-12-22T05:15:24Z",
+   "last": "2026-12-22T05:15:24Z",
+   "count": 1,
+   "cases": [
+    "f4d0452edfa128fa"
+   ],
+   "reports": [
+    {
+     "case": "261221-029772",
+     "reported": "2026-12-22T05:15:24Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T05:15:24Z",
+     "sig": "241e2f2060707dd7"
+    }
+   ]
+  },
+  {
+   "id": "4494558182",
+   "url": "https://www.linkedin.com/jobs/view/4494558182/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-22T05:15:22Z",
+   "last": "2026-12-22T05:15:22Z",
+   "count": 1,
+   "cases": [
+    "09f06a7ad0ec23f9"
+   ],
+   "reports": [
+    {
+     "case": "261221-029771",
+     "reported": "2026-12-22T05:15:22Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T05:15:22Z",
+     "sig": "9238fa04212717b0"
+    }
+   ],
+   "info_err": "view 429, guest 429",
+   "info_tries": 1,
+   "info_next": "2026-12-22T05:55:16Z"
+  },
+  {
+   "id": "4493629688",
+   "url": "https://www.linkedin.com/jobs/view/4493629688/",
+   "title": "Senior Agentic AI Engineer",
+   "company": "IZERTIS",
+   "location": "Madrid",
+   "sector": "Servicios y consultoría de TI",
+   "first": "2026-12-22T05:15:19Z",
+   "last": "2026-12-22T05:15:19Z",
+   "count": 1,
+   "cases": [
+    "61e8bf548186dfca"
+   ],
+   "reports": [
+    {
+     "case": "261221-029770",
+     "reported": "2026-12-22T05:15:19Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T05:15:19Z",
+     "sig": "1d0ae1d41fd9d79f"
+    }
+   ]
+  },
+  {
+   "id": "4494655946",
+   "url": "https://www.linkedin.com/jobs/view/4494655946/",
+   "title": "Consultor/a Técnico/a IA",
+   "company": "IZERTIS",
+   "location": "Madrid",
+   "sector": "Servicios de gestión estratégica",
+   "first": "2026-12-22T05:15:17Z",
+   "last": "2026-12-22T05:15:17Z",
+   "count": 1,
+   "cases": [
+    "9bbe1651fba0a1bc"
+   ],
+   "reports": [
+    {
+     "case": "261221-029769",
+     "reported": "2026-12-22T05:15:17Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T05:15:17Z",
+     "sig": "08d01380f1218417"
+    }
+   ]
+  },
+  {
+   "id": "4503062978",
+   "url": "https://www.linkedin.com/jobs/view/4503062978/",
+   "title": "Consultor/a especialista en proyectos, contratación y calidad de soluciones de IA",
+   "company": "IZERTIS",
+   "location": "Santiago de Compostela",
+   "sector": "Servicios de gestión estratégica",
+   "first": "2026-12-22T05:15:14Z",
+   "last": "2026-12-22T05:15:14Z",
+   "count": 1,
+   "cases": [
+    "c5d2b6b40c004c05"
+   ],
+   "reports": [
+    {
+     "case": "261221-029767",
+     "reported": "2026-12-22T05:15:14Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T05:15:14Z",
+     "sig": "113600e72c4fa8c3"
+    }
+   ]
+  },
+  {
+   "id": "4488148114",
+   "url": "https://www.linkedin.com/jobs/view/4488148114/",
+   "title": "Data Engineer especialista en integración e ingesta de datos",
+   "company": "IZERTIS",
+   "location": "Madrid",
+   "sector": "Servicios y consultoría de TI",
+   "first": "2026-12-22T05:15:11Z",
+   "last": "2026-12-22T05:15:11Z",
+   "count": 1,
+   "cases": [
+    "def794f00904b2b5"
+   ],
+   "reports": [
+    {
+     "case": "261221-029765",
+     "reported": "2026-12-22T05:15:11Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T05:15:11Z",
+     "sig": "7b1f4bde483ee962"
+    }
+   ]
+  },
+  {
+   "id": "4502516324",
+   "url": "https://www.linkedin.com/jobs/view/4502516324/",
+   "title": "Técnico/a Informático/a Senior",
+   "company": "IZERTIS",
+   "location": "Madrid",
+   "sector": "Servicios y consultoría de TI",
+   "first": "2026-12-22T05:10:03Z",
+   "last": "2026-12-22T05:10:03Z",
+   "count": 1,
+   "cases": [
+    "639a48c6f5f05273"
+   ],
+   "reports": [
+    {
+     "case": "261221-029702",
+     "reported": "2026-12-22T05:10:03Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T05:10:03Z",
+     "sig": "c1a70609d633bbb7"
+    }
+   ]
+  },
   {
    "id": "4503731510",
    "url": "https://www.linkedin.com/jobs/view/4503731510/",
@@ -266,63 +1268,9 @@
      "last_message": "2026-12-22T05:04:13Z",
      "sig": "18bcd7827c47c470"
     }
-   ]
-  },
-  {
-   "id": "4505109192",
-   "url": "https://www.linkedin.com/jobs/view/4505109192/",
-   "title": "Analista de Asset Servicing / Corporate Actions",
-   "company": "IZERTIS",
-   "location": "Madrid",
-   "sector": "Banca",
-   "first": "2026-12-22T05:01:06Z",
-   "last": "2026-12-22T05:01:06Z",
-   "count": 1,
-   "cases": [
-    "42055ff81c80b92d"
    ],
-   "reports": [
-    {
-     "case": "261221-029572",
-     "reported": "2026-12-22T05:01:06Z",
-     "status": "recibida",
-     "decision": "",
-     "decided": "",
-     "appeal": "",
-     "appeal_result": "",
-     "messages": 1,
-     "last_message": "2026-12-22T05:01:06Z",
-     "sig": "c44707f3ad475bac"
-    }
-   ]
-  },
-  {
-   "id": "4504894895",
-   "url": "https://www.linkedin.com/jobs/view/4504894895/",
-   "title": "Analista de Back Office de Valores y Notas Estructuradas (Securities Settlement)",
-   "company": "IZERTIS",
-   "location": "Madrid",
-   "sector": "Banca",
-   "first": "2026-12-22T04:58:36Z",
-   "last": "2026-12-22T04:58:36Z",
-   "count": 1,
-   "cases": [
-    "fa516ce4b4a9956c"
-   ],
-   "reports": [
-    {
-     "case": "261221-029545",
-     "reported": "2026-12-22T04:58:36Z",
-     "status": "recibida",
-     "decision": "",
-     "decided": "",
-     "appeal": "",
-     "appeal_result": "",
-     "messages": 1,
-     "last_message": "2026-12-22T04:58:36Z",
-     "sig": "bab55a443771037e"
-    }
-   ]
+   "live": "active",
+   "live_since": "2026-12-22T05:40:30Z"
   },
   {
    "id": "4504816195",
