@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T07:10:34Z",
+ "updated": "2026-12-22T07:40:13Z",
  "total": 333,
  "jobs": [
   {
@@ -672,7 +672,9 @@
      "last_message": "2026-12-22T05:28:08Z",
      "sig": "8d896bc1c86bc192"
     }
-   ]
+   ],
+   "live": "active",
+   "live_since": "2026-12-22T07:40:12Z"
   },
   {
    "id": "4501729307",
@@ -728,7 +730,9 @@
      "last_message": "2026-12-22T05:28:00Z",
      "sig": "2bb045f8cefc1ef2"
     }
-   ]
+   ],
+   "live": "active",
+   "live_since": "2026-12-22T07:40:13Z"
   },
   {
    "id": "4486897937",
@@ -756,7 +760,9 @@
      "last_message": "2026-12-22T05:27:55Z",
      "sig": "50cde553810b05b1"
     }
-   ]
+   ],
+   "live": "active",
+   "live_since": "2026-12-22T07:40:13Z"
   },
   {
    "id": "4497845890",
@@ -784,7 +790,9 @@
      "last_message": "2026-12-22T05:27:51Z",
      "sig": "30230d10ae7a09d5"
     }
-   ]
+   ],
+   "live": "active",
+   "live_since": "2026-12-22T07:40:13Z"
   },
   {
    "id": "4503970919",
@@ -812,7 +820,9 @@
      "last_message": "2026-12-22T05:27:46Z",
      "sig": "7fd052f00be80a3b"
     }
-   ]
+   ],
+   "live": "active",
+   "live_since": "2026-12-22T07:40:13Z"
   },
   {
    "id": "4502720084",
@@ -1356,10 +1366,10 @@
   {
    "id": "4500272224",
    "url": "https://www.linkedin.com/jobs/view/4500272224/",
-   "title": "",
-   "company": "",
-   "location": "",
-   "sector": "",
+   "title": "Ingeniero/a de desarrollo Hardware",
+   "company": "IZERTIS",
+   "location": "Madrid",
+   "sector": "Servicios de gestión estratégica",
    "first": "2026-12-22T05:09:29Z",
    "last": "2026-12-22T05:09:29Z",
    "count": 1,
@@ -1380,9 +1390,6 @@
      "sig": "e22e4c6e34d2d351"
     }
    ],
-   "info_err": "view 429, guest 429",
-   "info_tries": 1,
-   "info_next": "2026-12-22T05:25:06Z",
    "live": "active",
    "live_since": "2026-12-22T05:10:07Z"
   },
@@ -1475,10 +1482,10 @@
   {
    "id": "4504828707",
    "url": "https://www.linkedin.com/jobs/view/4504828707/",
-   "title": "",
-   "company": "",
-   "location": "",
-   "sector": "",
+   "title": "QA Automation Tester - Mobile",
+   "company": "IZERTIS",
+   "location": "Vitoria-Gasteiz",
+   "sector": "Servicios de gestión estratégica",
    "first": "2026-12-22T05:06:40Z",
    "last": "2026-12-22T05:06:40Z",
    "count": 1,
@@ -1498,10 +1505,7 @@
      "last_message": "2026-12-22T05:06:40Z",
      "sig": "e78ecef36f0b4dcf"
     }
-   ],
-   "info_err": "view 429, guest 429",
-   "info_tries": 1,
-   "info_next": "2026-12-22T05:25:02Z"
+   ]
   },
   {
    "id": "4504841127",
