@@ -1,7 +1,37 @@
 {
- "updated": "2026-12-22T14:10:04Z",
- "total": 354,
+ "updated": "2026-12-22T14:40:02Z",
+ "total": 355,
  "jobs": [
+  {
+   "id": "4504057133",
+   "url": "https://www.linkedin.com/jobs/view/4504057133/",
+   "title": "Secretary",
+   "company": "Simmons & Simmons",
+   "location": "Madrid",
+   "sector": "Despachos de abogados",
+   "first": "2026-12-22T14:30:24Z",
+   "last": "2026-12-22T14:30:24Z",
+   "count": 1,
+   "cases": [
+    "80e0a49b752ab4f1"
+   ],
+   "reports": [
+    {
+     "case": "261222-011478",
+     "reported": "2026-12-22T14:30:24Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T14:30:24Z",
+     "sig": "4035dcc3dd4f7dd7"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-22T14:40:02Z"
+  },
   {
    "id": "4503111275",
    "url": "https://www.linkedin.com/jobs/view/4503111275/",
