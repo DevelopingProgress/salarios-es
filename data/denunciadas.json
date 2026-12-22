@@ -1,7 +1,97 @@
 {
- "updated": "2026-12-22T15:10:02Z",
- "total": 355,
+ "updated": "2026-12-22T16:10:04Z",
+ "total": 358,
  "jobs": [
+  {
+   "id": "4502542537",
+   "url": "https://www.linkedin.com/jobs/view/4502542537/",
+   "title": "Diseñador/a Gráfico y Web (WordPress / Elementor)",
+   "company": "Universia España",
+   "location": "Madrid",
+   "sector": "Servicios de publicidad",
+   "first": "2026-12-22T16:06:42Z",
+   "last": "2026-12-22T16:06:42Z",
+   "count": 1,
+   "cases": [
+    "a836c53573fd7bc9"
+   ],
+   "reports": [
+    {
+     "case": "261222-014146",
+     "reported": "2026-12-22T16:06:42Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T16:06:42Z",
+     "sig": "ab15568d869af048"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-22T16:10:03Z"
+  },
+  {
+   "id": "4502883099",
+   "url": "https://www.linkedin.com/jobs/view/4502883099/",
+   "title": "Web Development & Digital Specialist ( SEO & GEO)",
+   "company": "Empresa confidencial",
+   "location": "Madrid",
+   "sector": "Servicios de recursos humanos",
+   "first": "2026-12-22T16:05:46Z",
+   "last": "2026-12-22T16:05:46Z",
+   "count": 1,
+   "cases": [
+    "ddbd6148281e1f9e"
+   ],
+   "reports": [
+    {
+     "case": "261222-014120",
+     "reported": "2026-12-22T16:05:46Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T16:05:46Z",
+     "sig": "329fc857df6e6978"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-22T16:10:03Z"
+  },
+  {
+   "id": "4490925377",
+   "url": "https://www.linkedin.com/jobs/view/4490925377/",
+   "title": "Staff/ Tech Lead Net Software Engineer (full remote)",
+   "company": "Wizeline",
+   "location": "Barcelona",
+   "sector": "Servicios y consultoría de TI, Servicios financieros y Consultoría y servicios a empresas",
+   "first": "2026-12-22T15:48:11Z",
+   "last": "2026-12-22T15:48:11Z",
+   "count": 1,
+   "cases": [
+    "b6fd83b6ca1eede3"
+   ],
+   "reports": [
+    {
+     "case": "261222-013635",
+     "reported": "2026-12-22T15:48:11Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T15:48:11Z",
+     "sig": "a4de96b083af3bf4"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-22T16:10:04Z"
+  },
   {
    "id": "4504057133",
    "url": "https://www.linkedin.com/jobs/view/4504057133/",
