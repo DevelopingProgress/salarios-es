@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T19:10:26Z",
+ "updated": "2026-12-22T19:40:18Z",
  "total": 385,
  "jobs": [
   {
@@ -78,10 +78,10 @@
   {
    "id": "4499966294",
    "url": "https://www.linkedin.com/jobs/view/4499966294/",
-   "title": "",
-   "company": "",
-   "location": "",
-   "sector": "",
+   "title": "Salesforce Specialist / Salesforce Lead",
+   "company": "Nubestic",
+   "location": "Bilbao",
+   "sector": "Desarrollo de software",
    "first": "2026-12-22T18:57:30Z",
    "last": "2026-12-22T18:57:30Z",
    "count": 1,
@@ -102,9 +102,6 @@
      "sig": "67e5f3d152bbe328"
     }
    ],
-   "info_err": "view 429, guest 429",
-   "info_tries": 1,
-   "info_next": "2026-12-22T19:25:23Z",
    "live": "active",
    "live_since": "2026-12-22T19:10:25Z"
   },
@@ -192,7 +189,9 @@
      "last_message": "2026-12-22T18:53:32Z",
      "sig": "8bb9835df048a678"
     }
-   ]
+   ],
+   "live": "active",
+   "live_since": "2026-12-22T19:40:17Z"
   },
   {
    "id": "4492964320",
@@ -220,7 +219,9 @@
      "last_message": "2026-12-22T18:52:29Z",
      "sig": "244a97cade914277"
     }
-   ]
+   ],
+   "live": "active",
+   "live_since": "2026-12-22T19:40:17Z"
   },
   {
    "id": "4505157774",
@@ -309,10 +310,10 @@
   {
    "id": "4484700097",
    "url": "https://www.linkedin.com/jobs/view/4484700097/",
-   "title": "",
-   "company": "",
-   "location": "",
-   "sector": "",
+   "title": "CRM Lead Expert",
+   "company": "AXA Group Operations",
+   "location": "Barcelona",
+   "sector": "Servicios y consultoría de TI",
    "first": "2026-12-22T18:41:57Z",
    "last": "2026-12-22T18:41:57Z",
    "count": 1,
@@ -332,10 +333,7 @@
      "last_message": "2026-12-22T18:41:57Z",
      "sig": "00d0de6e36ec4ebf"
     }
-   ],
-   "info_err": "view 429, guest 429",
-   "info_tries": 1,
-   "info_next": "2026-12-22T19:25:16Z"
+   ]
   },
   {
    "id": "4413949787",
@@ -488,10 +486,10 @@
   {
    "id": "4476905398",
    "url": "https://www.linkedin.com/jobs/view/4476905398/",
-   "title": "",
-   "company": "",
-   "location": "",
-   "sector": "",
+   "title": "Desenvolupador/a Salesforce",
+   "company": "Grup Ametller Origen",
+   "location": "Barcelona",
+   "sector": "Servicios de alimentos y bebidas",
    "first": "2026-12-22T18:28:44Z",
    "last": "2026-12-22T18:28:44Z",
    "count": 1,
@@ -512,9 +510,6 @@
      "sig": "57d833a6095a3c0c"
     }
    ],
-   "info_err": "view 429, guest 429",
-   "info_tries": 1,
-   "info_next": "2026-12-22T18:55:05Z",
    "live": "active",
    "live_since": "2026-12-22T18:40:09Z"
   },
@@ -637,10 +632,10 @@
   {
    "id": "4504459052",
    "url": "https://www.linkedin.com/jobs/view/4504459052/",
-   "title": "",
-   "company": "",
-   "location": "",
-   "sector": "",
+   "title": "Spanish Language Lead, Translation and Quality",
+   "company": "ICON plc",
+   "location": "Barcelona",
+   "sector": "Investigación biotecnológica",
    "first": "2026-12-22T18:01:11Z",
    "last": "2026-12-22T18:01:11Z",
    "count": 1,
@@ -660,10 +655,7 @@
      "last_message": "2026-12-22T18:01:11Z",
      "sig": "631166257c06e8f1"
     }
-   ],
-   "info_err": "view 429, guest 429",
-   "info_tries": 1,
-   "info_next": "2026-12-22T18:25:03Z"
+   ]
   },
   {
    "id": "4503667723",
