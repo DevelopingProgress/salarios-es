@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T06:40:28Z",
+ "updated": "2026-12-22T07:10:34Z",
  "total": 333,
  "jobs": [
   {
@@ -206,7 +206,9 @@
      "last_message": "2026-12-22T05:54:10Z",
      "sig": "342c21314cbfac8a"
     }
-   ]
+   ],
+   "live": "active",
+   "live_since": "2026-12-22T07:10:33Z"
   },
   {
    "id": "4503741251",
@@ -234,7 +236,9 @@
      "last_message": "2026-12-22T05:54:07Z",
      "sig": "aab9a81825313798"
     }
-   ]
+   ],
+   "live": "active",
+   "live_since": "2026-12-22T07:10:33Z"
   },
   {
    "id": "4502521439",
@@ -290,7 +294,9 @@
      "last_message": "2026-12-22T05:54:01Z",
      "sig": "3c72dba1a9d9cbe7"
     }
-   ]
+   ],
+   "live": "active",
+   "live_since": "2026-12-22T07:10:34Z"
   },
   {
    "id": "4502526076",
@@ -413,10 +419,10 @@
   {
    "id": "4503737325",
    "url": "https://www.linkedin.com/jobs/view/4503737325/",
-   "title": "",
-   "company": "",
-   "location": "",
-   "sector": "",
+   "title": "Contable Senior",
+   "company": "IZERTIS",
+   "location": "Madrid",
+   "sector": "Servicios de gestión estratégica",
    "first": "2026-12-22T05:35:49Z",
    "last": "2026-12-22T05:35:49Z",
    "count": 1,
@@ -436,10 +442,7 @@
      "last_message": "2026-12-22T05:35:49Z",
      "sig": "86c890fabe25d3f9"
     }
-   ],
-   "info_err": "view 429, guest 429",
-   "info_tries": 2,
-   "info_next": "2026-12-22T07:10:26Z"
+   ]
   },
   {
    "id": "4502520332",
@@ -523,7 +526,9 @@
      "last_message": "2026-12-22T05:35:12Z",
      "sig": "f52808acfba24e30"
     }
-   ]
+   ],
+   "live": "active",
+   "live_since": "2026-12-22T07:10:34Z"
   },
   {
    "id": "4505109192",
@@ -637,7 +642,9 @@
      "last_message": "2026-12-22T05:28:12Z",
      "sig": "29f55cda3d2db346"
     }
-   ]
+   ],
+   "live": "active",
+   "live_since": "2026-12-22T07:10:34Z"
   },
   {
    "id": "4504134312",
@@ -754,10 +761,10 @@
   {
    "id": "4497845890",
    "url": "https://www.linkedin.com/jobs/view/4497845890/",
-   "title": "",
-   "company": "",
-   "location": "",
-   "sector": "",
+   "title": "Gestor/a de Proyectos de Gobierno del Dato",
+   "company": "IZERTIS",
+   "location": "Madrid",
+   "sector": "Servicios de gestión estratégica",
    "first": "2026-12-22T05:27:51Z",
    "last": "2026-12-22T05:27:51Z",
    "count": 1,
@@ -777,10 +784,7 @@
      "last_message": "2026-12-22T05:27:51Z",
      "sig": "30230d10ae7a09d5"
     }
-   ],
-   "info_err": "view 429, guest 429",
-   "info_tries": 2,
-   "info_next": "2026-12-22T07:10:27Z"
+   ]
   },
   {
    "id": "4503970919",
@@ -897,10 +901,10 @@
   {
    "id": "4487795439",
    "url": "https://www.linkedin.com/jobs/view/4487795439/",
-   "title": "",
-   "company": "",
-   "location": "",
-   "sector": "",
+   "title": "Consultor/a en Gestión de Proyectos TIC",
+   "company": "IZERTIS",
+   "location": "Madrid",
+   "sector": "Servicios y consultoría de TI",
    "first": "2026-12-22T05:20:12Z",
    "last": "2026-12-22T05:20:12Z",
    "count": 1,
@@ -920,10 +924,7 @@
      "last_message": "2026-12-22T05:20:12Z",
      "sig": "bd3aefb45c96b663"
     }
-   ],
-   "info_err": "view 429, guest 429",
-   "info_tries": 1,
-   "info_next": "2026-12-22T05:55:21Z"
+   ]
   },
   {
    "id": "4492951718",
@@ -1037,8 +1038,8 @@
     }
    ],
    "info_err": "view 429, guest 429",
-   "info_tries": 1,
-   "info_next": "2026-12-22T05:55:19Z"
+   "info_tries": 2,
+   "info_next": "2026-12-22T07:40:32Z"
   },
   {
    "id": "4504830609",
@@ -1127,10 +1128,10 @@
   {
    "id": "4494558182",
    "url": "https://www.linkedin.com/jobs/view/4494558182/",
-   "title": "",
-   "company": "",
-   "location": "",
-   "sector": "",
+   "title": "Fullstack Engineer .NET",
+   "company": "IZERTIS",
+   "location": "Madrid",
+   "sector": "Servicios y consultoría de TI",
    "first": "2026-12-22T05:15:22Z",
    "last": "2026-12-22T05:15:22Z",
    "count": 1,
@@ -1150,10 +1151,7 @@
      "last_message": "2026-12-22T05:15:22Z",
      "sig": "9238fa04212717b0"
     }
-   ],
-   "info_err": "view 429, guest 429",
-   "info_tries": 1,
-   "info_next": "2026-12-22T05:55:16Z"
+   ]
   },
   {
    "id": "4493629688",
