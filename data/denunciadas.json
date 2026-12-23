@@ -1,7 +1,65 @@
 {
- "updated": "2026-12-23T18:39:58Z",
- "total": 426,
+ "updated": "2026-12-23T19:10:12Z",
+ "total": 428,
  "jobs": [
+  {
+   "id": "4505181025",
+   "url": "https://www.linkedin.com/jobs/view/4505181025/",
+   "title": "SR. SECRETARY",
+   "company": "Ayesa Engineering",
+   "location": "Madrid y alrededores",
+   "sector": "Consultoría y servicios a empresas y Servicios de ingeniería",
+   "first": "2026-12-23T18:59:05Z",
+   "last": "2026-12-23T18:59:05Z",
+   "count": 1,
+   "cases": [
+    "eee32f69bcd41926"
+   ],
+   "reports": [
+    {
+     "case": "261223-018451",
+     "reported": "2026-12-23T18:59:05Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-23T18:59:05Z",
+     "sig": "751f7fdb2b9effba"
+    }
+   ]
+  },
+  {
+   "id": "4496763240",
+   "url": "https://www.linkedin.com/jobs/view/4496763240/",
+   "title": "Office Manager",
+   "company": "We Are Social",
+   "location": "Madrid",
+   "sector": "Servicios de publicidad",
+   "first": "2026-12-23T18:57:09Z",
+   "last": "2026-12-23T18:57:09Z",
+   "count": 1,
+   "cases": [
+    "6fe715a79da7c181"
+   ],
+   "reports": [
+    {
+     "case": "261223-018418",
+     "reported": "2026-12-23T18:57:09Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-23T18:57:09Z",
+     "sig": "f0ac83029450fa89"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-23T19:10:09Z"
+  },
   {
    "id": "4500700303",
    "url": "https://www.linkedin.com/jobs/view/4500700303/",
