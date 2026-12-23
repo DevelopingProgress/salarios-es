@@ -1,7 +1,125 @@
 {
- "updated": "2026-12-23T15:40:01Z",
- "total": 422,
+ "updated": "2026-12-23T16:10:02Z",
+ "total": 426,
  "jobs": [
+  {
+   "id": "4500700303",
+   "url": "https://www.linkedin.com/jobs/view/4500700303/",
+   "title": "Tecnico/a Sostenibilidad",
+   "company": "Talgo",
+   "location": "Majadahonda",
+   "sector": "Fabricación de locomotoras y material ferroviario",
+   "first": "2026-12-23T15:50:41Z",
+   "last": "2026-12-23T15:50:41Z",
+   "count": 1,
+   "cases": [
+    "108ed4b8b2b057d6"
+   ],
+   "reports": [
+    {
+     "case": "261223-013722",
+     "reported": "2026-12-23T15:50:41Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-23T15:50:41Z",
+     "sig": "cd16bc96b1ce4219"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-23T16:10:01Z"
+  },
+  {
+   "id": "4495541663",
+   "url": "https://www.linkedin.com/jobs/view/4495541663/",
+   "title": "Environmental Expert",
+   "company": "ENGIE España",
+   "location": "Madrid",
+   "sector": "Servicios públicos",
+   "first": "2026-12-23T15:49:00Z",
+   "last": "2026-12-23T15:49:00Z",
+   "count": 1,
+   "cases": [
+    "31a15f5f781cfd0f"
+   ],
+   "reports": [
+    {
+     "case": "261223-013664",
+     "reported": "2026-12-23T15:49:00Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-23T15:49:00Z",
+     "sig": "a3b31ba7656cae4f"
+    }
+   ]
+  },
+  {
+   "id": "4475145404",
+   "url": "https://www.linkedin.com/jobs/view/4475145404/",
+   "title": "Responsable de ESG y Energía - MiCampus Living",
+   "company": "micampus residencias",
+   "location": "Madrid",
+   "sector": "Enseñanza superior",
+   "first": "2026-12-23T15:47:47Z",
+   "last": "2026-12-23T15:47:47Z",
+   "count": 1,
+   "cases": [
+    "a52ef0d454c3732a"
+   ],
+   "reports": [
+    {
+     "case": "261223-013637",
+     "reported": "2026-12-23T15:47:47Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-23T15:47:47Z",
+     "sig": "cb100e890ae6c8b5"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-23T16:10:02Z"
+  },
+  {
+   "id": "4499344692",
+   "url": "https://www.linkedin.com/jobs/view/4499344692/",
+   "title": "Consultor/a Junior - Sostenibilidad Ambiental",
+   "company": "EY",
+   "location": "Madrid",
+   "sector": "Servicios profesionales",
+   "first": "2026-12-23T15:45:57Z",
+   "last": "2026-12-23T15:45:57Z",
+   "count": 1,
+   "cases": [
+    "d7b231200eceac5b"
+   ],
+   "reports": [
+    {
+     "case": "261223-013593",
+     "reported": "2026-12-23T15:45:57Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-23T15:45:57Z",
+     "sig": "1c49368eb1b23e66"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-23T16:10:02Z"
+  },
   {
    "id": "4497055972",
    "url": "https://www.linkedin.com/jobs/view/4497055972/",
