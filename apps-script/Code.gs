@@ -28,7 +28,8 @@ const MAIL_QUERY = '(from:cs.linkedin.com OR to:cs.linkedin.com)';
 const SCAN_PROP = 'gmail_ultima_lectura';
 const SCAN_MARGIN_MS = 2 * 60 * 60 * 1000;
 const FULL_QUERY = '(from:cs.linkedin.com OR to:cs.linkedin.com)';
-const BACKFILL_PROP = 'casos_backfill_v1';
+// v2: vuelve a leer todo una vez para recuperar los correos que versiones anteriores sobrescribían.
+const BACKFILL_PROP = 'casos_backfill_v2';
 const RECLASS_PROP = 'casos_reclasificados_v2';
 const REPORT_EMAIL = 'salarios.es.rangos@gmail.com';
 const COUNTRY = /^(spain|españa|espana)\b/;
@@ -284,11 +285,14 @@ function checkLive_(jobs, props) {
 
 // ------------------------------ casos -------------------------------------
 
-const RE_AUTO = /auto-?response|respuesta autom[aá]tica|we['’]ve received your report|hemos recibido tu denuncia|thank you for contacting linkedin|gracias por ponerte en contacto/i;
+const RE_AUTO = /auto-?response|respuesta autom[aá]tica|we['’]ve received your report|hemos recibido tu denuncia/i;
 // Decisión de LinkedIn. Reglas por palabras clave (inglés y español); si un correo de LinkedIn
 // no encaja en ninguna, el caso queda como «respondida (sin clasificar)» y se puede leer entero.
 const RE_REMOVED = /(we|we['’]ve|we have|hemos)\s+(removed|taken down|restricted|eliminado|retirado|restringido|suprimido)|(has been|was|ha sido|fue)\s+(removed|taken down|restricted|eliminad[ao]|retirad[ao]|restringid[ao])|(took|taken|tomado|adoptado)\s+(action|medidas)|no longer (available|visible)|ya no (est[aá] disponible|es visible)|\b(and|y)\s+(removed|eliminado|retirado|retiramos|eliminamos)\b|\bremoved (it|the (reported )?(content|post|posting|job))\b|\blo (hemos )?(eliminado|retirado)\b/i;
-const RE_REJECTED = /(does not|doesn['’]t|did not|didn['’]t)\s+(violate|go against|breach|find)|no\s+(infringe|incumple|viola|vulnera|contraviene)|no hemos (encontrado|detectado|podido confirmar)|not (be )?taking (any )?action|no (vamos a tomar|tomaremos|adoptaremos|podemos tomar) (ninguna )?medida|unable to take action|no action (will be|was) taken|isn['’]t illegal|no es ilegal|not illegal|(isn['’]t|is not|wasn['’]t|was not) in violation|no (infringe|incumple|vulnera) (nuestras|las)/i;
+const RE_REJECTED = /(does not|doesn['’]t|did not|didn['’]t)\s+(violate|go against|breach|find)|no\s+(infringe|incumple|viola|vulnera|contraviene)|no hemos (encontrado|detectado|podido confirmar)|not (be )?taking (any )?action|no (vamos a tomar|tomaremos|adoptaremos|podemos tomar) (ninguna )?medida|unable to take action|no action (will be|was) taken|isn['’]t illegal|no es ilegal|not illegal|(isn['’]t|is not|wasn['’]t|was not) in violation|no (infringe|incumple|vulnera) (nuestras|las)|\b(complies|comply) with (our|linkedin)|(?<!\bno )\bcumple (con )?(nuestras|las)|(unable to|could not|couldn['’]t|cannot|can['’]t) (determine|conclude|establish|confirm) that [^.]{0,80}\b(illegal|unlawful|violat)/i;
+// Retirada o medida negada («we have not taken action», «no hemos eliminado…»): es un rechazo. Se
+// busca antes que RE_REMOVED, que si no la tomaría por una retirada («taken action»).
+const RE_NOT_REMOVED = /(\bnot|n['’]t|\bno)\s+(?:(?:be|been|to|yet|has|have|had|ha|han|hemos|sido|se|lo|la|será|vamos a)\s+){0,3}(?:remov(?:e|ed|ing)|tak(?:e|en|ing) (?:any |further )?action|tak(?:e|en|ing) (?:it |this |the content )?down|restrict(?:ed)?|elimin(?:ar|ado|ada|aremos)|retir(?:ar|ado|ada|aremos)|restring(?:ir|ido|ida)|(?:tomado|adoptado) (?:ninguna )?medidas?)\b|\bno action (?:has been|will be|was|is being) taken/gi;
 
 function caseFromSubject_(subject) {
   const m = String(subject || '').match(/(?:Case|Caso|Incidente)\s*:?\s*#?\s*([\d][\d-]{4,})/i);
@@ -376,6 +380,19 @@ function replyText_(m) {
   return { text: dg.replies[0] || '', auto: !dg.replies.length };
 }
 
+/**
+ * LinkedIn a veces avisa de que el caso ha cambiado sin incluir ninguna respuesta: el correo solo
+ * repite la confirmación automática, pero llega horas después de la denuncia. Hay que mirar el caso
+ * en el Centro de ayuda, así que no puede quedar como «sin decisión».
+ */
+const SILENT_UPDATE_MS = 60 * 60 * 1000;
+
+function silentUpdate_(m) {
+  const dg = digest_(m.text);
+  return Boolean(dg && !dg.replies.length && dg.member &&
+    Date.parse(m.date) - Date.parse(dg.member) > SILENT_UPDATE_MS);
+}
+
 /** Fecha de la denuncia: el primer correo o, si es anterior, la fecha que figura en la conversación. */
 function reportedDate_(msgs) {
   let d = msgs[0].date;
@@ -395,15 +412,16 @@ function classify_(msgs) {
       return;
     }
     const r = replyText_(m);
-    const removed = RE_REMOVED.test(r.text);
-    const rejected = !removed && RE_REJECTED.test(r.text);
+    const rest = r.text.replace(RE_NOT_REMOVED, ' ');
+    const removed = RE_REMOVED.test(rest);
+    const rejected = !removed && (rest !== r.text || RE_REJECTED.test(r.text));
     if (removed || rejected) {
       const d = removed ? 'retirada' : 'rechazada';
       if (out.appeal && m.date > out.appeal) out.appeal_result = d;
       out.status = 'resuelta';
       out.decision = d;
       out.decided = m.date;
-    } else if (!r.auto && out.status !== 'resuelta') {
+    } else if ((!r.auto || silentUpdate_(m)) && out.status !== 'resuelta') {
       out.status = 'respondida';
     }
   });
@@ -556,10 +574,13 @@ function importLinkedInMail() {
       }
       j.count = j.cases.length;
 
-      // Solo se leen las conversaciones con correos nuevos: si el caso ya existía, se suman los
-      // mensajes ya publicados (puede que parte de la conversación esté en otro hilo no leído).
+      // Solo se leen las conversaciones con correos nuevos, y LinkedIn manda cada respuesta en un
+      // hilo aparte: si el caso ya existía, se suman los mensajes ya publicados. Si no, un correo
+      // posterior borraría la decisión. Solo se omite si lo leído es justo lo ya publicado.
       const prevRep = (j.reports || []).find((r) => r.case === caseNo);
-      if (!full && prevRep && prevRep.messages > c.msgs.length) {
+      const same = prevRep && prevRep.messages === c.msgs.length &&
+        prevRep.last_message === c.msgs[c.msgs.length - 1].date;
+      if (prevRep && !same && (!full || prevRep.messages > c.msgs.length)) {
         const prevFile = readFile_(CASES_DIR + caseNo + '.json', branch);
         if (prevFile) {
           const seen = {};
