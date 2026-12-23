@@ -1,7 +1,68 @@
 {
- "updated": "2026-12-23T05:40:00Z",
- "total": 398,
+ "updated": "2026-12-23T06:10:02Z",
+ "total": 400,
  "jobs": [
+  {
+   "id": "4502566198",
+   "url": "https://www.linkedin.com/jobs/view/4502566198/",
+   "title": "Sr Data Engineer",
+   "company": "Getnet Platforms",
+   "location": "Boadilla del Monte",
+   "sector": "Servicios financieros",
+   "first": "2026-12-23T06:03:06Z",
+   "last": "2026-12-23T06:03:06Z",
+   "count": 1,
+   "cases": [
+    "57583c0d47a3e068"
+   ],
+   "reports": [
+    {
+     "case": "261223-000050",
+     "reported": "2026-12-23T06:03:06Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-23T06:03:06Z",
+     "sig": "14c5d7d8d64d0a42"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-23T06:10:01Z"
+  },
+  {
+   "id": "4504463728",
+   "url": "https://www.linkedin.com/jobs/view/4504463728/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-23T06:01:41Z",
+   "last": "2026-12-23T06:01:41Z",
+   "count": 1,
+   "cases": [
+    "a5e5062756434281"
+   ],
+   "reports": [
+    {
+     "case": "261223-000025",
+     "reported": "2026-12-23T06:01:41Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-23T06:01:41Z",
+     "sig": "d022f2396d833552"
+    }
+   ],
+   "info_err": "view 429, guest 429",
+   "info_tries": 1,
+   "info_next": "2026-12-23T06:25:01Z"
+  },
   {
    "id": "4503197134",
    "url": "https://www.linkedin.com/jobs/view/4503197134/",
