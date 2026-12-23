@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-23T11:10:05Z",
- "total": 419,
+ "updated": "2026-12-23T11:40:04Z",
+ "total": 420,
  "jobs": [
+  {
+   "id": "4504483048",
+   "url": "https://www.linkedin.com/jobs/view/4504483048/",
+   "title": "Product Designer (Apps y Growth)",
+   "company": "Civitatis",
+   "location": "Madrid",
+   "sector": "Desarrollo de software",
+   "first": "2026-12-23T11:34:57Z",
+   "last": "2026-12-23T11:34:57Z",
+   "count": 1,
+   "cases": [
+    "c99b4e123c78a136"
+   ],
+   "reports": [
+    {
+     "case": "261223-007273",
+     "reported": "2026-12-23T11:34:57Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-23T11:34:57Z",
+     "sig": "8266d2b140a1e564"
+    }
+   ]
+  },
   {
    "id": "4502921837",
    "url": "https://www.linkedin.com/jobs/view/4502921837/",
