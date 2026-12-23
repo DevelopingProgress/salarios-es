@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T10:40:09Z",
+ "updated": "2026-12-23T11:10:05Z",
  "total": 419,
  "jobs": [
   {
@@ -33,10 +33,10 @@
   {
    "id": "4502169362",
    "url": "https://www.linkedin.com/jobs/view/4502169362/",
-   "title": "",
-   "company": "",
-   "location": "",
-   "sector": "",
+   "title": "Software Engineer .NET",
+   "company": "TeamSystem España",
+   "location": "Madrid",
+   "sector": "Desarrollo de software",
    "first": "2026-12-23T10:21:41Z",
    "last": "2026-12-23T10:21:41Z",
    "count": 1,
@@ -56,10 +56,7 @@
      "last_message": "2026-12-23T10:21:41Z",
      "sig": "52703b49972ea221"
     }
-   ],
-   "info_err": "view 429, guest 429",
-   "info_tries": 1,
-   "info_next": "2026-12-23T10:55:07Z"
+   ]
   },
   {
    "id": "4495596964",
@@ -177,7 +174,9 @@
      "last_message": "2026-12-23T10:14:02Z",
      "sig": "0d9b94f17fafc1a3"
     }
-   ]
+   ],
+   "live": "active",
+   "live_since": "2026-12-23T11:10:04Z"
   },
   {
    "id": "4505408516",
@@ -205,7 +204,9 @@
      "last_message": "2026-12-23T10:13:09Z",
      "sig": "2d1ceb3952c2e5a7"
     }
-   ]
+   ],
+   "live": "active",
+   "live_since": "2026-12-23T11:10:04Z"
   },
   {
    "id": "4504477753",
@@ -233,7 +234,9 @@
      "last_message": "2026-12-23T10:12:30Z",
      "sig": "69b163b03acf2d39"
     }
-   ]
+   ],
+   "live": "active",
+   "live_since": "2026-12-23T11:10:04Z"
   },
   {
    "id": "4504494152",
@@ -261,7 +264,9 @@
      "last_message": "2026-12-23T10:11:47Z",
      "sig": "7f82b930c4b5030f"
     }
-   ]
+   ],
+   "live": "active",
+   "live_since": "2026-12-23T11:10:04Z"
   },
   {
    "id": "4505400865",
@@ -289,7 +294,9 @@
      "last_message": "2026-12-23T10:10:59Z",
      "sig": "62cea588b99e9294"
     }
-   ]
+   ],
+   "live": "active",
+   "live_since": "2026-12-23T11:10:04Z"
   },
   {
    "id": "4505410429",
