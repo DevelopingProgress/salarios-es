@@ -1,7 +1,215 @@
 {
- "updated": "2026-12-23T09:39:59Z",
- "total": 401,
+ "updated": "2026-12-23T10:10:04Z",
+ "total": 408,
  "jobs": [
+  {
+   "id": "4504499021",
+   "url": "https://www.linkedin.com/jobs/view/4504499021/",
+   "title": "Research Engineer - Data Science For Climate And Health (Re2) - Ai4S",
+   "company": "Barcelona Supercomputing Center",
+   "location": "Barcelona",
+   "sector": "Fabricación de productos farmacéuticos",
+   "first": "2026-12-23T10:09:42Z",
+   "last": "2026-12-23T10:09:42Z",
+   "count": 1,
+   "cases": [
+    "c74b6b5b819fa841"
+   ],
+   "reports": [
+    {
+     "case": "261223-005234",
+     "reported": "2026-12-23T10:09:42Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-23T10:09:42Z",
+     "sig": "0a1467c667651155"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-23T10:10:03Z"
+  },
+  {
+   "id": "4498868030",
+   "url": "https://www.linkedin.com/jobs/view/4498868030/",
+   "title": "Research Engineer on Trustworthy AI (RE2)",
+   "company": "Barcelona Supercomputing Center",
+   "location": "Barcelona",
+   "sector": "Servicios de investigación",
+   "first": "2026-12-23T10:08:58Z",
+   "last": "2026-12-23T10:08:58Z",
+   "count": 1,
+   "cases": [
+    "13658cfeac6091ca"
+   ],
+   "reports": [
+    {
+     "case": "261223-005217",
+     "reported": "2026-12-23T10:08:58Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-23T10:08:58Z",
+     "sig": "6208b1fcf485ff16"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-23T10:10:03Z"
+  },
+  {
+   "id": "4505418162",
+   "url": "https://www.linkedin.com/jobs/view/4505418162/",
+   "title": "Research engineer - R data analysis tools developer (RE1)",
+   "company": "Barcelona Supercomputing Center",
+   "location": "Barcelona",
+   "sector": "Servicios de investigación",
+   "first": "2026-12-23T10:08:14Z",
+   "last": "2026-12-23T10:08:14Z",
+   "count": 1,
+   "cases": [
+    "04ced7925de1d40f"
+   ],
+   "reports": [
+    {
+     "case": "261223-005212",
+     "reported": "2026-12-23T10:08:14Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-23T10:08:14Z",
+     "sig": "b679fa494496c97a"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-23T10:10:03Z"
+  },
+  {
+   "id": "4490242326",
+   "url": "https://www.linkedin.com/jobs/view/4490242326/",
+   "title": "Machine Learning Engineer (Re1-2) – Ai Factory (Earth Sciences Department)",
+   "company": "Barcelona Supercomputing Center",
+   "location": "Barcelona",
+   "sector": "Transporte terrestre en camión",
+   "first": "2026-12-23T10:07:20Z",
+   "last": "2026-12-23T10:07:20Z",
+   "count": 1,
+   "cases": [
+    "9e2ef0632b70899b"
+   ],
+   "reports": [
+    {
+     "case": "261223-005192",
+     "reported": "2026-12-23T10:07:20Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-23T10:07:20Z",
+     "sig": "735c4d788f766d8f"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-23T10:10:03Z"
+  },
+  {
+   "id": "4496561898",
+   "url": "https://www.linkedin.com/jobs/view/4496561898/",
+   "title": "Research Engineer - Star-TRU-STACK_DATA (RE2)",
+   "company": "Barcelona Supercomputing Center",
+   "location": "Barcelona",
+   "sector": "Servicios de investigación",
+   "first": "2026-12-23T10:06:32Z",
+   "last": "2026-12-23T10:06:32Z",
+   "count": 1,
+   "cases": [
+    "15a3abc39f919439"
+   ],
+   "reports": [
+    {
+     "case": "261223-005178",
+     "reported": "2026-12-23T10:06:32Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-23T10:06:32Z",
+     "sig": "f0769b9d7b0fb804"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-23T10:10:04Z"
+  },
+  {
+   "id": "4505408512",
+   "url": "https://www.linkedin.com/jobs/view/4505408512/",
+   "title": "IPR Officer - AI Factory Coordinator",
+   "company": "Barcelona Supercomputing Center",
+   "location": "Barcelona",
+   "sector": "Servicios de investigación",
+   "first": "2026-12-23T10:05:39Z",
+   "last": "2026-12-23T10:05:39Z",
+   "count": 1,
+   "cases": [
+    "1154dfbc56d26b9b"
+   ],
+   "reports": [
+    {
+     "case": "261223-005150",
+     "reported": "2026-12-23T10:05:39Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-23T10:05:39Z",
+     "sig": "0cafe7ede4f77c32"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-23T10:10:04Z"
+  },
+  {
+   "id": "4505409458",
+   "url": "https://www.linkedin.com/jobs/view/4505409458/",
+   "title": "Data Stewardship and AI-Readiness Analyst, AI Factory (Social and Public Sector Data) (RE2)",
+   "company": "Barcelona Supercomputing Center",
+   "location": "Barcelona",
+   "sector": "Servicios de investigación",
+   "first": "2026-12-23T10:04:53Z",
+   "last": "2026-12-23T10:04:53Z",
+   "count": 1,
+   "cases": [
+    "18cb1f92f664fbd0"
+   ],
+   "reports": [
+    {
+     "case": "261223-005129",
+     "reported": "2026-12-23T10:04:53Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-23T10:04:53Z",
+     "sig": "412d22f42a0b4aa5"
+    }
+   ]
+  },
   {
    "id": "4504433221",
    "url": "https://www.linkedin.com/jobs/view/4504433221/",
