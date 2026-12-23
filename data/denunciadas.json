@@ -1,7 +1,298 @@
 {
- "updated": "2026-12-23T19:10:12Z",
- "total": 428,
+ "updated": "2026-12-23T19:40:14Z",
+ "total": 438,
  "jobs": [
+  {
+   "id": "4504902316",
+   "url": "https://www.linkedin.com/jobs/view/4504902316/",
+   "title": "DevOps Engineer (Mid Level)",
+   "company": "Multiverse Computing",
+   "location": "Albalate de Zorita",
+   "sector": "Desarrollo de software",
+   "first": "2026-12-23T19:39:54Z",
+   "last": "2026-12-23T19:39:54Z",
+   "count": 1,
+   "cases": [
+    "3d140ff343968eda"
+   ],
+   "reports": [
+    {
+     "case": "261223-019301",
+     "reported": "2026-12-23T19:39:54Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-23T19:39:54Z",
+     "sig": "f90c60e5863f6d20"
+    }
+   ]
+  },
+  {
+   "id": "4496110500",
+   "url": "https://www.linkedin.com/jobs/view/4496110500/",
+   "title": "DevOps Engineer (AWS, Kubernetes, Terraform) - 100% Remoto",
+   "company": "Alvatross",
+   "location": "España",
+   "sector": "Telecomunicaciones, Tecnología, información y medios de comunicación y Servicios y consultoría de TI",
+   "first": "2026-12-23T19:39:16Z",
+   "last": "2026-12-23T19:39:16Z",
+   "count": 1,
+   "cases": [
+    "0be1de00efc52689"
+   ],
+   "reports": [
+    {
+     "case": "261223-019287",
+     "reported": "2026-12-23T19:39:16Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-23T19:39:16Z",
+     "sig": "936ad55a3a7fb081"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-23T19:40:13Z"
+  },
+  {
+   "id": "4487941664",
+   "url": "https://www.linkedin.com/jobs/view/4487941664/",
+   "title": "Principal Infrastructure Engineer",
+   "company": "Sezzle",
+   "location": "Barcelona",
+   "sector": "Servicios financieros",
+   "first": "2026-12-23T19:38:38Z",
+   "last": "2026-12-23T19:38:38Z",
+   "count": 1,
+   "cases": [
+    "4c97b16a10ff3f03"
+   ],
+   "reports": [
+    {
+     "case": "261223-019271",
+     "reported": "2026-12-23T19:38:38Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-23T19:38:38Z",
+     "sig": "40214ed9c88c00e1"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-23T19:40:13Z"
+  },
+  {
+   "id": "4497606846",
+   "url": "https://www.linkedin.com/jobs/view/4497606846/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-23T19:37:59Z",
+   "last": "2026-12-23T19:37:59Z",
+   "count": 1,
+   "cases": [
+    "db0991db6971411d"
+   ],
+   "reports": [
+    {
+     "case": "261223-019260",
+     "reported": "2026-12-23T19:37:59Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-23T19:37:59Z",
+     "sig": "22eeab1a8f0e56c4"
+    }
+   ],
+   "info_err": "view 429, guest 429",
+   "info_tries": 1,
+   "info_next": "2026-12-23T19:55:11Z",
+   "live": "active",
+   "live_since": "2026-12-23T19:40:13Z"
+  },
+  {
+   "id": "4505490971",
+   "url": "https://www.linkedin.com/jobs/view/4505490971/",
+   "title": "MLOps Engineer",
+   "company": "GamblingCareers.com",
+   "location": "Barcelona",
+   "sector": "Casinos y centros de apuestas",
+   "first": "2026-12-23T19:37:22Z",
+   "last": "2026-12-23T19:37:22Z",
+   "count": 1,
+   "cases": [
+    "39ae65553e086336"
+   ],
+   "reports": [
+    {
+     "case": "261223-019242",
+     "reported": "2026-12-23T19:37:22Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-23T19:37:22Z",
+     "sig": "2441f7fd0a9ee98f"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-23T19:40:13Z"
+  },
+  {
+   "id": "4487858835",
+   "url": "https://www.linkedin.com/jobs/view/4487858835/",
+   "title": "Senior Site Reliability / Gitops Engineer",
+   "company": "Canonical",
+   "location": "Madrid",
+   "sector": "Desarrollo de software",
+   "first": "2026-12-23T19:36:43Z",
+   "last": "2026-12-23T19:36:43Z",
+   "count": 1,
+   "cases": [
+    "311468205198f3fc"
+   ],
+   "reports": [
+    {
+     "case": "261223-019223",
+     "reported": "2026-12-23T19:36:43Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-23T19:36:43Z",
+     "sig": "35bcf7215ee827d3"
+    }
+   ]
+  },
+  {
+   "id": "4505960740",
+   "url": "https://www.linkedin.com/jobs/view/4505960740/",
+   "title": "ENGINEER - PLATFORM ENGINEERING",
+   "company": "MAPFRE",
+   "location": "Madrid",
+   "sector": "Seguros",
+   "first": "2026-12-23T19:36:05Z",
+   "last": "2026-12-23T19:36:05Z",
+   "count": 1,
+   "cases": [
+    "87f8cee2ceee45ef"
+   ],
+   "reports": [
+    {
+     "case": "261223-019216",
+     "reported": "2026-12-23T19:36:05Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-23T19:36:05Z",
+     "sig": "d4b89ec7b7b3b70f"
+    }
+   ]
+  },
+  {
+   "id": "4505938885",
+   "url": "https://www.linkedin.com/jobs/view/4505938885/",
+   "title": "Senior Site ReliabilityEngineer (SRE)",
+   "company": "hiberus",
+   "location": "España",
+   "sector": "Servicios y consultoría de TI",
+   "first": "2026-12-23T19:35:03Z",
+   "last": "2026-12-23T19:35:03Z",
+   "count": 1,
+   "cases": [
+    "d67b8604fa17fffd"
+   ],
+   "reports": [
+    {
+     "case": "261223-019192",
+     "reported": "2026-12-23T19:35:03Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-23T19:35:03Z",
+     "sig": "88a85c560238addc"
+    }
+   ]
+  },
+  {
+   "id": "4505483097",
+   "url": "https://www.linkedin.com/jobs/view/4505483097/",
+   "title": "Senior/Lead Platform Engineer - Remote (Europe)",
+   "company": "Mimica",
+   "location": "España",
+   "sector": "Desarrollo de software",
+   "first": "2026-12-23T19:34:07Z",
+   "last": "2026-12-23T19:34:07Z",
+   "count": 1,
+   "cases": [
+    "64688bd708f30360"
+   ],
+   "reports": [
+    {
+     "case": "261223-019175",
+     "reported": "2026-12-23T19:34:07Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-23T19:34:07Z",
+     "sig": "0e22d165e7cb672e"
+    }
+   ]
+  },
+  {
+   "id": "4504692551",
+   "url": "https://www.linkedin.com/jobs/view/4504692551/",
+   "title": "AI Full Stack Engineer / AI Tech Lead | GenAI, Agentes y Plataformas de IA",
+   "company": "NTT DATA Europe & Latam",
+   "location": "Barcelona",
+   "sector": "Servicios y consultoría de TI",
+   "first": "2026-12-23T19:14:07Z",
+   "last": "2026-12-23T19:14:07Z",
+   "count": 1,
+   "cases": [
+    "a95d78b43caecfb7"
+   ],
+   "reports": [
+    {
+     "case": "261223-018755",
+     "reported": "2026-12-23T19:14:07Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-23T19:14:07Z",
+     "sig": "163c2a11dd5b4f6f"
+    }
+   ]
+  },
   {
    "id": "4505181025",
    "url": "https://www.linkedin.com/jobs/view/4505181025/",
