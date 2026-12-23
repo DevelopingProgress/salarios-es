@@ -1,7 +1,431 @@
 {
- "updated": "2026-12-23T06:10:02Z",
+ "updated": "2026-12-23T06:40:05Z",
  "total": 400,
  "jobs": [
+  {
+   "id": "4494794918",
+   "url": "https://www.linkedin.com/jobs/view/4494794918/",
+   "title": "Clinical Research Associate I",
+   "company": "ICON plc",
+   "location": "Madrid",
+   "sector": "Investigación biotecnológica",
+   "first": "2026-12-22T18:02:50Z",
+   "last": "2026-12-23T06:39:45Z",
+   "count": 2,
+   "cases": [
+    "b5c002936ec178d8",
+    "db29374bfe0c6ac7"
+   ],
+   "reports": [
+    {
+     "case": "261222-017445",
+     "reported": "2026-12-22T18:02:50Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T18:02:50Z",
+     "sig": "2ee990ebc8b9b9c5"
+    },
+    {
+     "case": "261223-000785",
+     "reported": "2026-12-23T06:39:45Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-23T06:39:45Z",
+     "sig": "20dee7e69c355744"
+    }
+   ]
+  },
+  {
+   "id": "4504459052",
+   "url": "https://www.linkedin.com/jobs/view/4504459052/",
+   "title": "Spanish Language Lead, Translation and Quality",
+   "company": "ICON plc",
+   "location": "Barcelona",
+   "sector": "Investigación biotecnológica",
+   "first": "2026-12-22T18:01:11Z",
+   "last": "2026-12-23T06:38:34Z",
+   "count": 2,
+   "cases": [
+    "a7012165a9c68261",
+    "30a7ef35cbf69f64"
+   ],
+   "reports": [
+    {
+     "case": "261222-017402",
+     "reported": "2026-12-22T18:01:11Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T18:01:11Z",
+     "sig": "631166257c06e8f1"
+    },
+    {
+     "case": "261223-000768",
+     "reported": "2026-12-23T06:38:34Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-23T06:38:34Z",
+     "sig": "a7b44287783d734e"
+    }
+   ]
+  },
+  {
+   "id": "4504019646",
+   "url": "https://www.linkedin.com/jobs/view/4504019646/",
+   "title": "IT Infrastructures Technician",
+   "company": "Aernnova Aerospace",
+   "location": "Vitoria-Gasteiz",
+   "sector": "Fabricación de componentes aeroespaciales y de aviación",
+   "first": "2026-12-22T17:36:54Z",
+   "last": "2026-12-23T06:35:53Z",
+   "count": 2,
+   "cases": [
+    "91fdcf8ea054f544",
+    "31cc480db094b214"
+   ],
+   "reports": [
+    {
+     "case": "261222-016754",
+     "reported": "2026-12-22T17:36:54Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T17:36:54Z",
+     "sig": "4069b1c50cd7b7c1"
+    },
+    {
+     "case": "261223-000718",
+     "reported": "2026-12-23T06:35:53Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-23T06:35:53Z",
+     "sig": "37e471b1b2e16216"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-22T17:40:02Z"
+  },
+  {
+   "id": "4504807207",
+   "url": "https://www.linkedin.com/jobs/view/4504807207/",
+   "title": "Inspector/a de soldadura",
+   "company": "TRIGO Aerospace Defense & Rail",
+   "location": "Vitoria-Gasteiz",
+   "sector": "Fabricación de componentes aeroespaciales y de aviación",
+   "first": "2026-12-22T17:35:26Z",
+   "last": "2026-12-23T06:34:49Z",
+   "count": 2,
+   "cases": [
+    "7c3a979e427240b9",
+    "8f250f9d91a66b43"
+   ],
+   "reports": [
+    {
+     "case": "261222-016709",
+     "reported": "2026-12-22T17:35:26Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T17:35:26Z",
+     "sig": "61a7d6b2e0aeaf61"
+    },
+    {
+     "case": "261223-000689",
+     "reported": "2026-12-23T06:34:49Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-23T06:34:49Z",
+     "sig": "df5993006949ff36"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-22T17:40:02Z"
+  },
+  {
+   "id": "4504488015",
+   "url": "https://www.linkedin.com/jobs/view/4504488015/",
+   "title": "Técnico/a de Relaciones Internacionales",
+   "company": "Enpresagintza Fakultatea/Facultad de Empresariales - Mondragon Unibertsitatea",
+   "location": "Oñati",
+   "sector": "Enseñanza superior",
+   "first": "2026-12-22T17:34:37Z",
+   "last": "2026-12-23T06:33:41Z",
+   "count": 2,
+   "cases": [
+    "9e1dc83b31d6304b",
+    "d7711eb40b14a64b"
+   ],
+   "reports": [
+    {
+     "case": "261222-016684",
+     "reported": "2026-12-22T17:34:37Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T17:34:37Z",
+     "sig": "198ed5fb03614b2d"
+    },
+    {
+     "case": "261223-000666",
+     "reported": "2026-12-23T06:33:41Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-23T06:33:41Z",
+     "sig": "49bce9f712e3998b"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-22T17:40:02Z"
+  },
+  {
+   "id": "4483036161",
+   "url": "https://www.linkedin.com/jobs/view/4483036161/",
+   "title": "Purchasing supervisor",
+   "company": "Tenneco",
+   "location": "Ermua",
+   "sector": "Fabricación de vehículos de motor",
+   "first": "2026-12-22T17:32:30Z",
+   "last": "2026-12-23T06:32:22Z",
+   "count": 2,
+   "cases": [
+    "cdbf45625ff52575",
+    "045536de51051d86"
+   ],
+   "reports": [
+    {
+     "case": "261222-016629",
+     "reported": "2026-12-22T17:32:30Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T17:32:30Z",
+     "sig": "a95198da6c9d9abd"
+    },
+    {
+     "case": "261223-000640",
+     "reported": "2026-12-23T06:32:22Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-23T06:32:22Z",
+     "sig": "ac98fe9b7a73e37a"
+    }
+   ]
+  },
+  {
+   "id": "4502542537",
+   "url": "https://www.linkedin.com/jobs/view/4502542537/",
+   "title": "Diseñador/a Gráfico y Web (WordPress / Elementor)",
+   "company": "Universia España",
+   "location": "Madrid",
+   "sector": "Servicios de publicidad",
+   "first": "2026-12-22T16:06:42Z",
+   "last": "2026-12-23T06:31:25Z",
+   "count": 2,
+   "cases": [
+    "a836c53573fd7bc9",
+    "ddeaf26d1fbd6873"
+   ],
+   "reports": [
+    {
+     "case": "261222-014146",
+     "reported": "2026-12-22T16:06:42Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T16:06:42Z",
+     "sig": "ab15568d869af048"
+    },
+    {
+     "case": "261223-000626",
+     "reported": "2026-12-23T06:31:25Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-23T06:31:25Z",
+     "sig": "18ee43138ee81c65"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-22T16:10:03Z"
+  },
+  {
+   "id": "4502883099",
+   "url": "https://www.linkedin.com/jobs/view/4502883099/",
+   "title": "Web Development & Digital Specialist ( SEO & GEO)",
+   "company": "Empresa confidencial",
+   "location": "Madrid",
+   "sector": "Servicios de recursos humanos",
+   "first": "2026-12-22T16:05:46Z",
+   "last": "2026-12-23T06:29:58Z",
+   "count": 2,
+   "cases": [
+    "ddbd6148281e1f9e",
+    "1d5bc2bccf90d7b8"
+   ],
+   "reports": [
+    {
+     "case": "261222-014120",
+     "reported": "2026-12-22T16:05:46Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T16:05:46Z",
+     "sig": "329fc857df6e6978"
+    },
+    {
+     "case": "261223-000597",
+     "reported": "2026-12-23T06:29:58Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-23T06:29:58Z",
+     "sig": "eb69968a0cfe8aa6"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-22T16:10:03Z"
+  },
+  {
+   "id": "4490925377",
+   "url": "https://www.linkedin.com/jobs/view/4490925377/",
+   "title": "Staff/ Tech Lead Net Software Engineer (full remote)",
+   "company": "Wizeline",
+   "location": "Barcelona",
+   "sector": "Servicios y consultoría de TI, Servicios financieros y Consultoría y servicios a empresas",
+   "first": "2026-12-22T15:48:11Z",
+   "last": "2026-12-23T06:28:14Z",
+   "count": 2,
+   "cases": [
+    "b6fd83b6ca1eede3",
+    "da9ccb160e31cfc9"
+   ],
+   "reports": [
+    {
+     "case": "261222-013635",
+     "reported": "2026-12-22T15:48:11Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T15:48:11Z",
+     "sig": "a4de96b083af3bf4"
+    },
+    {
+     "case": "261223-000557",
+     "reported": "2026-12-23T06:28:14Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-23T06:28:14Z",
+     "sig": "45f8894b04cc7aa3"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-22T16:10:04Z"
+  },
+  {
+   "id": "4504057133",
+   "url": "https://www.linkedin.com/jobs/view/4504057133/",
+   "title": "Secretary",
+   "company": "Simmons & Simmons",
+   "location": "Madrid",
+   "sector": "Despachos de abogados",
+   "first": "2026-12-22T14:30:24Z",
+   "last": "2026-12-23T06:26:49Z",
+   "count": 2,
+   "cases": [
+    "80e0a49b752ab4f1",
+    "43b48001d4ba70af"
+   ],
+   "reports": [
+    {
+     "case": "261222-011478",
+     "reported": "2026-12-22T14:30:24Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-22T14:30:24Z",
+     "sig": "4035dcc3dd4f7dd7"
+    },
+    {
+     "case": "261223-000528",
+     "reported": "2026-12-23T06:26:49Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-23T06:26:49Z",
+     "sig": "096f1a1d88a3621e"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-22T14:40:02Z"
+  },
   {
    "id": "4502566198",
    "url": "https://www.linkedin.com/jobs/view/4502566198/",
@@ -35,10 +459,10 @@
   {
    "id": "4504463728",
    "url": "https://www.linkedin.com/jobs/view/4504463728/",
-   "title": "",
-   "company": "",
-   "location": "",
-   "sector": "",
+   "title": "Senior Data & AI Engineer | GenAI, Databricks & Power BI",
+   "company": "Grupo Accelera",
+   "location": "Madrid",
+   "sector": "Consultoría y servicios a empresas",
    "first": "2026-12-23T06:01:41Z",
    "last": "2026-12-23T06:01:41Z",
    "count": 1,
@@ -58,10 +482,7 @@
      "last_message": "2026-12-23T06:01:41Z",
      "sig": "d022f2396d833552"
     }
-   ],
-   "info_err": "view 429, guest 429",
-   "info_tries": 1,
-   "info_next": "2026-12-23T06:25:01Z"
+   ]
   },
   {
    "id": "4503197134",
@@ -1058,62 +1479,6 @@
    ]
   },
   {
-   "id": "4494794918",
-   "url": "https://www.linkedin.com/jobs/view/4494794918/",
-   "title": "Clinical Research Associate I",
-   "company": "ICON plc",
-   "location": "Madrid",
-   "sector": "Investigación biotecnológica",
-   "first": "2026-12-22T18:02:50Z",
-   "last": "2026-12-22T18:02:50Z",
-   "count": 1,
-   "cases": [
-    "b5c002936ec178d8"
-   ],
-   "reports": [
-    {
-     "case": "261222-017445",
-     "reported": "2026-12-22T18:02:50Z",
-     "status": "recibida",
-     "decision": "",
-     "decided": "",
-     "appeal": "",
-     "appeal_result": "",
-     "messages": 1,
-     "last_message": "2026-12-22T18:02:50Z",
-     "sig": "2ee990ebc8b9b9c5"
-    }
-   ]
-  },
-  {
-   "id": "4504459052",
-   "url": "https://www.linkedin.com/jobs/view/4504459052/",
-   "title": "Spanish Language Lead, Translation and Quality",
-   "company": "ICON plc",
-   "location": "Barcelona",
-   "sector": "Investigación biotecnológica",
-   "first": "2026-12-22T18:01:11Z",
-   "last": "2026-12-22T18:01:11Z",
-   "count": 1,
-   "cases": [
-    "a7012165a9c68261"
-   ],
-   "reports": [
-    {
-     "case": "261222-017402",
-     "reported": "2026-12-22T18:01:11Z",
-     "status": "recibida",
-     "decision": "",
-     "decided": "",
-     "appeal": "",
-     "appeal_result": "",
-     "messages": 1,
-     "last_message": "2026-12-22T18:01:11Z",
-     "sig": "631166257c06e8f1"
-    }
-   ]
-  },
-  {
    "id": "4503667723",
    "url": "https://www.linkedin.com/jobs/view/4503667723/",
    "title": "Team Lead, Language Services",
@@ -1142,244 +1507,6 @@
    ],
    "live": "active",
    "live_since": "2026-12-22T18:10:05Z"
-  },
-  {
-   "id": "4504019646",
-   "url": "https://www.linkedin.com/jobs/view/4504019646/",
-   "title": "IT Infrastructures Technician",
-   "company": "Aernnova Aerospace",
-   "location": "Vitoria-Gasteiz",
-   "sector": "Fabricación de componentes aeroespaciales y de aviación",
-   "first": "2026-12-22T17:36:54Z",
-   "last": "2026-12-22T17:36:54Z",
-   "count": 1,
-   "cases": [
-    "91fdcf8ea054f544"
-   ],
-   "reports": [
-    {
-     "case": "261222-016754",
-     "reported": "2026-12-22T17:36:54Z",
-     "status": "recibida",
-     "decision": "",
-     "decided": "",
-     "appeal": "",
-     "appeal_result": "",
-     "messages": 1,
-     "last_message": "2026-12-22T17:36:54Z",
-     "sig": "4069b1c50cd7b7c1"
-    }
-   ],
-   "live": "active",
-   "live_since": "2026-12-22T17:40:02Z"
-  },
-  {
-   "id": "4504807207",
-   "url": "https://www.linkedin.com/jobs/view/4504807207/",
-   "title": "Inspector/a de soldadura",
-   "company": "TRIGO Aerospace Defense & Rail",
-   "location": "Vitoria-Gasteiz",
-   "sector": "Fabricación de componentes aeroespaciales y de aviación",
-   "first": "2026-12-22T17:35:26Z",
-   "last": "2026-12-22T17:35:26Z",
-   "count": 1,
-   "cases": [
-    "7c3a979e427240b9"
-   ],
-   "reports": [
-    {
-     "case": "261222-016709",
-     "reported": "2026-12-22T17:35:26Z",
-     "status": "recibida",
-     "decision": "",
-     "decided": "",
-     "appeal": "",
-     "appeal_result": "",
-     "messages": 1,
-     "last_message": "2026-12-22T17:35:26Z",
-     "sig": "61a7d6b2e0aeaf61"
-    }
-   ],
-   "live": "active",
-   "live_since": "2026-12-22T17:40:02Z"
-  },
-  {
-   "id": "4504488015",
-   "url": "https://www.linkedin.com/jobs/view/4504488015/",
-   "title": "Técnico/a de Relaciones Internacionales",
-   "company": "Enpresagintza Fakultatea/Facultad de Empresariales - Mondragon Unibertsitatea",
-   "location": "Oñati",
-   "sector": "Enseñanza superior",
-   "first": "2026-12-22T17:34:37Z",
-   "last": "2026-12-22T17:34:37Z",
-   "count": 1,
-   "cases": [
-    "9e1dc83b31d6304b"
-   ],
-   "reports": [
-    {
-     "case": "261222-016684",
-     "reported": "2026-12-22T17:34:37Z",
-     "status": "recibida",
-     "decision": "",
-     "decided": "",
-     "appeal": "",
-     "appeal_result": "",
-     "messages": 1,
-     "last_message": "2026-12-22T17:34:37Z",
-     "sig": "198ed5fb03614b2d"
-    }
-   ],
-   "live": "active",
-   "live_since": "2026-12-22T17:40:02Z"
-  },
-  {
-   "id": "4483036161",
-   "url": "https://www.linkedin.com/jobs/view/4483036161/",
-   "title": "Purchasing supervisor",
-   "company": "Tenneco",
-   "location": "Ermua",
-   "sector": "Fabricación de vehículos de motor",
-   "first": "2026-12-22T17:32:30Z",
-   "last": "2026-12-22T17:32:30Z",
-   "count": 1,
-   "cases": [
-    "cdbf45625ff52575"
-   ],
-   "reports": [
-    {
-     "case": "261222-016629",
-     "reported": "2026-12-22T17:32:30Z",
-     "status": "recibida",
-     "decision": "",
-     "decided": "",
-     "appeal": "",
-     "appeal_result": "",
-     "messages": 1,
-     "last_message": "2026-12-22T17:32:30Z",
-     "sig": "a95198da6c9d9abd"
-    }
-   ]
-  },
-  {
-   "id": "4502542537",
-   "url": "https://www.linkedin.com/jobs/view/4502542537/",
-   "title": "Diseñador/a Gráfico y Web (WordPress / Elementor)",
-   "company": "Universia España",
-   "location": "Madrid",
-   "sector": "Servicios de publicidad",
-   "first": "2026-12-22T16:06:42Z",
-   "last": "2026-12-22T16:06:42Z",
-   "count": 1,
-   "cases": [
-    "a836c53573fd7bc9"
-   ],
-   "reports": [
-    {
-     "case": "261222-014146",
-     "reported": "2026-12-22T16:06:42Z",
-     "status": "recibida",
-     "decision": "",
-     "decided": "",
-     "appeal": "",
-     "appeal_result": "",
-     "messages": 1,
-     "last_message": "2026-12-22T16:06:42Z",
-     "sig": "ab15568d869af048"
-    }
-   ],
-   "live": "active",
-   "live_since": "2026-12-22T16:10:03Z"
-  },
-  {
-   "id": "4502883099",
-   "url": "https://www.linkedin.com/jobs/view/4502883099/",
-   "title": "Web Development & Digital Specialist ( SEO & GEO)",
-   "company": "Empresa confidencial",
-   "location": "Madrid",
-   "sector": "Servicios de recursos humanos",
-   "first": "2026-12-22T16:05:46Z",
-   "last": "2026-12-22T16:05:46Z",
-   "count": 1,
-   "cases": [
-    "ddbd6148281e1f9e"
-   ],
-   "reports": [
-    {
-     "case": "261222-014120",
-     "reported": "2026-12-22T16:05:46Z",
-     "status": "recibida",
-     "decision": "",
-     "decided": "",
-     "appeal": "",
-     "appeal_result": "",
-     "messages": 1,
-     "last_message": "2026-12-22T16:05:46Z",
-     "sig": "329fc857df6e6978"
-    }
-   ],
-   "live": "active",
-   "live_since": "2026-12-22T16:10:03Z"
-  },
-  {
-   "id": "4490925377",
-   "url": "https://www.linkedin.com/jobs/view/4490925377/",
-   "title": "Staff/ Tech Lead Net Software Engineer (full remote)",
-   "company": "Wizeline",
-   "location": "Barcelona",
-   "sector": "Servicios y consultoría de TI, Servicios financieros y Consultoría y servicios a empresas",
-   "first": "2026-12-22T15:48:11Z",
-   "last": "2026-12-22T15:48:11Z",
-   "count": 1,
-   "cases": [
-    "b6fd83b6ca1eede3"
-   ],
-   "reports": [
-    {
-     "case": "261222-013635",
-     "reported": "2026-12-22T15:48:11Z",
-     "status": "recibida",
-     "decision": "",
-     "decided": "",
-     "appeal": "",
-     "appeal_result": "",
-     "messages": 1,
-     "last_message": "2026-12-22T15:48:11Z",
-     "sig": "a4de96b083af3bf4"
-    }
-   ],
-   "live": "active",
-   "live_since": "2026-12-22T16:10:04Z"
-  },
-  {
-   "id": "4504057133",
-   "url": "https://www.linkedin.com/jobs/view/4504057133/",
-   "title": "Secretary",
-   "company": "Simmons & Simmons",
-   "location": "Madrid",
-   "sector": "Despachos de abogados",
-   "first": "2026-12-22T14:30:24Z",
-   "last": "2026-12-22T14:30:24Z",
-   "count": 1,
-   "cases": [
-    "80e0a49b752ab4f1"
-   ],
-   "reports": [
-    {
-     "case": "261222-011478",
-     "reported": "2026-12-22T14:30:24Z",
-     "status": "recibida",
-     "decision": "",
-     "decided": "",
-     "appeal": "",
-     "appeal_result": "",
-     "messages": 1,
-     "last_message": "2026-12-22T14:30:24Z",
-     "sig": "4035dcc3dd4f7dd7"
-    }
-   ],
-   "live": "active",
-   "live_since": "2026-12-22T14:40:02Z"
   },
   {
    "id": "4503111275",
