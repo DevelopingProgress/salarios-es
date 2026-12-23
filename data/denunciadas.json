@@ -1,7 +1,241 @@
 {
- "updated": "2026-12-23T04:39:59Z",
- "total": 390,
+ "updated": "2026-12-23T05:10:09Z",
+ "total": 398,
  "jobs": [
+  {
+   "id": "4503197134",
+   "url": "https://www.linkedin.com/jobs/view/4503197134/",
+   "title": "Digital Experience Growth & Business Development Lead",
+   "company": "IZERTIS",
+   "location": "Madrid",
+   "sector": "Servicios y consultoría de TI",
+   "first": "2026-12-23T05:01:51Z",
+   "last": "2026-12-23T05:01:51Z",
+   "count": 1,
+   "cases": [
+    "2252415df52e1735"
+   ],
+   "reports": [
+    {
+     "case": "261222-028432",
+     "reported": "2026-12-23T05:01:51Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-23T05:01:51Z",
+     "sig": "21274c1c97807e1d"
+    }
+   ]
+  },
+  {
+   "id": "4505479709",
+   "url": "https://www.linkedin.com/jobs/view/4505479709/",
+   "title": "KYC Client Services Analyst",
+   "company": "IZERTIS",
+   "location": "Madrid",
+   "sector": "Banca",
+   "first": "2026-12-23T05:01:38Z",
+   "last": "2026-12-23T05:01:38Z",
+   "count": 1,
+   "cases": [
+    "0b602f0236ac5e7d"
+   ],
+   "reports": [
+    {
+     "case": "261222-028427",
+     "reported": "2026-12-23T05:01:38Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-23T05:01:38Z",
+     "sig": "b0f03ced7e09d80d"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-23T05:10:08Z"
+  },
+  {
+   "id": "4504125587",
+   "url": "https://www.linkedin.com/jobs/view/4504125587/",
+   "title": "Desarrollador/a Java Fullstack",
+   "company": "IZERTIS",
+   "location": "Madrid",
+   "sector": "Administración pública",
+   "first": "2026-12-23T05:01:31Z",
+   "last": "2026-12-23T05:01:31Z",
+   "count": 1,
+   "cases": [
+    "ab30d33ceba2d988"
+   ],
+   "reports": [
+    {
+     "case": "261222-028425",
+     "reported": "2026-12-23T05:01:31Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-23T05:01:31Z",
+     "sig": "aa59e9f5b7aa573e"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-23T05:10:08Z"
+  },
+  {
+   "id": "4495183462",
+   "url": "https://www.linkedin.com/jobs/view/4495183462/",
+   "title": "Consultor/a de Procesos e IA para Preventa IT",
+   "company": "IZERTIS",
+   "location": "Madrid",
+   "sector": "Servicios y consultoría de TI",
+   "first": "2026-12-23T05:01:25Z",
+   "last": "2026-12-23T05:01:25Z",
+   "count": 1,
+   "cases": [
+    "7f73c2127732de9e"
+   ],
+   "reports": [
+    {
+     "case": "261222-028422",
+     "reported": "2026-12-23T05:01:25Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-23T05:01:25Z",
+     "sig": "3d6f471d7edbce48"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-23T05:10:08Z"
+  },
+  {
+   "id": "4505423603",
+   "url": "https://www.linkedin.com/jobs/view/4505423603/",
+   "title": "Regulatory Reporting & Data Analyst",
+   "company": "IZERTIS",
+   "location": "Madrid",
+   "sector": "Banca",
+   "first": "2026-12-23T05:01:17Z",
+   "last": "2026-12-23T05:01:17Z",
+   "count": 1,
+   "cases": [
+    "699ee45181a2f34d"
+   ],
+   "reports": [
+    {
+     "case": "261222-028418",
+     "reported": "2026-12-23T05:01:17Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-23T05:01:17Z",
+     "sig": "30b1fa546a28882f"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-23T05:10:08Z"
+  },
+  {
+   "id": "4505425559",
+   "url": "https://www.linkedin.com/jobs/view/4505425559/",
+   "title": "Analista de Colaterales",
+   "company": "IZERTIS",
+   "location": "Madrid",
+   "sector": "Banca",
+   "first": "2026-12-23T05:01:11Z",
+   "last": "2026-12-23T05:01:11Z",
+   "count": 1,
+   "cases": [
+    "371bbe73be9e04c9"
+   ],
+   "reports": [
+    {
+     "case": "261222-028416",
+     "reported": "2026-12-23T05:01:11Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-23T05:01:11Z",
+     "sig": "d622d50e4cc4b295"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-23T05:10:08Z"
+  },
+  {
+   "id": "4505418819",
+   "url": "https://www.linkedin.com/jobs/view/4505418819/",
+   "title": "Desarrollador/a de Aplicaciones de IA",
+   "company": "IZERTIS",
+   "location": "Madrid",
+   "sector": "Servicios de gestión estratégica",
+   "first": "2026-12-23T05:01:06Z",
+   "last": "2026-12-23T05:01:06Z",
+   "count": 1,
+   "cases": [
+    "3b4bf30d90714ecf"
+   ],
+   "reports": [
+    {
+     "case": "261222-028415",
+     "reported": "2026-12-23T05:01:06Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-23T05:01:06Z",
+     "sig": "e47c3ad05f4a34a8"
+    }
+   ]
+  },
+  {
+   "id": "4491598459",
+   "url": "https://www.linkedin.com/jobs/view/4491598459/",
+   "title": "Consultor/a Senior ENS",
+   "company": "IZERTIS",
+   "location": "Madrid",
+   "sector": "Servicios de información",
+   "first": "2026-12-23T05:00:59Z",
+   "last": "2026-12-23T05:00:59Z",
+   "count": 1,
+   "cases": [
+    "468287f1fee1c58e"
+   ],
+   "reports": [
+    {
+     "case": "261222-028411",
+     "reported": "2026-12-23T05:00:59Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-23T05:00:59Z",
+     "sig": "153ba475fe4b6b60"
+    }
+   ]
+  },
   {
    "id": "4504010900",
    "url": "https://www.linkedin.com/jobs/view/4504010900/",
