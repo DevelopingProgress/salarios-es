@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-23T19:40:14Z",
- "total": 438,
+ "updated": "2026-12-23T20:10:04Z",
+ "total": 439,
  "jobs": [
+  {
+   "id": "4503800460",
+   "url": "https://www.linkedin.com/jobs/view/4503800460/",
+   "title": "DevOps Engineer",
+   "company": "Hays",
+   "location": "Sant Cugat del Vallès",
+   "sector": "Dotación y selección de personal",
+   "first": "2026-12-23T19:40:34Z",
+   "last": "2026-12-23T19:40:34Z",
+   "count": 1,
+   "cases": [
+    "9925278f53109a8f"
+   ],
+   "reports": [
+    {
+     "case": "261223-019315",
+     "reported": "2026-12-23T19:40:34Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-23T19:40:34Z",
+     "sig": "2a556a1bf21ec009"
+    }
+   ]
+  },
   {
    "id": "4504902316",
    "url": "https://www.linkedin.com/jobs/view/4504902316/",
@@ -93,10 +121,10 @@
   {
    "id": "4497606846",
    "url": "https://www.linkedin.com/jobs/view/4497606846/",
-   "title": "",
-   "company": "",
-   "location": "",
-   "sector": "",
+   "title": "Senior AI Compute Infrastructure Engineer",
+   "company": "Payward",
+   "location": "España",
+   "sector": "Servicios financieros",
    "first": "2026-12-23T19:37:59Z",
    "last": "2026-12-23T19:37:59Z",
    "count": 1,
@@ -117,9 +145,6 @@
      "sig": "22eeab1a8f0e56c4"
     }
    ],
-   "info_err": "view 429, guest 429",
-   "info_tries": 1,
-   "info_next": "2026-12-23T19:55:11Z",
    "live": "active",
    "live_since": "2026-12-23T19:40:13Z"
   },
@@ -207,7 +232,9 @@
      "last_message": "2026-12-23T19:36:05Z",
      "sig": "d4b89ec7b7b3b70f"
     }
-   ]
+   ],
+   "live": "active",
+   "live_since": "2026-12-23T20:10:03Z"
   },
   {
    "id": "4505938885",
@@ -235,7 +262,9 @@
      "last_message": "2026-12-23T19:35:03Z",
      "sig": "88a85c560238addc"
     }
-   ]
+   ],
+   "live": "active",
+   "live_since": "2026-12-23T20:10:03Z"
   },
   {
    "id": "4505483097",
