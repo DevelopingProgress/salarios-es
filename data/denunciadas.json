@@ -1,7 +1,37 @@
 {
- "updated": "2026-12-23T06:40:05Z",
- "total": 400,
+ "updated": "2026-12-23T09:39:59Z",
+ "total": 401,
  "jobs": [
+  {
+   "id": "4504433221",
+   "url": "https://www.linkedin.com/jobs/view/4504433221/",
+   "title": "UX/UI Designer",
+   "company": "Jobgether",
+   "location": "España",
+   "sector": "Plataformas de comercio en internet",
+   "first": "2026-12-23T09:36:06Z",
+   "last": "2026-12-23T09:36:06Z",
+   "count": 1,
+   "cases": [
+    "469b237c557f0361"
+   ],
+   "reports": [
+    {
+     "case": "261223-004469",
+     "reported": "2026-12-23T09:36:06Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-23T09:36:06Z",
+     "sig": "2df0be3fdc1a1bca"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-23T09:39:58Z"
+  },
   {
    "id": "4494794918",
    "url": "https://www.linkedin.com/jobs/view/4494794918/",
@@ -9198,8 +9228,8 @@
      "sig": "9d02ae65d9937ada"
     }
    ],
-   "live": "active",
-   "live_since": "2026-12-19T09:10:00Z"
+   "live": "closed",
+   "live_since": "2026-12-23T09:39:59Z"
   },
   {
    "id": "4503479793",
