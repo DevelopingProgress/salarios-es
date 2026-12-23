@@ -1,7 +1,324 @@
 {
- "updated": "2026-12-23T10:10:04Z",
- "total": 408,
+ "updated": "2026-12-23T10:40:09Z",
+ "total": 419,
  "jobs": [
+  {
+   "id": "4502921837",
+   "url": "https://www.linkedin.com/jobs/view/4502921837/",
+   "title": "Software Engineer - O&M Tools",
+   "company": "Omterra",
+   "location": "Madrid",
+   "sector": "Fabricación de electrodomésticos y productos eléctricos y electrónicos",
+   "first": "2026-12-23T10:22:27Z",
+   "last": "2026-12-23T10:22:27Z",
+   "count": 1,
+   "cases": [
+    "ddadff6143eacf07"
+   ],
+   "reports": [
+    {
+     "case": "261223-005550",
+     "reported": "2026-12-23T10:22:27Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-23T10:22:27Z",
+     "sig": "79fee0c5eb5b110d"
+    }
+   ]
+  },
+  {
+   "id": "4502169362",
+   "url": "https://www.linkedin.com/jobs/view/4502169362/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-23T10:21:41Z",
+   "last": "2026-12-23T10:21:41Z",
+   "count": 1,
+   "cases": [
+    "96ada17612f09542"
+   ],
+   "reports": [
+    {
+     "case": "261223-005533",
+     "reported": "2026-12-23T10:21:41Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-23T10:21:41Z",
+     "sig": "52703b49972ea221"
+    }
+   ],
+   "info_err": "view 429, guest 429",
+   "info_tries": 1,
+   "info_next": "2026-12-23T10:55:07Z"
+  },
+  {
+   "id": "4495596964",
+   "url": "https://www.linkedin.com/jobs/view/4495596964/",
+   "title": ".NET Backend Engineer (f/m/d)",
+   "company": "Axpo Group",
+   "location": "Madrid",
+   "sector": "Servicios públicos",
+   "first": "2026-12-23T10:20:45Z",
+   "last": "2026-12-23T10:20:45Z",
+   "count": 1,
+   "cases": [
+    "814b7c6a886e6467"
+   ],
+   "reports": [
+    {
+     "case": "261223-005507",
+     "reported": "2026-12-23T10:20:45Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-23T10:20:45Z",
+     "sig": "4247eb553f00f591"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-23T10:40:09Z"
+  },
+  {
+   "id": "4500634238",
+   "url": "https://www.linkedin.com/jobs/view/4500634238/",
+   "title": "Senior Research Engineer (RE3) - Team Lead for the Research Digital Assets Management team at the TechBioLab",
+   "company": "Barcelona Supercomputing Center",
+   "location": "Barcelona",
+   "sector": "Servicios de investigación",
+   "first": "2026-12-23T10:15:55Z",
+   "last": "2026-12-23T10:15:55Z",
+   "count": 1,
+   "cases": [
+    "1b73a64b7d0c9d23"
+   ],
+   "reports": [
+    {
+     "case": "261223-005383",
+     "reported": "2026-12-23T10:15:55Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-23T10:15:55Z",
+     "sig": "972add0d7c858b14"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-23T10:40:09Z"
+  },
+  {
+   "id": "4499728204",
+   "url": "https://www.linkedin.com/jobs/view/4499728204/",
+   "title": "Innovation Officer For Research Projects",
+   "company": "Barcelona Supercomputing Center",
+   "location": "Barcelona",
+   "sector": "Protección civil",
+   "first": "2026-12-23T10:14:46Z",
+   "last": "2026-12-23T10:14:46Z",
+   "count": 1,
+   "cases": [
+    "cacdfd70c65980ff"
+   ],
+   "reports": [
+    {
+     "case": "261223-005354",
+     "reported": "2026-12-23T10:14:46Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-23T10:14:46Z",
+     "sig": "601308f8ff5c2e03"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-23T10:40:09Z"
+  },
+  {
+   "id": "4495051060",
+   "url": "https://www.linkedin.com/jobs/view/4495051060/",
+   "title": "Innovation Officer For Research Projects",
+   "company": "Barcelona Supercomputing Center",
+   "location": "Madrid",
+   "sector": "Investigación biotecnológica",
+   "first": "2026-12-23T10:14:02Z",
+   "last": "2026-12-23T10:14:02Z",
+   "count": 1,
+   "cases": [
+    "130d8900be713c1e"
+   ],
+   "reports": [
+    {
+     "case": "261223-005330",
+     "reported": "2026-12-23T10:14:02Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-23T10:14:02Z",
+     "sig": "0d9b94f17fafc1a3"
+    }
+   ]
+  },
+  {
+   "id": "4505408516",
+   "url": "https://www.linkedin.com/jobs/view/4505408516/",
+   "title": "Innovation Officer",
+   "company": "Barcelona Supercomputing Center",
+   "location": "Barcelona",
+   "sector": "Servicios de investigación",
+   "first": "2026-12-23T10:13:09Z",
+   "last": "2026-12-23T10:13:09Z",
+   "count": 1,
+   "cases": [
+    "412cc9565b444e56"
+   ],
+   "reports": [
+    {
+     "case": "261223-005318",
+     "reported": "2026-12-23T10:13:09Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-23T10:13:09Z",
+     "sig": "2d1ceb3952c2e5a7"
+    }
+   ]
+  },
+  {
+   "id": "4504477753",
+   "url": "https://www.linkedin.com/jobs/view/4504477753/",
+   "title": "Research Engineer (Re2)",
+   "company": "Barcelona Supercomputing Center",
+   "location": "Barcelona",
+   "sector": "Recaudación de fondos",
+   "first": "2026-12-23T10:12:30Z",
+   "last": "2026-12-23T10:12:30Z",
+   "count": 1,
+   "cases": [
+    "09112a33ebb15b7f"
+   ],
+   "reports": [
+    {
+     "case": "261223-005305",
+     "reported": "2026-12-23T10:12:30Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-23T10:12:30Z",
+     "sig": "69b163b03acf2d39"
+    }
+   ]
+  },
+  {
+   "id": "4504494152",
+   "url": "https://www.linkedin.com/jobs/view/4504494152/",
+   "title": "Research Engineer (Re1)",
+   "company": "Barcelona Supercomputing Center",
+   "location": "Barcelona",
+   "sector": "Servicios de recursos humanos",
+   "first": "2026-12-23T10:11:47Z",
+   "last": "2026-12-23T10:11:47Z",
+   "count": 1,
+   "cases": [
+    "d9103d2b4ae0af01"
+   ],
+   "reports": [
+    {
+     "case": "261223-005292",
+     "reported": "2026-12-23T10:11:47Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-23T10:11:47Z",
+     "sig": "7f82b930c4b5030f"
+    }
+   ]
+  },
+  {
+   "id": "4505400865",
+   "url": "https://www.linkedin.com/jobs/view/4505400865/",
+   "title": "Lead AI Engineer - AI Factory",
+   "company": "Barcelona Supercomputing Center",
+   "location": "Barcelona",
+   "sector": "Servicios de investigación",
+   "first": "2026-12-23T10:10:59Z",
+   "last": "2026-12-23T10:10:59Z",
+   "count": 1,
+   "cases": [
+    "53bd9bdb6f7d0f21"
+   ],
+   "reports": [
+    {
+     "case": "261223-005264",
+     "reported": "2026-12-23T10:10:59Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-23T10:10:59Z",
+     "sig": "62cea588b99e9294"
+    }
+   ]
+  },
+  {
+   "id": "4505410429",
+   "url": "https://www.linkedin.com/jobs/view/4505410429/",
+   "title": "Research Data Manager (RE2)",
+   "company": "Barcelona Supercomputing Center",
+   "location": "Barcelona",
+   "sector": "Servicios de investigación",
+   "first": "2026-12-23T10:10:16Z",
+   "last": "2026-12-23T10:10:16Z",
+   "count": 1,
+   "cases": [
+    "42da8f0d5c0af20e"
+   ],
+   "reports": [
+    {
+     "case": "261223-005250",
+     "reported": "2026-12-23T10:10:16Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-23T10:10:16Z",
+     "sig": "3980d49391dfc687"
+    }
+   ]
+  },
   {
    "id": "4504499021",
    "url": "https://www.linkedin.com/jobs/view/4504499021/",
@@ -208,7 +525,9 @@
      "last_message": "2026-12-23T10:04:53Z",
      "sig": "412d22f42a0b4aa5"
     }
-   ]
+   ],
+   "live": "active",
+   "live_since": "2026-12-23T10:40:08Z"
   },
   {
    "id": "4504433221",
