@@ -1,7 +1,106 @@
 {
- "updated": "2026-12-23T11:40:04Z",
- "total": 420,
+ "updated": "2026-12-23T12:40:03Z",
+ "total": 422,
  "jobs": [
+  {
+   "id": "4497055972",
+   "url": "https://www.linkedin.com/jobs/view/4497055972/",
+   "title": "Senior Product Designer",
+   "company": "Finom",
+   "location": "España",
+   "sector": "Servicios financieros",
+   "first": "2026-12-20T19:07:22Z",
+   "last": "2026-12-23T12:30:47Z",
+   "count": 2,
+   "cases": [
+    "456b66e9cae3d299",
+    "b7248d8840981c7e"
+   ],
+   "reports": [
+    {
+     "case": "261220-011937",
+     "reported": "2026-12-20T19:07:22Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-20T19:07:22Z",
+     "sig": "a1f5d07221a225a0"
+    },
+    {
+     "case": "261223-008535",
+     "reported": "2026-12-23T12:30:47Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-23T12:30:47Z",
+     "sig": "9ce9d0700fa099dd"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-20T19:10:01Z"
+  },
+  {
+   "id": "4489549756",
+   "url": "https://www.linkedin.com/jobs/view/4489549756/",
+   "title": "Senior/Staff Product Designer (Core track)",
+   "company": "MEDvidi",
+   "location": "Madrid",
+   "sector": "Hospitales y atención sanitaria",
+   "first": "2026-12-23T12:29:55Z",
+   "last": "2026-12-23T12:29:55Z",
+   "count": 1,
+   "cases": [
+    "86ca2b5de387c308"
+   ],
+   "reports": [
+    {
+     "case": "261223-008516",
+     "reported": "2026-12-23T12:29:55Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-23T12:29:55Z",
+     "sig": "3ef8163fffb29c81"
+    }
+   ]
+  },
+  {
+   "id": "4485829945",
+   "url": "https://www.linkedin.com/jobs/view/4485829945/",
+   "title": "Senior Product Manager",
+   "company": "Ideals",
+   "location": "España",
+   "sector": "Desarrollo de software",
+   "first": "2026-12-23T12:29:12Z",
+   "last": "2026-12-23T12:29:12Z",
+   "count": 1,
+   "cases": [
+    "c2c1ee77530b131c"
+   ],
+   "reports": [
+    {
+     "case": "261223-008505",
+     "reported": "2026-12-23T12:29:12Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-23T12:29:12Z",
+     "sig": "418e0a5e4294d377"
+    }
+   ]
+  },
   {
    "id": "4504483048",
    "url": "https://www.linkedin.com/jobs/view/4504483048/",
@@ -5939,36 +6038,6 @@
      "messages": 1,
      "last_message": "2026-12-20T19:08:13Z",
      "sig": "a87d6449df545c96"
-    }
-   ],
-   "live": "active",
-   "live_since": "2026-12-20T19:10:01Z"
-  },
-  {
-   "id": "4497055972",
-   "url": "https://www.linkedin.com/jobs/view/4497055972/",
-   "title": "Senior Product Designer",
-   "company": "Finom",
-   "location": "España",
-   "sector": "Servicios financieros",
-   "first": "2026-12-20T19:07:22Z",
-   "last": "2026-12-20T19:07:22Z",
-   "count": 1,
-   "cases": [
-    "456b66e9cae3d299"
-   ],
-   "reports": [
-    {
-     "case": "261220-011937",
-     "reported": "2026-12-20T19:07:22Z",
-     "status": "recibida",
-     "decision": "",
-     "decided": "",
-     "appeal": "",
-     "appeal_result": "",
-     "messages": 1,
-     "last_message": "2026-12-20T19:07:22Z",
-     "sig": "a1f5d07221a225a0"
     }
    ],
    "live": "active",
