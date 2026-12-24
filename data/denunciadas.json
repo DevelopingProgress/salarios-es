@@ -1,7 +1,67 @@
 {
- "updated": "2026-12-24T09:09:59Z",
- "total": 439,
+ "updated": "2026-12-24T10:10:04Z",
+ "total": 441,
  "jobs": [
+  {
+   "id": "4504916267",
+   "url": "https://www.linkedin.com/jobs/view/4504916267/",
+   "title": "Retocador/a fotográfico",
+   "company": "SKLUM",
+   "location": "Gandia/Gandía",
+   "sector": "Comercio al por menor",
+   "first": "2026-12-24T09:55:00Z",
+   "last": "2026-12-24T09:55:00Z",
+   "count": 1,
+   "cases": [
+    "1b0b118c601f58a8"
+   ],
+   "reports": [
+    {
+     "case": "261224-003978",
+     "reported": "2026-12-24T09:55:00Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-24T09:55:00Z",
+     "sig": "6c157a6ce2107438"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-24T10:10:03Z"
+  },
+  {
+   "id": "4500867814",
+   "url": "https://www.linkedin.com/jobs/view/4500867814/",
+   "title": "Fotógrafo/a y Creador/a de Contenido",
+   "company": "Alfa New Talent",
+   "location": "Valencia y alrededores",
+   "sector": "Fotografía, Bienes inmuebles y Servicios de marketing",
+   "first": "2026-12-24T09:53:51Z",
+   "last": "2026-12-24T09:53:51Z",
+   "count": 1,
+   "cases": [
+    "1548d10469f96e7b"
+   ],
+   "reports": [
+    {
+     "case": "261224-003957",
+     "reported": "2026-12-24T09:53:51Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-24T09:53:51Z",
+     "sig": "d99e721eb8e03ee0"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-24T10:10:03Z"
+  },
   {
    "id": "4503800460",
    "url": "https://www.linkedin.com/jobs/view/4503800460/",
@@ -569,7 +629,9 @@
      "last_message": "2026-12-23T12:29:55Z",
      "sig": "3ef8163fffb29c81"
     }
-   ]
+   ],
+   "live": "active",
+   "live_since": "2026-12-24T10:10:04Z"
   },
   {
    "id": "4485829945",
