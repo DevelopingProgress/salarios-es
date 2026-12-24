@@ -1,7 +1,37 @@
 {
- "updated": "2026-12-24T13:39:58Z",
- "total": 441,
+ "updated": "2026-12-24T14:39:59Z",
+ "total": 442,
  "jobs": [
+  {
+   "id": "4503820908",
+   "url": "https://www.linkedin.com/jobs/view/4503820908/",
+   "title": "Senior Account Manager - Eventos y experiencias de marca",
+   "company": "SOMOS Experiences | BCorp™",
+   "location": "Madrid",
+   "sector": "Servicios de eventos",
+   "first": "2026-12-24T14:24:46Z",
+   "last": "2026-12-24T14:24:46Z",
+   "count": 1,
+   "cases": [
+    "501f5d2c0919f2b7"
+   ],
+   "reports": [
+    {
+     "case": "261224-008915",
+     "reported": "2026-12-24T14:24:46Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-24T14:24:46Z",
+     "sig": "97e44fa74f049300"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-24T14:39:58Z"
+  },
   {
    "id": "4504916267",
    "url": "https://www.linkedin.com/jobs/view/4504916267/",
