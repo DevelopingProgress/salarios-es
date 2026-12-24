@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T14:39:59Z",
+ "updated": "2026-12-24T15:39:58Z",
  "total": 442,
  "jobs": [
   {
@@ -7042,8 +7042,8 @@
      "sig": "fda0b539e1fac32c"
     }
    ],
-   "live": "active",
-   "live_since": "2026-12-20T15:10:05Z"
+   "live": "closed",
+   "live_since": "2026-12-24T15:39:57Z"
   },
   {
    "id": "4492621000",
