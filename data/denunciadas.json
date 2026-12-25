@@ -1,7 +1,267 @@
 {
- "updated": "2026-12-25T17:10:02Z",
- "total": 447,
+ "updated": "2026-12-25T17:40:07Z",
+ "total": 456,
  "jobs": [
+  {
+   "id": "4494546862",
+   "url": "https://www.linkedin.com/jobs/view/4494546862/",
+   "title": "Senior Full Stack Engineer",
+   "company": "Smadex",
+   "location": "Barcelona",
+   "sector": "Servicios inalámbricos, Telecomunicaciones y Fabricación de equipos de comunicaciones",
+   "first": "2026-12-25T17:39:27Z",
+   "last": "2026-12-25T17:39:27Z",
+   "count": 1,
+   "cases": [
+    "d2a8f98b0182cc33"
+   ],
+   "reports": [
+    {
+     "case": "261225-008825",
+     "reported": "2026-12-25T17:39:27Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-25T17:39:27Z",
+     "sig": "02a418aae3a68e65"
+    }
+   ]
+  },
+  {
+   "id": "4413534565",
+   "url": "https://www.linkedin.com/jobs/view/4413534565/",
+   "title": "Backend Engineer",
+   "company": "Marfeel",
+   "location": "Barcelona y alrededores",
+   "sector": "Desarrollo de software",
+   "first": "2026-12-25T17:37:21Z",
+   "last": "2026-12-25T17:37:21Z",
+   "count": 1,
+   "cases": [
+    "91d7c7c1be1bb44f"
+   ],
+   "reports": [
+    {
+     "case": "261225-008791",
+     "reported": "2026-12-25T17:37:21Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-25T17:37:21Z",
+     "sig": "f98be25fdd20d491"
+    }
+   ]
+  },
+  {
+   "id": "4494936320",
+   "url": "https://www.linkedin.com/jobs/view/4494936320/",
+   "title": "Senior Software Engineer",
+   "company": "Monzo",
+   "location": "Barcelona",
+   "sector": "Servicios financieros",
+   "first": "2026-12-25T17:34:34Z",
+   "last": "2026-12-25T17:34:34Z",
+   "count": 1,
+   "cases": [
+    "418c7f1082f40426"
+   ],
+   "reports": [
+    {
+     "case": "261225-008757",
+     "reported": "2026-12-25T17:34:34Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-25T17:34:34Z",
+     "sig": "add4dc7d6759ffc7"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-25T17:40:07Z"
+  },
+  {
+   "id": "4502718565",
+   "url": "https://www.linkedin.com/jobs/view/4502718565/",
+   "title": "PM y Arquitecto Soluciones GIS Senior.",
+   "company": "Veolia | España",
+   "location": "Barcelona",
+   "sector": "Servicios medioambientales",
+   "first": "2026-12-25T17:32:37Z",
+   "last": "2026-12-25T17:32:37Z",
+   "count": 1,
+   "cases": [
+    "b4cb07085895f0eb"
+   ],
+   "reports": [
+    {
+     "case": "261225-008723",
+     "reported": "2026-12-25T17:32:37Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-25T17:32:37Z",
+     "sig": "83bd9650f04ce060"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-25T17:40:07Z"
+  },
+  {
+   "id": "4505243445",
+   "url": "https://www.linkedin.com/jobs/view/4505243445/",
+   "title": "DevOps Engineer | Financial Markets",
+   "company": "Joppy",
+   "location": "Madrid y alrededores",
+   "sector": "Tecnología, información y medios de comunicación, Desarrollo de software y Desarrollo de software personalizado de sistemas de TI",
+   "first": "2026-12-25T17:14:45Z",
+   "last": "2026-12-25T17:14:45Z",
+   "count": 1,
+   "cases": [
+    "2afd80cc2b911a07"
+   ],
+   "reports": [
+    {
+     "case": "261225-008460",
+     "reported": "2026-12-25T17:14:45Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-25T17:14:45Z",
+     "sig": "f568c2b05c72ac3c"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-25T17:40:07Z"
+  },
+  {
+   "id": "4488210346",
+   "url": "https://www.linkedin.com/jobs/view/4488210346/",
+   "title": "Arquitecto Observabilidad",
+   "company": "Deloitte",
+   "location": "Madrid",
+   "sector": "Consultoría y servicios a empresas",
+   "first": "2026-12-25T17:14:08Z",
+   "last": "2026-12-25T17:14:08Z",
+   "count": 1,
+   "cases": [
+    "957a3005c94f09e6"
+   ],
+   "reports": [
+    {
+     "case": "261225-008445",
+     "reported": "2026-12-25T17:14:08Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-25T17:14:08Z",
+     "sig": "683615ab9dacbc16"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-25T17:40:07Z"
+  },
+  {
+   "id": "4506198309",
+   "url": "https://www.linkedin.com/jobs/view/4506198309/",
+   "title": "Software Engineer, ML",
+   "company": "Fundamental",
+   "location": "Barcelona y alrededores",
+   "sector": "Tecnología, información e internet",
+   "first": "2026-12-25T17:13:29Z",
+   "last": "2026-12-25T17:13:29Z",
+   "count": 1,
+   "cases": [
+    "455d39d60aac2848"
+   ],
+   "reports": [
+    {
+     "case": "261225-008438",
+     "reported": "2026-12-25T17:13:29Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-25T17:13:29Z",
+     "sig": "cbd81647884f2164"
+    }
+   ]
+  },
+  {
+   "id": "4483873784",
+   "url": "https://www.linkedin.com/jobs/view/4483873784/",
+   "title": "Senior DevOps Engineer",
+   "company": "Gaming Innovation Group",
+   "location": "Madrid",
+   "sector": "Casinos y centros de apuestas",
+   "first": "2026-12-25T17:12:45Z",
+   "last": "2026-12-25T17:12:45Z",
+   "count": 1,
+   "cases": [
+    "8c858d9ee10c5a7d"
+   ],
+   "reports": [
+    {
+     "case": "261225-008426",
+     "reported": "2026-12-25T17:12:45Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-25T17:12:45Z",
+     "sig": "caeb747c32e43ec2"
+    }
+   ]
+  },
+  {
+   "id": "4497322498",
+   "url": "https://www.linkedin.com/jobs/view/4497322498/",
+   "title": "Join MEDvidi Engineering Talent Pool",
+   "company": "MEDvidi",
+   "location": "Madrid",
+   "sector": "Hospitales y atención sanitaria",
+   "first": "2026-12-25T17:10:03Z",
+   "last": "2026-12-25T17:10:03Z",
+   "count": 1,
+   "cases": [
+    "4523c6b90d1a41ae"
+   ],
+   "reports": [
+    {
+     "case": "261225-008388",
+     "reported": "2026-12-25T17:10:03Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-25T17:10:03Z",
+     "sig": "4246a9f263a4766d"
+    }
+   ]
+  },
   {
    "id": "4482122964",
    "url": "https://www.linkedin.com/jobs/view/4482122964/",
