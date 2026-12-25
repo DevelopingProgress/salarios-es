@@ -1,7 +1,63 @@
 {
- "updated": "2026-12-25T11:40:00Z",
+ "updated": "2026-12-25T12:09:58Z",
  "total": 442,
  "jobs": [
+  {
+   "id": "4497055972",
+   "url": "https://www.linkedin.com/jobs/view/4497055972/",
+   "title": "Senior Product Designer",
+   "company": "Finom",
+   "location": "España",
+   "sector": "Servicios financieros",
+   "first": "2026-12-20T19:07:22Z",
+   "last": "2026-12-25T11:53:08Z",
+   "count": 3,
+   "cases": [
+    "456b66e9cae3d299",
+    "b7248d8840981c7e",
+    "c7a6fe0296cd2bee"
+   ],
+   "reports": [
+    {
+     "case": "261220-011937",
+     "reported": "2026-12-20T19:07:22Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-20T19:07:22Z",
+     "sig": "a1f5d07221a225a0"
+    },
+    {
+     "case": "261223-008535",
+     "reported": "2026-12-23T12:30:47Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-23T12:30:47Z",
+     "sig": "9ce9d0700fa099dd"
+    },
+    {
+     "case": "261225-004342",
+     "reported": "2026-12-25T11:53:08Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-25T11:53:08Z",
+     "sig": "257221537b926306"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-20T19:10:01Z"
+  },
   {
    "id": "4503820908",
    "url": "https://www.linkedin.com/jobs/view/4503820908/",
@@ -595,49 +651,6 @@
    ],
    "live": "active",
    "live_since": "2026-12-23T16:10:02Z"
-  },
-  {
-   "id": "4497055972",
-   "url": "https://www.linkedin.com/jobs/view/4497055972/",
-   "title": "Senior Product Designer",
-   "company": "Finom",
-   "location": "España",
-   "sector": "Servicios financieros",
-   "first": "2026-12-20T19:07:22Z",
-   "last": "2026-12-23T12:30:47Z",
-   "count": 2,
-   "cases": [
-    "456b66e9cae3d299",
-    "b7248d8840981c7e"
-   ],
-   "reports": [
-    {
-     "case": "261220-011937",
-     "reported": "2026-12-20T19:07:22Z",
-     "status": "recibida",
-     "decision": "",
-     "decided": "",
-     "appeal": "",
-     "appeal_result": "",
-     "messages": 1,
-     "last_message": "2026-12-20T19:07:22Z",
-     "sig": "a1f5d07221a225a0"
-    },
-    {
-     "case": "261223-008535",
-     "reported": "2026-12-23T12:30:47Z",
-     "status": "recibida",
-     "decision": "",
-     "decided": "",
-     "appeal": "",
-     "appeal_result": "",
-     "messages": 1,
-     "last_message": "2026-12-23T12:30:47Z",
-     "sig": "9ce9d0700fa099dd"
-    }
-   ],
-   "live": "active",
-   "live_since": "2026-12-20T19:10:01Z"
   },
   {
    "id": "4489549756",
