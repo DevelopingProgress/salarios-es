@@ -1,7 +1,157 @@
 {
- "updated": "2026-12-25T13:40:06Z",
- "total": 442,
+ "updated": "2026-12-25T17:10:02Z",
+ "total": 447,
  "jobs": [
+  {
+   "id": "4482122964",
+   "url": "https://www.linkedin.com/jobs/view/4482122964/",
+   "title": "Site Reliability Engineer (f/m/d)",
+   "company": "Axpo Group",
+   "location": "Madrid",
+   "sector": "Servicios públicos",
+   "first": "2026-12-25T17:09:15Z",
+   "last": "2026-12-25T17:09:15Z",
+   "count": 1,
+   "cases": [
+    "e0834509b0b3cfe8"
+   ],
+   "reports": [
+    {
+     "case": "261225-008376",
+     "reported": "2026-12-25T17:09:15Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-25T17:09:15Z",
+     "sig": "8a644f4cf43e0a0e"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-25T17:10:01Z"
+  },
+  {
+   "id": "4504229531",
+   "url": "https://www.linkedin.com/jobs/view/4504229531/",
+   "title": "DevOps + AWS + inglés",
+   "company": "Aubay Spain",
+   "location": "Barcelona",
+   "sector": "Servicios y consultoría de TI",
+   "first": "2026-12-25T17:08:17Z",
+   "last": "2026-12-25T17:08:17Z",
+   "count": 1,
+   "cases": [
+    "4dc339235eda6f69"
+   ],
+   "reports": [
+    {
+     "case": "261225-008361",
+     "reported": "2026-12-25T17:08:17Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-25T17:08:17Z",
+     "sig": "9d2a03525d9e9730"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-25T17:10:02Z"
+  },
+  {
+   "id": "4506326456",
+   "url": "https://www.linkedin.com/jobs/view/4506326456/",
+   "title": "MLOps Engineer",
+   "company": "GamblingCareers.com",
+   "location": "Barcelona",
+   "sector": "Casinos y centros de apuestas",
+   "first": "2026-12-25T17:07:29Z",
+   "last": "2026-12-25T17:07:29Z",
+   "count": 1,
+   "cases": [
+    "72480e95e8a41ff1"
+   ],
+   "reports": [
+    {
+     "case": "261225-008349",
+     "reported": "2026-12-25T17:07:29Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-25T17:07:29Z",
+     "sig": "99f37d5fd4c0db68"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-25T17:10:02Z"
+  },
+  {
+   "id": "4489298074",
+   "url": "https://www.linkedin.com/jobs/view/4489298074/",
+   "title": "Senior Cloud Platform Engineer (Kubernetes, Terraform & GitOps)",
+   "company": "Giesecke+Devrient",
+   "location": "El Prat de Llobregat",
+   "sector": "Servicios y consultoría de TI",
+   "first": "2026-12-25T17:05:49Z",
+   "last": "2026-12-25T17:05:49Z",
+   "count": 1,
+   "cases": [
+    "ced5ae80d49a84a0"
+   ],
+   "reports": [
+    {
+     "case": "261225-008329",
+     "reported": "2026-12-25T17:05:49Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-25T17:05:49Z",
+     "sig": "62b54d5150c46d1e"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-25T17:10:02Z"
+  },
+  {
+   "id": "4454241873",
+   "url": "https://www.linkedin.com/jobs/view/4454241873/",
+   "title": "Senior MLOps Engineer - Edge",
+   "company": "Hudl",
+   "location": "España",
+   "sector": "Desarrollo de software",
+   "first": "2026-12-25T17:04:45Z",
+   "last": "2026-12-25T17:04:45Z",
+   "count": 1,
+   "cases": [
+    "d5beac8a46486184"
+   ],
+   "reports": [
+    {
+     "case": "261225-008319",
+     "reported": "2026-12-25T17:04:45Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-25T17:04:45Z",
+     "sig": "6e2e38b606678f68"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-25T17:10:02Z"
+  },
   {
    "id": "4497055972",
    "url": "https://www.linkedin.com/jobs/view/4497055972/",
