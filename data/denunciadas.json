@@ -1,7 +1,37 @@
 {
- "updated": "2026-12-25T18:10:01Z",
- "total": 456,
+ "updated": "2026-12-25T21:39:59Z",
+ "total": 457,
  "jobs": [
+  {
+   "id": "4500332266",
+   "url": "https://www.linkedin.com/jobs/view/4500332266/",
+   "title": "Asistente Ejecutiva/o",
+   "company": "BIP",
+   "location": "Madrid",
+   "sector": "Consultoría y servicios a empresas",
+   "first": "2026-12-25T21:11:45Z",
+   "last": "2026-12-25T21:11:45Z",
+   "count": 1,
+   "cases": [
+    "82f4fcbf4b61412b"
+   ],
+   "reports": [
+    {
+     "case": "261225-011400",
+     "reported": "2026-12-25T21:11:45Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-25T21:11:45Z",
+     "sig": "14f6df778401d0ce"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-25T21:39:58Z"
+  },
   {
    "id": "4494546862",
    "url": "https://www.linkedin.com/jobs/view/4494546862/",
@@ -2217,8 +2247,8 @@
      "sig": "d022f2396d833552"
     }
    ],
-   "live": "active",
-   "live_since": "2026-12-24T04:09:57Z"
+   "live": "closed",
+   "live_since": "2026-12-25T21:39:58Z"
   },
   {
    "id": "4503197134",
