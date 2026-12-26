@@ -1,7 +1,66 @@
 {
- "updated": "2026-12-26T12:39:59Z",
- "total": 478,
+ "updated": "2026-12-26T13:10:04Z",
+ "total": 480,
  "jobs": [
+  {
+   "id": "4487840242",
+   "url": "https://www.linkedin.com/jobs/view/4487840242/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-26T12:43:46Z",
+   "last": "2026-12-26T12:43:46Z",
+   "count": 1,
+   "cases": [
+    "ec0a416a525a9146"
+   ],
+   "reports": [
+    {
+     "case": "261226-004748",
+     "reported": "2026-12-26T12:43:46Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-26T12:43:46Z",
+     "sig": "d696aeacd0f3da95"
+    }
+   ],
+   "info_err": "view 429, guest 429",
+   "info_tries": 1,
+   "info_next": "2026-12-26T13:25:03Z"
+  },
+  {
+   "id": "4489742738",
+   "url": "https://www.linkedin.com/jobs/view/4489742738/",
+   "title": "Secretary",
+   "company": "Arup",
+   "location": "Madrid",
+   "sector": "Oficinas ejecutivas, Servicios de instalaciones y Arquitectura y planificación",
+   "first": "2026-12-26T12:42:02Z",
+   "last": "2026-12-26T12:42:02Z",
+   "count": 1,
+   "cases": [
+    "17691d63378c5136"
+   ],
+   "reports": [
+    {
+     "case": "261226-004728",
+     "reported": "2026-12-26T12:42:02Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-26T12:42:02Z",
+     "sig": "ccb0a61e71dc80a7"
+    }
+   ]
+  },
   {
    "id": "4471901164",
    "url": "https://www.linkedin.com/jobs/view/4471901164/",
