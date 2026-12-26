@@ -1,7 +1,327 @@
 {
- "updated": "2026-12-26T05:40:06Z",
- "total": 468,
+ "updated": "2026-12-26T09:40:05Z",
+ "total": 476,
  "jobs": [
+  {
+   "id": "4497191978",
+   "url": "https://www.linkedin.com/jobs/view/4497191978/",
+   "title": "Senior II Forward Deployed Engineer",
+   "company": "Preply",
+   "location": "Barcelona",
+   "sector": "Tecnología, información e internet",
+   "first": "2026-12-26T09:20:43Z",
+   "last": "2026-12-26T09:20:43Z",
+   "count": 1,
+   "cases": [
+    "4bea995eade68fb3"
+   ],
+   "reports": [
+    {
+     "case": "261226-002159",
+     "reported": "2026-12-26T09:20:43Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-26T09:20:43Z",
+     "sig": "b86e96c3f5135331"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-26T09:40:04Z"
+  },
+  {
+   "id": "4497541417",
+   "url": "https://www.linkedin.com/jobs/view/4497541417/",
+   "title": "Associate Principal AI Engineer",
+   "company": "AstraZeneca",
+   "location": "Barcelona",
+   "sector": "Fabricación de productos farmacéuticos",
+   "first": "2026-12-26T09:20:06Z",
+   "last": "2026-12-26T09:20:06Z",
+   "count": 1,
+   "cases": [
+    "806c07e4edc58594"
+   ],
+   "reports": [
+    {
+     "case": "261226-002154",
+     "reported": "2026-12-26T09:20:06Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-26T09:20:06Z",
+     "sig": "b55d16266b6218e9"
+    }
+   ]
+  },
+  {
+   "id": "4463563745",
+   "url": "https://www.linkedin.com/jobs/view/4463563745/",
+   "title": "Forward Deployed Engineer - Madrid (Spanish-speaking)",
+   "company": "OpenAI",
+   "location": "Madrid",
+   "sector": "Servicios de investigación",
+   "first": "2026-12-26T09:18:45Z",
+   "last": "2026-12-26T09:18:45Z",
+   "count": 1,
+   "cases": [
+    "b1567b8fbbff680a"
+   ],
+   "reports": [
+    {
+     "case": "261226-002142",
+     "reported": "2026-12-26T09:18:45Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-26T09:18:45Z",
+     "sig": "c2ffeeb18f9998df"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-26T09:40:05Z"
+  },
+  {
+   "id": "4504275502",
+   "url": "https://www.linkedin.com/jobs/view/4504275502/",
+   "title": "Arquitecto/a Cloud",
+   "company": "ALTEN",
+   "location": "Madrid",
+   "sector": "Servicios de ingeniería",
+   "first": "2026-12-26T09:18:00Z",
+   "last": "2026-12-26T09:18:00Z",
+   "count": 1,
+   "cases": [
+    "a3fa01c9906456f4"
+   ],
+   "reports": [
+    {
+     "case": "261226-002134",
+     "reported": "2026-12-26T09:18:00Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-26T09:18:00Z",
+     "sig": "53470bebddab1a76"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-26T09:40:05Z"
+  },
+  {
+   "id": "4505243445",
+   "url": "https://www.linkedin.com/jobs/view/4505243445/",
+   "title": "DevOps Engineer | Financial Markets",
+   "company": "Joppy",
+   "location": "Madrid y alrededores",
+   "sector": "Tecnología, información y medios de comunicación, Desarrollo de software y Desarrollo de software personalizado de sistemas de TI",
+   "first": "2026-12-25T17:14:45Z",
+   "last": "2026-12-26T09:17:22Z",
+   "count": 2,
+   "cases": [
+    "2afd80cc2b911a07",
+    "64044be38ef9f0e6"
+   ],
+   "reports": [
+    {
+     "case": "261225-008460",
+     "reported": "2026-12-25T17:14:45Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-25T17:14:45Z",
+     "sig": "f568c2b05c72ac3c"
+    },
+    {
+     "case": "261226-002130",
+     "reported": "2026-12-26T09:17:22Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-26T09:17:22Z",
+     "sig": "5d558c18694819ab"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-25T17:40:07Z"
+  },
+  {
+   "id": "4462204639",
+   "url": "https://www.linkedin.com/jobs/view/4462204639/",
+   "title": "Profesional Cloud - A Coruña, Vigo o Sevilla",
+   "company": "Deloitte",
+   "location": "Sevilla",
+   "sector": "Consultoría y servicios a empresas",
+   "first": "2026-12-26T09:16:42Z",
+   "last": "2026-12-26T09:16:42Z",
+   "count": 1,
+   "cases": [
+    "a347895859bb8d81"
+   ],
+   "reports": [
+    {
+     "case": "261226-002119",
+     "reported": "2026-12-26T09:16:42Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-26T09:16:42Z",
+     "sig": "31874021dc808568"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-26T09:40:05Z"
+  },
+  {
+   "id": "4398821333",
+   "url": "https://www.linkedin.com/jobs/view/4398821333/",
+   "title": "Senior Data & AI Architect / Technical Lead (Cloud & GenAI)",
+   "company": "Deloitte",
+   "location": "Madrid",
+   "sector": "Consultoría y servicios a empresas",
+   "first": "2026-12-26T09:16:04Z",
+   "last": "2026-12-26T09:16:04Z",
+   "count": 1,
+   "cases": [
+    "ba30fb48aa8841e9"
+   ],
+   "reports": [
+    {
+     "case": "261226-002107",
+     "reported": "2026-12-26T09:16:04Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-26T09:16:04Z",
+     "sig": "03017bc649542378"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-26T09:40:05Z"
+  },
+  {
+   "id": "4497322498",
+   "url": "https://www.linkedin.com/jobs/view/4497322498/",
+   "title": "Join MEDvidi Engineering Talent Pool",
+   "company": "MEDvidi",
+   "location": "Madrid",
+   "sector": "Hospitales y atención sanitaria",
+   "first": "2026-12-25T17:10:03Z",
+   "last": "2026-12-26T09:15:11Z",
+   "count": 2,
+   "cases": [
+    "4523c6b90d1a41ae",
+    "e64d805dfb5623ef"
+   ],
+   "reports": [
+    {
+     "case": "261225-008388",
+     "reported": "2026-12-25T17:10:03Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-25T17:10:03Z",
+     "sig": "4246a9f263a4766d"
+    },
+    {
+     "case": "261226-002096",
+     "reported": "2026-12-26T09:15:11Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-26T09:15:11Z",
+     "sig": "f5f1f7dbeaceb4c9"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-25T18:10:01Z"
+  },
+  {
+   "id": "4506377847",
+   "url": "https://www.linkedin.com/jobs/view/4506377847/",
+   "title": "IS Monitoring Framework Lead",
+   "company": "ABB",
+   "location": "Sant Quirze del Vallès",
+   "sector": "Fabricación de maquinaria de automatización",
+   "first": "2026-12-26T09:14:30Z",
+   "last": "2026-12-26T09:14:30Z",
+   "count": 1,
+   "cases": [
+    "2c8c21823e439b2d"
+   ],
+   "reports": [
+    {
+     "case": "261226-002086",
+     "reported": "2026-12-26T09:14:30Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-26T09:14:30Z",
+     "sig": "c14477c18b1bf146"
+    }
+   ]
+  },
+  {
+   "id": "4490381296",
+   "url": "https://www.linkedin.com/jobs/view/4490381296/",
+   "title": "DevOps Infrastructure Engineer",
+   "company": "Roche",
+   "location": "Madrid",
+   "sector": "Fabricación de productos farmacéuticos, Investigación biotecnológica y Fabricación de equipo médico",
+   "first": "2026-12-26T09:13:48Z",
+   "last": "2026-12-26T09:13:48Z",
+   "count": 1,
+   "cases": [
+    "689bcfbac490022a"
+   ],
+   "reports": [
+    {
+     "case": "261226-002079",
+     "reported": "2026-12-26T09:13:48Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-26T09:13:48Z",
+     "sig": "c4e935833511a51b"
+    }
+   ]
+  },
   {
    "id": "4498239040",
    "url": "https://www.linkedin.com/jobs/view/4498239040/",
@@ -473,36 +793,6 @@
    "live_since": "2026-12-25T17:40:07Z"
   },
   {
-   "id": "4505243445",
-   "url": "https://www.linkedin.com/jobs/view/4505243445/",
-   "title": "DevOps Engineer | Financial Markets",
-   "company": "Joppy",
-   "location": "Madrid y alrededores",
-   "sector": "Tecnología, información y medios de comunicación, Desarrollo de software y Desarrollo de software personalizado de sistemas de TI",
-   "first": "2026-12-25T17:14:45Z",
-   "last": "2026-12-25T17:14:45Z",
-   "count": 1,
-   "cases": [
-    "2afd80cc2b911a07"
-   ],
-   "reports": [
-    {
-     "case": "261225-008460",
-     "reported": "2026-12-25T17:14:45Z",
-     "status": "recibida",
-     "decision": "",
-     "decided": "",
-     "appeal": "",
-     "appeal_result": "",
-     "messages": 1,
-     "last_message": "2026-12-25T17:14:45Z",
-     "sig": "f568c2b05c72ac3c"
-    }
-   ],
-   "live": "active",
-   "live_since": "2026-12-25T17:40:07Z"
-  },
-  {
    "id": "4488210346",
    "url": "https://www.linkedin.com/jobs/view/4488210346/",
    "title": "Arquitecto Observabilidad",
@@ -587,36 +877,6 @@
      "sig": "caeb747c32e43ec2"
     }
    ]
-  },
-  {
-   "id": "4497322498",
-   "url": "https://www.linkedin.com/jobs/view/4497322498/",
-   "title": "Join MEDvidi Engineering Talent Pool",
-   "company": "MEDvidi",
-   "location": "Madrid",
-   "sector": "Hospitales y atención sanitaria",
-   "first": "2026-12-25T17:10:03Z",
-   "last": "2026-12-25T17:10:03Z",
-   "count": 1,
-   "cases": [
-    "4523c6b90d1a41ae"
-   ],
-   "reports": [
-    {
-     "case": "261225-008388",
-     "reported": "2026-12-25T17:10:03Z",
-     "status": "recibida",
-     "decision": "",
-     "decided": "",
-     "appeal": "",
-     "appeal_result": "",
-     "messages": 1,
-     "last_message": "2026-12-25T17:10:03Z",
-     "sig": "4246a9f263a4766d"
-    }
-   ],
-   "live": "active",
-   "live_since": "2026-12-25T18:10:01Z"
   },
   {
    "id": "4482122964",
