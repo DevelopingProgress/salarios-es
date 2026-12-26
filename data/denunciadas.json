@@ -1,7 +1,63 @@
 {
- "updated": "2026-12-26T10:10:10Z",
- "total": 476,
+ "updated": "2026-12-26T12:39:59Z",
+ "total": 478,
  "jobs": [
+  {
+   "id": "4471901164",
+   "url": "https://www.linkedin.com/jobs/view/4471901164/",
+   "title": "Spain Delivery Manager (Department Head)",
+   "company": "Xiaomi Technology",
+   "location": "Madrid",
+   "sector": "Comercio al por menor de electrodomésticos, equipos eléctricos y electrónicos",
+   "first": "2026-12-26T12:37:09Z",
+   "last": "2026-12-26T12:37:09Z",
+   "count": 1,
+   "cases": [
+    "b4e7738d35674061"
+   ],
+   "reports": [
+    {
+     "case": "261226-004669",
+     "reported": "2026-12-26T12:37:09Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-26T12:37:09Z",
+     "sig": "6313f570bf631d53"
+    }
+   ]
+  },
+  {
+   "id": "4506388768",
+   "url": "https://www.linkedin.com/jobs/view/4506388768/",
+   "title": "Recepcionista",
+   "company": "INSCOR: Institut de Salut Cardiovascular i Rehabilitació Cardíaca",
+   "location": "Barcelona",
+   "sector": "Médicos",
+   "first": "2026-12-26T12:18:36Z",
+   "last": "2026-12-26T12:18:36Z",
+   "count": 1,
+   "cases": [
+    "aba5afc29b4f93e9"
+   ],
+   "reports": [
+    {
+     "case": "261226-004443",
+     "reported": "2026-12-26T12:18:36Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-26T12:18:36Z",
+     "sig": "677859d9a4c36f9a"
+    }
+   ]
+  },
   {
    "id": "4497191978",
    "url": "https://www.linkedin.com/jobs/view/4497191978/",
