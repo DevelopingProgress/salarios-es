@@ -1,7 +1,37 @@
 {
- "updated": "2026-12-25T21:39:59Z",
- "total": 457,
+ "updated": "2026-12-26T00:09:58Z",
+ "total": 458,
  "jobs": [
+  {
+   "id": "4506195798",
+   "url": "https://www.linkedin.com/jobs/view/4506195798/",
+   "title": "Growth Marketing & MarTech Lead",
+   "company": "Santander",
+   "location": "Boadilla del Monte",
+   "sector": "Servicios financieros",
+   "first": "2026-12-25T23:48:29Z",
+   "last": "2026-12-25T23:48:29Z",
+   "count": 1,
+   "cases": [
+    "f7d555b1b0a7c874"
+   ],
+   "reports": [
+    {
+     "case": "261225-012784",
+     "reported": "2026-12-25T23:48:29Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-25T23:48:29Z",
+     "sig": "588d9946c2745a83"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-26T00:09:57Z"
+  },
   {
    "id": "4500332266",
    "url": "https://www.linkedin.com/jobs/view/4500332266/",
