@@ -1,7 +1,125 @@
 {
- "updated": "2026-12-26T04:40:02Z",
- "total": 463,
+ "updated": "2026-12-26T05:10:04Z",
+ "total": 467,
  "jobs": [
+  {
+   "id": "4496346365",
+   "url": "https://www.linkedin.com/jobs/view/4496346365/",
+   "title": "Especialista en Apoyo Administrativo Departamento Técnico",
+   "company": "Eurolab Testing & Research, S.L.",
+   "location": "Hospitalet de Llobregat",
+   "sector": "Servicios de investigación",
+   "first": "2026-12-26T04:52:18Z",
+   "last": "2026-12-26T04:52:18Z",
+   "count": 1,
+   "cases": [
+    "61a08d3a9f141581"
+   ],
+   "reports": [
+    {
+     "case": "261225-015027",
+     "reported": "2026-12-26T04:52:18Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-26T04:52:18Z",
+     "sig": "673b672cd66cf62f"
+    }
+   ]
+  },
+  {
+   "id": "4470304752",
+   "url": "https://www.linkedin.com/jobs/view/4470304752/",
+   "title": "Engagement Operations Specialist",
+   "company": "Preply",
+   "location": "Barcelona",
+   "sector": "Tecnología, información e internet",
+   "first": "2026-12-26T04:44:18Z",
+   "last": "2026-12-26T04:44:18Z",
+   "count": 1,
+   "cases": [
+    "b56e4883a4969ef4"
+   ],
+   "reports": [
+    {
+     "case": "261225-014942",
+     "reported": "2026-12-26T04:44:18Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-26T04:44:18Z",
+     "sig": "dff29ec0c46370b2"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-26T05:10:02Z"
+  },
+  {
+   "id": "4505698984",
+   "url": "https://www.linkedin.com/jobs/view/4505698984/",
+   "title": "Store Manager JOSE LUIS Joyerías",
+   "company": "JOSE LUIS Joyerías",
+   "location": "Barcelona",
+   "sector": "Comercio al por menor de artículos de lujo y joyería y Comercio al por menor",
+   "first": "2026-12-26T04:43:10Z",
+   "last": "2026-12-26T04:43:10Z",
+   "count": 1,
+   "cases": [
+    "2cd4d749c8b4a69b"
+   ],
+   "reports": [
+    {
+     "case": "261225-014932",
+     "reported": "2026-12-26T04:43:10Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-26T04:43:10Z",
+     "sig": "2c1be1c0ae63ec6a"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-26T05:10:02Z"
+  },
+  {
+   "id": "4502634934",
+   "url": "https://www.linkedin.com/jobs/view/4502634934/",
+   "title": "Administrativo/a BackOffice-Departamento de Gas Natural",
+   "company": "Factor Energia",
+   "location": "Barcelona",
+   "sector": "Servicios para energías renovables",
+   "first": "2026-12-26T04:42:06Z",
+   "last": "2026-12-26T04:42:06Z",
+   "count": 1,
+   "cases": [
+    "3153a88b947b70d9"
+   ],
+   "reports": [
+    {
+     "case": "261225-014924",
+     "reported": "2026-12-26T04:42:06Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-26T04:42:06Z",
+     "sig": "f214265541551c7f"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-26T05:10:02Z"
+  },
   {
    "id": "4505408961",
    "url": "https://www.linkedin.com/jobs/view/4505408961/",
