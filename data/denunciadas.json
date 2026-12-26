@@ -1,7 +1,37 @@
 {
- "updated": "2026-12-26T05:10:04Z",
- "total": 467,
+ "updated": "2026-12-26T05:40:06Z",
+ "total": 468,
  "jobs": [
+  {
+   "id": "4498239040",
+   "url": "https://www.linkedin.com/jobs/view/4498239040/",
+   "title": "HOST / HOSTESS 30H DE RECEPCIÓN - BARCELONA",
+   "company": "Big Mamma Group",
+   "location": "Barcelona",
+   "sector": "Restauración",
+   "first": "2026-12-26T05:32:45Z",
+   "last": "2026-12-26T05:32:45Z",
+   "count": 1,
+   "cases": [
+    "f4ac2d999ea5f48a"
+   ],
+   "reports": [
+    {
+     "case": "261225-015389",
+     "reported": "2026-12-26T05:32:45Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-26T05:32:45Z",
+     "sig": "ada358972c0fe40d"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-26T05:40:05Z"
+  },
   {
    "id": "4496346365",
    "url": "https://www.linkedin.com/jobs/view/4496346365/",
