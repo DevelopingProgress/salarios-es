@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-26T14:40:00Z",
- "total": 480,
+ "updated": "2026-12-26T15:09:59Z",
+ "total": 481,
  "jobs": [
+  {
+   "id": "4502997623",
+   "url": "https://www.linkedin.com/jobs/view/4502997623/",
+   "title": "Ingeniero de stress",
+   "company": "Grupo INVOIN",
+   "location": "Getafe",
+   "sector": "Servicios y consultoría de TI",
+   "first": "2026-12-26T14:48:26Z",
+   "last": "2026-12-26T14:48:26Z",
+   "count": 1,
+   "cases": [
+    "4da876b5f6cea906"
+   ],
+   "reports": [
+    {
+     "case": "261226-006522",
+     "reported": "2026-12-26T14:48:26Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-26T14:48:26Z",
+     "sig": "de728d0034c7d1a2"
+    }
+   ]
+  },
   {
    "id": "4487840242",
    "url": "https://www.linkedin.com/jobs/view/4487840242/",
