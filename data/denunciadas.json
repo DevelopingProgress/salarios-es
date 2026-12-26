@@ -1,7 +1,153 @@
 {
- "updated": "2026-12-26T01:09:58Z",
- "total": 458,
+ "updated": "2026-12-26T04:40:02Z",
+ "total": 463,
  "jobs": [
+  {
+   "id": "4505408961",
+   "url": "https://www.linkedin.com/jobs/view/4505408961/",
+   "title": "Consultant Barcelona",
+   "company": "Robert Walters",
+   "location": "Barcelona",
+   "sector": "Servicios de recursos humanos",
+   "first": "2026-12-26T04:39:04Z",
+   "last": "2026-12-26T04:39:04Z",
+   "count": 1,
+   "cases": [
+    "33433e835d83ae10"
+   ],
+   "reports": [
+    {
+     "case": "261225-014900",
+     "reported": "2026-12-26T04:39:04Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-26T04:39:04Z",
+     "sig": "878b9c4a7f425022"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-26T04:40:01Z"
+  },
+  {
+   "id": "4503585738",
+   "url": "https://www.linkedin.com/jobs/view/4503585738/",
+   "title": "Administrativo/a Small Jobs (Barcelona)",
+   "company": "Securitas Seguridad España",
+   "location": "Cornellà de Llobregat",
+   "sector": "Seguridad e investigación",
+   "first": "2026-12-26T04:38:27Z",
+   "last": "2026-12-26T04:38:27Z",
+   "count": 1,
+   "cases": [
+    "5a4bdb53c9998e1a"
+   ],
+   "reports": [
+    {
+     "case": "261225-014896",
+     "reported": "2026-12-26T04:38:27Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-26T04:38:27Z",
+     "sig": "032ffc06ffcbbd61"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-26T04:40:01Z"
+  },
+  {
+   "id": "4503884851",
+   "url": "https://www.linkedin.com/jobs/view/4503884851/",
+   "title": "Customer Experience & Operations Specialist",
+   "company": "Nuclio Talent",
+   "location": "Barcelona",
+   "sector": "Recursos humanos",
+   "first": "2026-12-26T04:37:18Z",
+   "last": "2026-12-26T04:37:18Z",
+   "count": 1,
+   "cases": [
+    "d2185c894aa1c081"
+   ],
+   "reports": [
+    {
+     "case": "261225-014880",
+     "reported": "2026-12-26T04:37:18Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-26T04:37:18Z",
+     "sig": "87f384eaef5c5ebd"
+    }
+   ]
+  },
+  {
+   "id": "4504979642",
+   "url": "https://www.linkedin.com/jobs/view/4504979642/",
+   "title": "Especialista de Atención al Cliente",
+   "company": "proarcai",
+   "location": "Hospitalet de Llobregat",
+   "sector": "Fabricación de productos químicos, Fabricación de productos químicos básicos y Comercio al por mayor de químicos y productos derivados",
+   "first": "2026-12-26T04:36:38Z",
+   "last": "2026-12-26T04:36:38Z",
+   "count": 1,
+   "cases": [
+    "24237a837e7c205a"
+   ],
+   "reports": [
+    {
+     "case": "261225-014874",
+     "reported": "2026-12-26T04:36:38Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-26T04:36:38Z",
+     "sig": "c976909affd44608"
+    }
+   ]
+  },
+  {
+   "id": "4505254875",
+   "url": "https://www.linkedin.com/jobs/view/4505254875/",
+   "title": "Guest Experience Supervisor - Hotel Arts Barcelona",
+   "company": "Keen",
+   "location": "Barcelona",
+   "sector": "Hostelería",
+   "first": "2026-12-26T04:34:47Z",
+   "last": "2026-12-26T04:34:47Z",
+   "count": 1,
+   "cases": [
+    "71ecbea985470562"
+   ],
+   "reports": [
+    {
+     "case": "261225-014858",
+     "reported": "2026-12-26T04:34:47Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-26T04:34:47Z",
+     "sig": "22c91429cf5b0849"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-26T04:40:02Z"
+  },
   {
    "id": "4506195798",
    "url": "https://www.linkedin.com/jobs/view/4506195798/",
