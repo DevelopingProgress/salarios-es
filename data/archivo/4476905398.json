@@ -1,0 +1,26 @@
+{
+ "id": "4476905398",
+ "url": "https://www.linkedin.com/jobs/view/4476905398/",
+ "source": "linkedin",
+ "captured": "2026-12-27T14:39:57Z",
+ "case": "",
+ "title": "Desenvolupador/a Salesforce",
+ "company": "Grup Ametller Origen",
+ "location": "Barcelona",
+ "salary": "",
+ "criteria": [
+  {
+   "k": "Nivel de antigüedad",
+   "v": "No corresponde"
+  },
+  {
+   "k": "Tipo de empleo",
+   "v": "Jornada completa"
+  },
+  {
+   "k": "Sectores",
+   "v": "Servicios de alimentos y bebidas"
+  }
+ ],
+ "description": "Ametller Origen som una empresa en expansió del sector alimentari que gestiona de forma integral el procés de producció i comercialització dels seus productes. Cultivem, elaborem i seleccionem els nostres productes per garantir sabor i qualitat des de l'origen.\n\nEl nostre propòsit és promoure un estil de vida més saludable i sostenible, facilitant l’accés a una alimentació més nutritiva, plaent i neta, amb un ferm compromís amb la societat i el medi ambient.\n\nVols formar part del nostre equip i unir-te a nosaltres per fer arribar el nostre propòsit a la comunitat?\n\nVolem incorporar un/a Desenvolupador/a Salesforce que sigui el referent tècnic del nostre ecosistema Salesforce. T'encarregaries de dissenyar, desenvolupar i mantenir les integracions entre Marketing Cloud, Service Cloud, Commerce Cloud i Heroku, i de garantir que les dades de client flueixin de manera fiable, segura i escalable entre el web, l'app, l'e-commerce, la plataforma de fidelització i els nostres sistemes interns.\n\nQuè faràs?\n\n• Dissenyaràs i desenvoluparàs integracions entre els núvols de Salesforce (Marketing Cloud, Service Cloud, Commerce Cloud) i Heroku, així com amb plataformes externes (fidelització, OMS, analítica).\n• Desenvoluparàs a Marketing Cloud: journeys complexos, AMPscript, SSJS, SQL, CloudPages, Automation Studio i API REST/SOAP (API Events, Transactional Messaging, Data Extensions, Classes Apex).\n• Definiràs l'arquitectura de dades de client entre plataformes: model de contactes, sincronització, qualitat de la dada i compliment de l'RGPD.\n• Garantiràs la seguretat de la plataforma: autenticació OAuth, gestió d'usuaris i permisos, IP allowlisting i protecció de credencials.\n• Monitoritzaràs les integracions i els processos automàtics (errors, límits d'API, rendiment) i resoldràs incidències tècniques.\n• Donaràs suport tècnic a l'equip de CRM i a altres àrees (màrqueting, e-commerce, atenció al client), valorant la viabilitat de les seves peticions i proposant solucions.\n• Coordinaràs partners i proveïdors tècnics, revisant els seus desenvolupaments i vetllant per la qualitat del codi i la documentació.\n• Identificaràs millores en l'arquitectura, les integracions i els processos, i ajudaràs a professionalitzar les bones pràctiques tècniques de l'equip (nice to have).\n\nQuè busquem?\n\n• Formació en Enginyeria Informàtica, Telecomunicacions o similar.\n• Més de 2 anys d'experiència com a desenvolupador/a en l'ecosistema Salesforce.\n• Domini de Salesforce Marketing Cloud: AMPscript, SSJS, SQL, Journey Builder, Automation Studio i API.\n• Coneixement de tecnologies de desenvolupament (APEX, Visualforce, LWC, eines de migració, SOQL, serveis web).\n• Experiència en integracions entre núvols de Salesforce: Marketing Cloud Connect, Service Cloud, Commerce Cloud i Platform Events.\n• Coneixements de modelatge de dades, SQL avançat i eines d'anàlisi (BigQuery, Looker).\n• Es valoraran les certificacions de Salesforce: Marketing Cloud Developer, Platform Developer I/II, B2C Commerce Developer o Heroku Architect.\n• Persona autònoma, resolutiva i amb capacitat per explicar solucions tècniques a perfils de negoci.\n\nQuè t'oferim?\n\n• Incorporar-te a una empresa líder del sector, amb un model de negoci únic i diferenciat, en ple creixement i expansió.\n• Ser el referent tècnic de Salesforce en un ecosistema amb projectes de gran abast: nova app, programa de fidelització i integracions amb e-commerce.\n• Contracte indefinit.\n• Ubicació: oficina de Barcelona, amb 2 dies de teletreball\n\nVols formar part del nostre equip?"
+}

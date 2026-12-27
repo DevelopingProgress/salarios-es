@@ -1,0 +1,26 @@
+{
+ "id": "4497968177",
+ "url": "https://www.linkedin.com/jobs/view/4497968177/",
+ "source": "linkedin",
+ "captured": "2026-12-27T14:39:57Z",
+ "case": "",
+ "title": "Salesforce B2B Commerce Engineer (Backend / Full Stack)",
+ "company": "apeirum",
+ "location": "Barcelona",
+ "salary": "",
+ "criteria": [
+  {
+   "k": "Nivel de antigüedad",
+   "v": "Algo de responsabilidad"
+  },
+  {
+   "k": "Tipo de empleo",
+   "v": "Jornada completa"
+  },
+  {
+   "k": "Sectores",
+   "v": "Desarrollo de software"
+  }
+ ],
+ "description": "apeirum is recruiting on behalf of maxon for a Salesforce B2B Commerce Engineer in Barcelona. This is a permanent position employed directly by maxon; apeirum runs the selection process.\nmaxon is a global provider of world-class precision drive systems. Its drives are used wherever extreme precision and the highest quality standards matter – on Earth, and on Mars. maxon offers creative minds and passionate doers a global yet trusted environment, where people who question what is possible and challenge themselves can grow.\nAs Salesforce B2B Commerce Engineer you build, enhance and run maxon's Salesforce B2B Commerce solution – the digital channel through which industrial customers find, configure and order maxon products. The role owns commerce-domain implementation: Apex back-end logic, B2B Commerce and Experience Cloud configuration, and targeted full-stack extensions. You join a small Salesforce team in Barcelona and Switzerland alongside an Architect, a Frontend Engineer, a Sales Cloud Engineer and an Integration Engineer, work closely with an external development partner that drives AI-assisted engineering, and own your features from refinement to production. Hybrid in Barcelona (3 days office, 2 remote), with occasional travel to Switzerland for onboarding and workshops.\nTasks\n\n• Build and maintain B2B Commerce features: stores, buyer accounts and groups, entitlements, catalogs, products, price books, cart, checkout and order handover.\n\n• Develop Apex classes, asynchronous processing, platform events and reusable commerce services where standard B2B Commerce extension points are not enough.\n\n• Configure B2B Commerce and Experience Cloud (LWR storefronts) – standard first, custom code only where it pays off.\n\n• Build targeted Lightning Web Components and storefront extensions where standard components don't cover the business need.\n\n• Provide the Salesforce side of catalog, pricing, inventory, customer and order integrations (data model, APIs, events) together with a dedicated Integration Engineer.\n\n• Ship through Git, Salesforce DX and CI/CD, with automated tests for Apex, Flow and LWC and peer code reviews.\n\n• Troubleshoot production issues, find root causes and fix them for good.\n\n• Use AI coding assistants every day across implementation, refactoring, testing and documentation – and stay fully accountable for everything you deliver.\n\nRequirements – must have\n\n• Strong hands-on Apex development: SOQL, asynchronous processing, test classes and governor limits.\n\n• Practical experience with Salesforce B2B Commerce on Lightning or Experience Cloud (LWR).\n\n• Git, Salesforce DX and CI/CD.\n\n• Routine use of AI coding assistants in your daily engineering work.\n\n• A standard-first mindset: you use Salesforce standard capabilities before writing custom code.\n\n• Fluent English.\n\n• Based in Spain (Barcelona).\n\nNice to have\n\n• Salesforce certifications (B2B Commerce Developer, Platform Developer I/II, Experience Cloud Consultant).\n\n• Lightning Web Components, JavaScript, HTML and CSS.\n\n• Salesforce security and data model: sharing, permissions, CRUD/FLS.\n\n• Complex B2B pricing, availability, promotions or multi-currency, multi-language commerce.\n\n• Commerce/Connect APIs, Apex REST, Platform Events.\n\n• ERP, PIM or pricing integrations in a manufacturing environment.\n\n• Azure DevOps pipelines, Jest or TypeScript.\n\n• Experience in multi-site teams or with external implementation partners.\n\n• Spanish/Catalan or German.\n\nWhat maxon offers\n\n• A permanent employment contract directly with maxon, competitive compensation, and flexible working hours supporting work–life balance.\n\n• End-to-end ownership of commerce features in a small team where your work goes straight to production.\n\n• A dynamic and friendly workplace in maxon's Barcelona tech hub, combining startup energy with the stability of a Swiss industrial leader.\n\n• International collaboration with teams in Switzerland and an external development partner.\n\n• Continuous learning and growth through the maxon academy and professional development programs.\n\n• Additional benefits such as Club Natació de Barcelona membership and the Cobee program.\n\nInterested? Apply with your CV. apeirum reviews every application personally and will get back to you; shortlisted candidates then interview with the maxon team, and the offer and contract come from maxon."
+}
