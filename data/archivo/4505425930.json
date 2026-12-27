@@ -1,0 +1,25 @@
+{
+ "id": "4505425930",
+ "url": "https://www.linkedin.com/jobs/view/4505425930/",
+ "source": "denunciante",
+ "captured": "2026-12-27T20:47:16Z",
+ "case": "261227-013034",
+ "title": "MLOps Engineer",
+ "company": "European Tech Recruit",
+ "location": "Zaragoza",
+ "salary": "",
+ "criteria": [],
+ "description": "MLOps Engineer (Mid/Senior) - LLM Inference / vLLM / Kubernetes - Zaragoza, Spain\n\nA leading European deep-tech company is on a mission to make AI faster and cheaper to run, and we're hiring an MLOps Engineer to help make it happen in Zaragoza!\n\nWhy this role?\n\nYou'll bridge systems programming and machine learning, taking large language models from research to fast, cost-efficient production. This is a hybrid role, open at Mid-level (strong hands-on delivery) or Senior (end-to-end ownership and architecture decisions).\n\nWhat you'll do\n\nBuild and scale distributed training pipelines using NVIDIA NeMo, Nemotron and Megatron-Bridge\nDeploy and tune LLM serving with vLLM, TensorRT-LLM or SGLang to boost throughput and cut latency\nOrchestrate workloads across cloud and on-prem clusters with Slurm, Flyte, Ray or SkyPilot\nMake training runs reproducible and ease the path to production with MLflow or similar\nProfile performance across the stack, from CUDA kernels to Python orchestration\nKeep GPU costs under control through smart scaling and resource packing\nHelp shape the technical roadmap, review code and mentor other engineers\n\nWhat you'll bring\n\nInference optimisation experience\nProduction LLM serving with vLLM, TensorRT-LLM or SGLang, including real tuning for throughput, latency or cost\nTraining or fine-tuning across multiple GPUs, using any framework\nExperience running GPU workloads on Kubernetes or Slurm\n\nGreat to have\n\nStrong PyTorch, Python and NVIDIA stack (CUDA, NCCL, Triton) skills\nNeMo or Megatron, Ray or SkyPilot\nCustom Triton kernels, C++ or Rust\nInfiniBand or RoCE, and H100, H200 or B200 hardware\nModel compression (sparsity, distillation or quantisation)\nOpen-source contributions or ML observability tools (Prometheus, Grafana, Jaeger)\nSpanish language skills (not required)\n\nInterested? Apply directly through LinkedIn, or send your CV to george@eu-recruit.com\n\nBy applying to this role you understand that we may collect your personal data and store and process it on our systems. For more information please see our Privacy Notice https://eu-recruit.com/wp-content/uploads/2024/07/European-Tech-Recruit-Privacy-Notice-2024.pdf",
+ "screenshot": {
+  "sha256": "38d5beca28555140d6dc9267cead8cb716de25ca31a1d6c4035590ecc99fbc11",
+  "sha256_match": true,
+  "bytes": 901257,
+  "width": 804,
+  "height": 7326,
+  "received": "2026-12-27T20:47:16Z",
+  "captured_client": "2026-12-27T20:46:54.760Z",
+  "text_sha256": "fea88827f9152049260366595254d61a5934673a4de88a43376092ef4980924d",
+  "case": "261227-013034",
+  "file": "4505425930.jpg"
+ }
+}

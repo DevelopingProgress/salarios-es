@@ -1,0 +1,25 @@
+{
+ "id": "4505410216",
+ "url": "https://www.linkedin.com/jobs/view/4505410216/",
+ "source": "denunciante",
+ "captured": "2026-12-27T21:01:56Z",
+ "case": "261227-013295",
+ "title": "MLOps Engineer (Mid/Senior) - LLM Training & Inference / NVIDIA NeMo / vLLM / Kubernetes",
+ "company": "European Tech Recruit",
+ "location": "Zaragoza",
+ "salary": "",
+ "criteria": [],
+ "description": "MLOps Engineer (Mid/Senior) - LLM Training & Inference / NVIDIA NeMo / vLLM / Kubernetes\n\nJoin a growing European technology company developing advanced AI models for real-world use. The organisation focuses on making large language models faster, leaner and more affordable to run, with engineering teams working across the full stack from GPU-level software to production deployment.\n\nThis mid-to-senior level role offers the opportunity to shape the technical direction of a team dedicated to model training and serving performance. The position combines distributed GPU training, high-volume LLM serving, cluster orchestration and low-level performance tuning.\n\nThe position is a full time permanent position based hybrid in Zaragoza, Spain, with a few days per week on-site.\n\nSalary is dependant on experience and includes base and bonus.\n\nRole Overview\n\nYou will take ownership of the platforms used to train and serve large language models, working where systems software meets machine learning.\n\nYour work will span the whole model lifecycle, from running large multi-GPU training jobs and tracking experiments through to releasing reliable, cost-conscious models into production and keeping them performing under heavy demand.\n\nKey Responsibilities\n\nDesign and run distributed training environments built on NVIDIA NeMo, Nemotron or Megatron-Bridge, improving GPU usage, checkpointing and automatic recovery for lengthy jobs.\nTake the lead on serving LLMs with vLLM, TensorRT-LLM or SGLang, using methods such as PagedAttention, continuous batching and AWQ/FP8 quantisation to raise throughput and cut token latency.\nSchedule and scale workloads across on-site clusters and multiple cloud platforms using tools such as SLURM, Flyte, Ray or SkyPilot.\nEstablish consistent practices for experiment tracking, model versioning and release using MLflow or an equivalent, so that results can be reproduced.\nTrace and resolve performance issues at every layer, including CUDA kernels, NCCL communication and Python orchestration code.\nKeep GPU spend under control through smart autoscaling and efficient workload placement.\nHelp set the technical roadmap, uphold code quality through reviews and support the development of less experienced engineers.\n\nRequired Experience\n\nAt least 3 years in MLOps, DevOps or software engineering, including 2 or more years working on infrastructure for LLMs.\nExpert knowledge of PyTorch and NVIDIA's software stack, including CUDA, NCCL and Triton.\nPractical experience of distributed training with NeMo or Megatron-Bridge, plus at least two of vLLM, TensorRT-LLM and SGLang for model serving.\nA background in cluster management with SLURM, Flyte, Ray or SkyPilot, and in experiment and model management with MLflow or similar.\nIn-depth Kubernetes knowledge, including operators such as KubeRay, MPI Operator or Run:ai.\nAdvanced Python skills and a working knowledge of C++ or Rust for performance-sensitive code.\nFamiliarity with InfiniBand or RoCE networking and recent NVIDIA data centre GPUs (H200/B200).\nPreferred: Open-source contributions to projects such as vLLM, SGLang, SkyPilot or NeMo.\nPreferred: A track record in model compression, including quantisation, distillation or sparsity.\nPreferred: Experience creating or tuning custom Triton kernels.\nPreferred: Strong knowledge of monitoring and tracing tools such as Prometheus, Grafana and Jaeger.\n\nBy applying to this role you understand that we may collect your personal data and store and process it on our systems. For more information please see our Privacy Notice (https://eu-recruit.com/wp-content/uploads/2025/01/European-Tech-Recruit-Privacy-Notice-2025.pdf)",
+ "screenshot": {
+  "sha256": "b012afead72ff732e7561ffef5e0bbcff68f74c0808a27dc5bd7970c1b176792",
+  "sha256_match": true,
+  "bytes": 1338389,
+  "width": 804,
+  "height": 8880,
+  "received": "2026-12-27T21:01:56Z",
+  "captured_client": "2026-12-27T21:01:41.945Z",
+  "text_sha256": "9962ebc7fc84d57ad479a15ba320cbc4f0b37eb6586399e5da3a27bef5cd7335",
+  "case": "261227-013295",
+  "file": "4505410216.jpg"
+ }
+}

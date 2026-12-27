@@ -1,0 +1,25 @@
+{
+ "id": "4504025175",
+ "url": "https://www.linkedin.com/jobs/view/4504025175/",
+ "source": "denunciante",
+ "captured": "2026-12-27T20:57:24Z",
+ "case": "261227-013213",
+ "title": "Senior MLOps Engineer - LLM Inference Optimisation",
+ "company": "European Tech Recruit",
+ "location": "Zaragoza",
+ "salary": "",
+ "criteria": [],
+ "description": "Senior MLOps Engineer - LLM Inference Optimisation\n\nZaragoza, Spain | Full-Time\n\nWe're recruiting for a Senior MLOps Engineer to build and run the training and inference infrastructure within the optimisation team of a well-funded European deep-tech AI company. The role will focus on making large language models faster and cheaper to train and serve, by taking distributed training and high-throughput serving into production at scale.\n\nYou'll own the GPU infrastructure behind the company's LLMs, from multi-node training pipelines on NVIDIA NeMo and Megatron-Bridge through to serving on vLLM, TensorRT-LLM or SGLang, tuning for throughput and time per output token. Workloads are scheduled across cloud and on-prem clusters with SLURM, Ray, Flyte or SkyPilot, and bottlenecks are profiled from CUDA kernels and NCCL communication up to the Python orchestration layer. Alongside the hands-on work, you'll help set the team's roadmap, review code and mentor junior and mid-level engineers.\n\nI'm particularly interested in engineers with strong expertise in production LLM training or serving on multi-GPU clusters, Kubernetes and the NVIDIA stack who want to take ownership of this stack and shape its technical direction. Model compression experience, custom Triton kernel work or open-source contributions would be beneficial for this Senior MLOps Engineer role but are not a requirement.\n\nKey Responsibilities\n\nArchitect and maintain distributed LLM training pipelines on NVIDIA NeMo, Nemotron or Megatron-Bridge, including checkpointing strategy and automated fault tolerance for long-running jobs\nDeploy and tune LLM serving on vLLM, TensorRT-LLM or SGLang, using PagedAttention, continuous batching and AWQ/FP8 quantisation to raise throughput and reduce time per output token\nOrchestrate ML workloads across cloud providers and on-prem clusters with SLURM, Flyte, Ray or SkyPilot\nStandardise experiment tracking, model versioning and promotion workflows with MLflow or a similar tool, so training runs are reproducible\nProfile and remove performance bottlenecks across the full stack, from CUDA kernels and NCCL collectives to Python-level orchestration\nMonitor and reduce GPU spend through scaling policies and high-density resource packing\nDrive the team roadmap, review code and mentor junior and mid-level engineers\n\nRequired Experience & Skills\n\nEssential\n\n3+ years in MLOps, DevOps or software engineering, including at least 2 years working on LLM infrastructure\nAdvanced PyTorch and NVIDIA stack experience (CUDA, NCCL, Triton)\nHands-on distributed training with NVIDIA NeMo or Megatron-Bridge\nProduction LLM serving with at least two of vLLM, TensorRT-LLM or SGLang\nCluster and workload management with SLURM, Flyte, Ray or SkyPilot, and experiment and model management with MLflow or similar\nDeep Kubernetes experience, including operators such as KubeRay, MPI Operator or Run:ai\nStrong Python, with a working understanding of C++ or Rust for performance-critical components\nFamiliarity with high-performance networking (InfiniBand or RoCE) and NVIDIA H200 or B200 (Blackwell) GPUs\n\nDesirable\n\nContributions to open-source projects such as vLLM, SGLang, SkyPilot or NeMo\nModel compression experience (sparsity, distillation or quantisation)\nWriting or optimising custom Triton kernels\nML observability with Prometheus, Grafana or Jaeger\n\nBy applying to this role you understand that we may collect your personal data and store and process it on our systems. For more information please see our Privacy Notice (https://eu-recruit.com/wp-content/uploads/2025/01/European-Tech-Recruit-Privacy-Notice-2025.pdf).",
+ "screenshot": {
+  "sha256": "333c8d92305cd3ad421f302e792a8b9ff6e3c5ddb96caf88c1a99b6f9477f148",
+  "sha256_match": true,
+  "bytes": 1281914,
+  "width": 804,
+  "height": 8634,
+  "received": "2026-12-27T20:57:24Z",
+  "captured_client": "2026-12-27T20:57:07.690Z",
+  "text_sha256": "6e1893732891520f5ed8480f3433d6e57d33cc045ef1e7c01fed33d55515ca12",
+  "case": "261227-013213",
+  "file": "4504025175.jpg"
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "id": "4504839580",
+ "url": "https://www.linkedin.com/jobs/view/4504839580/",
+ "source": "denunciante",
+ "captured": "2026-12-27T21:06:41Z",
+ "case": "261227-013387",
+ "title": "Systems Engineer - Data Services",
+ "company": "Boehringer Ingelheim",
+ "location": "Sant Cugat del Vallès",
+ "salary": "",
+ "criteria": [],
+ "description": "Data and technology are essential to turning scientific ideas into meaningful breakthroughs. As a Systems Engineer in IT RDM Data Services, you will help make trusted scientific data accessible, reusable and ready to accelerate innovation. You will become part of an international team that brings together data, cloud and software engineering expertise. Working side by side with other IT expert teams that support scientific research, you will be part of a collaborative environment where ideas and knowledge are shared, technical challenges are solved together and everyone can contribute to meaningful solutions. This role gives you the opportunity to work hands-on, shape technical decisions and see the impact of your work on scientific research.\n\nTasks and responsibilities\n\nDesign and evolve cloud-native platforms, applications and data services on AWS and OpenShift\nDefine target architectures and technical roadmaps that translate scientific and business needs into sustainable solutions\nBuild and continuously improve CI/CD pipelines and infrastructure automation using Jenkins, Gradle, Helm and AWS CloudFormation\nOwn system stability, security and the full system life cycle (design, deployment, maintenance, retirement), including upgrades, incidents, troubleshooting, and container image management and vulnerability remediation using Aqua, Nexus, AWS ECR and Azure Container Registry\nBuild and maintain observability with Dynatrace and Grafana, and adopt additional tools as needs evolve\nApply engineering best practices for testing, linting, code review, documentation and traceability, and support software engineers in building, testing, deploying and operating applications reliably\nProvide technical leadership and collaborate with engineers, architects, scientific partners and external providers\nSupport requirements engineering, technical evaluations, procurement and vendor engagements while ensuring alignment with enterprise architecture, ITIL and GxP standards\n\nRequirements\n\nDegree in Computer Science, Engineering or a related field, or equivalent experience, with at least three years in a relevant engineering role\nStrong hands-on experience with AWS and OpenShift/Kubernetes; practical knowledge of cloud architecture, security and operations\nExperience with Jenkins, Gradle, Helm and CloudFormation for automated build, test, deployment and infrastructure provisioning\nExperience with observability tooling (e.g. Dynatrace, Grafana) and with container image and vulnerability management (e.g. Aqua, Nexus)\nProficiency in Python; experience with Groovy and exposure to Kotlin or Java are beneficial\nAbility to translate high-level architecture into implementable technical detail and take ownership of complex IT systems\nUnderstanding of data platforms, pipelines, storage and integration patterns\nFluent English, strong communication skills and a collaborative, self-motivated working style\nExperience with data technologies such as Amazon S3, Snowflake, Databricks, dbt or SnapLogic, and with container security would be considered a plus\nExperience in regulated environments, system lead responsibilities or cloud/Kubernetes certification is a plus\n\nPlease note: The job title used in this advertisement may differ from the official contractual title.\n\n#IamBoehringerIngelheim because…\n\nWe are continuously working to design the best experience for you. Here are some examples of how we will take care of you:\n\nFlexible working conditions\nLife and accident insurance\nHealth insurance at a competitive price\nInvestment in your learning and development\nGym membership discounts\n\nIf you have read this far, what are you waiting for to apply? We want to know more about you!",
+ "screenshot": {
+  "sha256": "85f27a6a3cfcfc53753b4ce0a6b81a958a0afee45b5f0466df11f1e5e8678c19",
+  "sha256_match": true,
+  "bytes": 1231434,
+  "width": 804,
+  "height": 9500,
+  "received": "2026-12-27T21:06:41Z",
+  "captured_client": "2026-12-27T21:06:27.060Z",
+  "text_sha256": "8386b2ceb4f294c7fb1dc8ec2bb62e63f131548c381064357e184fa496bf8af7",
+  "case": "261227-013387",
+  "file": "4504839580.jpg"
+ }
+}

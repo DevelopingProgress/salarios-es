@@ -1,0 +1,25 @@
+{
+ "id": "4505408888",
+ "url": "https://www.linkedin.com/jobs/view/4505408888/",
+ "source": "denunciante",
+ "captured": "2026-12-27T21:03:35Z",
+ "case": "261227-013331",
+ "title": "Cloud Platform Operations Specialist",
+ "company": "",
+ "location": "",
+ "salary": "",
+ "criteria": [],
+ "description": "🚀 Join Mercedes-Benz Group Services Madrid!\n\nAt Mercedes-Benz Group Services Madrid, we are looking for a Cloud Platform Operations Specialist to join our team and ensure the smooth operation, monitoring, and continuous improvement of our cloud platform.\n\nIf you are passionate about cloud technologies, automation, and AI-driven solutions, and enjoy working in a dynamic, international environment, we'd love to hear from you!\n\n💻 What You'll Do\n\nManage incidents and service requests end-to-end, ensuring timely resolution and escalation when needed.\nAct as the technical point of contact for users, product teams, and stakeholders.\nMonitor cloud platform performance, availability, and service KPIs.\nTroubleshoot Microsoft Azure infrastructure and services, performing root cause analysis.\nCollaborate with internal teams and external providers to ensure service quality.\nIdentify opportunities to improve operational efficiency through automation and AI-driven solutions.\nMaintain technical documentation and contribute to continuous service improvement.\n\n✅ What We're Looking For\n\nEducation & Experience\n\nBachelor's degree in Computer Science, Information Systems, Engineering, or equivalent experience.\n3+ years of experience in IT Support Services, Cloud Operations, or similar roles.\nFluent English (C1 or equivalent) is mandatory.\nGerman language skills are a plus.\n\nTechnical Skills\n\nStrong knowledge of Microsoft Azure, including Azure CLI, VMs, Web Apps, Function Apps, Storage, Azure SQL, and networking.\nExperience with Microsoft Entra ID, RBAC, and identity management.\nKnowledge of Azure Databricks and Azure Data Factory.\nExperience with GitHub Enterprise, GitHub Actions, and Infrastructure as Code (Terraform or similar).\nKnowledge of Docker, Kubernetes, Python, or PowerShell.\nExperience with incident management and ticketing tools such as ServiceNow or Jira.\nUnderstanding of LLM-based assistants, multi-agent architectures, and AI-driven automation.\nHands-on experience with AI automation tools and integrations, such as Python, n8n, LLM APIs, or MCP.\nAwareness of AI governance, security, and compliance.\n\nSoft Skills\n\nStrong analytical and problem-solving skills.\nExcellent communication and stakeholder management abilities.\nAbility to work independently and collaborate with international teams.\nProactive mindset with a focus on continuous improvement.\n\n🎁 What We Offer\n\nAt Mercedes-Benz Group Services Madrid, you'll have the opportunity to grow professionally in an international and innovative environment.\n\nOur benefits include:\n\n💰 Competitive salary + variable compensation.\n🏡 60% mobile work.\n🕒 Flexible working hours.\n🌴 30 working days of annual leave.\n📚 Annual training and development plan.\n🚗 Exclusive Mercedes-Benz employee benefits, including renting plans and employee discounts.\n\n🚀 Ready to Join Us?\n\nIf you're looking for a new challenge where you can combine cloud operations, Azure technologies, and AI-driven innovation, this opportunity is for you!\n\nApply now and become part of Mercedes-Benz Group Services Madrid!",
+ "screenshot": {
+  "sha256": "66ae0bb49792d771a66bb5cf2ef2b1cffec30c38265f788ce4db883438dee3d8",
+  "sha256_match": true,
+  "bytes": 931258,
+  "width": 804,
+  "height": 8490,
+  "received": "2026-12-27T21:03:35Z",
+  "captured_client": "2026-12-27T21:03:21.083Z",
+  "text_sha256": "88ddb5e4d33f102557ef7b1e6c483fd598aaf22530c1650840817e74b35004ec",
+  "case": "261227-013331",
+  "file": "4505408888.jpg"
+ }
+}
