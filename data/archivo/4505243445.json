@@ -1,0 +1,26 @@
+{
+ "id": "4505243445",
+ "url": "https://www.linkedin.com/jobs/view/4505243445/",
+ "source": "linkedin",
+ "captured": "2026-12-27T03:10:20Z",
+ "case": "",
+ "title": "DevOps Engineer | Financial Markets",
+ "company": "Joppy",
+ "location": "Madrid y alrededores",
+ "salary": "",
+ "criteria": [
+  {
+   "k": "Nivel de antigüedad",
+   "v": "Intermedio"
+  },
+  {
+   "k": "Tipo de empleo",
+   "v": "Jornada completa"
+  },
+  {
+   "k": "Sectores",
+   "v": "Tecnología, información y medios de comunicación, Desarrollo de software y Desarrollo de software personalizado de sistemas de TI"
+  }
+ ],
+ "description": "One of the companies we work with at Joppy is looking for a DevOps Engineer to join its Operations team. An agile environment characterised by ownership, collaboration and continuous improvement.\n\nWorking arrangement: HYBRID in Madrid or Barcelona (3 days a week in the office).\n\nWhat will you do?\n\n• Designing and managing CI/CD pipelines with GitLab CI and Argo CD\n• Maintaining automation templates with Ansible and the Ansible Automation Platform\n• Promote the DevOps strategy and the standardisation of tools across teams\n• Developing AI-assisted DevOps practices\n• Managing application resources in OpenShift (ConfigMaps, secrets, access)\n• Support release management and operations on Azure\n\nWhat are they looking for?\n\n• +4 years’ experience in DevOps and platform\n• Hands-on con GitLab CI, Argo CD y Ansible\n• Experience with OpenShift, Azure and SQL\n• Linux and Basic Python for Automation\n• English C1 (ESSENTIAL, as English is the global working language within the company)\n\n➕ Plus: Grafana, ELK, Prometheus, Airflow\n\nWhat they offer\n\n• A very competitive salary based on experience\n• Flexible working model\n• Continuing education and professional development\n• Agile methodologies (Scrum, design thinking)"
+}

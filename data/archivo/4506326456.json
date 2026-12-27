@@ -1,0 +1,26 @@
+{
+ "id": "4506326456",
+ "url": "https://www.linkedin.com/jobs/view/4506326456/",
+ "source": "linkedin",
+ "captured": "2026-12-27T03:10:21Z",
+ "case": "",
+ "title": "MLOps Engineer",
+ "company": "GamblingCareers.com",
+ "location": "Barcelona",
+ "salary": "",
+ "criteria": [
+  {
+   "k": "Nivel de antigüedad",
+   "v": "No corresponde"
+  },
+  {
+   "k": "Tipo de empleo",
+   "v": "Jornada completa"
+  },
+  {
+   "k": "Sectores",
+   "v": "Casinos y centros de apuestas"
+  }
+ ],
+ "description": "At Aristocrat, we are advancing gaming technology with modern, powerful solutions. Our mission is to bring joy to life through the power of play. We value collaboration, creativity, and a strong passion for excellence. This role primarily supports the Machine Learning area of Product Madness, an Aristocrat business specializing in social casino mobile games.\n\nWe are looking for an MLOps Engineer to build and operate components of the platform that brings machine learning and AI systems into production. You will focus on model serving, deployment pipelines, infrastructure, and observability. Working with ML Engineers and Data Scientists, you will help teams release and monitor models reliably and efficiently.\n\nWhat You Will Do\n\n•  Deploy machine learning models as reliable, real time APIs, with a strong focus on latency, throughput, caching, and scaling.\n•  Help build and maintain serving and deployment infrastructure using containers, Kubernetes, and serving frameworks such as KServe, Triton, or BentoML where appropriate.\n•  Help build and maintain CI/CD pipelines for models, and orchestrate training and retraining workflows (e.g., Airflow).\n•  Support the platform side of experiment tracking and model registry: versioning, lineage, promotion, and governance, so model releases are controlled and reproducible.\n•  Contribute to the monitoring and observability infrastructure that ML Engineers use to track model and system health (metrics, logging, tracing, alerting).\n•  Ensure reproducibility across environments and pipelines, and help harden systems for reliability (retries, timeouts, graceful degradation, rollback).\n•  Partner with ML Engineers and Data Scientists to smooth the path from prototype to production, and with engineering on deeper system-design questions.\n\nWhat We Are Looking For\n\n•  At least three years of experience in MLOps, ML platform engineering, software engineering, infrastructure engineering, or a related discipline, including practical experience supporting machine learning systems in production.\n•  Strong software and systems engineering foundations, with a clear background in engineering or Computer Science.\n•  Experience serving models as real time, low latency services, with a solid grasp of caching, concurrency, and application performance (p95/p99).\n•  Practical experience with Docker, Kubernetes, CI/CD, and cloud platforms (e.g., GCP, AWS, Azure).\n•  Experience with workflow orchestration (Airflow, Prefect, Kubeflow, or similar) and with experiment tracking / model registry tooling (MLflow, Weights & Biases).\n•  Solid Python skills and comfort operating production services and their observability stack (e.g., Prometheus, Grafana).\n\nNice to Have\n\n•  Experience with Snowflake or similar cloud data warehouses.\n•  Experience supporting GenAI/LLM applications in production (serving, evaluation infrastructure, vector databases).\n•  Exposure to designing AIOps-oriented infrastructure.\n•  Interest in the machine learning lifecycle and modeling, with the ability to collaborate effectively with ML Engineers and Data Scientists.\n\nThis job description may have been reviewed and enhanced using AI-assisted tools to improve clarity, consistency, and inclusivity. All final content, role requirements and hiring decisions remain subject to human review and approval by Aristocrat.\n\nCompensation Philosophy\n\nWe offer a comprehensive pay and benefits package designed to stay competitive in the market, support your wellbeing, and recognise your contribution to our success. Our approach is underpinned by a pay-for-performance belief in rewarding individual impact. Your specific compensation package will be determined by factors such as your skills, experience, qualifications, and location.\n\nDepending on your role and location, you may be eligible for incentives, health and wellbeing benefits, paid time off, retirement plans, insurance coverage, and other local or statutory benefits.\n\nSpecific details about compensation and benefits for this position will be discussed during the recruitment process."
+}
