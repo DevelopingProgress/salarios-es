@@ -1,6 +1,13 @@
 {
   "versions": [
     {
+      "version": "2.6.1-es.1",
+      "date": "2026-12-27",
+      "changes": [
+        "Después de copiar y fotografiar la oferta, el script vuelve a lo alto de la página antes de abrir la denuncia, como pide LinkedIn."
+      ]
+    },
+    {
       "version": "2.6.0-es.1",
       "date": "2026-12-27",
       "changes": [

@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         LinkedIn – Denunciar oferta sin salario (España)
 // @namespace    linkedin-denunciar-oferta-es
-// @version      2.6.0-es.1
+// @version      2.6.1-es.1
 // @description  Botón en la fila "Solicitar / Guardar" de la oferta: abre "Denunciar empleo", elige "Contenido ilegal" y rellena el formulario para España. Se detiene ANTES de enviar.
 // @author       raizer88 (original); adaptación para España
 // @match        *://*.linkedin.com/*
@@ -69,6 +69,8 @@
  * vivo. Se un passaggio si ferma, guarda il messaggio nel pannello/toast.
  *
  * Cronologia:
+ *  v2.6.1-es — tras la copia y la captura vuelve a lo alto de la oferta antes
+ *           de abrir el menú ⋯ (LinkedIn solo deja denunciar desde ahí).
  *  v2.6.0-es — aviso de versión nueva en las páginas de empleo: lee
  *           novedades.json de la web del proyecto (cada 6 horas como máximo),
  *           muestra los cambios desde la versión instalada y enlaza a la guía
@@ -1291,6 +1293,23 @@
     return { image: b64, meta };
   }
 
+  // Vuelve a lo alto de la oferta: la página y todas las cajas con scroll que
+  // contienen el panel (en la vista de resultados el panel se desplaza solo).
+  async function scrollToJobTop() {
+    try {
+      const pane = findJobPane() || findDescriptionEl();
+      for (let el = pane; el && el !== document.documentElement; el = el.parentElement) {
+        if (el.scrollTop > 0) el.scrollTop = 0;
+      }
+      const se = document.scrollingElement || document.documentElement;
+      if (se.scrollTop > 0) se.scrollTop = 0;
+      window.scrollTo(0, 0);
+      const title = findJobTitleEl();
+      if (title && title.getBoundingClientRect().top < 0) title.scrollIntoView({ block: 'start' });
+    } catch (e) { /* sigue igualmente */ }
+    await sleep(600);
+  }
+
   // ------------------------------ flusso completo ---------------------------
   async function runReport() {
     if (running) return;
@@ -1327,6 +1346,9 @@
           console.warn('[DenunciaLinkedInES] captura de pantalla:', e);
         }
       }
+      // LinkedIn solo deja denunciar desde lo alto de la oferta (menú ⋯ de la
+      // cabecera): tras copiar y fotografiar (que abre "… más"), se vuelve arriba.
+      await scrollToJobTop();
       for (let attempt = 1; attempt <= MAX_ATTEMPTS; attempt++) {
         try {
           const warnings = [];
