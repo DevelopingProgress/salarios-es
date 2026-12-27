@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         LinkedIn – Denunciar oferta sin salario (España)
 // @namespace    linkedin-denunciar-oferta-es
-// @version      2.5.0-es.1
+// @version      2.5.1-es.1
 // @description  Botón en la fila "Solicitar / Guardar" de la oferta: abre "Denunciar empleo", elige "Contenido ilegal" y rellena el formulario para España. Se detiene ANTES de enviar.
 // @author       raizer88 (original); adaptación para España
 // @match        *://*.linkedin.com/*
@@ -68,6 +68,10 @@
  * vivo. Se un passaggio si ferma, guarda il messaggio nel pannello/toast.
  *
  * Cronologia:
+ *  v2.5.1-es — captura: incluye la cabecera de la oferta también en la vista
+ *           de resultados y en el móvil (se busca el enlace a la oferta y los
+ *           botones, no solo el título de la pestaña) y ya no corta la última
+ *           línea (sin cajas con scroll en la copia, altura del contenido).
  *  v2.5.0-es — captura de pantalla del panel de la oferta (html2canvas) con
  *           una franja de datos al pie (enlace, fecha UTC y local, navegador,
  *           SHA-256 del texto). Oculta fotos, avisos personalizados y el nombre
@@ -996,8 +1000,8 @@
     if (description.length < 40) return null;
     const parts = String(document.title || '').split('|').map((s) => s.trim());
     const titleEl = findJobTitleEl();
-    const title = (titleEl && textOf(titleEl)) || parts[0] || '';
-    const company = parts.length >= 3 ? parts[1] : '';
+    const title = headerTitle(findJobPane(), id) || (isJobViewPath() && titleEl && textOf(titleEl)) || (isJobViewPath() ? parts[0] : '') || '';
+    const company = isJobViewPath() && parts.length >= 3 ? parts[1] : '';
     return {
       id,
       title: title.slice(0, 300),
@@ -1104,21 +1108,53 @@
     return Array.from(out);
   }
 
-  // Panel de la oferta: el antepasado común del título y de la descripción.
+  // Panel de la oferta: se sube desde la descripción hasta el primer bloque que
+  // contiene también la cabecera (enlace a /jobs/view/<id>, título, o los
+  // botones Solicitar/Guardar). En la vista de resultados (y en el móvil)
+  // document.title no es el de la oferta, por eso no basta con el título.
+  // Se para antes de llegar a la lista de ofertas o a la barra de LinkedIn.
+  function jobLinks(el, id) {
+    return Array.from(el.querySelectorAll('a[href*="/jobs/view/"]'))
+      .filter((a) => !id || (a.getAttribute('href') || '').indexOf(id) !== -1);
+  }
   function findJobPane() {
     const desc = findDescriptionEl();
-    const title = findJobTitleEl();
     if (!desc) return null;
-    let pane = desc.parentElement;
-    while (pane && title && !pane.contains(title)) pane = pane.parentElement;
-    if (!pane || pane === document.body || pane === document.documentElement ||
-        pane.querySelector('#global-nav, header.global-nav')) {
-      pane = desc;
+    const id = currentJobId();
+    const title = findJobTitleEl();
+    const tooBig = (el) => el === document.body || el === document.documentElement ||
+      el.querySelector('#global-nav, header.global-nav, header nav') ||
+      new Set(jobLinks(el).map((a) => ((a.getAttribute('href') || '').match(/\/jobs\/view\/(?:[^/?]*?-)?(\d{6,20})/) || [])[1]).filter(Boolean)).size > 1;
+    const hasHeader = (el) => (id && jobLinks(el, id).some((a) => !desc.contains(a))) ||
+      (title && title !== desc && !desc.contains(title) && el.contains(title)) ||
+      Boolean(findSaveButton(el) || (findApplyEl() && el.contains(findApplyEl())));
+    let pane = desc;
+    for (let el = desc.parentElement, i = 0; el && i < 15; el = el.parentElement, i++) {
+      if (tooBig(el)) break;
+      pane = el;
+      if (hasHeader(el)) break;
     }
     return pane;
   }
 
+  // Título de la oferta en la cabecera del panel (enlace a la oferta), para la vista de resultados.
+  function headerTitle(pane, id) {
+    const a = pane && id ? jobLinks(pane, id).find((x) => textOf(x).length > 2 && textOf(x).length < 200) : null;
+    return a ? textOf(a).split('\n')[0] : '';
+  }
+
   function maskClone(doc, root, names) {
+    // En la copia: sin cajas con scroll ni alturas fijas, para que salga todo el texto.
+    [root].concat(Array.from(root.querySelectorAll('*'))).forEach((n) => {
+      const cs = doc.defaultView.getComputedStyle(n);
+      if (/(auto|scroll|hidden|clip)/.test(cs.overflowY) || cs.maxHeight !== 'none' || cs.webkitLineClamp !== 'none' && cs.webkitLineClamp) {
+        n.style.setProperty('overflow', 'visible', 'important');
+        n.style.setProperty('max-height', 'none', 'important');
+        n.style.setProperty('-webkit-line-clamp', 'unset', 'important');
+        if (/(auto|scroll)/.test(cs.overflowY)) n.style.setProperty('height', 'auto', 'important');
+      }
+    });
+    root.style.setProperty('padding-bottom', '16px', 'important');
     root.querySelectorAll('img, picture, video, iframe, svg image').forEach((n) => n.remove());
     ['#' + BTN_ID, '#' + WRAP_ID, '#' + PANEL_ID, '#' + TOAST_ID, '#' + FAB_ID].forEach((s) => {
       const n = root.querySelector(s);
@@ -1169,7 +1205,9 @@
     const descEl = findDescriptionEl();
     if (descEl) descEl.setAttribute(DESC_MARK, '1');
     const w = Math.max(320, pane.scrollWidth || pane.offsetWidth || 0);
-    const hgt = Math.max(200, pane.scrollHeight || pane.offsetHeight || 0);
+    // Altura real del contenido (el panel puede ser una caja con scroll) + margen,
+    // para que la última línea no quede cortada.
+    const hgt = Math.max(200, pane.scrollHeight || pane.offsetHeight || 0) + 32;
     let scale = Math.min(window.devicePixelRatio || 1, 2);
     while (scale > 0.5 && w * hgt * scale * scale > SHOT_MAX_PIXELS) scale -= 0.25;
     const shot = await html2canvas(pane, {
@@ -1180,6 +1218,8 @@
       allowTaint: false,
       imageTimeout: 2000,
       windowWidth: document.documentElement.clientWidth,
+      windowHeight: Math.max(window.innerHeight, hgt + 200),
+      height: hgt,
       ignoreElements: (el) => /^(IMG|PICTURE|VIDEO|IFRAME)$/.test(el.tagName) || el.id === BTN_ID || el.id === PANEL_ID || el.id === TOAST_ID || el.id === FAB_ID,
       onclone: (doc, el) => maskClone(doc, el, names),
     }).finally(() => { if (descEl) descEl.removeAttribute(DESC_MARK); });
