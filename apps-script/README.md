@@ -17,6 +17,10 @@ The decision is read from keywords in LinkedIn's replies (Spanish and English); 
 matches none shows as "LinkedIn ha respondido", and so does a case update that LinkedIn sends without
 any reply text (open the case in LinkedIn's Help Center to see what changed). Everything is written in one commit per run.
 
+A report can list several ads ("Content URLs"). Each one gets its own entry with the same case and
+status; `main` in its report is the id of the first ad. Reports filed for "European Union" are
+included when their text says the ad is aimed at Spain.
+
 ## Setup (once)
 
 1. **GitHub token.** github.com → Settings → Developer settings → Personal access tokens →
