@@ -1,6 +1,13 @@
 {
   "versions": [
     {
+      "version": "2.7.0-es.1",
+      "date": "2026-12-27",
+      "changes": [
+        "Cambio importante: cuando LinkedIn confirma la denuncia, la captura de pantalla de la oferta se publica en la web y se puede descargar el archivo original (antes solo se publicaba su huella SHA-256). Tu nombre y las fotos siguen tapados en la captura."
+      ]
+    },
+    {
       "version": "2.6.1-es.1",
       "date": "2026-12-27",
       "changes": [

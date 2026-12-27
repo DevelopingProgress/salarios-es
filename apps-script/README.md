@@ -95,12 +95,17 @@ browser, window size, script version and the SHA-256 of the ad text. Before draw
 photos, LinkedIn's personalised notices (connections, Premium, "your profile") and the reporter's
 name as shown in LinkedIn's top bar. The ad description itself is never altered.
 
-The image is **not public**: it goes to the Drive folder *Salario Claro – capturas de ofertas
-(privado)* of this account, named `<job id>_caso-<case>_<time>.jpg` once LinkedIn confirms the
-report (`<job id>_pendiente_…` until then; unconfirmed ones go to the trash after 3 days). Each
-file's Drive description holds its metadata. `data/archivo/<id>.json` publishes only
-`screenshot.sha256` and the metadata, so the commit history proves the image existed unchanged on
-that date. To check a file: `sha256sum <file>.jpg` must equal that value.
+The image is stored in the Drive folder *Salario Claro – capturas de ofertas (privado)* of this
+account, named `<job id>_caso-<case>_<time>.jpg` once LinkedIn confirms the report
+(`<job id>_pendiente_…` until then; unconfirmed ones go to the trash after 3 days and are never
+published). Each file's Drive description holds its metadata, including the full user agent.
+
+Once the report is confirmed, the **original JPEG is published** byte for byte in
+`data/archivo/<job id>.jpg`, and `data/archivo/<id>.json` records `screenshot.sha256` and
+`screenshot.file`. `archivo.html` shows it with a download link, so anyone can check
+`sha256sum <file>.jpg` against the published value. Captures confirmed before this existed are
+published from Drive a few per run (`backfillShotFiles_`, matched by file name and SHA-256); if no
+matching file is found the job gets `archive.file_missing` and is not searched again.
 
 Setup once: paste the new `Code.gs`, pick the function **`setupCapturas`** and press **Run**, and
 allow Google Drive (if `appsscript.json` lists `oauthScopes`, add

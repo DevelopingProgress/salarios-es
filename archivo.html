@@ -64,6 +64,8 @@
   }
   .desc { white-space: pre-wrap; overflow-wrap: anywhere; margin: 0; font: inherit; font-size: 15px; }
   .src { font-size: 14px; color: var(--muted); margin: 10px 0 0; }
+  #shot { max-height: 80vh; overflow: auto; border: 1px solid var(--border); border-radius: 6px; background: #fff; }
+  #shot img { display: block; width: 100%; max-width: 440px; margin: 0 auto; }
 </style>
 </head>
 <body>
@@ -72,10 +74,12 @@
   <h1 id="title">Copia archivada de la oferta</h1>
   <p class="job" id="job"></p>
   <div class="card" id="facts" hidden><dl id="dl"></dl><p class="src" id="src"></p></div>
+  <h2 id="shot-h" hidden>Captura de pantalla al denunciar</h2>
+  <div class="card" id="shot-card" hidden><div id="shot"></div><p class="src">Archivo original tal como se guardó: su SHA-256 tiene que coincidir con el de arriba (por ejemplo, <code>sha256sum</code> en Linux o <code>shasum -a 256</code> en Mac).</p></div>
   <h2 id="desc-h" hidden>Descripción de la oferta</h2>
   <div class="card" id="desc-card" hidden><p class="desc" id="desc"></p></div>
   <p class="muted" id="status" aria-live="polite">Cargando…</p>
-  <p class="note">Copia del texto de la oferta guardada al denunciarla, para que siga disponible aunque la empresa o LinkedIn la borren. No incluye nada de quien la denunció. El enlace a LinkedIn puede dejar de funcionar; esta copia no. Si hay captura de pantalla, la imagen no se publica (podría mostrar algo de la cuenta de quien denunció); aquí aparece su huella SHA-256, que permite comprobar que la imagen entregada es exactamente la que se guardó ese día.</p>
+  <p class="note">Copia del texto de la oferta guardada al denunciarla, para que siga disponible aunque la empresa o LinkedIn la borren. No incluye nada de quien la denunció. El enlace a LinkedIn puede dejar de funcionar; esta copia no. Si hay captura de pantalla, se puede descargar el archivo original; su huella SHA-256 permite comprobar que es exactamente la imagen que se guardó ese día. En la captura se tapan el nombre de quien denunció y las fotos.</p>
 </main>
 <script>
   if (new URLSearchParams(location.search).get('from') === 'linkedin') document.getElementById('back').href = 'linkedin.html';
@@ -117,8 +121,27 @@
           const sc = a.screenshot;
           const code = el('code', sc.sha256);
           code.style.overflowWrap = 'anywhere';
-          add('Captura de pantalla', 'Guardada en privado' + (sc.width ? ' (' + sc.width + ' × ' + sc.height + ' px)' : '') +
-            ', recibida el ' + fdt(sc.received) + '. Se entrega a un juzgado o a la Inspección de Trabajo si la piden.');
+          const size = sc.width ? ' (' + sc.width + ' × ' + sc.height + ' px' + (sc.bytes ? ', ' + Math.round(sc.bytes / 1024) + ' KB' : '') + ')' : '';
+          if (sc.file && /^\d{6,20}\.jpg$/.test(sc.file)) {
+            const url = 'data/archivo/' + sc.file;
+            const dl = el('a', 'Descargar el original' + size);
+            dl.href = url;
+            dl.download = 'captura-oferta-' + id + (a.case ? '-caso-' + a.case : '') + '.jpg';
+            add('Captura de pantalla', dl);
+            const img = el('img');
+            img.src = url;
+            img.alt = 'Captura de la oferta ' + title + ' al denunciarla';
+            img.loading = 'lazy';
+            const link = el('a');
+            link.href = url;
+            link.target = '_blank';
+            link.rel = 'noopener';
+            link.append(img);
+            $('shot').replaceChildren(link);
+            $('shot-h').hidden = $('shot-card').hidden = false;
+          } else {
+            add('Captura de pantalla', 'Recibida el ' + fdt(sc.received) + size + '. El archivo se publicará aquí en breve.');
+          }
           add('SHA-256 de la captura', code);
         }
         $('src').textContent = a.source === 'denunciante'
