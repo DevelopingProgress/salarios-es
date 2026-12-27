@@ -1,0 +1,26 @@
+{
+ "id": "4495287669",
+ "url": "https://www.linkedin.com/jobs/view/4495287669/",
+ "source": "linkedin",
+ "captured": "2026-12-27T09:09:58Z",
+ "case": "",
+ "title": "Platform Engineer (f/m/d)",
+ "company": "Axpo Group",
+ "location": "Madrid",
+ "salary": "",
+ "criteria": [
+  {
+   "k": "Nivel de antigüedad",
+   "v": "No corresponde"
+  },
+  {
+   "k": "Tipo de empleo",
+   "v": "Jornada completa"
+  },
+  {
+   "k": "Sectores",
+   "v": "Servicios públicos"
+  }
+ ],
+ "description": "Join Axpo as a Platform Engineer and play a key role in evolving and operating the core of our data platform on Azure and Databricks. Help us build a reliable, scalable, and observable platform that empowers teams across the organization to work efficiently.\n\nWhat you will do:\n\n• Enhance core platform capabilities, focusing on reliability, scalability, and performance.\n• Improve observability through centralized monitoring and alerting across the platform.\n• Manage cloud networking and connectivity, including Azure VNets, private endpoints, and hybrid network architectures.\n• Design and optimize platform architecture, balancing performance, cost efficiency, security, and long-term maintainability.\n• Drive automation and Infrastructure as Code to ensure consistent, reproducible, and efficient platform operations.\n• Strengthen platform resilience by improving operational processes, troubleshooting, and incident management.\n• Collaborate with software engineers, architects, and security teams to deliver a secure, robust, and user-friendly platform.\n\nWhat you bring & who you are:\n\n• Experience in platform engineering and/or systems engineering.\n• Hands-on experience with at least one major cloud provider (Azure, AWS, or Google Cloud Platform), ideally combined with Infrastructure as Code tools such as Terraform.\n• Solid understanding of distributed systems, cloud architecture, and system design principles.\n• Experience with observability and monitoring (metrics, logging, and tracing).\n• A strong ownership mindset, with the ability to independently investigate complex challenges, propose solutions, and drive improvements.\n• An analytical and problem-solving mindset, with a curiosity for understanding how systems work and how to make them better.\n• Fluency in English.\n\nAbout the team:\n\nWe are a collaborative, forward-thinking team passionate about using data to drive innovation. Our open culture values diverse perspectives, encourages mutual support, and celebrates shared successes.\n\nBenefits:\n\nAt our company, we strive to create a culture of continuous learning, personal growth, and inter- national community involvement. We're passionate about providing our employees with the tools and resources they need to succeed, and we're confident that you'll love being part of our team!\n\n• Working Hours We offer flexible working hours to accommodate your work schedule. We can work part of our time remotely and the rest at our offices in Madrid, Torre Europa.\n• Meal allowances\n\nYou can enjoy delicious meals on us, no matter if you are working remotely or on-site.\n\n• Option to use it for public transportation or childcare instead.\n• Internet Compensation We cover the cost of your home internet connection, as we understand how essential connectivity is in the modern workplace.\n• Training courses Our company is committed to helping our employees grow and develop their skills, which is why we offer a variety of industry- specific training courses and a learning channel.\n• Gym Coverage Stay active and healthy with our 90% coverage benefit, which provides access to the nearby gym: Forus Selection to keep you energized throughout the day\n• Health Insurance We take the health and well-being of our employees seriously, which is why we offer a comprehensive health insurance plan and the option to extend it to your spouse and children.\n\nAt Axpo Group, we are dedicated to fostering a culture of non-discrimination, tolerance, and inclusion. As an equal opportunity employer, we welcome applications regardless of race and ethnicity, gender identity and expression, sexual orientation, age, disability, as well as socioeconomic, cultural, and religious background. We are committed to ensuring a respectful and inclusive recruiting process and workplace for everyone."
+}
