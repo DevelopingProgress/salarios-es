@@ -149,7 +149,7 @@
   const REPORT_EMAIL = 'salarios.es.rangos@gmail.com';
   const STORE = { message: 'liDenunciaES.msg', history: 'liDenunciaES.history', news: 'liDenunciaES.news', newsSnooze: 'liDenunciaES.newsSnooze' };
   const MAX_ATTEMPTS = 5;          // intentos antes de mostrar el error
-  const MIN_GAP_MS = 30 * 1000;    // espera mínima entre dos denuncias
+  const MIN_GAP_MS = 10 * 1000;    // espera mínima entre dos denuncias
   const BTN_ID = 'tm-li-denuncia-es-btn';
   const WRAP_ID = 'tm-li-segnala-wrap';
   const FAB_ID = 'tm-li-segnala-fab';
