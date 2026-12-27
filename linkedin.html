@@ -104,6 +104,14 @@
   .badge { display: inline-block; font-size: 12px; font-weight: 700; color: var(--warn); background: var(--warn-soft);
     border-radius: 999px; padding: 0 8px; margin-left: 6px; }
   .badge.off { color: var(--muted); background: var(--border); margin: 4px 0 0; }
+  #list { scroll-margin-top: 76px; }
+  #list:focus { outline: none; }
+  .pager { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 6px; margin: 16px 0 24px; }
+  .pager button { font: inherit; font-size: 15px; font-variant-numeric: tabular-nums; min-width: 40px; min-height: 40px; padding: 4px 10px;
+    border: 1px solid var(--border); border-radius: 8px; background: var(--card); color: var(--accent); cursor: pointer; }
+  .pager button:hover:enabled, .pager button:focus-visible { border-color: var(--accent); background: var(--accent-soft); }
+  .pager button[aria-current="page"] { border-color: var(--accent); color: var(--text); font-weight: 700; }
+  .pager button:disabled { color: var(--muted); opacity: .5; cursor: default; }
   .disputed-toggle { font-size: 15px; color: var(--muted); margin: 0 0 8px; }
 
   /* ---------- Responsive: ordenador, tableta y móvil ---------- */
@@ -184,6 +192,7 @@
     .note { padding: 12px 14px; }
     .btn { padding: 10px 16px; }
     p > .btn { margin: 4px 0; }
+    .pager .pl { display: none; }
   }
   .tiles-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   button.cases-btn { font: inherit; font-size: 15px; font-variant-numeric: tabular-nums; cursor: pointer; background: none;
@@ -361,10 +370,11 @@
   </div>
   </details>
 
-  <table>
+  <table id="list" tabindex="-1">
     <thead><tr><th>Job ad</th><th class="loc">Location</th><th class="sec">Sector</th><th class="date">Last report</th><th class="caseno">LinkedIn case no.</th><th class="num">Reports</th></tr></thead>
     <tbody id="rows"></tbody>
   </table>
+  <nav class="pager" id="pager" aria-label="List pages" hidden></nav>
 
   <p class="note"><strong>Still live?</strong> Each ad is checked on LinkedIn once a day. "Closed on LinkedIn" = no longer accepting applications; "No longer on LinkedIn" = the ad has been deleted (by LinkedIn or by the company). When LinkedIn says it has removed an ad, it is checked every 6 hours to confirm that it is really gone; if it is still live, it is marked "Removed per LinkedIn, but still live".</p>
   <p class="note"><strong>Tracking:</strong> click the number of reports for an ad to see each report: LinkedIn case number, dates, elapsed time, status, decision and appeal, with a link to the full correspondence (personal data removed; the correspondence itself is in Spanish). The status is derived from LinkedIn's emails; when an email does not make the decision clear, it shows as "LinkedIn replied" and can be read in full.</p>
@@ -395,6 +405,8 @@
   ];
   const NONE = '__none__';
   let jobs = [];
+  const PAGE_SIZE = 25;
+  let page = 1;
 
   const fmt = new Intl.DateTimeFormat('en-GB', { dateStyle: 'medium' });
   const nf = new Intl.NumberFormat('en-GB');
@@ -518,7 +530,7 @@
       b.append(row, bar);
       b.addEventListener('click', () => {
         f.sel.value = f.sel.value === v ? '' : v;
-        render();
+        refresh();
       });
       li.append(b);
       return li;
@@ -543,8 +555,53 @@
     td.append(el('br'), b);
   }
 
+  // Paginación: primera, última y las vecinas de la actual.
+  function renderPager(pages) {
+    const nav = $('pager');
+    nav.hidden = pages < 2;
+    const btn = (text, to, label) => {
+      const b = el('button', text);
+      b.type = 'button';
+      if (label) b.setAttribute('aria-label', label);
+      b.disabled = to < 1 || to > pages;
+      b.addEventListener('click', () => {
+        page = to;
+        render();
+        $('list').focus({ preventScroll: true });
+        $('list').scrollIntoView();
+      });
+      return b;
+    };
+    const items = [btn('‹', page - 1, 'Previous')];
+    items[0].append(el('span', ' Previous', 'pl'));
+    let last = 0;
+    for (let p = 1; p <= pages; p++) {
+      if (p !== 1 && p !== pages && Math.abs(p - page) > 1) continue;
+      if (p - last > 1) items.push(el('span', '…', 'muted'));
+      const b = btn(nf.format(p), p, 'Page ' + p);
+      if (p === page) b.setAttribute('aria-current', 'page');
+      items.push(b);
+      last = p;
+    }
+    const next = btn('', page + 1, 'Next');
+    next.append(el('span', 'Next ', 'pl'), '›');
+    items.push(next);
+    nav.replaceChildren(...items);
+  }
+
+  // Al cambiar un filtro se vuelve a la primera página.
+  function refresh() {
+    page = 1;
+    render();
+  }
+
   function render() {
     const list = filtered();
+    const pages = Math.max(1, Math.ceil(list.length / PAGE_SIZE));
+    page = Math.min(page, pages);
+    const start = (page - 1) * PAGE_SIZE;
+    const shown = list.slice(start, start + PAGE_SIZE);
+    renderPager(pages);
     $('s-jobs').textContent = nf.format(list.length);
     $('s-reports').textContent = nf.format(new Set([].concat(...list.map((j) => j.cases && j.cases.length ? j.cases : [j.id]))).size);
     $('s-companies').textContent = nf.format(new Set(list.map((j) => val(j, 'company')).filter(Boolean)).size);
@@ -552,7 +609,7 @@
     FILTERS.forEach((f) => renderRank(f, list));
     decisionStats(list);
 
-    rowsEl.replaceChildren(...list.map((j) => {
+    rowsEl.replaceChildren(...shown.map((j) => {
       const tr = el('tr');
       const td = el('td');
       const a = el('a', j.title || 'Job ad ' + j.id);
@@ -589,7 +646,9 @@
     const n = (k) => nf.format(k) + (k === 1 ? ' ad' : ' ads');
     const active = qEl.value.trim() || $('f-state').value || FILTERS.some((f) => f.sel.value);
     countEl.textContent = !jobs.length ? 'There are no ads in the list yet.'
-      : list.length !== jobs.length ? 'Showing ' + list.length + ' of ' + n(jobs.length) + '.' : 'Showing ' + n(jobs.length) + '.';
+      : !list.length ? 'Showing 0 of ' + n(jobs.length) + '.'
+        : 'Showing ' + nf.format(start + 1) + '–' + nf.format(start + shown.length) + ' of ' + n(list.length) +
+          (list.length !== jobs.length ? ' (' + nf.format(jobs.length) + ' in total)' : '') + '.';
     $('f-reset').hidden = !active;
   }
 
@@ -732,14 +791,14 @@
       try { sessionStorage.setItem(KEY, JSON.stringify({ t: Date.now(), v: out })); } catch (e) { /* ignora */ }
     } catch (e) { /* sin votos: la lista se muestra igual */ }
   }
-  qEl.addEventListener('input', render);
-  FILTERS.forEach((f) => f.sel.addEventListener('change', render));
-  $('f-state').addEventListener('change', render);
+  qEl.addEventListener('input', refresh);
+  FILTERS.forEach((f) => f.sel.addEventListener('change', refresh));
+  $('f-state').addEventListener('change', refresh);
   $('f-reset').addEventListener('click', () => {
     qEl.value = '';
     FILTERS.forEach((f) => { f.sel.value = ''; });
     $('f-state').value = '';
-    render();
+    refresh();
   });
 
   let loaded = false;

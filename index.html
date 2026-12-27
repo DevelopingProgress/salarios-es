@@ -121,6 +121,14 @@
   .badge { display: inline-block; font-size: 12px; font-weight: 700; color: var(--warn); background: var(--warn-soft);
     border-radius: 999px; padding: 0 8px; margin-left: 6px; }
   .badge.off { color: var(--muted); background: var(--border); margin: 4px 0 0; }
+  #list { scroll-margin-top: 76px; }
+  #list:focus { outline: none; }
+  .pager { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 6px; margin: 16px 0 24px; }
+  .pager button { font: inherit; font-size: 15px; font-variant-numeric: tabular-nums; min-width: 40px; min-height: 40px; padding: 4px 10px;
+    border: 1px solid var(--border); border-radius: 8px; background: var(--card); color: var(--accent); cursor: pointer; }
+  .pager button:hover:enabled, .pager button:focus-visible { border-color: var(--accent); background: var(--accent-soft); }
+  .pager button[aria-current="page"] { border-color: var(--accent); color: var(--text); font-weight: 700; }
+  .pager button:disabled { color: var(--muted); opacity: .5; cursor: default; }
   .disputed-toggle { font-size: 15px; color: var(--muted); margin: 0 0 8px; }
 
   /* ---------- Responsive: ordenador, tableta y móvil ---------- */
@@ -201,6 +209,7 @@
     .note { padding: 12px 14px; }
     .btn { padding: 10px 16px; }
     p > .btn { margin: 4px 0; }
+    .pager .pl { display: none; }
   }
   .tiles-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   button.cases-btn { font: inherit; font-size: 15px; font-variant-numeric: tabular-nums; cursor: pointer; background: none;
@@ -326,6 +335,7 @@
     <button type="button" class="btn" id="f-reset">Quitar filtros</button>
   </div>
   <p class="count" id="count" aria-live="polite">Cargando…</p>
+  <p class="disputed-toggle" id="unvoted-wrap" hidden><label><input type="checkbox" id="only-unvoted"> Solo ofertas sin votos todavía (<span id="unvoted-n"></span>): ni 👍 ni 👎.</label></p>
   <p class="disputed-toggle" id="disputed-wrap" hidden><label><input type="checkbox" id="show-disputed"> Mostrar también <span id="disputed-n"></span> en duda (al menos 3 votos 👎 y más 👎 que 👍).</label></p>
 
   <details class="ranks-wrap" id="ranks-wrap">
@@ -337,10 +347,11 @@
   </div>
   </details>
 
-  <table>
+  <table id="list" tabindex="-1">
     <thead><tr><th>Oferta</th><th class="loc">Ubicación</th><th class="sec">Sector</th><th class="date">Última denuncia</th><th class="num">Denuncias</th><th class="num" title="¿Es verdad que la oferta no indica el salario? Vota en GitHub.">¿Sin salario?</th></tr></thead>
     <tbody id="rows"></tbody>
   </table>
+  <nav class="pager" id="pager" aria-label="Páginas de la lista" hidden></nav>
 
   <p class="note"><strong>Votos:</strong> cada oferta tiene una votación en GitHub. Pulsa 👍 o 👎 en la fila para abrirla y vota con una reacción (hace falta una cuenta de GitHub, una por persona). 👍 = la oferta de verdad no indica el salario; 👎 = sí lo indica y la denuncia es un error. Las ofertas con al menos 3 👎 y más 👎 que 👍 se ocultan como «en duda».</p>
   <p class="note"><strong>¿Sigue publicada?</strong> Cada oferta se comprueba en LinkedIn una vez al día. «Cerrada en LinkedIn» = ya no acepta solicitudes; «Ya no está en LinkedIn» = la oferta se ha eliminado (la haya retirado LinkedIn o la empresa). Cuando LinkedIn comunica que ha retirado una oferta, se comprueba cada 6 horas si de verdad ya no está publicada; si sigue, aparece «Retirada según LinkedIn, pero sigue publicada».</p>
@@ -654,6 +665,7 @@
   const VOTES_BOT = 'github-actions[bot]'; // solo cuentan los issues que abre el workflow
   const DISPUTE_MIN = 3;
   let votes = {}; // id de oferta -> { url, up, down }
+  let votesOk = false;
 
   const $ = (id) => document.getElementById(id);
   const rowsEl = $('rows');
@@ -666,6 +678,8 @@
   ];
   const NONE = '__none__';
   let jobs = [];
+  const PAGE_SIZE = 25;
+  let page = 1;
 
   const fmt = new Intl.DateTimeFormat('es-ES', { dateStyle: 'medium' });
   const nf = new Intl.NumberFormat('es-ES');
@@ -755,11 +769,18 @@
     return Boolean(v && v.down >= DISPUTE_MIN && v.down > v.up);
   }
 
+  // También cuentan como «sin votos» las ofertas cuya votación aún no se ha abierto.
+  function unvoted(j) {
+    const v = votes[j.id];
+    return !v || v.up + v.down === 0;
+  }
+
   function filtered(except) {
     const q = qEl.value.trim().toLowerCase();
     const showDisputed = $('show-disputed').checked;
     return jobs.filter((j) => {
       if (!showDisputed && disputed(j)) return false;
+      if ($('only-unvoted').checked && !unvoted(j)) return false;
       if (q && !String(j.title || '').toLowerCase().includes(q) &&
         !(j.reports || []).some((r) => String(r.case || '').toLowerCase().includes(q))) return false;
       if ($('f-state').value && !jobStates(j).has($('f-state').value)) return false;
@@ -789,7 +810,7 @@
       b.append(row, bar);
       b.addEventListener('click', () => {
         f.sel.value = f.sel.value === v ? '' : v;
-        render();
+        refresh();
       });
       li.append(b);
       return li;
@@ -814,8 +835,53 @@
     td.append(el('br'), b);
   }
 
+  // Paginación: primera, última y las vecinas de la actual.
+  function renderPager(pages) {
+    const nav = $('pager');
+    nav.hidden = pages < 2;
+    const btn = (text, to, label) => {
+      const b = el('button', text);
+      b.type = 'button';
+      if (label) b.setAttribute('aria-label', label);
+      b.disabled = to < 1 || to > pages;
+      b.addEventListener('click', () => {
+        page = to;
+        render();
+        $('list').focus({ preventScroll: true });
+        $('list').scrollIntoView();
+      });
+      return b;
+    };
+    const items = [btn('‹', page - 1, 'Anterior')];
+    items[0].append(el('span', ' Anterior', 'pl'));
+    let last = 0;
+    for (let p = 1; p <= pages; p++) {
+      if (p !== 1 && p !== pages && Math.abs(p - page) > 1) continue;
+      if (p - last > 1) items.push(el('span', '…', 'muted'));
+      const b = btn(nf.format(p), p, 'Página ' + p);
+      if (p === page) b.setAttribute('aria-current', 'page');
+      items.push(b);
+      last = p;
+    }
+    const next = btn('', page + 1, 'Siguiente');
+    next.append(el('span', 'Siguiente ', 'pl'), '›');
+    items.push(next);
+    nav.replaceChildren(...items);
+  }
+
+  // Al cambiar un filtro se vuelve a la primera página.
+  function refresh() {
+    page = 1;
+    render();
+  }
+
   function render() {
     const list = filtered();
+    const pages = Math.max(1, Math.ceil(list.length / PAGE_SIZE));
+    page = Math.min(page, pages);
+    const start = (page - 1) * PAGE_SIZE;
+    const shown = list.slice(start, start + PAGE_SIZE);
+    renderPager(pages);
     $('s-jobs').textContent = nf.format(list.length);
     $('s-reports').textContent = nf.format(new Set([].concat(...list.map((j) => j.cases && j.cases.length ? j.cases : [j.id]))).size);
     $('s-companies').textContent = nf.format(new Set(list.map((j) => val(j, 'company')).filter(Boolean)).size);
@@ -823,7 +889,7 @@
     FILTERS.forEach((f) => renderRank(f, list));
     decisionStats(list);
 
-    rowsEl.replaceChildren(...list.map((j) => {
+    rowsEl.replaceChildren(...shown.map((j) => {
       const tr = el('tr');
       const td = el('td');
       const a = el('a', j.title || 'Oferta ' + j.id);
@@ -858,10 +924,14 @@
       return frag;
     }));
     const n = (k) => nf.format(k) + (k === 1 ? ' oferta' : ' ofertas');
-    const active = qEl.value.trim() || $('f-state').value || FILTERS.some((f) => f.sel.value);
+    const active = qEl.value.trim() || $('only-unvoted').checked || $('f-state').value || FILTERS.some((f) => f.sel.value);
     countEl.textContent = !jobs.length ? 'Todavía no hay ofertas en la lista.'
-      : list.length !== jobs.length ? 'Mostrando ' + list.length + ' de ' + n(jobs.length) + '.' : 'Mostrando ' + n(jobs.length) + '.';
+      : !list.length ? 'Mostrando 0 de ' + n(jobs.length) + '.'
+        : 'Mostrando ' + nf.format(start + 1) + '–' + nf.format(start + shown.length) + ' de ' + n(list.length) +
+          (list.length !== jobs.length ? ' (' + nf.format(jobs.length) + ' en total)' : '') + '.';
     $('f-reset').hidden = !active;
+    $('unvoted-wrap').hidden = !votesOk; // sin recuentos de GitHub, el filtro no diría la verdad
+    $('unvoted-n').textContent = nf.format(jobs.filter(unvoted).length);
     const nd = jobs.filter(disputed).length;
     $('disputed-wrap').hidden = !nd;
     $('disputed-n').textContent = nd === 1 ? '1 oferta' : nf.format(nd) + ' ofertas';
@@ -971,7 +1041,7 @@
     const KEY = 'salarios-votes-v1';
     try {
       const c = JSON.parse(sessionStorage.getItem(KEY) || 'null');
-      if (c && Date.now() - c.t < 300000) { votes = c.v; return; }
+      if (c && Date.now() - c.t < 300000) { votes = c.v; votesOk = true; return; }
     } catch (e) { /* sin caché */ }
     const out = {};
     try {
@@ -989,18 +1059,21 @@
         if (list.length < 100) break;
       }
       votes = out;
+      votesOk = true;
       try { sessionStorage.setItem(KEY, JSON.stringify({ t: Date.now(), v: out })); } catch (e) { /* ignora */ }
     } catch (e) { /* sin votos: la lista se muestra igual */ }
   }
-  qEl.addEventListener('input', render);
-  $('show-disputed').addEventListener('change', render);
-  FILTERS.forEach((f) => f.sel.addEventListener('change', render));
-  $('f-state').addEventListener('change', render);
+  qEl.addEventListener('input', refresh);
+  $('show-disputed').addEventListener('change', refresh);
+  $('only-unvoted').addEventListener('change', refresh);
+  FILTERS.forEach((f) => f.sel.addEventListener('change', refresh));
+  $('f-state').addEventListener('change', refresh);
   $('f-reset').addEventListener('click', () => {
     qEl.value = '';
     FILTERS.forEach((f) => { f.sel.value = ''; });
     $('f-state').value = '';
-    render();
+    $('only-unvoted').checked = false;
+    refresh();
   });
 
   let loaded = false;
