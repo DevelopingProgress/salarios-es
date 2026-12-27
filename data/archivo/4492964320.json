@@ -1,0 +1,26 @@
+{
+ "id": "4492964320",
+ "url": "https://www.linkedin.com/jobs/view/4492964320/",
+ "source": "linkedin",
+ "captured": "2026-12-27T14:09:59Z",
+ "case": "",
+ "title": "Senior Automation and AI Engineer, Agentforce and Slack",
+ "company": "The Duracell Company",
+ "location": "Barcelona",
+ "salary": "",
+ "criteria": [
+  {
+   "k": "Nivel de antigüedad",
+   "v": "No corresponde"
+  },
+  {
+   "k": "Tipo de empleo",
+   "v": "Jornada completa"
+  },
+  {
+   "k": "Sectores",
+   "v": "Industria manufacturera"
+  }
+ ],
+ "description": "Job Description\n\nLocation: Spain I Hybrid\n\nSegment: Information Technology – Global Commercial Applications\n\nDirect Report To: IT Manager I TPM Solution Architect\n\nIn this role you will be part of the Global Commercial Applications - Duracell team. This role is based in Spain and reports to the Senior Solution Architect.\n\nYou will remove routine work from the Salesforce support queue. A significant share of incoming volume sits in a small number of repeating categories - user access, assortment loads and bulk uploads - and this role exists to take that volume out at source rather than staff it. You will also build the Slack experiences where our commercial teams already work.\n\nResponsibilities\n\nWhat you will own\n\n•  Declarative automation and Agentforce agents that resolve or deflect routine requests without human handling.\n•  Self-service user access and provisioning - the single largest category of incoming volume.\n•  Slack apps, workflows and Agentforce-in-Slack integrations that resolve requests where users already work.\n•  The guardrails for what an agent may action and what it must escalate.\n•  The measures that show whether automation is working - deflection rate, accuracy and false resolution.\n•  Cover for the European platform service during Spanish working hours, and European escalation for automation and user access.\n\nQualifications\n\nMust have\n\n•  Hands-on declarative automation in Salesforce - Flows, approvals, validation and permission models.\n•  Experience designing and deploying AI agents or conversational automation, including prompt and guardrail design.\n•  Understanding of Salesforce security and permission models sufficient to automate access safely.\n•  Salesforce Administrator certification.\n•  Ownership and collaboration: you find the work that should not be done by a person, and you document it so another engineer can maintain it.\n•  Excellent verbal and written communication skills in English.\n•  University degree or equivalent training, with a minimum of 5 years of relevant experience.\n\nNice to have\n\n•  Agentforce or Platform App Builder credentials.\n•  Building on the Slack platform (Bolt SDK, Slack APIs, Block Kit) or integrating Slack with Salesforce.\n•  Demonstrated reduction of manual support volume, with measures to prove it.\n•  Azure or comparable cloud automation services.\n\nWhat We Offer\n\nDuracell offers competitive base salary, additional benefits, but most importantly the chance to work in a startup environment with the world's #1 battery company under the portfolio of Berkshire Hathaway.\n\nAbout Us\n\nDuracell is the world’s leading manufacturer and marketer of high-performance alkaline batteries, complemented by a portfolio of high quality, market leading specialty, rechargeable and professional batteries. Duracell’s products power numerous critical professional devices across the globe such as heart rate monitors, defibrillators, telemetry devices, smoke detectors, fire alarms, automated valves and security systems. As the leader in the professional power category, Duracell has a rich history of innovation, continuously introducing batteries that are smaller, thinner, with more energy and longer lasting than competitive brands. Since March 2016, Duracell has found its permanent home within Berkshire Hathaway (ranked #4 World's Most Admired Companies by Fortune Magazine and #3 in the Fortune 500), and will continue to focus on sustainable growth, industry-leading innovation while creating long-term value for our customers and consumers. At Duracell, integrity, end-to-end accountability across all levels, fast decision-making and a “can do” attitude is highly valued."
+}

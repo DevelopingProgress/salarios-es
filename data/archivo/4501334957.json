@@ -1,0 +1,26 @@
+{
+ "id": "4501334957",
+ "url": "https://www.linkedin.com/jobs/view/4501334957/",
+ "source": "linkedin",
+ "captured": "2026-12-27T14:09:58Z",
+ "case": "",
+ "title": "Platform Engineer",
+ "company": "Realnaut",
+ "location": "España",
+ "salary": "",
+ "criteria": [
+  {
+   "k": "Nivel de antigüedad",
+   "v": "Algo de responsabilidad"
+  },
+  {
+   "k": "Tipo de empleo",
+   "v": "Jornada completa"
+  },
+  {
+   "k": "Sectores",
+   "v": "Servicios y consultoría de TI"
+  }
+ ],
+ "description": "Platform Engineer – Kubernetes / Cloud Native / Developer Platform\nUbicación: España\nModalidad: Remoto\nTipo de contrato: Indefinido\n\n¿Cuál será tu misión?\nBuscamos un/a Platform Engineer con sólidos conocimientos de desarrollo y experiencia en tecnologías Cloud Native para participar en el diseño y evolución de una plataforma tecnológica que permita a los equipos de desarrollo desplegar, gestionar y consumir infraestructuras de forma autónoma.\nTe encargarás de trabajar en el ciclo completo de la plataforma, desde la capa de aprovisionamiento y arranque de máquinas mediante tecnologías como iPXE y WIM, hasta la orquestación declarativa de infraestructuras con Kubernetes, Crossplane y FluxCD, y el desarrollo de interfaces de usuario para facilitar su consumo por parte de los equipos de desarrollo.\nParticiparás tanto en entornos cloud como en infraestructuras privadas, contribuyendo a construir una plataforma escalable, automatizada y orientada a la experiencia del desarrollador.\n\n¿Cuáles serán tus responsabilidades?\n\n• Diseñar, implementar y evolucionar plataformas basadas en Kubernetes, principalmente sobre AWS EKS.\n• Desarrollar patrones de aprovisionamiento y composición de infraestructura mediante Crossplane o Terraform.\n• Implementar modelos GitOps utilizando FluxCD o ArgoCD y gestionar despliegues mediante Helm.\n• Integrar y gestionar infraestructuras cloud y on-premise, trabajando con AWS y tecnologías como OpenStack o VMware vSphere.\n• Diseñar soluciones de creación y captura de imágenes Windows mediante WinPE y WIM, así como la generación de ISOs personalizadas.\n• Implementar mecanismos de arranque de sistemas mediante red utilizando iPXE (Network Boot).\n• Diseñar y mantener pipelines CI/CD mediante GitHub Actions.\n• Desarrollar herramientas e interfaces para equipos de desarrollo utilizando TypeScript, Node.js y React.\n• Consumir APIs de Kubernetes y desarrollar dashboards, extensiones e integraciones sobre Headlamp.\n• Colaborar con los equipos de desarrollo para mejorar la automatización, la experiencia de usuario y el autoservicio de la plataforma.\n\nRequisitos imprescindibles\nBuscamos una persona con experiencia previa en desarrollo de software y conocimientos de infraestructura como código y tecnologías Cloud Native.\nFormación y experiencia\n\n• Grado universitario en Ingeniería Informática, Telecomunicaciones, Matemáticas, Física o titulaciones STEM similares.\n• Experiencia profesional previa en desarrollo de software. Es especialmente importante contar con una trayectoria de programación, no buscamos un perfil exclusivamente orientado a administración de sistemas.\n• Nivel de inglés suficiente para trabajar en entornos técnicos internacionales.\nConocimientos técnicos\n\n• Experiencia con Kubernetes, especialmente en entornos AWS EKS.\n• Gestión de paquetes y despliegues con Helm.\n• Experiencia con Crossplane o Terraform, especialmente en patrones de composición y aprovisionamiento de infraestructura.\n• Experiencia con FluxCD o ArgoCD y metodologías GitOps.\n• Conocimientos de AWS y experiencia trabajando con infraestructuras privadas u on-premise, preferiblemente OpenStack o VMware vSphere.\n• Experiencia en creación y gestión de imágenes Windows mediante WIM o WinPE.\n• Conocimientos de arranque por red mediante iPXE (Network Boot).\n• Experiencia diseñando pipelines de integración y despliegue continuo con GitHub Actions.\n• Programación con TypeScript y Node.js.\n• Experiencia con React, especialmente en el desarrollo de interfaces que consuman APIs de Kubernetes, dashboards o portales internos.\n\n¿Qué perfil buscamos?\nUna persona con mentalidad de ingeniería, capacidad de desarrollo y visión global de plataforma. Alguien que disfrute automatizando procesos, construyendo soluciones reutilizables y conectando el mundo del desarrollo de software con la infraestructura.\nBuscamos un perfil técnico que no se limite a operar sistemas, sino que sea capaz de diseñar, programar y evolucionar herramientas y servicios que faciliten el trabajo de otros equipos de ingeniería.\n\nTe esperamos! 📩"
+}
