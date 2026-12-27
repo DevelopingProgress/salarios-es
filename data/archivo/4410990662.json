@@ -1,0 +1,26 @@
+{
+ "id": "4410990662",
+ "url": "https://www.linkedin.com/jobs/view/4410990662/",
+ "source": "linkedin",
+ "captured": "2026-12-27T18:09:58Z",
+ "case": "",
+ "title": "Cybersecurity Engineer - Monitoring & Incident Response",
+ "company": "Roche",
+ "location": "Madrid",
+ "salary": "",
+ "criteria": [
+  {
+   "k": "Nivel de antigüedad",
+   "v": "No corresponde"
+  },
+  {
+   "k": "Tipo de empleo",
+   "v": "Jornada completa"
+  },
+  {
+   "k": "Sectores",
+   "v": "Fabricación de productos farmacéuticos, Investigación biotecnológica y Fabricación de equipo médico"
+  }
+ ],
+ "description": "At Roche you can show up as yourself, embraced for the unique qualities you bring. Our culture encourages personal expression, open dialogue, and genuine connections, where you are valued, accepted and respected for who you are, allowing you to thrive both personally and professionally. This is how we aim to prevent, stop and cure diseases and ensure everyone has access to healthcare today and for generations to come. Join Roche, where every voice matters.\n\nThe Position\n\nSenior Cybersecurity Engineer (Incident Response Operations)\n\nThe Global Security Monitoring and Incident Response (MIR) team at Roche strives to keep our networks and users safe from constantly evolving threats. As a CyberSecurity Engineer, you will help protect proprietary information, patient data, keep computer systems clean, and provide a safe information environment for our users. Combing through massive amounts of signals, you will have to identify signs of abuse or compromise of on-premise as well as cloud resources. All team members share a set of core responsibilities, handling incidents, requests from experts, as well as enquiries from end users. CyberSecurity Analysts are responsible for monitoring security information, identifying threats, and showing initiative to defend all Roche information systems.\n\nAs an incident responder, you are expected to take part in an on call rotation during weekends and can be mobilized during major incidents.\n\nResponsibilities:\n\n• Monitoring and Incident Response for a global environment\n• Take decisions, often under pressure, given partial information\n• Contribute to proactive threat detection efforts\n• Lead containment and remediation efforts during active security incidents\n• Perform forensic analysis of relevant artifacts to support investigations\n• Contribute to detection engineering activities across a global team\n• Brief team members and leadership on relevant threats to the Roche group\n• Communicate information security concepts and situations to senior management\n• Contribute operational feedback to continuously strengthen detection and response processes\n• Mentor newer team members\n\nMinimum Qualifications:\n\n• Bachelor’s degree in a technical field and 7+ years of experience in information security, including at least 3 years in a SOC/CERT/CSIRT environment\n• Familiarity with TLP and information sharing best practices\n• Ability to communicate information security-related concepts and situations to a non-technical audience\n• Demonstrated ability to analyze, triage, and escalate information security incidents\n• Knowledge of detection engineering and threat-hunting concepts\n• Scripting and programming skills (Python, Javascript, Go, Rust, …)\n• Demonstrated knowledge of operating systems (Windows, Linux, macOs)\n• Excellent organization and communication skills\n• Fluent spoken and written English\n\nPreferred Qualifications:\n\n• Network and Endpoint security monitoring experience in a large complex environment\n• Prior exposure to privacy frameworks in the context of IT security monitoring\n• Knowledge of modern IAM controls and concepts (Zero Trust, Identity Aware Proxies, Active Directory Security, …)\n• Knowledge of Cloud security concepts (multi-cloud environments, CSPM, …)\n• A passion for the field of computer and network security\n• Familiarity with various defensive AND offensive security toolsets\n• Public speaking or mentoring experience\n\nWho we are\n\nA healthier future drives us to innovate. Together, more than 100’000 employees across the globe are dedicated to advance science, ensuring everyone has access to healthcare today and for generations to come. Our efforts result in more than 26 million people treated with our medicines and over 30 billion tests conducted using our Diagnostics products. We empower each other to explore new possibilities, foster creativity, and keep our ambitions high, so we can deliver life-changing healthcare solutions that make a global impact.\n\nLet’s build a healthier future, together.\n\nRoche is an Equal Opportunity Employer."
+}
