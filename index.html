@@ -121,14 +121,16 @@
   .badge { display: inline-block; font-size: 12px; font-weight: 700; color: var(--warn); background: var(--warn-soft);
     border-radius: 999px; padding: 0 8px; margin-left: 6px; }
   .badge.off { color: var(--muted); background: var(--border); margin: 4px 0 0; }
-  #list { scroll-margin-top: 76px; }
-  #list:focus { outline: none; }
-  .pager { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 6px; margin: 16px 0 24px; }
-  .pager button { font: inherit; font-size: 15px; font-variant-numeric: tabular-nums; min-width: 40px; min-height: 40px; padding: 4px 10px;
-    border: 1px solid var(--border); border-radius: 8px; background: var(--card); color: var(--accent); cursor: pointer; }
-  .pager button:hover:enabled, .pager button:focus-visible { border-color: var(--accent); background: var(--accent-soft); }
-  .pager button[aria-current="page"] { border-color: var(--accent); color: var(--text); font-weight: 700; }
-  .pager button:disabled { color: var(--muted); opacity: .5; cursor: default; }
+  .pager { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px 16px; margin: 12px 0; scroll-margin-top: 72px; }
+  .pager:focus { outline: none; }
+  .pager-nav { display: flex; align-items: center; gap: 10px; }
+  .pager label { font-size: 15px; color: var(--muted); white-space: nowrap; }
+  .pager button, .pager select { font: inherit; font-size: 15px; min-height: 44px; border: 1px solid var(--border); border-radius: 8px;
+    background: var(--card); color: var(--text); cursor: pointer; }
+  .pager select { padding: 4px 8px; }
+  .pager button { padding: 4px 16px; border-color: var(--accent); color: var(--accent); font-weight: 600; white-space: nowrap; }
+  .pager button:hover:enabled, .pager button:focus-visible { background: var(--accent-soft); }
+  .pager button:disabled { border-color: var(--border); color: var(--muted); opacity: .5; cursor: default; }
   .disputed-toggle { font-size: 15px; color: var(--muted); margin: 0 0 8px; }
 
   /* ---------- Responsive: ordenador, tableta y móvil ---------- */
@@ -209,7 +211,11 @@
     .note { padding: 12px 14px; }
     .btn { padding: 10px 16px; }
     p > .btn { margin: 4px 0; }
-    .pager .pl { display: none; }
+    .pager { gap: 10px; }
+    .pager-nav { display: contents; }
+    .pager button { flex: 1 1 40%; }
+    .pager label { order: 1; }
+    .pager select { font-size: 16px; }
   }
   .tiles-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   button.cases-btn { font: inherit; font-size: 15px; font-variant-numeric: tabular-nums; cursor: pointer; background: none;
@@ -347,11 +353,12 @@
   </div>
   </details>
 
-  <table id="list" tabindex="-1">
+  <nav class="pager" id="pager-top" aria-label="Páginas de la lista" tabindex="-1" hidden></nav>
+  <table>
     <thead><tr><th>Oferta</th><th class="loc">Ubicación</th><th class="sec">Sector</th><th class="date">Última denuncia</th><th class="num">Denuncias</th><th class="num" title="¿Es verdad que la oferta no indica el salario? Vota en GitHub.">¿Sin salario?</th></tr></thead>
     <tbody id="rows"></tbody>
   </table>
-  <nav class="pager" id="pager" aria-label="Páginas de la lista" hidden></nav>
+  <nav class="pager" id="pager-bottom" aria-label="Páginas de la lista" hidden></nav>
 
   <p class="note"><strong>Votos:</strong> cada oferta tiene una votación en GitHub. Pulsa 👍 o 👎 en la fila para abrirla y vota con una reacción (hace falta una cuenta de GitHub, una por persona). 👍 = la oferta de verdad no indica el salario; 👎 = sí lo indica y la denuncia es un error. Las ofertas con al menos 3 👎 y más 👎 que 👍 se ocultan como «en duda».</p>
   <p class="note"><strong>¿Sigue publicada?</strong> Cada oferta se comprueba en LinkedIn una vez al día. «Cerrada en LinkedIn» = ya no acepta solicitudes; «Ya no está en LinkedIn» = la oferta se ha eliminado (la haya retirado LinkedIn o la empresa). Cuando LinkedIn comunica que ha retirado una oferta, se comprueba cada 6 horas si de verdad ya no está publicada; si sigue, aparece «Retirada según LinkedIn, pero sigue publicada».</p>
@@ -678,7 +685,13 @@
   ];
   const NONE = '__none__';
   let jobs = [];
-  const PAGE_SIZE = 25;
+  const PAGE_SIZES = [25, 50, 100];
+  const SIZE_KEY = 'salarios-page-size';
+  let pageSize = PAGE_SIZES[0];
+  try {
+    const saved = Number(localStorage.getItem(SIZE_KEY));
+    if (PAGE_SIZES.includes(saved)) pageSize = saved;
+  } catch (e) { /* sin almacenamiento */ }
   let page = 1;
 
   const fmt = new Intl.DateTimeFormat('es-ES', { dateStyle: 'medium' });
@@ -835,38 +848,53 @@
     td.append(el('br'), b);
   }
 
-  // Paginación: primera, última y las vecinas de la actual.
-  function renderPager(pages) {
-    const nav = $('pager');
-    nav.hidden = pages < 2;
-    const btn = (text, to, label) => {
-      const b = el('button', text);
-      b.type = 'button';
-      if (label) b.setAttribute('aria-label', label);
-      b.disabled = to < 1 || to > pages;
-      b.addEventListener('click', () => {
-        page = to;
-        render();
-        $('list').focus({ preventScroll: true });
-        $('list').scrollIntoView();
-      });
-      return b;
+  // Paginación: la misma barra encima y debajo de la lista.
+  const pagers = ['pager-top', 'pager-bottom'].map((id) => {
+    const nav = $(id);
+    const go = (to) => {
+      page = to;
+      render();
+      if (id === 'pager-top') return;
+      // Desde la barra de abajo se vuelve al principio de la lista.
+      $('pager-top').focus({ preventScroll: true });
+      $('pager-top').scrollIntoView();
     };
-    const items = [btn('‹', page - 1, 'Anterior')];
-    items[0].append(el('span', ' Anterior', 'pl'));
-    let last = 0;
-    for (let p = 1; p <= pages; p++) {
-      if (p !== 1 && p !== pages && Math.abs(p - page) > 1) continue;
-      if (p - last > 1) items.push(el('span', '…', 'muted'));
-      const b = btn(nf.format(p), p, 'Página ' + p);
-      if (p === page) b.setAttribute('aria-current', 'page');
-      items.push(b);
-      last = p;
-    }
-    const next = btn('', page + 1, 'Siguiente');
-    next.append(el('span', 'Siguiente ', 'pl'), '›');
-    items.push(next);
-    nav.replaceChildren(...items);
+    const prev = el('button', '‹ Anterior');
+    const next = el('button', 'Siguiente ›');
+    prev.type = next.type = 'button';
+    prev.addEventListener('click', () => go(page - 1));
+    next.addEventListener('click', () => go(page + 1));
+    const pageSel = el('select');
+    pageSel.addEventListener('change', () => go(Number(pageSel.value)));
+    const total = el('span');
+    const pageLabel = el('label', 'Página ');
+    pageLabel.append(pageSel, total);
+    const sizeSel = el('select');
+    sizeSel.setAttribute('aria-label', 'Ofertas por página');
+    sizeSel.append(...PAGE_SIZES.map((n) => el('option', String(n))));
+    sizeSel.addEventListener('change', () => {
+      const first = (page - 1) * pageSize; // la primera oferta visible sigue en la página
+      pageSize = Number(sizeSel.value);
+      try { localStorage.setItem(SIZE_KEY, String(pageSize)); } catch (e) { /* ignora */ }
+      go(Math.floor(first / pageSize) + 1);
+    });
+    const sizeLabel = el('label');
+    sizeLabel.append(sizeSel, ' por página');
+    const box = el('div', null, 'pager-nav');
+    box.append(prev, pageLabel, next);
+    nav.append(box, sizeLabel);
+    return { nav, prev, next, pageSel, total, sizeSel };
+  });
+  function renderPager(pages, n) {
+    pagers.forEach((p) => {
+      p.nav.hidden = n <= PAGE_SIZES[0];
+      p.prev.disabled = page <= 1;
+      p.next.disabled = page >= pages;
+      if (p.pageSel.length !== pages) p.pageSel.replaceChildren(...Array.from({ length: pages }, (_, i) => el('option', String(i + 1))));
+      p.pageSel.value = String(page);
+      p.total.textContent = ' de ' + nf.format(pages);
+      p.sizeSel.value = String(pageSize);
+    });
   }
 
   // Al cambiar un filtro se vuelve a la primera página.
@@ -877,11 +905,11 @@
 
   function render() {
     const list = filtered();
-    const pages = Math.max(1, Math.ceil(list.length / PAGE_SIZE));
+    const pages = Math.max(1, Math.ceil(list.length / pageSize));
     page = Math.min(page, pages);
-    const start = (page - 1) * PAGE_SIZE;
-    const shown = list.slice(start, start + PAGE_SIZE);
-    renderPager(pages);
+    const start = (page - 1) * pageSize;
+    const shown = list.slice(start, start + pageSize);
+    renderPager(pages, list.length);
     $('s-jobs').textContent = nf.format(list.length);
     $('s-reports').textContent = nf.format(new Set([].concat(...list.map((j) => j.cases && j.cases.length ? j.cases : [j.id]))).size);
     $('s-companies').textContent = nf.format(new Set(list.map((j) => val(j, 'company')).filter(Boolean)).size);
