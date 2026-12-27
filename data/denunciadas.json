@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-26T15:39:58Z",
- "total": 481,
+ "updated": "2026-12-27T00:54:32Z",
+ "total": 566,
  "jobs": [
   {
    "id": "4502997623",
@@ -1333,6 +1333,34 @@
    "live_since": "2026-12-24T10:10:03Z"
   },
   {
+   "id": "4505948766",
+   "url": "https://www.linkedin.com/jobs/view/4505948766/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-23T23:49:35Z",
+   "last": "2026-12-23T23:49:35Z",
+   "count": 1,
+   "cases": [
+    "fb8560bf42dfed18"
+   ],
+   "reports": [
+    {
+     "case": "261223-023578",
+     "reported": "2026-12-23T23:49:35Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-23T23:49:35Z",
+     "sig": "5ada98c97fcc1176"
+    }
+   ]
+  },
+  {
    "id": "4503800460",
    "url": "https://www.linkedin.com/jobs/view/4503800460/",
    "title": "DevOps Engineer",
@@ -2029,13 +2057,27 @@
    "company": "Barcelona Supercomputing Center",
    "location": "Barcelona",
    "sector": "Servicios de investigación",
-   "first": "2026-12-23T10:15:55Z",
+   "first": "2026-12-18T11:50:30Z",
    "last": "2026-12-23T10:15:55Z",
-   "count": 1,
+   "count": 2,
    "cases": [
-    "1b73a64b7d0c9d23"
+    "1b73a64b7d0c9d23",
+    "37506d9cdebb01b2"
    ],
    "reports": [
+    {
+     "case": "261218-007504",
+     "reported": "2026-12-18T11:50:30Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T11:50:30Z",
+     "sig": "271d0fa3db952c14",
+     "main": "4497892106"
+    },
     {
      "case": "261223-005383",
      "reported": "2026-12-23T10:15:55Z",
@@ -2059,13 +2101,27 @@
    "company": "Barcelona Supercomputing Center",
    "location": "Barcelona",
    "sector": "Protección civil",
-   "first": "2026-12-23T10:14:46Z",
+   "first": "2026-12-18T11:50:30Z",
    "last": "2026-12-23T10:14:46Z",
-   "count": 1,
+   "count": 2,
    "cases": [
-    "cacdfd70c65980ff"
+    "cacdfd70c65980ff",
+    "37506d9cdebb01b2"
    ],
    "reports": [
+    {
+     "case": "261218-007504",
+     "reported": "2026-12-18T11:50:30Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T11:50:30Z",
+     "sig": "271d0fa3db952c14",
+     "main": "4497892106"
+    },
     {
      "case": "261223-005354",
      "reported": "2026-12-23T10:14:46Z",
@@ -2089,13 +2145,27 @@
    "company": "Barcelona Supercomputing Center",
    "location": "Madrid",
    "sector": "Investigación biotecnológica",
-   "first": "2026-12-23T10:14:02Z",
+   "first": "2026-12-18T11:50:30Z",
    "last": "2026-12-23T10:14:02Z",
-   "count": 1,
+   "count": 2,
    "cases": [
-    "130d8900be713c1e"
+    "130d8900be713c1e",
+    "37506d9cdebb01b2"
    ],
    "reports": [
+    {
+     "case": "261218-007504",
+     "reported": "2026-12-18T11:50:30Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T11:50:30Z",
+     "sig": "271d0fa3db952c14",
+     "main": "4497892106"
+    },
     {
      "case": "261223-005330",
      "reported": "2026-12-23T10:14:02Z",
@@ -2359,13 +2429,27 @@
    "company": "Barcelona Supercomputing Center",
    "location": "Barcelona",
    "sector": "Transporte terrestre en camión",
-   "first": "2026-12-23T10:07:20Z",
+   "first": "2026-12-18T11:50:30Z",
    "last": "2026-12-23T10:07:20Z",
-   "count": 1,
+   "count": 2,
    "cases": [
-    "9e2ef0632b70899b"
+    "9e2ef0632b70899b",
+    "37506d9cdebb01b2"
    ],
    "reports": [
+    {
+     "case": "261218-007504",
+     "reported": "2026-12-18T11:50:30Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T11:50:30Z",
+     "sig": "271d0fa3db952c14",
+     "main": "4497892106"
+    },
     {
      "case": "261223-005192",
      "reported": "2026-12-23T10:07:20Z",
@@ -9617,7 +9701,11 @@
     }
    ],
    "live": "active",
-   "live_since": "2026-12-19T17:40:02Z"
+   "live_since": "2026-12-19T17:40:02Z",
+   "archive": {
+    "captured": "2026-12-27T00:54:31Z",
+    "source": "linkedin"
+   }
   },
   {
    "id": "4488019229",
@@ -9707,7 +9795,11 @@
     }
    ],
    "live": "active",
-   "live_since": "2026-12-19T14:40:07Z"
+   "live_since": "2026-12-19T14:40:07Z",
+   "archive": {
+    "captured": "2026-12-27T00:54:31Z",
+    "source": "linkedin"
+   }
   },
   {
    "id": "4502537033",
@@ -10100,6 +10192,441 @@
    "live_since": "2026-12-19T17:10:02Z"
   },
   {
+   "id": "4475226069",
+   "url": "https://www.linkedin.com/jobs/view/4475226069/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-19T11:45:12Z",
+   "last": "2026-12-19T11:45:12Z",
+   "count": 1,
+   "cases": [
+    "aad8ed649037f783"
+   ],
+   "reports": [
+    {
+     "case": "261219-005145",
+     "reported": "2026-12-19T11:45:12Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:45:12Z",
+     "sig": "ad57e626b9ed1268",
+     "main": "4489331726"
+    }
+   ]
+  },
+  {
+   "id": "4474487535",
+   "url": "https://www.linkedin.com/jobs/view/4474487535/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-19T11:45:12Z",
+   "last": "2026-12-19T11:45:12Z",
+   "count": 1,
+   "cases": [
+    "aad8ed649037f783"
+   ],
+   "reports": [
+    {
+     "case": "261219-005145",
+     "reported": "2026-12-19T11:45:12Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:45:12Z",
+     "sig": "ad57e626b9ed1268",
+     "main": "4489331726"
+    }
+   ]
+  },
+  {
+   "id": "4474489513",
+   "url": "https://www.linkedin.com/jobs/view/4474489513/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-19T11:45:12Z",
+   "last": "2026-12-19T11:45:12Z",
+   "count": 1,
+   "cases": [
+    "aad8ed649037f783"
+   ],
+   "reports": [
+    {
+     "case": "261219-005145",
+     "reported": "2026-12-19T11:45:12Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:45:12Z",
+     "sig": "ad57e626b9ed1268",
+     "main": "4489331726"
+    }
+   ]
+  },
+  {
+   "id": "4474496165",
+   "url": "https://www.linkedin.com/jobs/view/4474496165/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-19T11:45:12Z",
+   "last": "2026-12-19T11:45:12Z",
+   "count": 1,
+   "cases": [
+    "aad8ed649037f783"
+   ],
+   "reports": [
+    {
+     "case": "261219-005145",
+     "reported": "2026-12-19T11:45:12Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:45:12Z",
+     "sig": "ad57e626b9ed1268",
+     "main": "4489331726"
+    }
+   ]
+  },
+  {
+   "id": "4474488536",
+   "url": "https://www.linkedin.com/jobs/view/4474488536/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-19T11:45:12Z",
+   "last": "2026-12-19T11:45:12Z",
+   "count": 1,
+   "cases": [
+    "aad8ed649037f783"
+   ],
+   "reports": [
+    {
+     "case": "261219-005145",
+     "reported": "2026-12-19T11:45:12Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:45:12Z",
+     "sig": "ad57e626b9ed1268",
+     "main": "4489331726"
+    }
+   ]
+  },
+  {
+   "id": "4474482890",
+   "url": "https://www.linkedin.com/jobs/view/4474482890/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-19T11:45:12Z",
+   "last": "2026-12-19T11:45:12Z",
+   "count": 1,
+   "cases": [
+    "aad8ed649037f783"
+   ],
+   "reports": [
+    {
+     "case": "261219-005145",
+     "reported": "2026-12-19T11:45:12Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:45:12Z",
+     "sig": "ad57e626b9ed1268",
+     "main": "4489331726"
+    }
+   ]
+  },
+  {
+   "id": "4489338517",
+   "url": "https://www.linkedin.com/jobs/view/4489338517/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-19T11:45:12Z",
+   "last": "2026-12-19T11:45:12Z",
+   "count": 1,
+   "cases": [
+    "aad8ed649037f783"
+   ],
+   "reports": [
+    {
+     "case": "261219-005145",
+     "reported": "2026-12-19T11:45:12Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:45:12Z",
+     "sig": "ad57e626b9ed1268",
+     "main": "4489331726"
+    }
+   ]
+  },
+  {
+   "id": "4490661016",
+   "url": "https://www.linkedin.com/jobs/view/4490661016/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-19T11:45:12Z",
+   "last": "2026-12-19T11:45:12Z",
+   "count": 1,
+   "cases": [
+    "aad8ed649037f783"
+   ],
+   "reports": [
+    {
+     "case": "261219-005145",
+     "reported": "2026-12-19T11:45:12Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:45:12Z",
+     "sig": "ad57e626b9ed1268",
+     "main": "4489331726"
+    }
+   ]
+  },
+  {
+   "id": "4490647811",
+   "url": "https://www.linkedin.com/jobs/view/4490647811/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-19T11:45:12Z",
+   "last": "2026-12-19T11:45:12Z",
+   "count": 1,
+   "cases": [
+    "aad8ed649037f783"
+   ],
+   "reports": [
+    {
+     "case": "261219-005145",
+     "reported": "2026-12-19T11:45:12Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:45:12Z",
+     "sig": "ad57e626b9ed1268",
+     "main": "4489331726"
+    }
+   ]
+  },
+  {
+   "id": "4490883719",
+   "url": "https://www.linkedin.com/jobs/view/4490883719/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-19T11:45:12Z",
+   "last": "2026-12-19T11:45:12Z",
+   "count": 1,
+   "cases": [
+    "aad8ed649037f783"
+   ],
+   "reports": [
+    {
+     "case": "261219-005145",
+     "reported": "2026-12-19T11:45:12Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:45:12Z",
+     "sig": "ad57e626b9ed1268",
+     "main": "4489331726"
+    }
+   ]
+  },
+  {
+   "id": "4488257784",
+   "url": "https://www.linkedin.com/jobs/view/4488257784/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-19T11:45:12Z",
+   "last": "2026-12-19T11:45:12Z",
+   "count": 1,
+   "cases": [
+    "aad8ed649037f783"
+   ],
+   "reports": [
+    {
+     "case": "261219-005145",
+     "reported": "2026-12-19T11:45:12Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:45:12Z",
+     "sig": "ad57e626b9ed1268",
+     "main": "4489331726"
+    }
+   ]
+  },
+  {
+   "id": "4495706773",
+   "url": "https://www.linkedin.com/jobs/view/4495706773/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-19T11:45:12Z",
+   "last": "2026-12-19T11:45:12Z",
+   "count": 1,
+   "cases": [
+    "aad8ed649037f783"
+   ],
+   "reports": [
+    {
+     "case": "261219-005145",
+     "reported": "2026-12-19T11:45:12Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:45:12Z",
+     "sig": "ad57e626b9ed1268",
+     "main": "4489331726"
+    }
+   ]
+  },
+  {
+   "id": "4496103548",
+   "url": "https://www.linkedin.com/jobs/view/4496103548/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-19T11:45:12Z",
+   "last": "2026-12-19T11:45:12Z",
+   "count": 1,
+   "cases": [
+    "aad8ed649037f783"
+   ],
+   "reports": [
+    {
+     "case": "261219-005145",
+     "reported": "2026-12-19T11:45:12Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:45:12Z",
+     "sig": "ad57e626b9ed1268",
+     "main": "4489331726"
+    }
+   ]
+  },
+  {
+   "id": "4496800393",
+   "url": "https://www.linkedin.com/jobs/view/4496800393/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-19T11:45:12Z",
+   "last": "2026-12-19T11:45:12Z",
+   "count": 1,
+   "cases": [
+    "aad8ed649037f783"
+   ],
+   "reports": [
+    {
+     "case": "261219-005145",
+     "reported": "2026-12-19T11:45:12Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:45:12Z",
+     "sig": "ad57e626b9ed1268",
+     "main": "4489331726"
+    }
+   ]
+  },
+  {
+   "id": "4474495267",
+   "url": "https://www.linkedin.com/jobs/view/4474495267/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-19T11:45:12Z",
+   "last": "2026-12-19T11:45:12Z",
+   "count": 1,
+   "cases": [
+    "aad8ed649037f783"
+   ],
+   "reports": [
+    {
+     "case": "261219-005145",
+     "reported": "2026-12-19T11:45:12Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:45:12Z",
+     "sig": "ad57e626b9ed1268",
+     "main": "4489331726"
+    }
+   ]
+  },
+  {
    "id": "4489331726",
    "url": "https://www.linkedin.com/jobs/view/4489331726/",
    "title": "GTM & Strategy - French Speaking",
@@ -10123,11 +10650,214 @@
      "appeal_result": "",
      "messages": 1,
      "last_message": "2026-12-19T11:45:12Z",
-     "sig": "76c145a2c26e1672"
+     "sig": "ad57e626b9ed1268"
     }
    ],
    "live": "active",
    "live_since": "2026-12-19T17:40:02Z"
+  },
+  {
+   "id": "4467544332",
+   "url": "https://www.linkedin.com/jobs/view/4467544332/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-19T11:32:47Z",
+   "last": "2026-12-19T11:32:47Z",
+   "count": 1,
+   "cases": [
+    "31322af65e84d7d7"
+   ],
+   "reports": [
+    {
+     "case": "261219-004949",
+     "reported": "2026-12-19T11:32:47Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:32:47Z",
+     "sig": "d437820fb9a9b62c",
+     "main": "4502038482"
+    }
+   ]
+  },
+  {
+   "id": "4414110106",
+   "url": "https://www.linkedin.com/jobs/view/4414110106/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-19T11:32:47Z",
+   "last": "2026-12-19T11:32:47Z",
+   "count": 1,
+   "cases": [
+    "31322af65e84d7d7"
+   ],
+   "reports": [
+    {
+     "case": "261219-004949",
+     "reported": "2026-12-19T11:32:47Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:32:47Z",
+     "sig": "d437820fb9a9b62c",
+     "main": "4502038482"
+    }
+   ]
+  },
+  {
+   "id": "4502178352",
+   "url": "https://www.linkedin.com/jobs/view/4502178352/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-19T11:32:47Z",
+   "last": "2026-12-19T11:32:47Z",
+   "count": 1,
+   "cases": [
+    "31322af65e84d7d7"
+   ],
+   "reports": [
+    {
+     "case": "261219-004949",
+     "reported": "2026-12-19T11:32:47Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:32:47Z",
+     "sig": "d437820fb9a9b62c",
+     "main": "4502038482"
+    }
+   ]
+  },
+  {
+   "id": "4498721684",
+   "url": "https://www.linkedin.com/jobs/view/4498721684/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-19T11:32:47Z",
+   "last": "2026-12-19T11:32:47Z",
+   "count": 1,
+   "cases": [
+    "31322af65e84d7d7"
+   ],
+   "reports": [
+    {
+     "case": "261219-004949",
+     "reported": "2026-12-19T11:32:47Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:32:47Z",
+     "sig": "d437820fb9a9b62c",
+     "main": "4502038482"
+    }
+   ]
+  },
+  {
+   "id": "4499351438",
+   "url": "https://www.linkedin.com/jobs/view/4499351438/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-19T11:32:47Z",
+   "last": "2026-12-19T11:32:47Z",
+   "count": 1,
+   "cases": [
+    "31322af65e84d7d7"
+   ],
+   "reports": [
+    {
+     "case": "261219-004949",
+     "reported": "2026-12-19T11:32:47Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:32:47Z",
+     "sig": "d437820fb9a9b62c",
+     "main": "4502038482"
+    }
+   ]
+  },
+  {
+   "id": "4480667789",
+   "url": "https://www.linkedin.com/jobs/view/4480667789/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-19T11:32:47Z",
+   "last": "2026-12-19T11:32:47Z",
+   "count": 1,
+   "cases": [
+    "31322af65e84d7d7"
+   ],
+   "reports": [
+    {
+     "case": "261219-004949",
+     "reported": "2026-12-19T11:32:47Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:32:47Z",
+     "sig": "d437820fb9a9b62c",
+     "main": "4502038482"
+    }
+   ]
+  },
+  {
+   "id": "4468013144",
+   "url": "https://www.linkedin.com/jobs/view/4468013144/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-19T11:32:47Z",
+   "last": "2026-12-19T11:32:47Z",
+   "count": 1,
+   "cases": [
+    "31322af65e84d7d7"
+   ],
+   "reports": [
+    {
+     "case": "261219-004949",
+     "reported": "2026-12-19T11:32:47Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:32:47Z",
+     "sig": "d437820fb9a9b62c",
+     "main": "4502038482"
+    }
+   ]
   },
   {
    "id": "4502038482",
@@ -10153,7 +10883,7 @@
      "appeal_result": "",
      "messages": 1,
      "last_message": "2026-12-19T11:32:47Z",
-     "sig": "fe98b44e11f0fd30"
+     "sig": "d437820fb9a9b62c"
     }
    ],
    "live": "active",
@@ -10220,6 +10950,383 @@
    "live_since": "2026-12-19T11:40:12Z"
   },
   {
+   "id": "4499610831",
+   "url": "https://www.linkedin.com/jobs/view/4499610831/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-19T11:25:19Z",
+   "last": "2026-12-19T11:25:19Z",
+   "count": 1,
+   "cases": [
+    "db05c44ba4ea27c2"
+   ],
+   "reports": [
+    {
+     "case": "261219-004859",
+     "reported": "2026-12-19T11:25:19Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:25:19Z",
+     "sig": "df47429cd1108729",
+     "main": "4502490093"
+    }
+   ]
+  },
+  {
+   "id": "4496975384",
+   "url": "https://www.linkedin.com/jobs/view/4496975384/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-19T11:25:19Z",
+   "last": "2026-12-19T11:25:19Z",
+   "count": 1,
+   "cases": [
+    "db05c44ba4ea27c2"
+   ],
+   "reports": [
+    {
+     "case": "261219-004859",
+     "reported": "2026-12-19T11:25:19Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:25:19Z",
+     "sig": "df47429cd1108729",
+     "main": "4502490093"
+    }
+   ]
+  },
+  {
+   "id": "4492814063",
+   "url": "https://www.linkedin.com/jobs/view/4492814063/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-19T11:25:19Z",
+   "last": "2026-12-19T11:25:19Z",
+   "count": 1,
+   "cases": [
+    "db05c44ba4ea27c2"
+   ],
+   "reports": [
+    {
+     "case": "261219-004859",
+     "reported": "2026-12-19T11:25:19Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:25:19Z",
+     "sig": "df47429cd1108729",
+     "main": "4502490093"
+    }
+   ]
+  },
+  {
+   "id": "4497351132",
+   "url": "https://www.linkedin.com/jobs/view/4497351132/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-19T11:25:19Z",
+   "last": "2026-12-19T11:25:19Z",
+   "count": 1,
+   "cases": [
+    "db05c44ba4ea27c2"
+   ],
+   "reports": [
+    {
+     "case": "261219-004859",
+     "reported": "2026-12-19T11:25:19Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:25:19Z",
+     "sig": "df47429cd1108729",
+     "main": "4502490093"
+    }
+   ]
+  },
+  {
+   "id": "4498658169",
+   "url": "https://www.linkedin.com/jobs/view/4498658169/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-19T11:25:19Z",
+   "last": "2026-12-19T11:25:19Z",
+   "count": 1,
+   "cases": [
+    "db05c44ba4ea27c2"
+   ],
+   "reports": [
+    {
+     "case": "261219-004859",
+     "reported": "2026-12-19T11:25:19Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:25:19Z",
+     "sig": "df47429cd1108729",
+     "main": "4502490093"
+    }
+   ]
+  },
+  {
+   "id": "4501276872",
+   "url": "https://www.linkedin.com/jobs/view/4501276872/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-19T11:25:19Z",
+   "last": "2026-12-19T11:25:19Z",
+   "count": 1,
+   "cases": [
+    "db05c44ba4ea27c2"
+   ],
+   "reports": [
+    {
+     "case": "261219-004859",
+     "reported": "2026-12-19T11:25:19Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:25:19Z",
+     "sig": "df47429cd1108729",
+     "main": "4502490093"
+    }
+   ]
+  },
+  {
+   "id": "4501832714",
+   "url": "https://www.linkedin.com/jobs/view/4501832714/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-19T11:25:19Z",
+   "last": "2026-12-19T11:25:19Z",
+   "count": 1,
+   "cases": [
+    "db05c44ba4ea27c2"
+   ],
+   "reports": [
+    {
+     "case": "261219-004859",
+     "reported": "2026-12-19T11:25:19Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:25:19Z",
+     "sig": "df47429cd1108729",
+     "main": "4502490093"
+    }
+   ]
+  },
+  {
+   "id": "4501846179",
+   "url": "https://www.linkedin.com/jobs/view/4501846179/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-19T11:25:19Z",
+   "last": "2026-12-19T11:25:19Z",
+   "count": 1,
+   "cases": [
+    "db05c44ba4ea27c2"
+   ],
+   "reports": [
+    {
+     "case": "261219-004859",
+     "reported": "2026-12-19T11:25:19Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:25:19Z",
+     "sig": "df47429cd1108729",
+     "main": "4502490093"
+    }
+   ]
+  },
+  {
+   "id": "4502300331",
+   "url": "https://www.linkedin.com/jobs/view/4502300331/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-19T11:25:19Z",
+   "last": "2026-12-19T11:25:19Z",
+   "count": 1,
+   "cases": [
+    "db05c44ba4ea27c2"
+   ],
+   "reports": [
+    {
+     "case": "261219-004859",
+     "reported": "2026-12-19T11:25:19Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:25:19Z",
+     "sig": "df47429cd1108729",
+     "main": "4502490093"
+    }
+   ]
+  },
+  {
+   "id": "4502468961",
+   "url": "https://www.linkedin.com/jobs/view/4502468961/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-19T11:25:19Z",
+   "last": "2026-12-19T11:25:19Z",
+   "count": 1,
+   "cases": [
+    "db05c44ba4ea27c2"
+   ],
+   "reports": [
+    {
+     "case": "261219-004859",
+     "reported": "2026-12-19T11:25:19Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:25:19Z",
+     "sig": "df47429cd1108729",
+     "main": "4502490093"
+    }
+   ]
+  },
+  {
+   "id": "4502950668",
+   "url": "https://www.linkedin.com/jobs/view/4502950668/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-19T11:25:19Z",
+   "last": "2026-12-19T11:25:19Z",
+   "count": 1,
+   "cases": [
+    "db05c44ba4ea27c2"
+   ],
+   "reports": [
+    {
+     "case": "261219-004859",
+     "reported": "2026-12-19T11:25:19Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:25:19Z",
+     "sig": "df47429cd1108729",
+     "main": "4502490093"
+    }
+   ]
+  },
+  {
+   "id": "4503307035",
+   "url": "https://www.linkedin.com/jobs/view/4503307035/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-19T11:25:19Z",
+   "last": "2026-12-19T11:25:19Z",
+   "count": 1,
+   "cases": [
+    "db05c44ba4ea27c2"
+   ],
+   "reports": [
+    {
+     "case": "261219-004859",
+     "reported": "2026-12-19T11:25:19Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:25:19Z",
+     "sig": "df47429cd1108729",
+     "main": "4502490093"
+    }
+   ]
+  },
+  {
+   "id": "4502999487",
+   "url": "https://www.linkedin.com/jobs/view/4502999487/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-19T11:25:19Z",
+   "last": "2026-12-19T11:25:19Z",
+   "count": 1,
+   "cases": [
+    "db05c44ba4ea27c2"
+   ],
+   "reports": [
+    {
+     "case": "261219-004859",
+     "reported": "2026-12-19T11:25:19Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:25:19Z",
+     "sig": "df47429cd1108729",
+     "main": "4502490093"
+    }
+   ]
+  },
+  {
    "id": "4502490093",
    "url": "https://www.linkedin.com/jobs/view/4502490093/",
    "title": "Data Science and AI Expert",
@@ -10243,7 +11350,7 @@
      "appeal_result": "",
      "messages": 1,
      "last_message": "2026-12-19T11:25:19Z",
-     "sig": "e7887442df47ee49"
+     "sig": "df47429cd1108729"
     }
    ],
    "live": "active",
@@ -10367,7 +11474,11 @@
     }
    ],
    "live": "active",
-   "live_since": "2026-12-19T12:10:05Z"
+   "live_since": "2026-12-19T12:10:05Z",
+   "archive": {
+    "captured": "2026-12-27T00:54:31Z",
+    "source": "linkedin"
+   }
   },
   {
    "id": "4495805582",
@@ -10520,6 +11631,35 @@
    "live_since": "2026-12-19T12:40:11Z"
   },
   {
+   "id": "4477991734",
+   "url": "https://www.linkedin.com/jobs/view/4477991734/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-19T11:11:10Z",
+   "last": "2026-12-19T11:11:10Z",
+   "count": 1,
+   "cases": [
+    "5a180df03f3fb12d"
+   ],
+   "reports": [
+    {
+     "case": "261219-004658",
+     "reported": "2026-12-19T11:11:10Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:11:10Z",
+     "sig": "740d9d1b5b58e51b",
+     "main": "4454244852"
+    }
+   ]
+  },
+  {
    "id": "4454244852",
    "url": "https://www.linkedin.com/jobs/view/4454244852/",
    "title": "Senior MLOps Engineer - Edge",
@@ -10550,6 +11690,673 @@
    "live_since": "2026-12-19T12:40:11Z"
   },
   {
+   "id": "4492194524",
+   "url": "https://www.linkedin.com/jobs/view/4492194524/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-19T11:06:55Z",
+   "last": "2026-12-19T11:06:55Z",
+   "count": 1,
+   "cases": [
+    "f1b1374395106876"
+   ],
+   "reports": [
+    {
+     "case": "261219-004559",
+     "reported": "2026-12-19T11:06:55Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:06:55Z",
+     "sig": "c7bbd8fedc94bf90",
+     "main": "4496940878"
+    }
+   ]
+  },
+  {
+   "id": "4498605898",
+   "url": "https://www.linkedin.com/jobs/view/4498605898/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-19T11:06:55Z",
+   "last": "2026-12-19T11:06:55Z",
+   "count": 1,
+   "cases": [
+    "f1b1374395106876"
+   ],
+   "reports": [
+    {
+     "case": "261219-004559",
+     "reported": "2026-12-19T11:06:55Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:06:55Z",
+     "sig": "c7bbd8fedc94bf90",
+     "main": "4496940878"
+    }
+   ]
+  },
+  {
+   "id": "4495994967",
+   "url": "https://www.linkedin.com/jobs/view/4495994967/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-19T11:06:55Z",
+   "last": "2026-12-19T11:06:55Z",
+   "count": 1,
+   "cases": [
+    "f1b1374395106876"
+   ],
+   "reports": [
+    {
+     "case": "261219-004559",
+     "reported": "2026-12-19T11:06:55Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:06:55Z",
+     "sig": "c7bbd8fedc94bf90",
+     "main": "4496940878"
+    }
+   ]
+  },
+  {
+   "id": "4500689521",
+   "url": "https://www.linkedin.com/jobs/view/4500689521/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-19T11:06:55Z",
+   "last": "2026-12-19T11:06:55Z",
+   "count": 1,
+   "cases": [
+    "f1b1374395106876"
+   ],
+   "reports": [
+    {
+     "case": "261219-004559",
+     "reported": "2026-12-19T11:06:55Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:06:55Z",
+     "sig": "c7bbd8fedc94bf90",
+     "main": "4496940878"
+    }
+   ]
+  },
+  {
+   "id": "4492159188",
+   "url": "https://www.linkedin.com/jobs/view/4492159188/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-19T11:06:55Z",
+   "last": "2026-12-19T11:06:55Z",
+   "count": 1,
+   "cases": [
+    "f1b1374395106876"
+   ],
+   "reports": [
+    {
+     "case": "261219-004559",
+     "reported": "2026-12-19T11:06:55Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:06:55Z",
+     "sig": "c7bbd8fedc94bf90",
+     "main": "4496940878"
+    }
+   ]
+  },
+  {
+   "id": "4496617060",
+   "url": "https://www.linkedin.com/jobs/view/4496617060/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-19T11:06:55Z",
+   "last": "2026-12-19T11:06:55Z",
+   "count": 1,
+   "cases": [
+    "f1b1374395106876"
+   ],
+   "reports": [
+    {
+     "case": "261219-004559",
+     "reported": "2026-12-19T11:06:55Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:06:55Z",
+     "sig": "c7bbd8fedc94bf90",
+     "main": "4496940878"
+    }
+   ]
+  },
+  {
+   "id": "4492152585",
+   "url": "https://www.linkedin.com/jobs/view/4492152585/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-19T11:06:55Z",
+   "last": "2026-12-19T11:06:55Z",
+   "count": 1,
+   "cases": [
+    "f1b1374395106876"
+   ],
+   "reports": [
+    {
+     "case": "261219-004559",
+     "reported": "2026-12-19T11:06:55Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:06:55Z",
+     "sig": "c7bbd8fedc94bf90",
+     "main": "4496940878"
+    }
+   ]
+  },
+  {
+   "id": "4500687655",
+   "url": "https://www.linkedin.com/jobs/view/4500687655/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-19T11:06:55Z",
+   "last": "2026-12-19T11:06:55Z",
+   "count": 1,
+   "cases": [
+    "f1b1374395106876"
+   ],
+   "reports": [
+    {
+     "case": "261219-004559",
+     "reported": "2026-12-19T11:06:55Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:06:55Z",
+     "sig": "c7bbd8fedc94bf90",
+     "main": "4496940878"
+    }
+   ]
+  },
+  {
+   "id": "4495335946",
+   "url": "https://www.linkedin.com/jobs/view/4495335946/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-19T11:06:55Z",
+   "last": "2026-12-19T11:06:55Z",
+   "count": 1,
+   "cases": [
+    "f1b1374395106876"
+   ],
+   "reports": [
+    {
+     "case": "261219-004559",
+     "reported": "2026-12-19T11:06:55Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:06:55Z",
+     "sig": "c7bbd8fedc94bf90",
+     "main": "4496940878"
+    }
+   ]
+  },
+  {
+   "id": "4500688558",
+   "url": "https://www.linkedin.com/jobs/view/4500688558/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-19T11:06:55Z",
+   "last": "2026-12-19T11:06:55Z",
+   "count": 1,
+   "cases": [
+    "f1b1374395106876"
+   ],
+   "reports": [
+    {
+     "case": "261219-004559",
+     "reported": "2026-12-19T11:06:55Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:06:55Z",
+     "sig": "c7bbd8fedc94bf90",
+     "main": "4496940878"
+    }
+   ]
+  },
+  {
+   "id": "4500684624",
+   "url": "https://www.linkedin.com/jobs/view/4500684624/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-19T11:06:55Z",
+   "last": "2026-12-19T11:06:55Z",
+   "count": 1,
+   "cases": [
+    "f1b1374395106876"
+   ],
+   "reports": [
+    {
+     "case": "261219-004559",
+     "reported": "2026-12-19T11:06:55Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:06:55Z",
+     "sig": "c7bbd8fedc94bf90",
+     "main": "4496940878"
+    }
+   ]
+  },
+  {
+   "id": "4498446747",
+   "url": "https://www.linkedin.com/jobs/view/4498446747/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-19T11:06:55Z",
+   "last": "2026-12-19T11:06:55Z",
+   "count": 1,
+   "cases": [
+    "f1b1374395106876"
+   ],
+   "reports": [
+    {
+     "case": "261219-004559",
+     "reported": "2026-12-19T11:06:55Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:06:55Z",
+     "sig": "c7bbd8fedc94bf90",
+     "main": "4496940878"
+    }
+   ]
+  },
+  {
+   "id": "4494094193",
+   "url": "https://www.linkedin.com/jobs/view/4494094193/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-19T11:06:55Z",
+   "last": "2026-12-19T11:06:55Z",
+   "count": 1,
+   "cases": [
+    "f1b1374395106876"
+   ],
+   "reports": [
+    {
+     "case": "261219-004559",
+     "reported": "2026-12-19T11:06:55Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:06:55Z",
+     "sig": "c7bbd8fedc94bf90",
+     "main": "4496940878"
+    }
+   ]
+  },
+  {
+   "id": "4500694066",
+   "url": "https://www.linkedin.com/jobs/view/4500694066/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-19T11:06:55Z",
+   "last": "2026-12-19T11:06:55Z",
+   "count": 1,
+   "cases": [
+    "f1b1374395106876"
+   ],
+   "reports": [
+    {
+     "case": "261219-004559",
+     "reported": "2026-12-19T11:06:55Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:06:55Z",
+     "sig": "c7bbd8fedc94bf90",
+     "main": "4496940878"
+    }
+   ]
+  },
+  {
+   "id": "4500674912",
+   "url": "https://www.linkedin.com/jobs/view/4500674912/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-19T11:06:55Z",
+   "last": "2026-12-19T11:06:55Z",
+   "count": 1,
+   "cases": [
+    "f1b1374395106876"
+   ],
+   "reports": [
+    {
+     "case": "261219-004559",
+     "reported": "2026-12-19T11:06:55Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:06:55Z",
+     "sig": "c7bbd8fedc94bf90",
+     "main": "4496940878"
+    }
+   ]
+  },
+  {
+   "id": "4500675853",
+   "url": "https://www.linkedin.com/jobs/view/4500675853/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-19T11:06:55Z",
+   "last": "2026-12-19T11:06:55Z",
+   "count": 1,
+   "cases": [
+    "f1b1374395106876"
+   ],
+   "reports": [
+    {
+     "case": "261219-004559",
+     "reported": "2026-12-19T11:06:55Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:06:55Z",
+     "sig": "c7bbd8fedc94bf90",
+     "main": "4496940878"
+    }
+   ]
+  },
+  {
+   "id": "4499979763",
+   "url": "https://www.linkedin.com/jobs/view/4499979763/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-19T11:06:55Z",
+   "last": "2026-12-19T11:06:55Z",
+   "count": 1,
+   "cases": [
+    "f1b1374395106876"
+   ],
+   "reports": [
+    {
+     "case": "261219-004559",
+     "reported": "2026-12-19T11:06:55Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:06:55Z",
+     "sig": "c7bbd8fedc94bf90",
+     "main": "4496940878"
+    }
+   ]
+  },
+  {
+   "id": "4496919259",
+   "url": "https://www.linkedin.com/jobs/view/4496919259/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-19T11:06:55Z",
+   "last": "2026-12-19T11:06:55Z",
+   "count": 1,
+   "cases": [
+    "f1b1374395106876"
+   ],
+   "reports": [
+    {
+     "case": "261219-004559",
+     "reported": "2026-12-19T11:06:55Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:06:55Z",
+     "sig": "c7bbd8fedc94bf90",
+     "main": "4496940878"
+    }
+   ]
+  },
+  {
+   "id": "4501252949",
+   "url": "https://www.linkedin.com/jobs/view/4501252949/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-19T11:06:55Z",
+   "last": "2026-12-19T11:06:55Z",
+   "count": 1,
+   "cases": [
+    "f1b1374395106876"
+   ],
+   "reports": [
+    {
+     "case": "261219-004559",
+     "reported": "2026-12-19T11:06:55Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:06:55Z",
+     "sig": "c7bbd8fedc94bf90",
+     "main": "4496940878"
+    }
+   ]
+  },
+  {
+   "id": "4500685696",
+   "url": "https://www.linkedin.com/jobs/view/4500685696/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-19T11:06:55Z",
+   "last": "2026-12-19T11:06:55Z",
+   "count": 1,
+   "cases": [
+    "f1b1374395106876"
+   ],
+   "reports": [
+    {
+     "case": "261219-004559",
+     "reported": "2026-12-19T11:06:55Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:06:55Z",
+     "sig": "c7bbd8fedc94bf90",
+     "main": "4496940878"
+    }
+   ]
+  },
+  {
+   "id": "4496215111",
+   "url": "https://www.linkedin.com/jobs/view/4496215111/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-19T11:06:55Z",
+   "last": "2026-12-19T11:06:55Z",
+   "count": 1,
+   "cases": [
+    "f1b1374395106876"
+   ],
+   "reports": [
+    {
+     "case": "261219-004559",
+     "reported": "2026-12-19T11:06:55Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:06:55Z",
+     "sig": "c7bbd8fedc94bf90",
+     "main": "4496940878"
+    }
+   ]
+  },
+  {
+   "id": "4500673969",
+   "url": "https://www.linkedin.com/jobs/view/4500673969/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-19T11:06:55Z",
+   "last": "2026-12-19T11:06:55Z",
+   "count": 1,
+   "cases": [
+    "f1b1374395106876"
+   ],
+   "reports": [
+    {
+     "case": "261219-004559",
+     "reported": "2026-12-19T11:06:55Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:06:55Z",
+     "sig": "c7bbd8fedc94bf90",
+     "main": "4496940878"
+    }
+   ]
+  },
+  {
+   "id": "4496209383",
+   "url": "https://www.linkedin.com/jobs/view/4496209383/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-19T11:06:55Z",
+   "last": "2026-12-19T11:06:55Z",
+   "count": 1,
+   "cases": [
+    "f1b1374395106876"
+   ],
+   "reports": [
+    {
+     "case": "261219-004559",
+     "reported": "2026-12-19T11:06:55Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:06:55Z",
+     "sig": "c7bbd8fedc94bf90",
+     "main": "4496940878"
+    }
+   ]
+  },
+  {
    "id": "4496940878",
    "url": "https://www.linkedin.com/jobs/view/4496940878/",
    "title": "Director - AI Transformation & Analytics, Europe Supply Chain",
@@ -10573,7 +12380,7 @@
      "appeal_result": "",
      "messages": 1,
      "last_message": "2026-12-19T11:06:55Z",
-     "sig": "d094418283fdc88c"
+     "sig": "c7bbd8fedc94bf90"
     }
    ],
    "live": "active",
@@ -10608,6 +12415,35 @@
    ],
    "live": "active",
    "live_since": "2026-12-19T11:10:00Z"
+  },
+  {
+   "id": "4493895388",
+   "url": "https://www.linkedin.com/jobs/view/4493895388/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-19T10:45:02Z",
+   "last": "2026-12-19T10:45:02Z",
+   "count": 1,
+   "cases": [
+    "bcca7079b078b197"
+   ],
+   "reports": [
+    {
+     "case": "261219-004197",
+     "reported": "2026-12-19T10:45:02Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T10:45:02Z",
+     "sig": "17a16e56422aa020",
+     "main": "4494203067"
+    }
+   ]
   },
   {
    "id": "4494203067",
@@ -10937,7 +12773,11 @@
     }
    ],
    "live": "active",
-   "live_since": "2026-12-19T10:10:13Z"
+   "live_since": "2026-12-19T10:10:13Z",
+   "archive": {
+    "captured": "2026-12-27T00:54:31Z",
+    "source": "linkedin"
+   }
   },
   {
    "id": "4503719427",
@@ -11057,7 +12897,11 @@
     }
    ],
    "live": "active",
-   "live_since": "2026-12-19T10:10:13Z"
+   "live_since": "2026-12-19T10:10:13Z",
+   "archive": {
+    "captured": "2026-12-27T00:54:31Z",
+    "source": "linkedin"
+   }
   },
   {
    "id": "4502923560",
@@ -11177,7 +13021,11 @@
     }
    ],
    "live": "active",
-   "live_since": "2026-12-19T10:40:00Z"
+   "live_since": "2026-12-19T10:40:00Z",
+   "archive": {
+    "captured": "2026-12-27T00:54:31Z",
+    "source": "linkedin"
+   }
   },
   {
    "id": "4494667822",
@@ -11626,6 +13474,151 @@
    "live_since": "2026-12-19T02:39:58Z"
   },
   {
+   "id": "4464514896",
+   "url": "https://www.linkedin.com/jobs/view/4464514896/",
+   "title": "2026-028-01 Técnico/a animalario",
+   "company": "Vall d'Hebron Institute of Oncology (VHIO)",
+   "location": "Barcelona",
+   "sector": "Servicios de investigación",
+   "first": "2026-12-18T12:16:17Z",
+   "last": "2026-12-18T12:16:17Z",
+   "count": 1,
+   "cases": [
+    "9338b4d268b1f352"
+   ],
+   "reports": [
+    {
+     "case": "261218-008111",
+     "reported": "2026-12-18T12:16:17Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T12:16:17Z",
+     "sig": "434b8e49f337ee53",
+     "main": "4495013898"
+    }
+   ]
+  },
+  {
+   "id": "4495041200",
+   "url": "https://www.linkedin.com/jobs/view/4495041200/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-18T12:16:17Z",
+   "last": "2026-12-18T12:16:17Z",
+   "count": 1,
+   "cases": [
+    "9338b4d268b1f352"
+   ],
+   "reports": [
+    {
+     "case": "261218-008111",
+     "reported": "2026-12-18T12:16:17Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T12:16:17Z",
+     "sig": "434b8e49f337ee53",
+     "main": "4495013898"
+    }
+   ]
+  },
+  {
+   "id": "4497323018",
+   "url": "https://www.linkedin.com/jobs/view/4497323018/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-18T12:16:17Z",
+   "last": "2026-12-18T12:16:17Z",
+   "count": 1,
+   "cases": [
+    "9338b4d268b1f352"
+   ],
+   "reports": [
+    {
+     "case": "261218-008111",
+     "reported": "2026-12-18T12:16:17Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T12:16:17Z",
+     "sig": "434b8e49f337ee53",
+     "main": "4495013898"
+    }
+   ]
+  },
+  {
+   "id": "4500911861",
+   "url": "https://www.linkedin.com/jobs/view/4500911861/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-18T12:16:17Z",
+   "last": "2026-12-18T12:16:17Z",
+   "count": 1,
+   "cases": [
+    "9338b4d268b1f352"
+   ],
+   "reports": [
+    {
+     "case": "261218-008111",
+     "reported": "2026-12-18T12:16:17Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T12:16:17Z",
+     "sig": "434b8e49f337ee53",
+     "main": "4495013898"
+    }
+   ]
+  },
+  {
+   "id": "4487282680",
+   "url": "https://www.linkedin.com/jobs/view/4487282680/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-18T12:16:17Z",
+   "last": "2026-12-18T12:16:17Z",
+   "count": 1,
+   "cases": [
+    "9338b4d268b1f352"
+   ],
+   "reports": [
+    {
+     "case": "261218-008111",
+     "reported": "2026-12-18T12:16:17Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T12:16:17Z",
+     "sig": "434b8e49f337ee53",
+     "main": "4495013898"
+    }
+   ]
+  },
+  {
    "id": "4495013898",
    "url": "https://www.linkedin.com/jobs/view/4495013898/",
    "title": "2026-080-01 Scientific Research Manager",
@@ -11649,11 +13642,336 @@
      "appeal_result": "",
      "messages": 1,
      "last_message": "2026-12-18T12:16:17Z",
-     "sig": "12f9c2fd0f877ba0"
+     "sig": "434b8e49f337ee53"
     }
    ],
    "live": "active",
    "live_since": "2026-12-19T11:10:00Z"
+  },
+  {
+   "id": "4484874713",
+   "url": "https://www.linkedin.com/jobs/view/4484874713/",
+   "title": "Técnico/a en comunicación científica y diseminación de proyectos I+D+i",
+   "company": "Eurecat - Centro Tecnológico",
+   "location": "Barcelona",
+   "sector": "Servicios de publicidad",
+   "first": "2026-12-18T12:03:14Z",
+   "last": "2026-12-18T12:03:14Z",
+   "count": 1,
+   "cases": [
+    "e949affeb07a3843"
+   ],
+   "reports": [
+    {
+     "case": "261218-007823",
+     "reported": "2026-12-18T12:03:14Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T12:03:14Z",
+     "sig": "11045b10206ab5c2",
+     "main": "4491197214"
+    }
+   ]
+  },
+  {
+   "id": "4463860827",
+   "url": "https://www.linkedin.com/jobs/view/4463860827/",
+   "title": "Investigador/a avanzado/a en procesos geológicos",
+   "company": "Eurecat - Centro Tecnológico",
+   "location": "Manresa",
+   "sector": "Servicios de investigación",
+   "first": "2026-12-18T12:03:14Z",
+   "last": "2026-12-18T12:03:14Z",
+   "count": 1,
+   "cases": [
+    "e949affeb07a3843"
+   ],
+   "reports": [
+    {
+     "case": "261218-007823",
+     "reported": "2026-12-18T12:03:14Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T12:03:14Z",
+     "sig": "11045b10206ab5c2",
+     "main": "4491197214"
+    }
+   ]
+  },
+  {
+   "id": "4473340673",
+   "url": "https://www.linkedin.com/jobs/view/4473340673/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-18T12:03:14Z",
+   "last": "2026-12-18T12:03:14Z",
+   "count": 1,
+   "cases": [
+    "e949affeb07a3843"
+   ],
+   "reports": [
+    {
+     "case": "261218-007823",
+     "reported": "2026-12-18T12:03:14Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T12:03:14Z",
+     "sig": "11045b10206ab5c2",
+     "main": "4491197214"
+    }
+   ],
+   "info_err": "view 429, guest 429",
+   "info_tries": 1,
+   "info_next": "2026-12-27T01:09:24Z"
+  },
+  {
+   "id": "4470305960",
+   "url": "https://www.linkedin.com/jobs/view/4470305960/",
+   "title": "Business Developer - Packaging",
+   "company": "Eurecat - Centro Tecnológico",
+   "location": "Barcelona",
+   "sector": "Tecnología, información e internet",
+   "first": "2026-12-18T12:03:14Z",
+   "last": "2026-12-18T12:03:14Z",
+   "count": 1,
+   "cases": [
+    "e949affeb07a3843"
+   ],
+   "reports": [
+    {
+     "case": "261218-007823",
+     "reported": "2026-12-18T12:03:14Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T12:03:14Z",
+     "sig": "11045b10206ab5c2",
+     "main": "4491197214"
+    }
+   ]
+  },
+  {
+   "id": "4495028742",
+   "url": "https://www.linkedin.com/jobs/view/4495028742/",
+   "title": "INVESTIGADOR/A AVANZADO/A EN MATERIALES Y TECNOLOGÍAS DE SEPARACIÓN",
+   "company": "Eurecat - Centro Tecnológico",
+   "location": "Manresa",
+   "sector": "Servicios de investigación",
+   "first": "2026-12-18T12:03:14Z",
+   "last": "2026-12-18T12:03:14Z",
+   "count": 1,
+   "cases": [
+    "e949affeb07a3843"
+   ],
+   "reports": [
+    {
+     "case": "261218-007823",
+     "reported": "2026-12-18T12:03:14Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T12:03:14Z",
+     "sig": "11045b10206ab5c2",
+     "main": "4491197214"
+    }
+   ]
+  },
+  {
+   "id": "4492173818",
+   "url": "https://www.linkedin.com/jobs/view/4492173818/",
+   "title": "Public Funding Project Manager",
+   "company": "Eurecat - Centro Tecnológico",
+   "location": "Cerdanyola del Vallès",
+   "sector": "Servicios de investigación",
+   "first": "2026-12-18T12:03:14Z",
+   "last": "2026-12-18T12:03:14Z",
+   "count": 1,
+   "cases": [
+    "e949affeb07a3843"
+   ],
+   "reports": [
+    {
+     "case": "261218-007823",
+     "reported": "2026-12-18T12:03:14Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T12:03:14Z",
+     "sig": "11045b10206ab5c2",
+     "main": "4491197214"
+    }
+   ]
+  },
+  {
+   "id": "4502444573",
+   "url": "https://www.linkedin.com/jobs/view/4502444573/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-18T12:03:14Z",
+   "last": "2026-12-18T12:03:14Z",
+   "count": 1,
+   "cases": [
+    "e949affeb07a3843"
+   ],
+   "reports": [
+    {
+     "case": "261218-007823",
+     "reported": "2026-12-18T12:03:14Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T12:03:14Z",
+     "sig": "11045b10206ab5c2",
+     "main": "4491197214"
+    }
+   ],
+   "info_err": "view 429, guest 429",
+   "info_tries": 1,
+   "info_next": "2026-12-27T01:09:26Z"
+  },
+  {
+   "id": "4469667967",
+   "url": "https://www.linkedin.com/jobs/view/4469667967/",
+   "title": "Aerial Robotics Navigation Software Researcher",
+   "company": "Eurecat - Centro Tecnológico",
+   "location": "Cerdanyola del Vallès",
+   "sector": "Servicios de investigación",
+   "first": "2026-12-18T12:03:14Z",
+   "last": "2026-12-18T12:03:14Z",
+   "count": 1,
+   "cases": [
+    "e949affeb07a3843"
+   ],
+   "reports": [
+    {
+     "case": "261218-007823",
+     "reported": "2026-12-18T12:03:14Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T12:03:14Z",
+     "sig": "11045b10206ab5c2",
+     "main": "4491197214"
+    }
+   ]
+  },
+  {
+   "id": "4479341876",
+   "url": "https://www.linkedin.com/jobs/view/4479341876/",
+   "title": "SLAM & Autonomous Navigation Researcher",
+   "company": "Eurecat - Centro Tecnológico",
+   "location": "Cerdanyola del Vallès",
+   "sector": "Servicios de investigación",
+   "first": "2026-12-18T12:03:14Z",
+   "last": "2026-12-18T12:03:14Z",
+   "count": 1,
+   "cases": [
+    "e949affeb07a3843"
+   ],
+   "reports": [
+    {
+     "case": "261218-007823",
+     "reported": "2026-12-18T12:03:14Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T12:03:14Z",
+     "sig": "11045b10206ab5c2",
+     "main": "4491197214"
+    }
+   ]
+  },
+  {
+   "id": "4475959599",
+   "url": "https://www.linkedin.com/jobs/view/4475959599/",
+   "title": "Applied Research Scientist in Robot Learning & Manipulation",
+   "company": "Eurecat - Centro Tecnológico",
+   "location": "Cerdanyola del Vallès",
+   "sector": "Servicios de investigación",
+   "first": "2026-12-18T12:03:14Z",
+   "last": "2026-12-18T12:03:14Z",
+   "count": 1,
+   "cases": [
+    "e949affeb07a3843"
+   ],
+   "reports": [
+    {
+     "case": "261218-007823",
+     "reported": "2026-12-18T12:03:14Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T12:03:14Z",
+     "sig": "11045b10206ab5c2",
+     "main": "4491197214"
+    }
+   ]
+  },
+  {
+   "id": "4457463552",
+   "url": "https://www.linkedin.com/jobs/view/4457463552/",
+   "title": "AI-Robotics Software Engineer - Cognitive Robotics Group",
+   "company": "Eurecat - Centro Tecnológico",
+   "location": "Cerdanyola del Vallès",
+   "sector": "Servicios de investigación",
+   "first": "2026-12-18T12:03:14Z",
+   "last": "2026-12-18T12:03:14Z",
+   "count": 1,
+   "cases": [
+    "e949affeb07a3843"
+   ],
+   "reports": [
+    {
+     "case": "261218-007823",
+     "reported": "2026-12-18T12:03:14Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T12:03:14Z",
+     "sig": "11045b10206ab5c2",
+     "main": "4491197214"
+    }
+   ]
   },
   {
    "id": "4491197214",
@@ -11679,11 +13997,255 @@
      "appeal_result": "",
      "messages": 1,
      "last_message": "2026-12-18T12:03:14Z",
-     "sig": "66d25d57f845a6dd"
+     "sig": "11045b10206ab5c2"
     }
    ],
    "live": "active",
    "live_since": "2026-12-19T09:10:00Z"
+  },
+  {
+   "id": "4492042298",
+   "url": "https://www.linkedin.com/jobs/view/4492042298/",
+   "title": "Senior Research Engineer in AI and Computational Methods for the Social Sciences and Humanities (RE3_T1) - AI4S",
+   "company": "Barcelona Supercomputing Center",
+   "location": "Barcelona",
+   "sector": "Servicios de investigación",
+   "first": "2026-12-18T11:50:30Z",
+   "last": "2026-12-18T11:50:30Z",
+   "count": 1,
+   "cases": [
+    "37506d9cdebb01b2"
+   ],
+   "reports": [
+    {
+     "case": "261218-007504",
+     "reported": "2026-12-18T11:50:30Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T11:50:30Z",
+     "sig": "271d0fa3db952c14",
+     "main": "4497892106"
+    }
+   ]
+  },
+  {
+   "id": "4496561897",
+   "url": "https://www.linkedin.com/jobs/view/4496561897/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-18T11:50:30Z",
+   "last": "2026-12-18T11:50:30Z",
+   "count": 1,
+   "cases": [
+    "37506d9cdebb01b2"
+   ],
+   "reports": [
+    {
+     "case": "261218-007504",
+     "reported": "2026-12-18T11:50:30Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T11:50:30Z",
+     "sig": "271d0fa3db952c14",
+     "main": "4497892106"
+    }
+   ],
+   "info_err": "view 404, guest 429",
+   "info_tries": 1,
+   "info_next": "2026-12-27T01:09:18Z"
+  },
+  {
+   "id": "4496563808",
+   "url": "https://www.linkedin.com/jobs/view/4496563808/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-18T11:50:30Z",
+   "last": "2026-12-18T11:50:30Z",
+   "count": 1,
+   "cases": [
+    "37506d9cdebb01b2"
+   ],
+   "reports": [
+    {
+     "case": "261218-007504",
+     "reported": "2026-12-18T11:50:30Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T11:50:30Z",
+     "sig": "271d0fa3db952c14",
+     "main": "4497892106"
+    }
+   ],
+   "info_err": "view 404, guest 429",
+   "info_tries": 1,
+   "info_next": "2026-12-27T01:09:19Z"
+  },
+  {
+   "id": "4498859240",
+   "url": "https://www.linkedin.com/jobs/view/4498859240/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-18T11:50:30Z",
+   "last": "2026-12-18T11:50:30Z",
+   "count": 1,
+   "cases": [
+    "37506d9cdebb01b2"
+   ],
+   "reports": [
+    {
+     "case": "261218-007504",
+     "reported": "2026-12-18T11:50:30Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T11:50:30Z",
+     "sig": "271d0fa3db952c14",
+     "main": "4497892106"
+    }
+   ],
+   "info_err": "view 429, guest 429",
+   "info_tries": 1,
+   "info_next": "2026-12-27T01:09:20Z"
+  },
+  {
+   "id": "4499394154",
+   "url": "https://www.linkedin.com/jobs/view/4499394154/",
+   "title": "Senior Researcher Engineer - Ai And Data Systems For Public Policy (Re3)",
+   "company": "Barcelona Supercomputing Center",
+   "location": "Barcelona",
+   "sector": "Depósito y almacenamiento",
+   "first": "2026-12-18T11:50:30Z",
+   "last": "2026-12-18T11:50:30Z",
+   "count": 1,
+   "cases": [
+    "37506d9cdebb01b2"
+   ],
+   "reports": [
+    {
+     "case": "261218-007504",
+     "reported": "2026-12-18T11:50:30Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T11:50:30Z",
+     "sig": "271d0fa3db952c14",
+     "main": "4497892106"
+    }
+   ]
+  },
+  {
+   "id": "4500630291",
+   "url": "https://www.linkedin.com/jobs/view/4500630291/",
+   "title": "Research Engineer, High-order spectral element methods on GPUs for hypersonic flows (RE1)",
+   "company": "Barcelona Supercomputing Center",
+   "location": "Barcelona",
+   "sector": "Servicios de investigación",
+   "first": "2026-12-18T11:50:30Z",
+   "last": "2026-12-18T11:50:30Z",
+   "count": 1,
+   "cases": [
+    "37506d9cdebb01b2"
+   ],
+   "reports": [
+    {
+     "case": "261218-007504",
+     "reported": "2026-12-18T11:50:30Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T11:50:30Z",
+     "sig": "271d0fa3db952c14",
+     "main": "4497892106"
+    }
+   ]
+  },
+  {
+   "id": "4499711930",
+   "url": "https://www.linkedin.com/jobs/view/4499711930/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-18T11:50:30Z",
+   "last": "2026-12-18T11:50:30Z",
+   "count": 1,
+   "cases": [
+    "37506d9cdebb01b2"
+   ],
+   "reports": [
+    {
+     "case": "261218-007504",
+     "reported": "2026-12-18T11:50:30Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T11:50:30Z",
+     "sig": "271d0fa3db952c14",
+     "main": "4497892106"
+    }
+   ],
+   "info_err": "view 404, guest 429",
+   "info_tries": 1,
+   "info_next": "2026-12-27T01:09:21Z"
+  },
+  {
+   "id": "4499712873",
+   "url": "https://www.linkedin.com/jobs/view/4499712873/",
+   "title": "Phd Student - Effects Of Non-Co2 Radiative Forcers Upon Climate (R1)",
+   "company": "Barcelona Supercomputing Center",
+   "location": "Barcelona",
+   "sector": "Fabricación de semiconductores",
+   "first": "2026-12-18T11:50:30Z",
+   "last": "2026-12-18T11:50:30Z",
+   "count": 1,
+   "cases": [
+    "37506d9cdebb01b2"
+   ],
+   "reports": [
+    {
+     "case": "261218-007504",
+     "reported": "2026-12-18T11:50:30Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T11:50:30Z",
+     "sig": "271d0fa3db952c14",
+     "main": "4497892106"
+    }
+   ]
   },
   {
    "id": "4497892106",
@@ -11709,7 +14271,7 @@
      "appeal_result": "",
      "messages": 1,
      "last_message": "2026-12-18T11:50:30Z",
-     "sig": "9d02ae65d9937ada"
+     "sig": "271d0fa3db952c14"
     }
    ],
    "live": "closed",
@@ -11773,7 +14335,11 @@
     }
    ],
    "live": "active",
-   "live_since": "2026-12-19T09:10:01Z"
+   "live_since": "2026-12-19T09:10:01Z",
+   "archive": {
+    "captured": "2026-12-27T00:54:32Z",
+    "source": "linkedin"
+   }
   },
   {
    "id": "4502387022",
@@ -11803,7 +14369,11 @@
     }
    ],
    "live": "active",
-   "live_since": "2026-12-19T09:10:01Z"
+   "live_since": "2026-12-19T09:10:01Z",
+   "archive": {
+    "captured": "2026-12-27T00:54:32Z",
+    "source": "linkedin"
+   }
   },
   {
    "id": "4503974314",
@@ -11833,7 +14403,11 @@
     }
    ],
    "live": "active",
-   "live_since": "2026-12-18T21:41:07Z"
+   "live_since": "2026-12-18T21:41:07Z",
+   "archive": {
+    "captured": "2026-12-27T00:54:32Z",
+    "source": "linkedin"
+   }
   },
   {
    "id": "4502434776",
@@ -11881,15 +14455,15 @@
    "reports": [
     {
      "case": "261218-005637",
-     "reported": "2026-12-18T10:34:00Z",
-     "status": "recibida",
+     "reported": "2026-12-18T10:34:22Z",
+     "status": "respondida",
      "decision": "",
      "decided": "",
      "appeal": "",
      "appeal_result": "",
-     "messages": 1,
+     "messages": 2,
      "last_message": "2026-12-19T07:11:08Z",
-     "sig": "f2e05d71d8b64106"
+     "sig": "9a23bbb07f6dd8e3"
     }
    ],
    "live": "active",
@@ -11911,15 +14485,15 @@
    "reports": [
     {
      "case": "261218-005607",
-     "reported": "2026-12-18T10:33:00Z",
+     "reported": "2026-12-18T10:33:09Z",
      "status": "resuelta",
      "decision": "retirada",
      "decided": "2026-12-19T05:44:45Z",
      "appeal": "",
      "appeal_result": "",
-     "messages": 1,
+     "messages": 2,
      "last_message": "2026-12-19T05:44:45Z",
-     "sig": "0dc8ea76e6fdd50c"
+     "sig": "01987f4ae2bfaa27"
     }
    ],
    "live": "active",
@@ -11941,15 +14515,15 @@
    "reports": [
     {
      "case": "261218-005595",
-     "reported": "2026-12-18T10:32:00Z",
+     "reported": "2026-12-18T10:32:33Z",
      "status": "resuelta",
      "decision": "retirada",
      "decided": "2026-12-19T05:42:17Z",
      "appeal": "",
      "appeal_result": "",
-     "messages": 1,
+     "messages": 2,
      "last_message": "2026-12-19T05:42:17Z",
-     "sig": "079d99c5f4ed5625"
+     "sig": "2cb21838588a1fbf"
     }
    ],
    "live": "active",
@@ -12001,15 +14575,15 @@
    "reports": [
     {
      "case": "261218-005583",
-     "reported": "2026-12-18T10:31:00Z",
+     "reported": "2026-12-18T10:31:53Z",
      "status": "resuelta",
      "decision": "retirada",
      "decided": "2026-12-19T05:39:34Z",
      "appeal": "",
      "appeal_result": "",
-     "messages": 1,
+     "messages": 2,
      "last_message": "2026-12-19T05:39:34Z",
-     "sig": "45b61d571d0c1cf2"
+     "sig": "2ec0acbe315a50ec"
     }
    ],
    "live": "active",
