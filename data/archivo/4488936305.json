@@ -1,0 +1,26 @@
+{
+ "id": "4488936305",
+ "url": "https://www.linkedin.com/jobs/view/4488936305/",
+ "source": "linkedin",
+ "captured": "2026-12-27T15:09:59Z",
+ "case": "",
+ "title": "Internship - Data Engineer",
+ "company": "Astrafy",
+ "location": "Madrid",
+ "salary": "",
+ "criteria": [
+  {
+   "k": "Nivel de antigüedad",
+   "v": "Sin experiencia"
+  },
+  {
+   "k": "Tipo de empleo",
+   "v": "Prácticas"
+  },
+  {
+   "k": "Sectores",
+   "v": "Desarrollo de software"
+  }
+ ],
+ "description": "Your mission\n\nYou will work on different projects to help Astrafy customers get the most out of their data. You will work on the business and technical sides of the customer use case.\n\n• Design and maintain scalable data pipelines leveraging technologies such as Airflow, dbt, BigQuery, Pubsub, and Snowflake, ensuring efficient and reliable data ingestion, transformation, and delivery.\n• Develop and optimize data infrastructure in the Google Cloud environment, implementing best practices for performance, cost, and security.\n• Use Terraform to automate infrastructure provisioning and manage containerized workloads, promoting agility and repeatability across environments.\n• Implement robust data governance, security, and quality measures, ensuring accuracy, consistency, and compliance throughout the data lifecycle.\n• Collaborate with cross-functional teams to design and deploy BI dashboards and other analytics solutions that empower stakeholders with actionable insights.\n• Continuously refine data architecture to accommodate changing business needs, scaling solutions to handle increased data volume and complexity.\n• Champion a culture of innovation by researching, evaluating, and recommending emerging data technologies and industry best practices.\n\nIf you don't check every box, don't worry. No one knows everything, but we expect a great motivation to learn, take ownership, and become part of a supportive team. At Astrafy, everyone is learning and teaching others every day in their role.\n\nYour profile\n\n• Technical expertise: Knowledge and experience with the tools mentioned above or similar ones are valued.\n• Continuous Learning: Curious to stay updated on emerging data technologies, practices, and frameworks, and to share knowledge across the organization.\n• Team Player: Strong communication and collaboration skills, with the ability to work effectively within cross-functional teams to deliver impactful data solutions.\n• You speak English fluently, and a word of French and/or Spanish is a plus\n\nWhy us?\n\n• Attractive Salary Package: No blurry or hidden clauses. Everything is transparently outlined in our Gitbook (https://astrafy.gitbook.io/handbook/its-all-about-people/compensation)\n• Genuine Innovation: An exciting role where technology innovation is our daily job. We don’t get stuck with old technologies and practices. We encourage learning, testing, and taking initiative.\n• Strong Values & Culture: Become part of a dynamic team that lives by solid values. Learn more in our “Culture and Values” chart (https://docs.astrafy.io/handbook/the-company/culture-and-values)\n• Continuous Learning: We offer ongoing training and development for both soft and hard skills. Check out our training policy (https://docs.astrafy.io/handbook/its-all-about-people/training)\n• Flexible Work Environment: Enjoy flexible hours and remote work options. We want the job to adapt to your circumstances. Discover more here. (https://docs.astrafy.io/handbook/the-company/remote-work)\n• Team-Building & Retreats: We organise two team-building retreats per year in an exciting European location, along with several activities during the year. Learn more here (https://docs.astrafy.io/handbook/its-all-about-people/team-building-and-retreat).\n• And Much More: Our handbook (https://docs.astrafy.io/handbook/) covers all you need to know about who we are and how we work.\n\nAbout Us\n\nAt Astrafy, we are on a mission to empower every individual with a truthful vision of reality. By acting as a seamless extension of our clients' Data & AI departments, we engineer the robust foundations required to strip away bias and replace guesswork with certainty.\n\nWe prioritize true craftsmanship over generic consulting, bringing strict software engineering rigor to the rapidly evolving data and Generative AI landscape.\n\nUltimately, we don't just build technology — we democratize insights, enabling organizations to make confident, fact-driven decisions that unlock their highest potential."
+}
