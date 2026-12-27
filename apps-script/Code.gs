@@ -394,9 +394,10 @@ function archiveSheet_() {
 }
 
 // Capturas de pantalla (userscript 2.5.0+): JPEG del panel de la oferta con una franja de datos.
-// Se guardan en una carpeta PRIVADA de Google Drive de esta cuenta (pueden verse cosas de la
-// cuenta de quien denuncia que el script no haya sabido tapar); en la web solo se publica su
-// SHA-256 y sus datos, para poder demostrar ante un juzgado o la Inspección que no se han tocado.
+// Se guardan en una carpeta de Google Drive de esta cuenta y, cuando LinkedIn confirma la
+// denuncia, el JPEG original se publica en data/archivo/<id>.jpg con su SHA-256, para que
+// cualquiera (un juzgado, la Inspección) pueda descargarlo y comprobar que no se ha tocado.
+// Las capturas sin denuncia confirmada no se publican nunca.
 const SHOTS_FOLDER_PROP = 'CAPTURAS_FOLDER';
 const SHOT_MAX_BYTES = 5 * 1024 * 1024;
 
@@ -445,13 +446,60 @@ function saveShot_(id, shot, got) {
   return meta;
 }
 
-/** Lo que se publica de una captura: nunca el archivo, solo su huella y sus datos. */
+/**
+ * Publica el JPEG original (byte a byte, mismo SHA-256) junto a la copia: data/archivo/<id>.jpg.
+ * Solo capturas de denuncias confirmadas por LinkedIn. Devuelve true si lo ha añadido al commit.
+ */
+function attachShotFile_(arch, j, a, file) {
+  if (!file || !a.screenshot) return false;
+  const bytes = file.getBlob().getBytes();
+  const sha = hex_(Utilities.computeDigest(Utilities.DigestAlgorithm.SHA_256, bytes));
+  if (sha !== a.screenshot.sha256) { console.warn('Captura ' + j.id + ': el SHA-256 no coincide, no se publica'); return false; }
+  const name = j.id + '.jpg';
+  arch.files[ARCHIVE_DIR + name] = { base64: Utilities.base64Encode(bytes) };
+  a.screenshot.file = name;
+  j.archive.file = true;
+  return true;
+}
+
+/**
+ * Capturas ya archivadas antes de que se publicaran los archivos: busca su JPEG en Drive
+ * («<id>_caso-…») y lo publica. Unas pocas por ejecución, para no hacer commits enormes.
+ */
+const SHOT_BACKFILL_PER_RUN = 8;
+function backfillShotFiles_(jobs, arch, branch) {
+  const todo = Object.keys(jobs).map((k) => jobs[k])
+    .filter((j) => j.archive && j.archive.shot && !j.archive.file && !j.archive.file_missing)
+    .slice(0, SHOT_BACKFILL_PER_RUN);
+  if (!todo.length) return;
+  const folder = shotsFolder_();
+  todo.forEach((j) => {
+    const path = ARCHIVE_DIR + j.id + '.json';
+    const raw = typeof arch.files[path] === 'string' ? arch.files[path] : readFile_(path, branch);
+    if (!raw) { j.archive.file_missing = true; arch.n++; return; }
+    const a = JSON.parse(raw);
+    let done = false;
+    const it = folder.searchFiles('title contains "' + j.id + '_caso-" and trashed = false');
+    while (!done && it.hasNext()) {
+      done = attachShotFile_(arch, j, a, it.next());
+    }
+    if (done) {
+      arch.files[path] = JSON.stringify(a, null, 1) + '\n';
+    } else {
+      j.archive.file_missing = true; // no se vuelve a buscar
+    }
+    arch.n++;
+  });
+}
+
+/** Huella y datos de una captura (el archivo va aparte, ver attachShotFile_). */
 function shotPublic_(m) {
   return {
     sha256: m.sha256,
     sha256_match: m.sha256 === m.sha256_client,
     bytes: m.bytes, width: m.width, height: m.height,
-    received: m.received, captured_client: m.captured_client, tz: m.tz,
+    // Sin zona horaria, navegador ni ventana: se quedan en la descripción del archivo en Drive.
+    received: m.received, captured_client: m.captured_client,
     text_sha256: m.text_sha256,
   };
 }
@@ -567,15 +615,19 @@ function publishPendingArchives_(jobs, arch, branch) {
       };
       if (rec.shot) a.screenshot = Object.assign(shotPublic_(rec.shot), { case: rep.case });
       putArchive_(arch, j, a);
-      if (a.screenshot) j.archive.shot = true;
+      if (a.screenshot) {
+        j.archive.shot = true;
+        if (attachShotFile_(arch, j, a, shotFile_(rec.shot))) arch.files[path] = JSON.stringify(a, null, 1) + '\n';
+      }
     } else if (rec.shot && !j.archive.shot) {
       // Ya hay copia del texto, pero sin captura: se le añade esta.
-      const raw = arch.files[path] || readFile_(path, branch);
+      const raw = (typeof arch.files[path] === 'string' && arch.files[path]) || readFile_(path, branch);
       if (raw) {
         const a = JSON.parse(raw);
         a.screenshot = Object.assign(shotPublic_(rec.shot), { case: rep.case });
-        arch.files[path] = JSON.stringify(a, null, 1) + '\n';
         j.archive.shot = true;
+        attachShotFile_(arch, j, a, shotFile_(rec.shot));
+        arch.files[path] = JSON.stringify(a, null, 1) + '\n';
         arch.n++;
       }
     }
@@ -800,7 +852,14 @@ function commitFiles_(branch, files, message) {
   if (base.code !== 200) throw new Error('GitHub commit ' + base.code);
   const tree = gh_('post', '/git/trees', {
     base_tree: base.json.tree.sha,
-    tree: Object.keys(files).map((path) => ({ path: path, mode: '100644', type: 'blob', content: files[path] })),
+    // Texto: content. Binario ({ base64 }): primero se crea el blob.
+    tree: Object.keys(files).map((path) => {
+      const f = files[path];
+      if (typeof f === 'string') return { path: path, mode: '100644', type: 'blob', content: f };
+      const blob = gh_('post', '/git/blobs', { content: f.base64, encoding: 'base64' });
+      if (blob.code !== 201) throw new Error('GitHub blob ' + blob.code + ': ' + JSON.stringify(blob.json));
+      return { path: path, mode: '100644', type: 'blob', sha: blob.json.sha };
+    }),
   });
   if (tree.code !== 201) throw new Error('GitHub tree ' + tree.code + ': ' + JSON.stringify(tree.json));
   const commit = gh_('post', '/git/commits', { message: message, tree: tree.json.sha, parents: [parent] });
@@ -1000,6 +1059,11 @@ function importLinkedInMail() {
       publishPendingArchives_(jobs, arch, branch);
     } catch (err) {
       console.warn('Archivo (copias del userscript): ' + err.message);
+    }
+    try {
+      backfillShotFiles_(jobs, arch, branch);
+    } catch (err) {
+      console.warn('Archivo (capturas antiguas): ' + err.message);
     }
 
     let liveChanged = 0;
