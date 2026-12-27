@@ -1,0 +1,26 @@
+{
+ "id": "4496110500",
+ "url": "https://www.linkedin.com/jobs/view/4496110500/",
+ "source": "linkedin",
+ "captured": "2026-12-27T13:40:00Z",
+ "case": "",
+ "title": "DevOps Engineer (AWS, Kubernetes, Terraform) - 100% Remoto",
+ "company": "Alvatross",
+ "location": "España",
+ "salary": "",
+ "criteria": [
+  {
+   "k": "Nivel de antigüedad",
+   "v": "Algo de responsabilidad"
+  },
+  {
+   "k": "Tipo de empleo",
+   "v": "Jornada completa"
+  },
+  {
+   "k": "Sectores",
+   "v": "Telecomunicaciones, Tecnología, información y medios de comunicación y Servicios y consultoría de TI"
+  }
+ ],
+ "description": "En Alvatross desarrollamos productos OSS para el sector telecomunicaciones, participando en proyectos internacionales y trabajando con arquitecturas modernas basadas en estándares como Open Digital Architecture de TM Forum.\n\nApostamos por el talento, el aprendizaje continuo y la flexibilidad, ofreciendo un entorno donde las personas puedan crecer profesionalmente y aportar valor en proyectos tecnológicos de alto impacto.\n\nActualmente estamos ampliando nuestro equipo y buscamos incorporar DevOps Engineers para participar en el desarrollo y evolución de nuestras plataformas tecnológicas. Formarás parte de un equipo técnico especializado, trabajando con infraestructura moderna basada en contenedores, cloud y automatización, contribuyendo a desplegar y operar soluciones utilizadas por operadoras a nivel nacional e internacional.\n\n✅ Qué harás en el día a día\n\n• Participar en el diseño, despliegue y operación de plataformas cloud y on-prem\n• Colaborar en la evolución y operación de entornos Kubernetes (principalmente EKS)\n• Diseñar y mantener pipelines CI/CD en GitLab para automatizar builds, tests y despliegues\n• Implementar y mejorar Infraestructura como Código con Terraform\n• Automatizar procesos operativos y de despliegue\n• Colaborar con equipos de desarrollo para mejorar la entrega continua de software\n• Monitorizar sistemas y participar en la resolución de incidencias en entornos productivos\n• Contribuir a mejorar la fiabilidad, escalabilidad y eficiencia de la plataforma\n\n🔝Conocimientos técnicos importantes\n\n• ☁️ AWS\n• ☸️ Kubernetes (EKS / on-prem)\n• 📦 Docker\n• 🔁 GitLab CI/CD\n• 🌿 Terraform (Infraestructura como Código)\n• 📊 Observabilidad (Datadog, Prometheus, Grafana, OpenTelemetry)\n• ✔ Buen nivel de inglés\n\n⭐ Valorable\n\n• GitOps (ArgoCD o similares)\n• Automatización (Ansible, Puppet, Chef)\n• PostgreSQL u otras bases de datos\n• Kafka o plataformas de mensajería\n• Seguridad en cloud (DevSecOps)\n\n🎁 Qué ofrecemos\n\n• 🏠 100% remoto desde España\n• 🕐 Horario flexible (entrada entre 8:00 y 9:00)\n• 📅 Viernes jornada intensiva\n• ☀️ Jornada reducida en verano\n• 📄 Contrato indefinido\n• 📈 Plan de formación personalizado\n• 🗣 Clases de inglés\n• 🎯 Retribución flexible\n• 🤝 Buen ambiente de trabajo\n• Retribución inicial del puesto: a partir de 37.000€ b/a en 14 pagas según Convenio colectivo de oficinas y despachos"
+}
