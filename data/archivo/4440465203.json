@@ -1,0 +1,26 @@
+{
+ "id": "4440465203",
+ "url": "https://www.linkedin.com/jobs/view/4440465203/",
+ "source": "linkedin",
+ "captured": "2026-12-27T10:40:00Z",
+ "case": "",
+ "title": "Cloud Observability Engineer",
+ "company": "Deloitte",
+ "location": "Madrid",
+ "salary": "",
+ "criteria": [
+  {
+   "k": "Nivel de antigüedad",
+   "v": "No corresponde"
+  },
+  {
+   "k": "Tipo de empleo",
+   "v": "Jornada completa"
+  },
+  {
+   "k": "Sectores",
+   "v": "Consultoría y servicios a empresas"
+  }
+ ],
+ "description": "¿Te imaginas participando en la transformación de las principales organizaciones nacionales e internacionales?\n\nEn Deloitte estamos comprometidos con generar un impacto en la sociedad, en nuestros clientes y en ti.\n\nBuscamos profesionales con al menos 3 años de experiencia en operación de observabilidad/monitorización en entornos Cloud e híbridos (AWS/Azure/GCP y on-prem), con foco en automatización y AIOps/NoOps.\n\nResponsabilidades clave\n\n• Operar y dar soporte L2/L3 a plataformas (Dynatrace/Datadog/Zabbix y/o similares) y ejecutar tareas de troubleshooting y resolución de incidencias.\n• Diseñar/operar pipelines de telemetría (métricas, logs, trazas, OpenTelemetry) y synthetics (HTTP/API/network).\n• Definir alertas, dashboards, workflows y runbooks. Deseables conocimientos en orquestación de autorremediación (Lambda/Azure Functions/RunCommand/Webhooks).\n• Integración con ITSM (ServiceNow/Jira): creación/actualización/cierre de tickets y enriquecimiento (CI/impacto/prioridad).\n• War-rooms, post-mortems y mejora continua. Disponibilidad para realizar turnos y guardias on-call.\n\nConocimientos requeridos\n\n• Titulación en Ingeniería Informática, Telecomunicaciones o equivalente.\n• Certificaciones: Dynatrace/Datadog. Deseable certificación Associate de entre los diferentes cloud vendor AWS/Azure/GCP y de Terraform (Associate 003).\n• Deseable conocimiento en scripting (Python/Bash) y CI/CD (GitLab/GitHub/Azure DevOps).\n• Deseable conocimiento en Kubernetes (EKS/AKS; Helm/DaemonSet), Ansible, Splunk (HEC), integraciones (CrowdStrike/Nozomi).\n• Deseable conocimiento en AIOps (anomalías, correlación, reducción de ruido) y NoOps (monitors-as-code, autodiscovery, guardrails).\n• Inglés avanzado (capaz de mantener comunicación fluida con equipos internacionales (C1).\n\n¿Cómo es trabajar en Deloitte?\n\n🤩 Proyectos de alto impacto donde tendrás un largo recorrido y aprendizaje\n\n☯️ Un día a día híbrido-flexible: tendrás horario flexible y un buen equilibrio entre el teletrabajo y el trabajo en equipo en nuestras oficinas o las de nuestros clientes\n\n⚽ Buen ambiente dentro y fuera de la oficina: disfrutarás de varios teambuildings al año, actividades culturales y deportivas… ¡y mucho más!\n\n🧘‍♀️ Bienestar integral: cuídate con nuestro programa de salud física, mental y financiera… ¡y con equipo médico en las oficinas!\n\n🤲 Impacto social: Podrás apuntarte a una gran cantidad de voluntariados de alcance nacional e internacional y a proyectos pro-bono con los que poner tu tiempo y talento al servicio de quienes más lo necesitan\n\n🗣️Cultura del feedback y aprendizaje continuo: crecerás en un entorno inclusivo donde la igualdad de oportunidades y tu plan personalizado de formación impulsarán tu desarrollo. ¿Ya te visualizas en la Deloitte University de París?\n\n🤝 Beneficios exclusivos por ser parte de Deloitte: podrás disfrutar de un gran catálogo de beneficios y de un completo plan de retribución flexible\n\nSi te gusta lo que lees, estos son tus próximos pasos:\n\n•  Aplica a la oferta haciendo clic en ‘Enviar candidatura ahora’ y completa tu perfil\n•  Si encajas en el puesto, nuestro equipo de talento te contactará para conocerte mejor\n\n¡Comienza el proceso! Te iremos guiando por las diferentes fases hasta tu incorporación."
+}
