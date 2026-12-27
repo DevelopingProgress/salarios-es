@@ -1,0 +1,26 @@
+{
+ "id": "4502657298",
+ "url": "https://www.linkedin.com/jobs/view/4502657298/",
+ "source": "linkedin",
+ "captured": "2026-12-27T23:10:02Z",
+ "case": "",
+ "title": "DevOps Engineer - Permanent",
+ "company": "Collective.work",
+ "location": "Barcelona",
+ "salary": "",
+ "criteria": [
+  {
+   "k": "Nivel de antigüedad",
+   "v": "No corresponde"
+  },
+  {
+   "k": "Tipo de empleo",
+   "v": "Jornada completa"
+  },
+  {
+   "k": "Sectores",
+   "v": "Desarrollo de software"
+  }
+ ],
+ "description": "Contexto\n\nCollective tiene como objetivo convertirse en el mejor agente de IA para el sourcing y la selección de talento, diseñado para ayudar a los recruiters a encontrar a los profesionales adecuados de forma más rápida y eficiente. Para los profesionales, la plataforma les permite dar visibilidad a su perfil y estar disponibles para nuevas oportunidades, sin comisiones. Para los recruiters, Collective ofrece Collective Recruiter, una suscripción que proporciona acceso a un conjunto de herramientas basadas en inteligencia artificial (sourcing, publicación de ofertas y matching automático), utilizadas por empresas de servicios IT (ESN), agencias, plataformas y empresas de staffing para identificar y contratar a los mejores perfiles.\n\nNuestra ambición es convertirnos en la principal alternativa a LinkedIn Recruiter para los profesionales de selección. Con más de 30.000 recruiters activos, cientos de millones de perfiles indexados y un fuerte crecimiento en Francia y Europa, buscamos reforzar nuestras capacidades de DevOps, automatización e infraestructura.\n\nFundada en 2021 por Jean y Paul, Collective nació dentro del estudio Hexa (anteriormente eFounders). Ese mismo año, la empresa levantó 10 millones de euros para acelerar su crecimiento y construir el futuro del recruiting.\n\nCifras Clave\n\n• Más de 30.000 recruiters profesionales activos\n• Más de 70.000 búsquedas realizadas cada semana\n• Más de 10.000 ofertas de empleo publicadas cada semana\n• 800 millones de perfiles profesionales indexados en todo el mundo\n\nMisiones\n\n• Diseñar, mantener y mejorar los pipelines de CI/CD para que los equipos desplieguen de forma rápida y segura.\n• Automatizar el aprovisionamiento de la infraestructura mediante Infrastructure as Code.\n• Administrar y optimizar los entornos de contenedores en desarrollo, staging y producción.\n• Acompañar a los equipos de desarrollo en la adopción de buenas prácticas DevOps.\n• Implantar estrategias de despliegue progresivo y de rollback automático.\n• Configurar la monitorización, los logs y las alertas de los servicios.\n• Integrar controles de seguridad y gestión de secretos en el ciclo de entrega.\n• Optimizar los costes y el rendimiento de los recursos cloud.\n• Participar en la resolución de incidencias y en la mejora continua de los procesos.\n• Documentar la infraestructura, los procedimientos y las herramientas internas.\n\nHerramientas y entorno\n\n• Contenedores y orquestación: Docker, Kubernetes, Helm.\n• Infrastructure as Code: Terraform, Ansible o equivalente.\n• CI/CD: GitHub Actions, GitLab CI o similar.\n• Cloud: AWS, GCP o Azure.\n• Observabilidad: Prometheus, Grafana, Datadog o equivalente.\n• Scripting: Bash, Python.\n\nCondiciones de trabajo\n\n• Puesto: DevOps Engineer.\n• Enfoque: automatización, CI/CD e infraestructura cloud.\n• Ubicación: Barcelona, España.\n• Entorno: scale-up tecnológica en fuerte crecimiento, con un producto basado en IA y un equipo colaborativo."
+}
