@@ -1,0 +1,26 @@
+{
+ "id": "4477145735",
+ "url": "https://www.linkedin.com/jobs/view/4477145735/",
+ "source": "linkedin",
+ "captured": "2026-12-27T07:09:59Z",
+ "case": "",
+ "title": "🚀 Senior Data Engineer | Master Data | Remoto",
+ "company": "BCNC GROUP",
+ "location": "España",
+ "salary": "",
+ "criteria": [
+  {
+   "k": "Nivel de antigüedad",
+   "v": "Algo de responsabilidad"
+  },
+  {
+   "k": "Tipo de empleo",
+   "v": "Jornada completa"
+  },
+  {
+   "k": "Sectores",
+   "v": "Servicios y consultoría de TI"
+  }
+ ],
+ "description": "Buscamos incorporar un/a Senior Data Engineer para formar parte de un equipo de datos en pleno proceso de transformación, trabajando sobre información crítica para negocio y contribuyendo a construir datos únicos, fiables y reutilizables.\n\n🎯 ¿Qué harás?\n• Diseñar y desarrollar DAGs con Airflow para integrar diferentes fuentes de datos y APIs.\n• Desarrollar transformaciones y procesos de calidad con SQL y DBT.\n• Trabajar con Snowflake y bases de datos relacionales.\n• Participar en procesos de matching, deduplicación, consolidación y generación de golden records.\n• Investigar discrepancias entre diferentes fuentes de información.\n• Definir controles de calidad, validaciones y trazabilidad del dato.\n• Colaborar con equipos de Data Engineering, BI, desarrollo y negocio.\n\n🔎 Buscamos experiencia sólida con:\n✅ Airflow\n✅ SQL\n✅ DBT\n✅ Snowflake\n✅ Python\n✅ Integraciones mediante APIs\n\nValoraremos especialmente experiencia en Master Data / MDM, calidad del dato, golden record, matching y deduplicación.\n\n💡 Buscamos una persona autónoma, proactiva y con criterio técnico, capaz de enfrentarse a información ambigua, investigar problemas y proponer soluciones mantenibles.\n\n🏠 Modalidad: 100 % remoto\n🕐 Horario flexible\n📈 Proyecto estable y entorno de transformación tecnológica\nSi buscas un reto donde el dato tenga impacto real en negocio y puedas participar en la evolución de los procesos y arquitectura de datos, queremos conocerte."
+}
