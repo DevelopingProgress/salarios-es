@@ -1,0 +1,26 @@
+{
+ "id": "4504275502",
+ "url": "https://www.linkedin.com/jobs/view/4504275502/",
+ "source": "linkedin",
+ "captured": "2026-12-27T17:39:59Z",
+ "case": "",
+ "title": "Arquitecto/a Cloud",
+ "company": "ALTEN",
+ "location": "Madrid",
+ "salary": "",
+ "criteria": [
+  {
+   "k": "Nivel de antigüedad",
+   "v": "Algo de responsabilidad"
+  },
+  {
+   "k": "Tipo de empleo",
+   "v": "Jornada completa"
+  },
+  {
+   "k": "Sectores",
+   "v": "Servicios de ingeniería"
+  }
+ ],
+ "description": "ALTEN es una compañía líder en consultoría tecnológica e ingeniería, presente en más de 30 países y con más de 57.000 profesionales en todo el mundo. En España, trabajamos junto a empresas y organismos públicos en el desarrollo de soluciones innovadoras que impulsan la transformación digital y la eficiencia operativa.\n\nResponsabilidades principales\n\nArquitectura y Delivery\n\n• Diseño de soluciones: Definición de arquitecturas cloud e híbridas en Azure conforme a Cloud Adoption Framework y Well-Architected Framework, incluyendo landing zones (GenAI Landing Zone y Sovereign Landing Zone)\n• Migración y modernización: Assessment y planificación de migraciones a Azure (Azure Migrate, ASR, DMS) y modernización de cargas hacia PaaS, contenedores (AKS) y serverless.\n• Seguridad y gobierno: Diseño de identidad, seguridad y gobierno: Entra ID, Conditional Access, PIM, Azure Policy, Defender for Cloud y Sentinel, Key Management Service (KMS, HSM).\n• Resiliencia y continuidad: Diseño de alta disponibilidad, backup y Disaster Recovery alineados con los RTO/RPO del cliente.\n• Automatización: Impulso de Infraestructura como Código (Terraform, Bicep) y pipelines CI/CD (Azure DevOps, GitHub Actions).\n• FinOps: Optimización de costes cloud (Cost Management, reservas, Savings Plans, tagging).\n• Documentación y transición: Elaboración de documentación de arquitectura (HLD/LLD, decisiones de diseño) y transferencia de conocimiento a los equipos de operación.\n• Referente técnico: Apoyo técnico y mentorización a los equipos de proyecto y operación.\n\nSoporte Comercial y Pre-Sales\n\n• Apoyo en redacción de respuestas técnicas: Diseño de la solución técnica y redacción de memorias técnicas para propuestas comerciales y licitaciones.\n• Dimensionamiento: Estimación de esfuerzos, dimensionamiento de infraestructura y cálculo de costes de consumo cloud (FinOps).\n• Presentaciones y defensas técnicas: Participación en reuniones comerciales y en sesiones de defensa técnica de las ofertas presentadas.\n• Detección de oportunidades: Identificación de oportunidades de evolución y modernización en clientes actuales.\n\nRequisitos\n\nExperiencia Profesional\n\n• Mínimo 7 años en infraestructuras TI, de los cuales al menos 4 en diseño y despliegue de soluciones en Azure en entornos productivos.\n• Experiencia demostrable en proyectos de migración a Azure y en entornos híbridos (on-premise + cloud).\n• Interlocución directa con clientes a nivel técnico y de dirección.\n• Certificación AZ-305 (Azure Solutions Architect Expert)\n• Nivel de Inglés: B2\n\nConocimientos Técnicos\n\n• Microsoft Azure: compute, redes (VNet, ExpressRoute, VPN, Azure Firewall), almacenamiento, PaaS y bases de datos\n• Entornos híbridos: Azure Arc, Azure Local, virtualización VMware / Hyper-V\n• Identidad y seguridad: Entra ID, Defender for Cloud, Sentinel, Key Vault\n• Contenedores: Kubernetes (AKS) y Docker\n• IaC y automatización: Terraform, Bicep, PowerShell, Azure DevOps / GitHub Actions\n• Monitorización y observabilidad: Azure Monitor, Log Analytics\n• Conocimientos generales de AWS y/o Google Cloud\n\nRequisitos valorables\n\n• Certificaciones adicionales: AZ-500, AZ-700, AZ-400, AWS Solutions Architect, GCP Professional Cloud Architect, CKA, Terraform Associate, TOGAF, ITIL\n• Experiencia en Workplace cloud: Azure Virtual Desktop, Windows 365, Intune, Microsoft 365\n• Experiencia en migraciones de VMware a Azure (Azure VMware Solution)\n• Experiencia en sector público (ENS, licitaciones) y sectores regulados (banca, seguros, telco)\n• Conocimientos de FinOps (certificación FinOps Practitioner)\n• Experiencia en Inteligencia Artificial aplicada (Azure OpenAI / Azure AI Foundry) y su integración en servicios\n\n¿Te imaginas creciendo con nosotros?\nALTEN Spain es una de las empresas líderes en consultoría y servicios de ingeniería, formada por un equipo multidisciplinario que trabaja en la creación de soluciones tecnológicas innovadoras. Somos parte de ALTEN Group, una compañía global que opera en más de 25 países, con una sólida presencia en sectores clave como telecomunicaciones, automoción, energía, IT, aeroespacial, y mucho más.\n\nEn ALTEN Spain, estamos construyendo el futuro con talento como el tuyo. Si buscas un lugar donde desarrollar todo tu potencial, trabajar en proyectos desafiantes y formar parte de un equipo que valora las ideas y la innovación, ¡este es tu momento! 🚀"
+}

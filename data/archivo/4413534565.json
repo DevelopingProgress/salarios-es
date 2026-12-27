@@ -1,0 +1,26 @@
+{
+ "id": "4413534565",
+ "url": "https://www.linkedin.com/jobs/view/4413534565/",
+ "source": "linkedin",
+ "captured": "2026-12-27T17:39:59Z",
+ "case": "",
+ "title": "Backend Engineer",
+ "company": "Marfeel",
+ "location": "Barcelona y alrededores",
+ "salary": "",
+ "criteria": [
+  {
+   "k": "Nivel de antigüedad",
+   "v": "No corresponde"
+  },
+  {
+   "k": "Tipo de empleo",
+   "v": "Jornada completa"
+  },
+  {
+   "k": "Sectores",
+   "v": "Desarrollo de software"
+  }
+ ],
+ "description": "Who We Are\n\nMarfeel is a publishing intelligence platform trusted by over 5,000 publishers worldwide: including Business Insider, Le Figaro, El País and McClatchy. We help publishers turn data into action: understanding what content is working right now, what has performed over time, and what to do next. Our platform gives editorial, SEO, audience, and revenue teams a unified view of their business, spanning real-time dashboards and deep historical analysis, all in one place.\n\nOur international team is made up of over 15 different nationalities, with headquarters in Barcelona. Our people and our diversity are at the heart of what we build, and we are still growing.\n\nThe Role\n\nWe are looking for a Backend Engineer to join a small, high-ownership engineering team working on new product initiatives. You will be primarily focused on new product initiatives, building new services and features, though you may occasionally need to navigate existing codebases. You use AI coding tools as a core part of how you work, and you are excited about what that unlocks. You will own backend architecture decisions and work closely with product and data to ship reliable, high-performance services at scale.\n\nThis Is What You Will Do\n\n•  Design, build and maintain backend services using Node.js\n•  Work with large-scale data systems, including ClickHouse and other relational and non-relational databases\n•  Build and maintain APIs that power our analytics product, working across real-time and historical datasets\n•  Ensure services are performant, scalable, and maintainable\n•  Contribute to architectural decisions for new product features\n•  Work in an Agile environment with short, focused sprints\n•  Collaborate closely with product, data and frontend teams\n\nThis Is You\n\n•  5+ years of experience building backend services in production environments\n•  Strong proficiency in Node.js and TypeScript\n•  Solid experience with relational and non-relational databases (MySQL, MongoDB, ClickHouse or similar columnar databases)\n•  Deep understanding of API design, data modeling, and web architecture\n•  Strong focus on performance: you think about query efficiency, latency and scale by default\n•  You use AI coding tools: Claude Code, Cursor, Copilot or similar, as a natural part of your development workflow, not as an afterthought\n•  Experience with CI/CD pipelines and cloud deployments (Docker, GitHub Actions, Jenkins or similar)\n•  You enjoy working on complex technical problems and take ownership of your solutions\n•  Familiar with testing practices including unit, integration and end-to-end testing\n•  You speak Spanish and English\n\nWe Will Be Impressed By Experience In\n\n•  Experience with ClickHouse or other OLAP / columnar databases\n•  Familiarity with real-time data pipelines or streaming data (Kafka, event ingestion APIs)\n•  Experience building data-intensive backend services at scale\n•  Experience designing or working with middleware layers: API gateways, request pipelines, data transformation services or similar\n•  Knowledge of PHP and/or Java/Spring\n•  Experience integrating AI tooling into development workflows in a meaningful way: using agents, MCP servers, or AI-assisted development at team level\n•  Active contributions to open-source projects\n\nThis will be you as part of the Marfeel team:\n\n•  Work on product that reaches publishers and newsrooms globally\n•  Option to work full remote, hybrid or office-based (if in BCN area)\n•  Support with home office equipment\n•  Flexible hours and early finish on Fridays\n•  Subsidized health insurance for you and your partner/family (Adeslas)\n•  Subsidized monthly plan to a large network of health and wellness centers (Wellhub)\n•  Transport, restaurant and kindergarten tickets (Cobee)\n•  Free language classes (English/Spanish)\n•  Open-space, light-filled and eco-conscious office with large sunny terrace (if BCN based)\n•  Unlimited refreshments including coffee, tea and soft drinks at the office (if BCN based)\n•  Loyalty vacation days\n•  Access to training platforms, courses and materials\n•  Referral bonus for talent brought to us by you\n\nOur Interview Process\n\n•  Phone call : covering the basics to make sure we are a good fit for each other\n•  Technical and personal interview : understanding you professionally and personally, and answering all your questions\n•  Test stage : a preview of the type of work, so you can see us in action too\n•  Test review interview : we discuss your test and provide feedback"
+}
