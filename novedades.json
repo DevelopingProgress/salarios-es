@@ -1,0 +1,32 @@
+{
+  "versions": [
+    {
+      "version": "2.6.0-es.1",
+      "date": "2026-12-27",
+      "changes": [
+        "El script avisa en LinkedIn cuando hay una versión nueva, con lo que ha cambiado y cómo actualizar."
+      ]
+    },
+    {
+      "version": "2.5.1-es.1",
+      "date": "2026-12-27",
+      "changes": [
+        "La captura incluye siempre la cabecera de la oferta, también en los resultados de búsqueda y en el móvil, y ya no corta la última línea."
+      ]
+    },
+    {
+      "version": "2.5.0-es.1",
+      "date": "2026-12-27",
+      "changes": [
+        "Al denunciar se guarda una captura de la oferta como prueba, sin tu nombre ni las fotos. La imagen no se publica: en la web solo aparece su huella digital (SHA-256)."
+      ]
+    },
+    {
+      "version": "2.4.0-es.1",
+      "date": "2026-12-27",
+      "changes": [
+        "Al denunciar se archiva una copia del texto de la oferta, por si la cambian o la borran. Se publica en la web cuando LinkedIn confirma la denuncia."
+      ]
+    }
+  ]
+}
