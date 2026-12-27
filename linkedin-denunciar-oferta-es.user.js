@@ -71,7 +71,8 @@
  * Cronologia:
  *  v2.7.0-es — la captura ya no es privada: cuando LinkedIn confirma la
  *           denuncia se publica el archivo original en la web (antes, solo
- *           su SHA-256). Sin cambios en lo que se captura.
+ *           su SHA-256). Por eso la franja al pie ya no muestra navegador,
+ *           ventana, hora local ni zona horaria (solo la hora UTC).
  *  v2.6.1-es — tras la copia y la captura vuelve a lo alto de la oferta antes
  *           de abrir el menú ⋯ (LinkedIn solo deja denunciar desde ahí).
  *           Captura: solo cabecera + descripción, etiquetas y botones
@@ -1095,8 +1096,8 @@
   // Imagen del panel de la oferta (cabecera + descripción completa) hecha con
   // html2canvas (copia en vendor/, adaptada a los Trusted Types de LinkedIn),
   // con una franja al pie con los datos de la captura: enlace, fecha y hora
-  // (UTC y hora local), navegador, ventana, versión del script y SHA-256 del
-  // texto de la oferta. Antes de dibujarla se quitan, solo en la copia que se
+  // UTC, versión del script y SHA-256 del texto de la oferta (navegador,
+  // ventana y zona horaria van aparte y solo al Drive privado). Antes de dibujarla se quitan, solo en la copia que se
   // fotografía, las fotos, la barra de LinkedIn, los avisos personalizados
   // (contactos, Premium, "tu perfil"…) y el nombre de quien denuncia. Cuando
   // LinkedIn confirma la denuncia, la imagen original se publica en el archivo
@@ -1284,9 +1285,10 @@
     const lines = [
       'Salario Claro · captura de la oferta en el momento de denunciarla',
       'Oferta: https://www.linkedin.com/jobs/view/' + job.id + '/   (página: ' + meta.page_url + ')',
-      'Fecha: ' + now.toISOString() + ' (UTC) · ' + now.toLocaleString('es-ES', { timeZoneName: 'short' }) + (tz ? ' · ' + tz : ''),
-      'Navegador: ' + meta.user_agent,
-      'Ventana: ' + meta.viewport + ' · Script: ' + (SCRIPT_VERSION || '?') + ' · Nombre de quien denuncia y fotos ocultos',
+      // Solo UTC: la hora local, la zona horaria, el navegador y la ventana dicen algo de quien
+      // denuncia y la captura es pública; esos datos van aparte (meta) y se quedan en el Drive privado.
+      'Fecha: ' + now.toISOString() + ' (UTC)',
+      'Script: ' + (SCRIPT_VERSION || '?') + ' · Nombre de quien denuncia y fotos ocultos',
       'SHA-256 del texto de la oferta: ' + textSha,
     ];
     const pad = Math.round(12 * scale);

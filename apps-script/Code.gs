@@ -498,7 +498,8 @@ function shotPublic_(m) {
     sha256: m.sha256,
     sha256_match: m.sha256 === m.sha256_client,
     bytes: m.bytes, width: m.width, height: m.height,
-    received: m.received, captured_client: m.captured_client, tz: m.tz,
+    // Sin zona horaria, navegador ni ventana: se quedan en la descripción del archivo en Drive.
+    received: m.received, captured_client: m.captured_client,
     text_sha256: m.text_sha256,
   };
 }

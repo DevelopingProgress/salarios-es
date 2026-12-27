@@ -98,7 +98,7 @@ name as shown in LinkedIn's top bar. The ad description itself is never altered.
 The image is stored in the Drive folder *Salario Claro – capturas de ofertas (privado)* of this
 account, named `<job id>_caso-<case>_<time>.jpg` once LinkedIn confirms the report
 (`<job id>_pendiente_…` until then; unconfirmed ones go to the trash after 3 days and are never
-published). Each file's Drive description holds its metadata, including the full user agent.
+published). Each file's Drive description holds its metadata, including the full user agent, time zone and window size (these are no longer drawn in the footer and never published).
 
 Once the report is confirmed, the **original JPEG is published** byte for byte in
 `data/archivo/<job id>.jpg`, and `data/archivo/<id>.json` records `screenshot.sha256` and
