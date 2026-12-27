@@ -1,0 +1,26 @@
+{
+ "id": "4503800460",
+ "url": "https://www.linkedin.com/jobs/view/4503800460/",
+ "source": "linkedin",
+ "captured": "2026-12-27T01:40:04Z",
+ "case": "",
+ "title": "DevOps Engineer",
+ "company": "Hays",
+ "location": "Sant Cugat del Vallès",
+ "salary": "",
+ "criteria": [
+  {
+   "k": "Nivel de antigüedad",
+   "v": "Intermedio"
+  },
+  {
+   "k": "Tipo de empleo",
+   "v": "Contrato por obra"
+  },
+  {
+   "k": "Sectores",
+   "v": "Dotación y selección de personal"
+  }
+ ],
+ "description": "Hiring: DevOps Engineer\nLocation: Sant Cugat, Spain\nWork Model: Hybrid (3 days onsite per week)\nEnglish: B2 (Upper-Intermediate)\n\nJob Description\nWe are looking for a motivated DevOps Engineer to support the automation, maintenance, and continuous improvement of Linux-based development infrastructure and CI/CD environments.\n\nKey Responsibilities\n\n• Maintain and troubleshoot Linux-based development environments.\n• Monitor and support CI/CD pipelines.\n• Develop automation scripts using Python and Bash.\n• Diagnose and resolve infrastructure and deployment issues.\n• Improve system stability, efficiency, and reliability.\n• Collaborate with development teams and maintain technical documentation.\n\nMandatory Requirements\n\n• Hands-on experience with Linux and command-line tools.\n• Knowledge of Python and Bash scripting.\n• Familiarity with Git and version control.\n• Basic understanding of SQL and relational databases.\n• Knowledge of software development fundamentals.\n• Strong problem-solving skills and willingness to learn.\n\nNice-to-Have Skills\n\n• CI/CD tools such as Jenkins or GitHub Actions.\n• Docker and containerization.\n• Networking fundamentals (TCP/IP, DNS, HTTP).\n• Basic frontend or backend development knowledge.\n\nInterested candidates can share their updated CV or reach out directly for more details."
+}
