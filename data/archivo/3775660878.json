@@ -1,0 +1,26 @@
+{
+ "id": "3775660878",
+ "url": "https://www.linkedin.com/jobs/view/3775660878/",
+ "source": "linkedin",
+ "captured": "2026-12-27T15:39:57Z",
+ "case": "",
+ "title": "Backend developer",
+ "company": "Kapres Technology",
+ "location": "España",
+ "salary": "",
+ "criteria": [
+  {
+   "k": "Nivel de antigüedad",
+   "v": "No corresponde"
+  },
+  {
+   "k": "Tipo de empleo",
+   "v": "Jornada completa"
+  },
+  {
+   "k": "Sectores",
+   "v": "Consultoría y servicios a empresas"
+  }
+ ],
+ "description": "Desde Kapres Technology estamos buscando un Backend developer para trabajar con nosotros!\n\nRequisitos:\n\n•  .NET 7/8\n•  Entity Framework Core 7/8\n•  Dapper\n•  Swagger\n•  Serilog\n•  MediatR\n•  AutoMapper\n•  FluentValidation\n•  Xunit * , FluentAssertions,TestContainers y Respawn\n\nSe ofrece:\n\n•  Contrato indefinido\n•  100% teletrabajo"
+}
