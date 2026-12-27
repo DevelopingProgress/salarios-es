@@ -1,0 +1,26 @@
+{
+ "id": "4487687333",
+ "url": "https://www.linkedin.com/jobs/view/4487687333/",
+ "source": "linkedin",
+ "captured": "2026-12-27T16:39:59Z",
+ "case": "",
+ "title": "Head of AdTech Solutions Engineering",
+ "company": "Opera",
+ "location": "Barcelona",
+ "salary": "",
+ "criteria": [
+  {
+   "k": "Nivel de antigüedad",
+   "v": "Intermedio"
+  },
+  {
+   "k": "Tipo de empleo",
+   "v": "Jornada completa"
+  },
+  {
+   "k": "Sectores",
+   "v": "Tecnología, información y medios de comunicación"
+  }
+ ],
+ "description": "We are looking for a Head of AdTech Solutions Engineering to establish, architect, and scale the technical integration and attribution capabilities across our global performance advertising business. In this role, you’ll work closely with Sales, Account Management, Ad Operations, and technical teams to onboard advertisers, implement robust tracking solutions, and ensure campaigns are launched and measured accurately. You will take end-to-end ownership of advertiser integrations, focusing on Mobile Measurement Platforms (MMPs), app attribution, and advanced web conversion tracking via Server-to-Server (S2S) and pixel implementations. Working with colleagues across Europe, Africa, the US, and Asia, you’ll expand our integration capabilities, resolve complex technical challenges, and improve the efficiency and scalability of our advertising operations. This is a hands-on leadership position combining technical expertise, operational ownership, and process & team development.\n\nRole & Responsibilities:\n\n• Lead end-to-end technical onboarding and integration of advertisers, from requirements gathering and solution design to implementation, testing, campaign launch, and troubleshooting.\n• Own the implementation and optimization of measurement and attribution solutions, including app install and event tracking via MMPs, as well as web conversion tracking via pixel and server-to-server (S2S) integrations.\n• Partner with Sales, Account Management, Ad Operations, and cross-functional teams to translate advertiser requirements into effective technical solutions that ensure accurate tracking, attribution, and campaign measurement.\n• Collaborate with internal and external engineering & technical teams across international locations to identify integration gaps, resolve complex issues, improve existing solutions, and develop scalable processes.\n• Provide hands-on technical leadership, share expertise with team members, and establish best practices for advertiser onboarding, integration quality, documentation, and ongoing technical support.\n\nJob Requirements:\n\n• AdTech & Integration Background: Extensive experience in solutions engineering, technical integrations, or technical operations within a high-growth performance advertising or mobile AdTech ecosystem.\n• MMP & Attribution Mastery: Deep, hands-on expertise with Mobile Measurement Platforms (AppsFlyer strongly preferred; Adjust, Singular, & Kochava), covering app install attribution, deep linking, in-app event tracking, and postback configurations.\n• Web Tracking & S2S Pipelines: Proven track record architecting and implementing conversion tracking infrastructure, specifically first-party pixels, tag managers, and Server-to-Server (S2S) / Conversions APIs.\n• Technical Fluency & Edge-Case Debugging: Deep understanding of APIs, mobile SDKs, webhooks, and tracking protocols, with the ability to troubleshoot complex integration issues.\n• End-to-End Onboarding Ownership: Proven track record managing client integrations from technical scoping and solution architecture through to QA, launch, and performance validation alongside commercial stakeholders.\n• Global Collaboration & Operational Ownership: Exceptional communication, stakeholder management, and problem-solving skills across distributed global teams and balance technical execution with broader operational ownership.\n\nWhat’s On Offer:\nAt Opera, you’ll join a diverse and inclusive team of experienced, supportive professionals who value creativity and collaboration. You’ll take ownership of a key technical function within our growing AdTech business, working with international teams and helping shape how our advertisers integrate, launch, and measure campaigns. We offer a flat organizational structure, short decision-making paths, and opportunities to develop technical capabilities and improve processes with a direct impact on the business."
+}
