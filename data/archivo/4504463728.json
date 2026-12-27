@@ -1,0 +1,26 @@
+{
+ "id": "4504463728",
+ "url": "https://www.linkedin.com/jobs/view/4504463728/",
+ "source": "linkedin",
+ "captured": "2026-12-27T05:10:01Z",
+ "case": "",
+ "title": "Senior Data & AI Engineer | GenAI, Databricks & Power BI",
+ "company": "Grupo Accelera",
+ "location": "Madrid",
+ "salary": "",
+ "criteria": [
+  {
+   "k": "Nivel de antigüedad",
+   "v": "Intermedio"
+  },
+  {
+   "k": "Tipo de empleo",
+   "v": "Jornada completa"
+  },
+  {
+   "k": "Sectores",
+   "v": "Consultoría y servicios a empresas"
+  }
+ ],
+ "description": "Para líder de referencia en el sector infraestructuras tecnológicas estamos selecciones a un Senior Data & AI Engineer. Buscamos a un/a profesional con experiencia consolidada en el desarrollo y despliegue de soluciones de inteligencia artificial generativa en producción, una sólida trayectoria en ingeniería de datos y experiencia avanzada en modelado semántico y reporting.\n\n¿Qué ofrecemos?\n\n• Contratación indefinida directamente con cliente final.\n• Proyecto estable y estratégico a largo plazo.\n• Modalidad híbrida en Madrid, con dos días de teletrabajo semanales.\n• Salario fijo + variable.\n• Seguro médico familiar.\n• Tickets restaurante.\n• Seguro de vida y plan de pensiones.\n• 31 días de vacaciones.\n\n¿Cuáles serán tus responsabilidades?\n\nInteligencia artificial generativa (60 % tiempo)\n\n• Diseñar, desarrollar y llevar a producción agentes y soluciones de IA generativa sobre el ecosistema de datos de la compañía.\n• Integrar modelos de lenguaje (LLMs) mediante APIs.\n• Implementar arquitecturas RAG sobre fuentes de información internas.\n• Desarrollar soluciones con orquestación de herramientas y agentes.\n• Implementar mecanismos de evaluación, validación y monitorización de resultados.\n• Desplegar y operar soluciones mediante Docker y contenedores.\n• Analizar la evolución de la tecnología y proponer nuevas soluciones aplicables al negocio.\n\nIngeniería de datos y Business Intelligence (40 % tiempo)\n\n• Diseñar y desarrollar procesos ETL/ELT de extremo a extremo.\n• Construir pipelines y programar notebooks con PySpark en Azure Databricks.\n• Diseñar y orquestar pipelines mediante Azure Data Factory.\n• Trabajar con arquitectura medallón y Unity Catalog.\n• Integrar APIs y bases de datos relacionales y no relacionales.\n• Automatizar procesos y aplicar CI/CD con Azure DevOps y Git.\n• Diseñar, desarrollar y optimizar modelos semánticos en Power BI.\n• Trabajar con DAX avanzado y Power Query/M.\n• Desarrollar soluciones de reporting corporativo para diferentes áreas de negocio.\n• Participar en iniciativas de gobierno, seguridad y calidad del dato.\n\nCoordinación y autonomía técnica\n\n• Supervisar y validar soluciones desarrolladas por equipos y proveedores externos especializados en BI, Data, ML e IA.\n• Participar en decisiones de arquitectura y evolución tecnológica.\n• Identificar necesidades de negocio y traducirlas en soluciones técnicas.\n• Proponer mejoras y nuevas iniciativas de manera autónoma.\n\n¿Qué buscamos?\n\n• Al menos 5 años de experiencia profesional en ingeniería de datos.\n• Experiencia avanzada en diseño, programación y desarrollo de procesos ETL/ELT.\n• Experiencia práctica construyendo pipelines en Databricks con PySpark.\n• Experiencia avanzada en construcción de modelos semánticos en Power BI, DAX y Power Query/M.\n• Experiencia consolidada en el desarrollo y despliegue de soluciones de IA generativa en producción\n• Experiencia con Azure Data Factory y ecosistemas de datos en la nube.\n• Se valorará experiencia en coordinación técnica y supervisión de equipos internos o externos.\n• Capacidad de comunicación, autonomía, pensamiento crítico e iniciativa."
+}
