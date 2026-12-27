@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         LinkedIn – Denunciar oferta sin salario (España)
 // @namespace    linkedin-denunciar-oferta-es
-// @version      2.7.0-es.1
+// @version      2.8.0-es.1
 // @description  Botón en la fila "Solicitar / Guardar" de la oferta: abre "Denunciar empleo", elige "Contenido ilegal" y rellena el formulario para España. Se detiene ANTES de enviar.
 // @author       raizer88 (original); adaptación para España
 // @match        *://*.linkedin.com/*
@@ -149,8 +149,7 @@
   const REPORT_EMAIL = 'salarios.es.rangos@gmail.com';
   const STORE = { message: 'liDenunciaES.msg', history: 'liDenunciaES.history', news: 'liDenunciaES.news', newsSnooze: 'liDenunciaES.newsSnooze' };
   const MAX_ATTEMPTS = 5;          // intentos antes de mostrar el error
-  const MAX_PER_HOUR = 10;         // formularios rellenados por hora como máximo
-  const MIN_GAP_MS = 30 * 1000;    // espera mínima entre dos denuncias
+  const MIN_GAP_MS = 10 * 1000;    // espera mínima entre dos denuncias
   const BTN_ID = 'tm-li-denuncia-es-btn';
   const WRAP_ID = 'tm-li-segnala-wrap';
   const FAB_ID = 'tm-li-segnala-fab';
@@ -1430,13 +1429,12 @@
     }
   }
 
-  // Límite de ritmo: como mucho MAX_PER_HOUR formularios por hora y
-  // MIN_GAP_MS entre uno y otro. Denunciar en ráfaga es lo que más llama la atención.
+  // Espera mínima (MIN_GAP_MS) entre un formulario y el siguiente. No hay tope por hora.
   function reportHistory() {
     const now = Date.now();
     let h = storeGet(STORE.history, []);
     if (!Array.isArray(h)) h = [];
-    return h.filter((t) => typeof t === 'number' && now - t < 3600 * 1000);
+    return h.filter((t) => typeof t === 'number' && now - t < MIN_GAP_MS);
   }
   function recordReport() {
     const h = reportHistory();
@@ -1450,11 +1448,6 @@
     if (last && now - last < MIN_GAP_MS) {
       const s = Math.ceil((MIN_GAP_MS - (now - last)) / 1000);
       return 'Espera ' + s + ' s antes de la siguiente denuncia (mejor ir con calma: lee la oferta primero).';
-    }
-    if (h.length >= MAX_PER_HOUR) {
-      const min = Math.ceil((Math.min.apply(null, h) + 3600 * 1000 - now) / 60000);
-      return 'Has rellenado ' + h.length + ' denuncias en la última hora. Para no parecer un bot, espera unos ' +
-        min + ' min antes de seguir.';
     }
     return '';
   }

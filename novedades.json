@@ -1,6 +1,13 @@
 {
   "versions": [
     {
+      "version": "2.8.0-es.1",
+      "date": "2026-12-27",
+      "changes": [
+        "Ya no hay límite de 10 denuncias por hora. La espera entre una denuncia y la siguiente baja de 30 a 10 segundos."
+      ]
+    },
+    {
       "version": "2.7.0-es.1",
       "date": "2026-12-27",
       "changes": [
