@@ -71,6 +71,8 @@
  * Cronologia:
  *  v2.6.1-es — tras la copia y la captura vuelve a lo alto de la oferta antes
  *           de abrir el menú ⋯ (LinkedIn solo deja denunciar desde ahí).
+ *           Captura: solo cabecera + descripción, etiquetas y botones
+ *           legibles, sin la publicidad de Premium.
  *  v2.6.0-es — aviso de versión nueva en las páginas de empleo: lee
  *           novedades.json de la web del proyecto (cada 6 horas como máximo),
  *           muestra los cambios desde la versión instalada y enlaza a la guía
@@ -1100,6 +1102,8 @@
   const SHOT_MAX_B64 = 6 * 1024 * 1024;  // ~4,5 MB de JPEG
   const SHOT_QUEUE_B64 = 2.5 * 1024 * 1024;
   const RE_PERSONAL = /(\d+\s+(contactos?|conexiones|connections?)|contactos? (que )?trabaja|connections? work|antiguos alumnos|alumni|premium|tu perfil|your profile|coinciden con tu|match your|buen candidato|top applicant|good fit|comp[aá]rate|see how you compare)/i;
+  // Publicidad de Premium dentro de la oferta (bloques algo más largos).
+  const RE_UPSELL = /(cancel anytime|no hidden fees|cancela cuando quieras|sin (cargos|costes|gastos) ocultos|company insights|informaci[oó]n (exclusiva )?(sobre|de) la empresa|try premium|prueba premium|reactivate premium|reactiva premium|premium gratis|free trial|prueba gratuita)/i;
   const DESC_MARK = 'data-salarios-desc';
 
   async function sha256Hex(data) {
@@ -1164,7 +1168,33 @@
         if (/(auto|scroll)/.test(cs.overflowY)) n.style.setProperty('height', 'auto', 'important');
       }
     });
-    root.style.setProperty('padding-bottom', '16px', 'important');
+    root.style.setProperty('padding-bottom', '24px', 'important');
+    root.style.setProperty('height', 'auto', 'important');
+    const descClone = root.querySelector('[' + DESC_MARK + ']');
+    // Solo cabecera + descripción: fuera lo que va detrás («Acerca de la empresa», compromisos…).
+    if (descClone) {
+      for (let n = descClone; n && n !== root; n = n.parentElement) {
+        while (n.nextElementSibling) n.nextElementSibling.remove();
+      }
+    }
+    // Colores legibles en la cabecera: html2canvas no entiende algunos colores modernos de
+    // LinkedIn (etiquetas «Híbrido», botones) y los pinta oscuros. Texto negro, sin fondos.
+    // Los botones de solo icono (Guardar) muestran su nombre.
+    Array.from(root.querySelectorAll('*')).forEach((n) => {
+      if (descClone && (descClone === n || descClone.contains(n))) return;
+      n.style.setProperty('background', 'transparent', 'important');
+      n.style.setProperty('box-shadow', 'none', 'important');
+      n.style.setProperty('color', n.closest('a') ? '#0a66c2' : '#1d1d1b', 'important');
+      if (/^(BUTTON|A)$/.test(n.tagName) && !(n.textContent || '').trim() && n.getAttribute('aria-label')) {
+        n.append(doc.createTextNode(n.getAttribute('aria-label').slice(0, 60)));
+      }
+    });
+    root.style.setProperty('background', '#ffffff', 'important');
+    Array.from(root.querySelectorAll('div, section, aside, li, p, span, a, button')).forEach((n) => {
+      if (!n.isConnected || (descClone && (descClone.contains(n) || n.contains(descClone)))) return;
+      const t = n.textContent || '';
+      if (t.length < 600 && RE_UPSELL.test(t)) n.remove();
+    });
     root.querySelectorAll('img, picture, video, iframe, svg image').forEach((n) => n.remove());
     ['#' + BTN_ID, '#' + WRAP_ID, '#' + PANEL_ID, '#' + TOAST_ID, '#' + FAB_ID, '#' + NEWS_ID].forEach((s) => {
       const n = root.querySelector(s);
@@ -1228,8 +1258,9 @@
       allowTaint: false,
       imageTimeout: 2000,
       windowWidth: document.documentElement.clientWidth,
+      // Sin «height»: html2canvas mide la copia ya retocada (sin scroll ni lo que va tras la
+      // descripción), así la imagen termina justo después del texto.
       windowHeight: Math.max(window.innerHeight, hgt + 200),
-      height: hgt,
       ignoreElements: (el) => /^(IMG|PICTURE|VIDEO|IFRAME)$/.test(el.tagName) || el.id === BTN_ID || el.id === PANEL_ID || el.id === TOAST_ID || el.id === FAB_ID,
       onclone: (doc, el) => maskClone(doc, el, names),
     }).finally(() => { if (descEl) descEl.removeAttribute(DESC_MARK); });

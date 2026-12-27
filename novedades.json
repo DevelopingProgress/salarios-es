@@ -4,7 +4,8 @@
       "version": "2.6.1-es.1",
       "date": "2026-12-27",
       "changes": [
-        "Después de copiar y fotografiar la oferta, el script vuelve a lo alto de la página antes de abrir la denuncia, como pide LinkedIn."
+        "Después de copiar y fotografiar la oferta, el script vuelve a lo alto de la página antes de abrir la denuncia, como pide LinkedIn.",
+        "La captura muestra solo la cabecera y la descripción de la oferta, con las etiquetas legibles y sin la publicidad de Premium."
       ]
     },
     {
