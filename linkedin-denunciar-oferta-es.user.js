@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         LinkedIn – Denunciar oferta sin salario (España)
 // @namespace    linkedin-denunciar-oferta-es
-// @version      2.5.1-es.1
+// @version      2.6.0-es.1
 // @description  Botón en la fila "Solicitar / Guardar" de la oferta: abre "Denunciar empleo", elige "Contenido ilegal" y rellena el formulario para España. Se detiene ANTES de enviar.
 // @author       raizer88 (original); adaptación para España
 // @match        *://*.linkedin.com/*
@@ -14,6 +14,7 @@
 // @grant        GM.xmlHttpRequest
 // @connect      script.google.com
 // @connect      script.googleusercontent.com
+// @connect      developingprogress.github.io
 // @require      https://developingprogress.github.io/salarios-es/vendor/html2canvas-1.4.1-tt.min.js#sha256=a13746946f31210134bd54ab983a2c59c2e8eedebc2f3c72511987bb99744b06
 // @license      MIT
 // @noframes
@@ -68,6 +69,10 @@
  * vivo. Se un passaggio si ferma, guarda il messaggio nel pannello/toast.
  *
  * Cronologia:
+ *  v2.6.0-es — aviso de versión nueva en las páginas de empleo: lee
+ *           novedades.json de la web del proyecto (cada 6 horas como máximo),
+ *           muestra los cambios desde la versión instalada y enlaza a la guía
+ *           para actualizar. No se actualiza solo.
  *  v2.5.1-es — captura: incluye la cabecera de la oferta también en la vista
  *           de resultados y en el móvil (se busca el enlace a la oferta y los
  *           botones, no solo el título de la pestaña) y ya no corta la última
@@ -134,7 +139,7 @@
     "Esta oferta de empleo no indica la retribución inicial del puesto. Desde el 19 de noviembre de 2026, el Real Decreto-ley 39/2026, de 17 de noviembre, que transpone la Directiva (UE) 2023/970 sobre transparencia retributiva, obliga a que las ofertas de empleo incluyan la retribución inicial del puesto (artículo 5, letra g, de la Ley 3/2023, de 28 de febrero, de Empleo).";
   // Correo fijo que se pone siempre en el campo de correo del formulario.
   const REPORT_EMAIL = 'salarios.es.rangos@gmail.com';
-  const STORE = { message: 'liDenunciaES.msg', history: 'liDenunciaES.history' };
+  const STORE = { message: 'liDenunciaES.msg', history: 'liDenunciaES.history', news: 'liDenunciaES.news', newsSnooze: 'liDenunciaES.newsSnooze' };
   const MAX_ATTEMPTS = 5;          // intentos antes de mostrar el error
   const MAX_PER_HOUR = 10;         // formularios rellenados por hora como máximo
   const MIN_GAP_MS = 30 * 1000;    // espera mínima entre dos denuncias
@@ -143,6 +148,7 @@
   const FAB_ID = 'tm-li-segnala-fab';
   const PANEL_ID = 'tm-li-segnala-panel';
   const TOAST_ID = 'tm-li-segnala-toast';
+  const NEWS_ID = 'tm-li-denuncia-es-news';
   const STYLE_ID = 'tm-li-segnala-style';
   const STEP_TIMEOUT = 9000;
   const MENU_ITEMS = [
@@ -486,6 +492,8 @@
     }
     panel.style.display = show ? 'block' : 'none';
     panel.hidden = !show;
+    const news = document.getElementById(NEWS_ID);
+    if (show && news) news.remove(); // vuelve al cerrar el panel (syncNews)
   }
 
   // ------------------------- pulsante accanto ai ⋯ -------------------------
@@ -1156,7 +1164,7 @@
     });
     root.style.setProperty('padding-bottom', '16px', 'important');
     root.querySelectorAll('img, picture, video, iframe, svg image').forEach((n) => n.remove());
-    ['#' + BTN_ID, '#' + WRAP_ID, '#' + PANEL_ID, '#' + TOAST_ID, '#' + FAB_ID].forEach((s) => {
+    ['#' + BTN_ID, '#' + WRAP_ID, '#' + PANEL_ID, '#' + TOAST_ID, '#' + FAB_ID, '#' + NEWS_ID].forEach((s) => {
       const n = root.querySelector(s);
       if (n) n.remove();
     });
@@ -1514,7 +1522,130 @@
   // --------------------------------- avvio ----------------------------------
   // Su tutte le pagine LinkedIn lo script è caricato (SPA), ma pannello e
   // pulsante devono esistere solo sulle pagine /jobs/*.
+  // ------------------------ aviso de versión nueva --------------------------
+  // novedades.json (en la web del proyecto) lista las versiones con sus cambios.
+  // Si hay alguna posterior a la instalada, se muestra un aviso con todo lo que
+  // ha cambiado desde entonces y un enlace a la guía para actualizar.
+  const NEWS_URL = 'https://developingprogress.github.io/salarios-es/novedades.json';
+  const UPDATE_GUIDE_URL = 'https://developingprogress.github.io/salarios-es/#actualizar';
+  const NEWS_EVERY_MS = 6 * 3600 * 1000;   // entre consultas
+  const NEWS_RETRY_MS = 3600 * 1000;       // tras un error
+  const NEWS_SNOOZE_MS = 24 * 3600 * 1000; // «Recordar mañana»
+
+  function compareVersions(a, b) {
+    const x = (String(a).match(/\d+/g) || []).map(Number);
+    const y = (String(b).match(/\d+/g) || []).map(Number);
+    for (let i = 0; i < Math.max(x.length, y.length); i++) {
+      if ((x[i] || 0) !== (y[i] || 0)) return (x[i] || 0) - (y[i] || 0);
+    }
+    return 0;
+  }
+  const shortVersion = (v) => String(v).replace(/-es\.\d+$/, '');
+
+  function gmGetJson(url) {
+    return new Promise((resolve, reject) => {
+      const xhr = typeof GM_xmlhttpRequest === 'function' ? GM_xmlhttpRequest
+        : (typeof GM === 'object' && GM && typeof GM.xmlHttpRequest === 'function' ? GM.xmlHttpRequest : null);
+      if (!xhr) { reject(new Error('GM_xmlhttpRequest no disponible')); return; }
+      xhr({
+        method: 'GET',
+        url,
+        anonymous: true,
+        timeout: 20000,
+        onload: (r) => {
+          if (r.status !== 200) { reject(new Error('respuesta ' + r.status)); return; }
+          try { resolve(JSON.parse(r.responseText)); } catch (e) { reject(e); }
+        },
+        onerror: () => reject(new Error('error de red')),
+        ontimeout: () => reject(new Error('tiempo agotado')),
+      });
+    });
+  }
+
+  let newsLoading = false;
+  async function refreshNews() {
+    if (newsLoading || !SCRIPT_VERSION) return;
+    const saved = storeGet(STORE.news, null) || {};
+    if (Date.now() < (saved.next || 0)) return;
+    newsLoading = true;
+    try {
+      const data = await gmGetJson(NEWS_URL);
+      const versions = (Array.isArray(data.versions) ? data.versions : [])
+        .filter((v) => v && typeof v.version === 'string' && Array.isArray(v.changes))
+        .map((v) => ({ version: v.version, changes: v.changes.map(String) }));
+      storeSet(STORE.news, { next: Date.now() + NEWS_EVERY_MS, versions });
+    } catch (e) {
+      console.warn('[DenunciaLinkedInES] novedades: ' + e.message);
+      storeSet(STORE.news, { next: Date.now() + NEWS_RETRY_MS, versions: saved.versions || [] });
+    } finally {
+      newsLoading = false;
+    }
+  }
+
+  // Versiones posteriores a la instalada, de la más nueva a la más antigua.
+  function pendingVersions() {
+    const saved = storeGet(STORE.news, null) || {};
+    if (!SCRIPT_VERSION || !Array.isArray(saved.versions)) return [];
+    const list = saved.versions
+      .filter((v) => compareVersions(v.version, SCRIPT_VERSION) > 0)
+      .sort((a, b) => compareVersions(b.version, a.version));
+    const snooze = storeGet(STORE.newsSnooze, null);
+    // until = 0: no volver a avisar de esa versión (sí de las siguientes).
+    if (list.length && snooze && compareVersions(list[0].version, snooze.version) <= 0 &&
+      (!snooze.until || Date.now() < snooze.until)) return [];
+    return list;
+  }
+
+  function buildNews(list) {
+    const latest = list[0].version;
+    const box = h('section', PANEL_STYLE + 'display:block;box-sizing:border-box;max-height:min(480px,65vh);');
+    box.id = NEWS_ID;
+    box.dataset.version = latest;
+    box.setAttribute('aria-label', 'Nueva versión del script de denuncia');
+    const ul = h('ul', 'margin:8px 0 0;padding-left:20px;list-style:disc;');
+    list.forEach((v) => v.changes.forEach((c) => ul.append(h('li', 'margin:4px 0;list-style:disc;', c))));
+
+    const row = h('div', 'display:flex;gap:8px;margin-top:12px;flex-wrap:wrap;align-items:center;');
+    const how = h('a', BTN_STYLE + 'background:#0a66c2;color:#fff;border:1px solid #0a66c2;text-decoration:none;', 'Cómo actualizar');
+    how.href = UPDATE_GUIDE_URL;
+    how.target = '_blank';
+    how.rel = 'noopener';
+    const later = h('button', BTN_STYLE + 'background:#fff;color:#0a66c2;border:1px solid #0a66c2;', 'Recordar mañana');
+    const skip = h('button', BTN_STYLE + 'background:none;color:rgba(0,0,0,.65);border:1px solid transparent;', 'Omitir esta versión');
+    later.type = 'button';
+    skip.type = 'button';
+    const snooze = (until) => {
+      storeSet(STORE.newsSnooze, { version: latest, until });
+      box.remove();
+    };
+    how.addEventListener('click', () => snooze(Date.now() + NEWS_SNOOZE_MS));
+    later.addEventListener('click', () => snooze(Date.now() + NEWS_SNOOZE_MS));
+    skip.addEventListener('click', () => snooze(0));
+    row.append(how, later, skip);
+
+    box.append(
+      h('h2', 'font-size:15px;margin:0;', 'Nueva versión del script: ' + shortVersion(latest)),
+      h('div', NOTE_STYLE + 'margin-top:2px;', 'Tienes la ' + shortVersion(SCRIPT_VERSION) + '. Qué ha cambiado:'),
+      ul, row
+    );
+    return box;
+  }
+
+  function syncNews() {
+    refreshNews();
+    const old = document.getElementById(NEWS_ID);
+    const panel = document.getElementById(PANEL_ID);
+    const panelOpen = Boolean(panel && panel.style.display !== 'none');
+    // No tapa la configuración ni el formulario de denuncia.
+    const list = !isJobsPage() || running || panelOpen || findReportDialog() ? [] : pendingVersions();
+    if (!list.length) { if (old) old.remove(); return; }
+    if (old && old.dataset.version === list[0].version) return;
+    if (old) old.remove();
+    document.body.appendChild(buildNews(list));
+  }
+
   function syncUi() {
+    try { syncNews(); } catch (e) { console.error('[DenunciaLinkedInES] novedades:', e); }
     if (!isJobsPage()) {
       const old = document.getElementById(BTN_ID);
       if (old) old.remove();

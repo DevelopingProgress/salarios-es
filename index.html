@@ -266,6 +266,18 @@
     .about-btn .ab-s { display: inline; }
     .about-btn { padding: 5px 10px; }
   }
+  .news { position: relative; background: var(--accent-soft); border: 1px solid var(--accent); border-radius: 12px;
+    padding: 16px 56px 16px 20px; margin: 0 0 28px; font-size: 15px; }
+  .news h2 { margin: 0 0 4px; font-size: 1.05rem; }
+  .news p { margin: 0; }
+  .news details { margin: 6px 0 12px; padding: 0; border: none; background: none; }
+  .news ul { margin: 6px 0 0; padding-left: 20px; }
+  .news li { margin: 4px 0; }
+  .news-x { position: absolute; top: 10px; right: 10px; width: 36px; height: 36px; border-radius: 999px;
+    border: 1px solid var(--border); background: var(--card); color: var(--text); cursor: pointer; }
+  #actualizar { scroll-margin-top: 76px; }
+  .versions h3 { margin: 16px 0 4px; font-size: 1rem; }
+  .versions ul { margin: 0; padding-left: 20px; }
   footer { margin-top: 56px; color: var(--muted); font-size: 14px; }
 </style>
 </head>
@@ -281,6 +293,13 @@
     <a href="#instrucciones" role="tab" id="t-instrucciones" aria-controls="instrucciones" aria-selected="false"><span class="tab-ico" aria-hidden="true">⚡</span><span class="tab-l">Denunciar con Tampermonkey</span><span class="tab-s">Automático</span></a>
     <a href="#app" role="tab" id="t-app" aria-controls="app" aria-selected="false"><span class="tab-ico" aria-hidden="true">📲</span><span class="tab-l">Instalar la app</span><span class="tab-s">App</span></a>
   </nav>
+  <aside class="news" id="news" aria-labelledby="news-h" hidden>
+    <button type="button" class="news-x" id="news-x" aria-label="Cerrar el aviso">✕</button>
+    <h2 id="news-h"></h2>
+    <p>Si usas el script de Tampermonkey, actualízalo.</p>
+    <details id="news-more"><summary>Qué ha cambiado</summary><ul id="news-list"></ul></details>
+    <a class="btn primary" href="#actualizar">Cómo actualizar</a>
+  </aside>
   <section id="denunciadas" role="tabpanel" aria-labelledby="t-denunciadas">
   <h1>Ofertas denunciadas por no indicar el salario</h1>
   <p class="lead">Ofertas de LinkedIn dirigidas a España denunciadas <a href="#manual">a mano</a> o <a href="#instrucciones">con Tampermonkey</a> por no mostrar la retribución inicial, como exige el Real Decreto-ley 39/2026. Solo aparecen las denuncias cuya recepción ha confirmado LinkedIn por correo.</p>
@@ -430,6 +449,30 @@
       <p>Recarga LinkedIn y abre una oferta sin salario. Junto a «Solicitar» y «Guardar» verás el botón azul <strong>⚑ Denunciar (auto)</strong>. Púlsalo, espera a que se rellene el formulario, revísalo y pulsa <strong>Enviar denuncia</strong>.</p>
     </li>
   </ol>
+
+  <h2 id="actualizar">Actualizar el script</h2>
+  <p>El script te avisa en LinkedIn cuando hay una versión nueva (desde la 2.6.0), pero no se actualiza solo. Hazlo en el mismo navegador donde lo tienes instalado:</p>
+  <ol class="steps">
+    <li>
+      <h3>Abre la versión nueva</h3>
+      <p>Pulsa el botón. Tampermonkey reconoce que ya tienes el script y te propone sustituirlo: pulsa <strong>Actualizar</strong> (o <strong>Reinstalar</strong>).</p>
+      <p><a class="btn primary" href="linkedin-denunciar-oferta-es.user.js">Actualizar el script</a></p>
+      <p><strong>Si no se abre Tampermonkey</strong> (puede pasar en Safari, también en el iPhone): copia el código, abre el panel de Tampermonkey, entra en <em>LinkedIn – Denunciar oferta sin salario (España)</em>, borra todo, pega el código nuevo y guarda. No crees un script nuevo: tendrías dos.</p>
+      <p><button class="btn" id="copy-update" type="button" hidden>Copiar el código del script</button> <span id="copy-update-status" aria-live="polite"></span></p>
+    </li>
+    <li>
+      <h3>Comprueba la versión</h3>
+      <p>En el panel de Tampermonkey, el script debe tener la versión <strong id="latest-version">más reciente</strong>.</p>
+    </li>
+    <li>
+      <h3>Recarga LinkedIn</h3>
+      <p>Las pestañas que ya tenías abiertas siguen con la versión anterior hasta que las recargas. Si Tampermonkey te pide permiso para conectar con <code>script.google.com</code> (archivo de ofertas) o <code>developingprogress.github.io</code> (avisos de versión), acéptalo.</p>
+    </li>
+  </ol>
+  <details class="versions" id="versions" hidden>
+    <summary>Historial de versiones</summary>
+    <div id="versions-list"></div>
+  </details>
 
   <h2>El mensaje que se envía</h2>
   <blockquote>Esta oferta está dirigida a España y no muestra el rango salarial ni la retribución inicial. Desde el 19 de noviembre de 2026, el Real Decreto-ley 39/2026 (que modifica el art. 5.g de la Ley 3/2023, de Empleo y el art. 28 del Estatuto de los Trabajadores) exige transparencia salarial previa al empleo en España. Solicito su revisión por posible contenido ilegal en España.</blockquote>
@@ -583,10 +626,11 @@
   <footer>Adaptación española de <a href="https://github.com/raizer88/fai-impazzire-hr">fai-impazzire-hr</a> (licencia MIT).</footer>
 </main>
 <script>
-  // Botón «Copiar»: solo funciona cuando la página se sirve por http(s) junto al script.
-  (function () {
-    const btn = document.getElementById('copy');
-    const status = document.getElementById('copy-status');
+  // Botones «Copiar» (instalar y actualizar): solo funcionan cuando la página se sirve por http(s) junto al script.
+  [['copy', 'Copiado. Pégalo en el nuevo script de Tampermonkey.'],
+    ['copy-update', 'Copiado. Pégalo en lugar del código anterior.']].forEach(([id, done]) => {
+    const btn = document.getElementById(id);
+    const status = document.getElementById(id + '-status');
     if (!location.protocol.startsWith('http') || !navigator.clipboard) return;
     btn.hidden = false;
     btn.addEventListener('click', async () => {
@@ -594,12 +638,12 @@
         const res = await fetch('linkedin-denunciar-oferta-es.user.js', { cache: 'no-store' });
         if (!res.ok) throw new Error(res.status);
         await navigator.clipboard.writeText(await res.text());
-        status.textContent = 'Copiado. Pégalo en el nuevo script de Tampermonkey.';
+        status.textContent = done;
       } catch (e) {
         status.textContent = 'No se pudo copiar. Abre el archivo y cópialo a mano.';
       }
     });
-  })();
+  });
 
 
   // linkedin.html lee los mismos datos y copia este código de la lista (en inglés): al cambiarlo aquí, cámbialo también allí.
@@ -983,13 +1027,14 @@
   const TABS = ['denunciadas', 'manual', 'instrucciones', 'app'];
   function showTab() {
     const h = location.hash.slice(1);
-    const id = TABS.includes(h) ? h : 'denunciadas';
+    const id = h === 'actualizar' ? 'instrucciones' : TABS.includes(h) ? h : 'denunciadas';
     TABS.forEach((t) => {
       document.getElementById(t).hidden = t !== id;
       document.getElementById('t-' + t).setAttribute('aria-selected', String(t === id));
     });
     if (id === 'denunciadas') loadList();
-    if (TABS.includes(h)) window.scrollTo(0, 0);
+    if (h === 'actualizar') $('actualizar').scrollIntoView();
+    else if (TABS.includes(h)) window.scrollTo(0, 0);
   }
   window.addEventListener('hashchange', showTab);
 
@@ -1072,7 +1117,43 @@
     $('about-btn').addEventListener('click', () => { open(); dlg.scrollTop = 0; });
     let seen = false;
     try { seen = localStorage.getItem(KEY) === '1'; } catch (e) { seen = true; }
-    if (!seen) open();
+    // Quien llega desde el aviso del script va directo a las instrucciones para actualizar.
+    if (!seen && location.hash !== '#actualizar') open();
+  })();
+
+  // Versión nueva del script: novedades.json alimenta este aviso, el historial y el aviso dentro de LinkedIn.
+  // El aviso vuelve a salir con cada versión, con lo que ha cambiado desde la última que se cerró.
+  (function () {
+    const KEY = 'novedades-vista-v1';
+    const MAX = 4; // versiones como máximo en el aviso; el resto, en el historial
+    const short = (v) => v.replace(/-es\.\d+$/, '');
+    const items = (v) => v.changes.map((c) => el('li', c));
+    fetch('novedades.json', { cache: 'no-cache' }).then((r) => r.json()).then(({ versions }) => {
+      const latest = versions[0].version;
+      $('latest-version').textContent = latest;
+      $('versions-list').replaceChildren(...versions.flatMap((v) => {
+        const ul = el('ul');
+        ul.append(...items(v));
+        return [el('h3', short(v.version) + ' · ' + fmt.format(new Date(v.date + 'T12:00:00'))), ul];
+      }));
+      $('versions').hidden = false;
+
+      let seen = null;
+      try { seen = localStorage.getItem(KEY); } catch (e) {}
+      const i = versions.findIndex((v) => v.version === seen);
+      const fresh = versions.slice(0, i < 0 ? MAX : Math.min(i, MAX));
+      if (!fresh.length) return;
+      $('news-h').textContent = 'Nueva versión del script: ' + short(latest);
+      $('news-list').replaceChildren(...fresh.flatMap(items));
+      $('news-more').open = window.matchMedia('(min-width: 720px)').matches; // plegado en el móvil
+      $('news').hidden = false;
+      $('news-x').addEventListener('click', () => {
+        $('news').hidden = true;
+        try { localStorage.setItem(KEY, latest); } catch (e) {}
+      });
+      // El aviso aparece encima y desplaza la página: se vuelve a colocar la sección.
+      if (location.hash === '#actualizar') $('actualizar').scrollIntoView();
+    }).catch(() => {});
   })();
 
   // «¡Me uno!»: se cuenta una vez por navegador (identificador aleatorio, sin datos personales).

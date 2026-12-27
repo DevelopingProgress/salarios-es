@@ -32,6 +32,17 @@ Vídeo de demostración: [`media/demo-bf119866.mp4`](media/demo-bf119866.mp4)
 
 Puedes cambiar el mensaje en el panel **⚙ Config. denuncia** (abajo a la izquierda en las páginas de empleo). El correo es fijo.
 
+## Actualizar
+
+Cuando hay una versión nueva, el script (desde la 2.6.0) lo avisa en las páginas de empleo de LinkedIn y la web muestra el mismo aviso, con los cambios y un enlace a la guía: [Actualizar el script](https://developingprogress.github.io/salarios-es/#actualizar). No se actualiza solo.
+
+### Publicar una versión nueva
+
+1. Sube `@version` en [`linkedin-denunciar-oferta-es.user.js`](linkedin-denunciar-oferta-es.user.js).
+2. Añade la versión al principio de [`novedades.json`](novedades.json), con los cambios explicados para quien usa el script. De ahí salen los dos avisos.
+
+[`scripts/check-novedades.mjs`](scripts/check-novedades.mjs) lo comprueba en cada pull request: falla si el script cambia sin versión nueva o si la versión no tiene novedades.
+
 ## Lista pública de ofertas denunciadas
 
 La página principal ([`index.html`](index.html)) es la lista de ofertas denunciadas. Tiene dos guías: **Denunciar a mano** (`#manual`, sirve también en la app del móvil) y **Denunciar con Tampermonkey** (`#instrucciones`). En los dos casos la denuncia lleva el correo **salarios.es.rangos@gmail.com**: LinkedIn envía ahí la confirmación y la lista publica el enlace de la oferta (nada sobre quien denuncia), con filtros por puesto, empresa, sector y ubicación. Esos datos los toma el script de Google de la página pública de la oferta. Pulsando el número de denuncias de una oferta se ve cada denuncia (número de caso, fechas, estado, decisión de LinkedIn, recurso) y un enlace a toda la correspondencia en `caso.html`, sin datos personales. Se actualiza sola cada 15 minutos (ver [`apps-script/README.md`](apps-script/README.md)).
@@ -72,6 +83,12 @@ pastes the message below, fills the email field with **salarios.es.rangos@gmail.
 2. Tampermonkey Dashboard → **+** (new script) → delete the template, paste the whole content of `linkedin-denunciar-oferta-es.user.js`, save with Ctrl+S / Cmd+S.
 3. On Chrome, if nothing appears: chrome://extensions → Tampermonkey → Details → turn on **Allow user scripts**.
 4. If you also installed the Italian script, disable it.
+
+## Update
+
+From 2.6.0 on, the script shows a notice on LinkedIn job pages when a new version is out, with the changes and a link to the
+[update guide](https://developingprogress.github.io/salarios-es/#actualizar) (in Spanish); the site shows the same notice. It never updates itself.
+To release a version, bump `@version` and add an entry at the top of [`novedades.json`](novedades.json); a pull request check enforces both.
 
 ## Caveat
 

@@ -1,0 +1,17 @@
+# Cada versión nueva del script tiene que explicar sus cambios en novedades.json,
+# que es lo que leen el aviso dentro de LinkedIn y el de la web.
+name: Novedades del script
+on:
+  pull_request:
+    paths: ['linkedin-denunciar-oferta-es.user.js', 'novedades.json', 'scripts/check-novedades.mjs', '.github/workflows/novedades.yml']
+permissions:
+  contents: read
+jobs:
+  comprobar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      # En un pull request se comprueba el commit de fusión: HEAD^1 es la rama de destino.
+      - run: node scripts/check-novedades.mjs HEAD^1
