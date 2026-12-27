@@ -1,0 +1,26 @@
+{
+ "id": "4488148114",
+ "url": "https://www.linkedin.com/jobs/view/4488148114/",
+ "source": "linkedin",
+ "captured": "2026-12-27T20:10:00Z",
+ "case": "",
+ "title": "Data Engineer especialista en integración e ingesta de datos",
+ "company": "IZERTIS",
+ "location": "Madrid",
+ "salary": "",
+ "criteria": [
+  {
+   "k": "Nivel de antigüedad",
+   "v": "Algo de responsabilidad"
+  },
+  {
+   "k": "Tipo de empleo",
+   "v": "Jornada completa"
+  },
+  {
+   "k": "Sectores",
+   "v": "Servicios y consultoría de TI"
+  }
+ ],
+ "description": "Desde Izertis, buscamos ampliar nuestro equipo con la incorporación de un/a Ingeniero/a de Datos para participar en un proyecto internacional, desarrollando y manteniendo pipelines que permitan incorporar, transformar y validar datos procedentes de distintas fuentes.\n\n¿Qué harás en tu día a día?\n\n•  Desarrollar y mantener pipelines de datos en producción mediante procesos ETL/ELT.\n•  Implementar flujos de ingesta e integración con Apache NiFi y Azure Data Factory.\n•  Desarrollar transformaciones utilizando Python, SQL, PySpark y dbt.\n•  Integrar datos de distintas fuentes, asegurando su correcta carga y transformación.\n•  Implementar controles de validación para garantizar la calidad y consistencia de los datos.\n•  Monitorizar las ejecuciones, resolver incidencias y optimizar el rendimiento de los pipelines.\n•  Colaborar con los equipos de arquitectura, gobierno del dato y analítica.\n•  Documentar los flujos, las transformaciones y los procedimientos de operación.\n\n¿Dónde nos gustaría que estuvieras para esta vacante?\n\nEn Madrid para trabajar de forma híbrida.\n\n¿Qué podemos ofrecerte?\n\n• Participación en proyectos de transformación y modernización del dato.\n• Entorno tecnológico de última generación.\n• Formación continua y acompañamiento técnico.\n• Posibilidades reales de crecimiento profesional.\n• Modalidad híbrida/remota según proyecto.\n• Entorno colaborativo y dinámico.\n• Acceso a certificaciones y plan de desarrollo profesional.\n• Contrato indefinido desde el primer día.\n• Horario flexible con jornada reducida los viernes.\n• Jornada intensiva los meses de julio y agosto.\n• 22 días laborables de vacaciones, el día de tu cumpleaños y los días 24 y 31 de diciembre.\n• Retribución flexible con opciones como seguro médico, ticket restaurante, transporte y guardería.\n• Clases gratuitas de inglés.\n• Acceso a un catálogo de beneficios y descuentos.\n\nConoce Izertis\n\nEn izertis impulsamos la transformación digital de empresas, organizaciones y personas a través de soluciones tecnológicas a medida, innovadoras y con impacto.\n\nFundada en 1996, con 30 años de historia e incluida en el Mercado Continuo BME, izertis se consolida como una de las 1000 empresas que más rápido crecen entre los países europeos.\n\nActualmente Somos Más De 2.700 Profesionales Distribuidos/as En Oficinas De Europa, América y África y Con Presencia En Más De 50 Países Donde Prestamos Servicios y Proyectos a Través De Un Amplio Porfolio De Soluciones Tales Como\n\nSoftware Engineering; Consultancy & Governance; Cloud & Infraestructure; Cybersecurity; IA & Data & Emerging Technologies; CX & Business Solutions y otras tecnologías habilitadoras de los procesos de transformación.\n\nY a ti, ¿te gustaría formar parte de nuestro equipo? Si es así, ¡no dudes en aplicar para que el equipo de Talento pueda conocerte!\n\nAdemás, No Olvides Revisar En El Apartado De Ofertas De Nuestra Web Otras Opciones Que Puedan Ser Interesantes Para Ti\n\nhttps://www.izertis.com/es/talento\n\nRequisitos mínimos\n\n¿Qué buscamos de ti?\n\n• Entre 3 y 6 años de experiencia en integración o ingeniería de datos, incluidos al menos 2 años desarrollando pipelines de datos en producción.\n• Experiencia con Apache NiFi, Azure Data Factory y dbt.\n• Conocimientos de Python, SQL y PySpark.\n• Experiencia en diseño y desarrollo de procesos ETL/ELT.\n• Experiencia en validación de datos, monitorización y resolución de incidencias en procesos de integración.\n• Capacidad de análisis, autonomía y trabajo en equipo.\n• Se valorará un buen nivel de inglés, oral y escrito, para participar en reuniones y coordinarse con equipos internacionales, aunque no es un requisito imprescindible."
+}
