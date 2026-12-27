@@ -1,0 +1,26 @@
+{
+ "id": "4444705748",
+ "url": "https://www.linkedin.com/jobs/view/4444705748/",
+ "source": "linkedin",
+ "captured": "2026-12-27T02:12:33Z",
+ "case": "",
+ "title": "Site Reliability Engineer (Guardicore AI Platform) - Remote",
+ "company": "Akamai Technologies",
+ "location": "Madrid",
+ "salary": "",
+ "criteria": [
+  {
+   "k": "Nivel de antigüedad",
+   "v": "No corresponde"
+  },
+  {
+   "k": "Tipo de empleo",
+   "v": "Jornada completa"
+  },
+  {
+   "k": "Sectores",
+   "v": "Tecnología, información e internet"
+  }
+ ],
+ "description": "Job Description\n\nAre you passionate about building reliable and scalable cloud platforms?\n\nWould you enjoy supporting cybersecurity products through advanced data and AI capabilities?\n\nJoin our Akamai Guardicore Data and AI Platform Team!\n\nThe team develops and manages a cloud-native Data and AI Platform enabling analytics, insights, and AI-driven features for Akamai Guardicore Segmentation. It processes extensive security and contextual data, supporting customers in understanding environments, minimizing risks, and preventing threat proliferation.\n\nPartner with the best\n\nAs a Site Reliability Engineer, you will take technical ownership of the reliability, availability, performance, and operational readiness of the Guardicore Data and AI Platform.\n\nYou Will Be Responsible For\n\n•  Operating secure, highly available Kubernetes infrastructure for core microservices, data pipelines, observability, and internal tooling.\n•  Enhancing platform reliability, observability, security, performance, and cost efficiency.\n•  Providing guidance to engineers and developers to increase confidence that their services are performing as expected.\n•  Leading complex production investigations and driving long-term improvements.\n•  Leverage LLMs and AI-driven automation to auto-remediate incidents and streamline operations.\n•  Partner across DevOps, Software, Data, AI and Security engineering Teams to investigate and troubleshoot complex problems.\n•  Participating in on-call rotations, guiding restoration and repair of service-impacting issues.\n\nDo What You Love\n\nTo be successful in this role you will:\n\n•  3+ years of experience in SRE, DevOps, or Platform Engineering, with a proven track record of mastering and troubleshooting complex system architectures.\"\n•  Demonstrate ability to design and implement a comprehensive monitoring and observability strategy using tools like Prometheus and Grafana.\n•  Have production experience with Kubernetes, Docker, Helm, and third-party clouds (GCP, Azure, Linode, AWS) on Linux-based infrastructure.\n•  Have exceptional troubleshooting and problem-solving skills across network, system, applications, and database layers.\n•  Have experience with GitOps, CI/CD, and Infrastructure as Code.\n•  Have scripting and programming proficiency in Python, Go, and Bash.\n•  Leverage AI tools in daily operational tasks and actively propose initiatives to improve platform automation.\n•  Demonstrate technical leadership and ownership in driving cross-team initiatives, defining tools, and building foundational frameworks.\n\nAbout Us\n\nAt Akamai, we make life better for billions of people, trillions of times a day.\n\nWhether you're streaming live events, scrolling social media, watching your favorite series, or managing your savings, we're the engine behind the scenes. We provide the world's most distributed platform from Cloud to Edge to help the giants of the digital world work faster and stay more secure, making the internet a better experience for everyone.\n\nOur Focus Is Simple\n\nCloud and Edge: Running apps closer to users for instant performance.\n\nSecurity: Neutralizing threats before they ever reach your data.\n\nContent Delivery: Scaling the world's biggest moments without a glitch.\n\nAI: Enabling our customers to build, secure, and scale AI apps on the world's most distributed cloud platform.\n\nAt Akamai, we don't just support the internet; we power and protect it, because behind every great digital experience is a massive hidden challenge. And we're the ones who solve it. When millions of people hit play or pay, Akamai ensures it just works.\n\nBenefits at Akamai: We support your health, well-being, finances, and life beyond work. See our benefits.\n\nFlexBase adapts to your job's needs\n\nAkamai's FlexBase program is yet another way we show our commitment to providing employees with an exceptional workplace experience. It's not about telling employees where to work; it's about supporting employees to do their best work.\n\nWe trust our incredible employees to work in ways that suit them best: at home, in an office, or a combination of both.\n\nConnect with us on social and see what life at Akamai is like!"
+}
