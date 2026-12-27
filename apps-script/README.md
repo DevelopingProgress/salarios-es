@@ -14,7 +14,12 @@ removed: the member's name (from "estaba dirigido a …" / "intended for …", g
 headers), email addresses other than the project's, phone numbers, links other than LinkedIn job
 URLs (help-centre links can carry session tokens), quoted earlier mails and the legal footer.
 The decision is read from keywords in LinkedIn's replies (Spanish and English); a reply that
-matches none shows as "LinkedIn ha respondido". Everything is written in one commit per run.
+matches none shows as "LinkedIn ha respondido", and so does a case update that LinkedIn sends without
+any reply text (open the case in LinkedIn's Help Center to see what changed). Everything is written in one commit per run.
+
+A report can list several ads ("Content URLs"). Each one gets its own entry with the same case and
+status; `main` in its report is the id of the first ad. Reports filed for "European Union" are
+included when their text says the ad is aimed at Spain.
 
 ## Setup (once)
 
@@ -35,7 +40,7 @@ matches none shows as "LinkedIn ha respondido". Everything is written in one com
 Logs: **Executions** in the left menu. Each run that finds something new makes one commit.
 The first run reads every LinkedIn conversation in the inbox; later runs read the last 3 days,
 which also catches new replies in old cases. To read everything again, delete the script property
-`casos_backfill_v1`. To remove a job from the list, delete it from `data/denunciadas.json` and its
+`casos_backfill_v2`. To remove a job from the list, delete it from `data/denunciadas.json` and its
 case files from `data/casos/`.
 
 ## Contador de «¡Me uno!»

@@ -773,7 +773,7 @@
   function render() {
     const list = filtered();
     $('s-jobs').textContent = nf.format(list.length);
-    $('s-reports').textContent = nf.format(list.reduce((s, j) => s + (Number(j.count) || 1), 0));
+    $('s-reports').textContent = nf.format(new Set([].concat(...list.map((j) => j.cases && j.cases.length ? j.cases : [j.id]))).size);
     $('s-companies').textContent = nf.format(new Set(list.map((j) => val(j, 'company')).filter(Boolean)).size);
     $('s-off').textContent = nf.format(list.filter((j) => j.live === 'closed' || j.live === 'gone').length);
     FILTERS.forEach((f) => renderRank(f, list));
@@ -896,7 +896,8 @@
   }
 
   function decisionStats(list) {
-    const reps = [].concat(...list.map((j) => j.reports || []));
+    // Una denuncia puede incluir varias ofertas: cada caso cuenta una sola vez.
+    const reps = [...new Map([].concat(...list.map((j) => j.reports || [])).map((r) => [r.case, r])).values()];
     const st = reps.map(statusOf);
     const decided = reps.filter((r) => r.decided);
     const avg = decided.length ? decided.reduce((s, r) => s + (new Date(r.decided) - new Date(r.reported)), 0) / decided.length / DAY : null;

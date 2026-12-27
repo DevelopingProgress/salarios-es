@@ -28,10 +28,12 @@ const MAIL_QUERY = '(from:cs.linkedin.com OR to:cs.linkedin.com)';
 const SCAN_PROP = 'gmail_ultima_lectura';
 const SCAN_MARGIN_MS = 2 * 60 * 60 * 1000;
 const FULL_QUERY = '(from:cs.linkedin.com OR to:cs.linkedin.com)';
-const BACKFILL_PROP = 'casos_backfill_v1';
+// v2: vuelve a leer todo una vez para recuperar los correos que versiones anteriores sobrescribían.
+const BACKFILL_PROP = 'casos_backfill_v2';
 const RECLASS_PROP = 'casos_reclasificados_v2';
 const REPORT_EMAIL = 'salarios.es.rangos@gmail.com';
 const COUNTRY = /^(spain|españa|espana)\b/;
+const EU = /^(european union|uni[oó]n europea)\b/;
 
 function prop_(k) {
   const v = PropertiesService.getScriptProperties().getProperty(k);
@@ -70,7 +72,23 @@ function parseMail_(subject, body) {
   const c = body.match(/(?:Where is this illegal|D[oó]nde es ilegal esto)\?*:?\s*([^\n]+)/i);
   const cs = String(subject).match(/(?:Case|Caso|Incidente):\s*([\d-]+)/i) ||
     body.match(/Reference\s*#\s*([\d-]+)/i);
-  return { id: job[1], country: c ? c[1].trim().toLowerCase() : '', caseNo: cs ? cs[1] : '', info: parseInfo_(body) };
+  let country = c ? c[1].trim().toLowerCase() : '';
+  // «Unión Europea» en el formulario, pero el texto dice que la oferta está dirigida a España.
+  if (EU.test(country) && /(?:dirigid[ao] a|targeted at)\s+(?:España|Spain)\b/i.test(body)) country = 'españa';
+  return { id: job[1], extra: extraJobs_(body, job[1]), country: country, caseNo: cs ? cs[1] : '', info: parseInfo_(body) };
+}
+
+/** Otras ofertas de la misma denuncia: el formulario admite más enlaces («Content URLs: …, …»). */
+function extraJobs_(body, mainId) {
+  const from = body.search(/(?:URL of the content|URL del contenido):?/i);
+  const len = body.slice(from).search(/Where is this illegal|D[oó]nde es ilegal esto/i);
+  if (from === -1 || len === -1) return [];
+  const ids = [];
+  const re = /linkedin\.com\/jobs\/view\/(\d{6,20})/g;
+  const part = body.slice(from, from + len);
+  let m;
+  while ((m = re.exec(part))) if (m[1] !== mainId && ids.indexOf(m[1]) === -1) ids.push(m[1]);
+  return ids;
 }
 
 /**
@@ -201,7 +219,7 @@ function enrich_(j) {
 // cuando cambia el estado. Estados: active (publicada), closed («Ya no se aceptan solicitudes»),
 // gone (LinkedIn devuelve 404/410: la oferta ya no existe; se confirma con dos comprobaciones).
 const LIVE_PROP = 'linkedin_comprobadas';
-const LIVE_PER_RUN = 6;
+const LIVE_PER_RUN = 12;
 const LIVE_EVERY_H = 24;
 const LIVE_EVERY_OFF_H = 7 * 24;
 const LIVE_EVERY_REMOVED_H = 6; // LinkedIn dice que la ha retirado: se confirma cada 6 h hasta verlo
@@ -570,11 +588,14 @@ function publishPendingArchives_(jobs, arch, branch) {
 
 // ------------------------------ casos -------------------------------------
 
-const RE_AUTO = /auto-?response|respuesta autom[aá]tica|we['’]ve received your report|hemos recibido tu denuncia|thank you for contacting linkedin|gracias por ponerte en contacto/i;
+const RE_AUTO = /auto-?response|respuesta autom[aá]tica|we['’]ve received your report|hemos recibido tu denuncia/i;
 // Decisión de LinkedIn. Reglas por palabras clave (inglés y español); si un correo de LinkedIn
 // no encaja en ninguna, el caso queda como «respondida (sin clasificar)» y se puede leer entero.
 const RE_REMOVED = /(we|we['’]ve|we have|hemos)\s+(removed|taken down|restricted|eliminado|retirado|restringido|suprimido)|(has been|was|ha sido|fue)\s+(removed|taken down|restricted|eliminad[ao]|retirad[ao]|restringid[ao])|(took|taken|tomado|adoptado)\s+(action|medidas)|no longer (available|visible)|ya no (est[aá] disponible|es visible)|\b(and|y)\s+(removed|eliminado|retirado|retiramos|eliminamos)\b|\bremoved (it|the (reported )?(content|post|posting|job))\b|\blo (hemos )?(eliminado|retirado)\b/i;
-const RE_REJECTED = /(does not|doesn['’]t|did not|didn['’]t)\s+(violate|go against|breach|find)|no\s+(infringe|incumple|viola|vulnera|contraviene)|no hemos (encontrado|detectado|podido confirmar)|not (be )?taking (any )?action|no (vamos a tomar|tomaremos|adoptaremos|podemos tomar) (ninguna )?medida|unable to take action|no action (will be|was) taken|isn['’]t illegal|no es ilegal|not illegal|(isn['’]t|is not|wasn['’]t|was not) in violation|no (infringe|incumple|vulnera) (nuestras|las)/i;
+const RE_REJECTED = /(does not|doesn['’]t|did not|didn['’]t)\s+(violate|go against|breach|find)|no\s+(infringe|incumple|viola|vulnera|contraviene)|no hemos (encontrado|detectado|podido confirmar)|not (be )?taking (any )?action|no (vamos a tomar|tomaremos|adoptaremos|podemos tomar) (ninguna )?medida|unable to take action|no action (will be|was) taken|isn['’]t illegal|no es ilegal|not illegal|(isn['’]t|is not|wasn['’]t|was not) in violation|no (infringe|incumple|vulnera) (nuestras|las)|\b(complies|comply) with (our|linkedin)|(?<!\bno )\bcumple (con )?(nuestras|las)|(unable to|could not|couldn['’]t|cannot|can['’]t) (determine|conclude|establish|confirm) that [^.]{0,80}\b(illegal|unlawful|violat)/i;
+// Retirada o medida negada («we have not taken action», «no hemos eliminado…»): es un rechazo. Se
+// busca antes que RE_REMOVED, que si no la tomaría por una retirada («taken action»).
+const RE_NOT_REMOVED = /(\bnot|n['’]t|\bno)\s+(?:(?:be|been|to|yet|has|have|had|ha|han|hemos|sido|se|lo|la|será|vamos a)\s+){0,3}(?:remov(?:e|ed|ing)|tak(?:e|en|ing) (?:any |further )?action|tak(?:e|en|ing) (?:it |this |the content )?down|restrict(?:ed)?|elimin(?:ar|ado|ada|aremos)|retir(?:ar|ado|ada|aremos)|restring(?:ir|ido|ida)|(?:tomado|adoptado) (?:ninguna )?medidas?)\b|\bno action (?:has been|will be|was|is being) taken/gi;
 
 function caseFromSubject_(subject) {
   const m = String(subject || '').match(/(?:Case|Caso|Incidente)\s*:?\s*#?\s*([\d][\d-]{4,})/i);
@@ -610,8 +631,8 @@ function redact_(text, extraNames) {
     t = t.replace(new RegExp('(^|[^\\wÀ-ÿ])' + esc + '(?=$|[^\\wÀ-ÿ])', 'gi'), '$1[denunciante]');
   });
   t = t.replace(/[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}/gi, (e) => (e.toLowerCase() === REPORT_EMAIL ? e : '[correo]'));
-  t = t.replace(/https?:\/\/[^\s<>()"]+/gi, (u) =>
-    /^https:\/\/(www\.|[a-z]{2}\.)?linkedin\.com\/jobs\/view\/\d+\/?$/i.test(u) ? u : '[enlace]');
+  t = t.replace(/https?:\/\/[^\s<>()"]+/gi, (u) => // con coma final en las listas de enlaces
+    /^https:\/\/(www\.|[a-z]{2}\.)?linkedin\.com\/jobs\/view\/\d+\/?[,;.]?$/i.test(u) ? u : '[enlace]');
   t = t.replace(/<\s*\[enlace\]\s*>/g, '[enlace]');
   t = t.replace(/(\+?\d[\d ().-]{7,}\d)/g, (m) => {
     const digits = m.replace(/\D/g, '');
@@ -662,6 +683,19 @@ function replyText_(m) {
   return { text: dg.replies[0] || '', auto: !dg.replies.length };
 }
 
+/**
+ * LinkedIn a veces avisa de que el caso ha cambiado sin incluir ninguna respuesta: el correo solo
+ * repite la confirmación automática, pero llega horas después de la denuncia. Hay que mirar el caso
+ * en el Centro de ayuda, así que no puede quedar como «sin decisión».
+ */
+const SILENT_UPDATE_MS = 60 * 60 * 1000;
+
+function silentUpdate_(m) {
+  const dg = digest_(m.text);
+  return Boolean(dg && !dg.replies.length && dg.member &&
+    Date.parse(m.date) - Date.parse(dg.member) > SILENT_UPDATE_MS);
+}
+
 /** Fecha de la denuncia: el primer correo o, si es anterior, la fecha que figura en la conversación. */
 function reportedDate_(msgs) {
   let d = msgs[0].date;
@@ -681,15 +715,16 @@ function classify_(msgs) {
       return;
     }
     const r = replyText_(m);
-    const removed = RE_REMOVED.test(r.text);
-    const rejected = !removed && RE_REJECTED.test(r.text);
+    const rest = r.text.replace(RE_NOT_REMOVED, ' ');
+    const removed = RE_REMOVED.test(rest);
+    const rejected = !removed && (rest !== r.text || RE_REJECTED.test(r.text));
     if (removed || rejected) {
       const d = removed ? 'retirada' : 'rechazada';
       if (out.appeal && m.date > out.appeal) out.appeal_result = d;
       out.status = 'resuelta';
       out.decision = d;
       out.decided = m.date;
-    } else if (!r.auto && out.status !== 'resuelta') {
+    } else if ((!r.auto || silentUpdate_(m)) && out.status !== 'resuelta') {
       out.status = 'respondida';
     }
   });
@@ -719,10 +754,10 @@ function readCases_(query) {
         caseNo = caseNo || threadCase;
         if (!caseNo) return;
         threadCase = threadCase || caseNo;
-        const c = cases[caseNo] = cases[caseNo] || { caseNo: caseNo, job: '', country: '', info: {}, msgs: [] };
+        const c = cases[caseNo] = cases[caseNo] || { caseNo: caseNo, job: '', extra: [], country: '', info: {}, msgs: [] };
         if (linkedin && !c.job) {
           const p = parseMail_(subject, body);
-          if (p) { c.job = p.id; c.country = p.country; c.info = p.info; }
+          if (p) { c.job = p.id; c.extra = p.extra; c.country = p.country; c.info = p.info; }
         }
         // Nombre del miembro en la cabecera del correo («Para: Nombre <…>») para taparlo.
         const toName = (String(msg.getTo() || '').match(/^\s*"?([^"<@]{2,60}?)"?\s*</) || [])[1];
@@ -803,7 +838,7 @@ function importLinkedInMail() {
     (data.jobs || []).forEach((j) => { jobs[j.id] = j; });
     // Caso -> oferta, para respuestas de LinkedIn en conversaciones ya conocidas.
     const caseJob = {};
-    Object.keys(jobs).forEach((id) => (jobs[id].reports || []).forEach((r) => { caseJob[r.case] = id; }));
+    Object.keys(jobs).forEach((id) => (jobs[id].reports || []).forEach((r) => { caseJob[r.case] = r.main || id; }));
 
     const files = {};
     let newReports = 0;
@@ -817,35 +852,50 @@ function importLinkedInMail() {
       if (c.job && c.country && !COUNTRY.test(c.country)) return;
       // Sin confirmación de LinkedIn (salvo que el caso ya se conozca: la confirmación estará en otro hilo).
       if (!c.msgs.some((m) => m.from === 'linkedin') && !caseJob[caseNo]) return;
-      let j = jobs[jobId];
       const first = reportedDate_(c.msgs);
-      if (!j) {
-        j = jobs[jobId] = {
-          id: jobId, url: 'https://www.linkedin.com/jobs/view/' + jobId + '/',
-          title: '', company: '', location: '', sector: '', first: first, last: first, count: 0, cases: [],
-        };
-        newJobs.push(j);
-      }
+      const getJob = (id) => {
+        if (!jobs[id]) {
+          jobs[id] = {
+            id: id, url: 'https://www.linkedin.com/jobs/view/' + id + '/',
+            title: '', company: '', location: '', sector: '', first: first, last: first, count: 0, cases: [],
+          };
+          newJobs.push(jobs[id]);
+        }
+        return jobs[id];
+      };
+      const addCase = (job) => {
+        const key = hash_(caseNo);
+        job.cases = job.cases || [];
+        const isNew = job.cases.indexOf(key) === -1;
+        if (isNew) {
+          job.cases.push(key);
+          if (first < job.first) job.first = first;
+          if (first > job.last) job.last = first;
+        }
+        job.count = job.cases.length;
+        return isNew;
+      };
+      const setReport = (job, r) => {
+        job.reports = (job.reports || []).filter((x) => x.case !== caseNo);
+        job.reports.push(r);
+        job.reports.sort((a, b) => (a.reported < b.reported ? -1 : 1));
+      };
+      const j = getJob(jobId);
       let filled = false;
       ['title', 'company', 'location', 'sector'].forEach((f) => {
         if (c.info[f] && !j[f]) { j[f] = c.info[f]; filled = true; }
       });
       if (filled && j.title && j.company) { delete j.info_tries; delete j.info_next; delete j.info_err; }
 
-      const key = hash_(caseNo);
-      j.cases = j.cases || [];
-      if (j.cases.indexOf(key) === -1) {
-        j.cases.push(key);
-        newReports++;
-        if (first < j.first) j.first = first;
-        if (first > j.last) j.last = first;
-      }
-      j.count = j.cases.length;
+      if (addCase(j)) newReports++;
 
-      // Solo se leen las conversaciones con correos nuevos: si el caso ya existía, se suman los
-      // mensajes ya publicados (puede que parte de la conversación esté en otro hilo no leído).
+      // Solo se leen las conversaciones con correos nuevos, y LinkedIn manda cada respuesta en un
+      // hilo aparte: si el caso ya existía, se suman los mensajes ya publicados. Si no, un correo
+      // posterior borraría la decisión. Solo se omite si lo leído es justo lo ya publicado.
       const prevRep = (j.reports || []).find((r) => r.case === caseNo);
-      if (!full && prevRep && prevRep.messages > c.msgs.length) {
+      const same = prevRep && prevRep.messages === c.msgs.length &&
+        prevRep.last_message === c.msgs[c.msgs.length - 1].date;
+      if (prevRep && !same && (!full || prevRep.messages > c.msgs.length)) {
         const prevFile = readFile_(CASES_DIR + caseNo + '.json', branch);
         if (prevFile) {
           const seen = {};
@@ -869,9 +919,7 @@ function importLinkedInMail() {
         last_message: c.msgs[c.msgs.length - 1].date,
       };
       const oldRep = (j.reports || []).find((r) => r.case === caseNo);
-      j.reports = (j.reports || []).filter((r) => r.case !== caseNo);
-      j.reports.push(rep);
-      j.reports.sort((a, b) => (a.reported < b.reported ? -1 : 1));
+      setReport(j, rep);
 
       const corr = {
         case: caseNo,
@@ -882,10 +930,24 @@ function importLinkedInMail() {
       };
       const sig = hash_(JSON.stringify(corr.messages) + rep.status + rep.decision);
       rep.sig = sig;
-      if (!oldRep || oldRep.sig !== sig || JSON.stringify(oldRep) !== JSON.stringify(rep)) {
-        files[CASES_DIR + caseNo + '.json'] = JSON.stringify(corr, null, 1) + '\n';
-        updatedCases++;
-      }
+      let changed = !oldRep || oldRep.sig !== sig || JSON.stringify(oldRep) !== JSON.stringify(rep);
+      if (changed) files[CASES_DIR + caseNo + '.json'] = JSON.stringify(corr, null, 1) + '\n';
+
+      // Las demás ofertas de la misma denuncia llevan el mismo estado; `main` es la principal.
+      // Las ya conocidas se actualizan aunque el correo nuevo no repita los enlaces.
+      const extra = (c.extra || []).slice();
+      Object.keys(jobs).forEach((id) => {
+        if (extra.indexOf(id) === -1 && (jobs[id].reports || []).some((r) => r.case === caseNo && r.main)) extra.push(id);
+      });
+      extra.filter((id) => id !== jobId).forEach((id) => {
+        const x = getJob(id);
+        const old = (x.reports || []).find((r) => r.case === caseNo);
+        const xr = Object.assign({}, rep, { main: jobId });
+        addCase(x);
+        setReport(x, xr);
+        if (JSON.stringify(old) !== JSON.stringify(xr)) changed = true;
+      });
+      if (changed) updatedCases++;
     });
 
     // Una vez: vuelve a clasificar los casos ya publicados con las reglas actuales (p. ej. correos
@@ -927,7 +989,7 @@ function importLinkedInMail() {
     Object.keys(jobs).map((k) => jobs[k])
       .filter((j) => needsInfo_(j))
       .sort((a, b) => newJobs.indexOf(b) - newJobs.indexOf(a))
-      .slice(0, Math.max(5, newJobs.length))
+      .slice(0, Math.min(20, Math.max(5, newJobs.length)))
       .forEach((j) => { if (enrich_(j)) enriched++; });
 
     // ¿Siguen publicadas en LinkedIn?
