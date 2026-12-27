@@ -1,0 +1,26 @@
+{
+ "id": "4469667967",
+ "url": "https://www.linkedin.com/jobs/view/4469667967/",
+ "source": "linkedin",
+ "captured": "2026-12-27T19:09:58Z",
+ "case": "",
+ "title": "Aerial Robotics Navigation Software Researcher",
+ "company": "Eurecat - Centro Tecnológico",
+ "location": "Cerdanyola del Vallès",
+ "salary": "",
+ "criteria": [
+  {
+   "k": "Nivel de antigüedad",
+   "v": "No corresponde"
+  },
+  {
+   "k": "Tipo de empleo",
+   "v": "Jornada completa"
+  },
+  {
+   "k": "Sectores",
+   "v": "Servicios de investigación"
+  }
+ ],
+ "description": "The Mobile Robotics research line of the Robotics and Automation Unit at Eurecat Technology Center (Barcelona) is seeking an Aerial Robotics Navigation Software Researcher with a strong background in robotics software and autonomous navigation algorithms, together with hands-on experience deploying and validating them on real UAV platforms.\n\nThe selected candidate will focus on the design, development and implementation of software for autonomous UAV navigation, including localization and state estimation, global and local path planning, trajectory generation, reactive navigation, obstacle avoidance, mission execution, and navigation in GNSS-denied or degraded environments.\n\nWe are particularly looking for a software-oriented robotics profile, with strong experience in ROS/ROS2, C++ and Python, capable of developing navigation algorithms, integrating them into complete autonomy stacks, and validating them through simulation and real flight experiments on multirotor and VTOL platforms.\n\nThe selected candidate is expected to work on:\n\n• Autonomous UAV navigation and mission execution.\n• Localization, state estimation and sensor fusion.\n• Navigation in GNSS-denied and degraded environments.\n• Path planning, trajectory generation and obstacle avoidance.\n• Integration of ROS/ROS2 autonomy stacks with UAV autopilots.\n• Onboard autonomy, multi-UAV systems and real-world field validation.\n\nResponsabilities\n\n• Develop and integrate autonomous navigation software for UAV platforms.\n• Integrate ROS/ROS2 systems with autopilots such as PX4 or ArduPilot.\n• Develop localization, planning, obstacle avoidance and autonomous mission capabilities.\n• Develop the software integration of onboard sensors and computing platforms into the UAV autonomy stack.\n• Conduct simulation, laboratory and outdoor flight-testing campaigns.\n• Debug and analyze navigation, flight and system-integration issues.\n• Contribute to national and European R&D projects, technical reports and scientific publications.\n\nRequirements:\n\nREQUERIMENTS\n\nAcademic Background\n\n• MSc, PhD, or equivalent experience in Robotics, Aerospace Engineering, Control Engineering, Computer Science, or related fields.\n\nMandatory\n\n• Strong background in autonomous UAV navigation.\n• Hands-on experience developing and testing autonomous functions on real UAV platforms. Experience with multirotor and/or VTOL platforms.\n• Knowledge of localization, state estimation, path planning, trajectory generation and autonomous mission execution.\n• Experience integrating AI/Deep Learning models into onboard robotic autonomy systems.\n• Experience with Linux-based robotic systems and UAV simulation environments.\n• Proficiency in ROS/ROS2, C++ and Python.\n• Experience integrating ROS/ROS2 autonomy software with UAV autopilots such as PX4 or ArduPilot.\n• Availability to participate in outdoor flight-testing campaigns.\n\nNice to Have\n\n• Knowledge of MAVLink, MAVROS, px4_ros_com or similar interfaces.\n• Experience with VIO, VO, LiDAR odometry and/or SLAM.\n• Experience with local planning and obstacle avoidance for UAVs.\n• Experience with onboard computing platforms such as NVIDIA Jetson or Intel NUC.\n• Experience with multi-UAV systems or cooperative navigation.\n• Experience with learning-based or perception-driven navigation.\n\nSoft Skills & Practical Aspects\n\n• Strong problem-solving and debugging skills.\n• Good communication and teamwork skills.\n• Fluent English; other languages are a plus.\n• Availability to travel occasionally for integration and field-testing activities.\n\nWORKING ENVIRONMENT AND BENEFITS:\n\nOur laboratory is located in Cerdanyola del Vallès, just outside Barcelona (Spain). Barcelona, besides being easily connected to the rest of Europe, offers excellent quality of life and a vibrant robotics ecosystem rich with initiatives, research groups, robotics companies, and engaging events—with many more opportunities emerging continuously!\n\nAdditionally, we offer:\n\n• Permanent contract.\n• Hybrid work model (home office/office).\n• Flexible working hours, shorter workdays on Fridays, and summer schedules.\n• Flexible remuneration package (health insurance, transport, lunch, studies/training, and kindergarten).\n• Professional growth through Eurecat Academy courses, weekly thematic sessions on Eurecat’s areas of knowledge, and language training (English, Catalan, Spanish)."
+}
