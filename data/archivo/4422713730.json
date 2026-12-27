@@ -1,0 +1,25 @@
+{
+ "id": "4422713730",
+ "url": "https://www.linkedin.com/jobs/view/4422713730/",
+ "source": "denunciante",
+ "captured": "2026-12-27T02:02:36Z",
+ "case": "261226-014742",
+ "title": "DevOps Engineer",
+ "company": "Deloitte",
+ "location": "Madrid",
+ "salary": "",
+ "criteria": [],
+ "description": "¿Te imaginas participando en la transformación de las principales organizaciones nacionales e internacionales?\n\nEn Deloitte estamos comprometidos con generar un impacto en la sociedad, en nuestros clientes y en ti.\n\nFunciones principales\n\nInfraestructura como Código (IaC): diseño, desarrollo y mantenimiento de entornos mediante Terraform y CloudFormation.\nAutomatización y CI/CD: gestión integral de Jenkins (administración, pipelines, despliegues y automatizaciones) y soporte a equipos en la adopción de Github Actions.\nSoporte técnico especializado: acompañamiento y resolución de incidencias/dudas a los equipos de desarrollo.\nEstandarización y aceleradores: creación de plantillas, librerías y configuraciones que faciliten la integración continua y la entrega ágil de proyectos de Inteligencia Artificial Generativa.\nValidación y homogeneización: revisión y validación del trabajo realizado de cara a asegurar la correcta implementación de las nuevas funcionalidades.\n\nConocimientos y experiencia\n\nExperiencia profesional: más de 4 años en funciones DevOps, participando en proyectos de gran escala y entornos críticos.\nIaC: dominio de Terraform yCloudFormation.\nCloud: experiencia sólida en AWS y conocimientos de Azure y GCP.\nCI/CD\nJenkins (administración, despliegues, pipelines y automatización).\nGitHub Actions (creación y optimización de flujos de trabajo).\nEcosistema Python: integración continua con Git, Jenkins, Artifactory, pip/poetry, y conocimientos básicos de Python.\nBuenas prácticas DevOps: seguridad, observabilidad, escalabilidad y optimización de costes en entornos cloud.\n\n ¿Cómo es trabajar en Deloitte?\n\n🤩 Proyectos de alto impacto donde tendrás un largo recorrido y aprendizaje\n\n☯️ Un día a día híbrido-flexible: tendrás horario flexible y un buen equilibrio entre el teletrabajo y el trabajo en equipo en nuestras oficinas o las de nuestros clientes\n\n⚽ Buen ambiente dentro y fuera de la oficina: disfrutarás de varios teambuildings al año, actividades culturales y deportivas… ¡y mucho más!\n\n🧘‍♀️ Bienestar integral: cuídate con nuestro programa de salud física, mental y financiera… ¡y con equipo médico en las oficinas!\n\n🤲 Impacto social: Podrás apuntarte a una gran cantidad de voluntariados de alcance nacional e internacional y a proyectos pro-bono con los que poner tu tiempo y talento al servicio de quienes más lo necesitan\n\n🗣️Cultura del feedback y aprendizaje continuo: crecerás en un entorno inclusivo donde la igualdad de oportunidades y tu plan personalizado de formación impulsarán tu desarrollo. ¿Ya te visualizas en la Deloitte University de París?\n\n🤝 Beneficios exclusivos por ser parte de Deloitte: podrás disfrutar de un gran catálogo de beneficios y de un completo plan de retribución flexible\n\n Si te gusta lo que lees, estos son tus próximos pasos:\n\n Aplica a la oferta haciendo clic en ‘Enviar candidatura ahora’ y completa tu perfil\n Si encajas en el puesto, nuestro equipo de talento te contactará para conocerte mejor\n\n¡Comienza el proceso! Te iremos guiando por las diferentes fases hasta tu incorporación.",
+ "screenshot": {
+  "sha256": "00cfba8c87250a3fce7ec0d9426912b85e7797d77ff6464684a2273ca5507722",
+  "sha256_match": true,
+  "bytes": 1060878,
+  "width": 804,
+  "height": 8374,
+  "received": "2026-12-27T02:02:36Z",
+  "captured_client": "2026-12-27T02:02:17.582Z",
+  "text_sha256": "d04cafcd062cd3a9a03f6df655a4f5dc73fc7786cbc2400edd7e3e6b7b3387c5",
+  "case": "261226-014742",
+  "file": "4422713730.jpg"
+ }
+}

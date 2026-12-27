@@ -1,0 +1,25 @@
+{
+ "id": "4504709256",
+ "url": "https://www.linkedin.com/jobs/view/4504709256/",
+ "source": "denunciante",
+ "captured": "2026-12-27T02:03:29Z",
+ "case": "261226-014749",
+ "title": "AI Developer – Microsoft Ecosystem | Jungle WeAI",
+ "company": "Jungle",
+ "location": "Barcelona",
+ "salary": "",
+ "criteria": [],
+ "description": "En WeAI buscamos un/a AI Developer con experiencia práctica en Microsoft Foundry para diseñar y desarrollar soluciones de IA generativa y sistemas agénticos listos para producción. El foco del puesto está en construir con Foundry: configurar y conectar modelos, desarrollar aplicaciones y agentes, integrar datos y servicios, y llevar las soluciones desde el caso de uso hasta su despliegue.\n\nTrabajarás en el ecosistema Microsoft y sobre infraestructura Azure, pero buscamos experiencia aplicada a Microsoft Foundry, no un perfil centrado únicamente en la administración general de Azure. También participarás en el aprovisionamiento y mantenimiento de infraestructura como código utilizando Terraform y Bicep.\n\nEl Ecosistema | WeAI en Jungle\n\nTe unirás a WeAI, un hub catalizador que transforma la tecnología en pura potencia de negocio. No observamos la revolución, la ejecutamos mediante IA útil para que las empresas dejen de ser ineficientes y se vuelvan imparables.\n\nAl mismo tiempo formarás parte de Jungle, un ecosistema de más de 700 mentes creativas, estratégicas y tecnológicas.\n\nTu día a día\n\nDiseñar y desarrollar aplicaciones de IA generativa utilizando Microsoft Foundry.\nCrear y configurar soluciones con modelos, agentes y flujos de trabajo, según las necesidades de cada proyecto.\nIntegrar las aplicaciones con APIs, datos corporativos y servicios del ecosistema Microsoft.\nConstruir soluciones de RAG, búsqueda y recuperación de información.\nPreparar las soluciones para su evaluación, seguridad, observabilidad y despliegue en entornos productivos.\nDefinir, aprovisionar y mantener la infraestructura como código utilizando Terraform y Bicep.\nColaborar en el diseño de arquitecturas y en las pruebas, despliegues y puesta en producción.\nAplicar buenas prácticas de control de acceso, gestión de secretos y protección de datos.\n\nAsí te imaginamos\n\nAl menos 3 años de experiencia en desarrollo de software.\nExperiencia práctica con IA generativa y, en particular, con Microsoft Foundry.\nExperiencia desarrollando aplicaciones o agentes que utilicen modelos y se integren con datos, APIs o servicios empresariales.\nExperiencia con Terraform y Bicep para definir y desplegar infraestructura como código.\nConocimientos de Azure suficientes para desplegar, integrar y operar soluciones basadas en Foundry.\nExperiencia con C#, .NET, Python u otros lenguajes utilizados para desarrollar aplicaciones y servicios.\nConocimientos de APIs, Git y prácticas de desarrollo mantenible y seguro.\n\nSe valorará +\n\nExperiencia con RAG, bases de datos vectoriales, embeddings y búsqueda semántica.\nExperiencia con CI/CD, contenedores y automatización de despliegues.\nConocimientos de evaluación y observabilidad de modelos, agentes y aplicaciones de IA.\nExperiencia creando módulos reutilizables de Terraform y plantillas de Bicep para distintos entornos.\n\nBeneficios\n\n Oficinas: Nuestras instalaciones están ubicadas en Paseo de Gracia 88, rodeados de restaurantes, gym y comercios.\n⏰ Tu tiempo es tuyo: L-J 09:00 a 18:30 pm, jornada intensiva todos los viernes del año y horario especial de verano. Contamos con modalidad híbrida, podrás trabajar desde casa 3 días a la semana.\nCompensación inteligente: Programa de retribución flexible abarcando servicios de seguro médico privado (DKV), transporte, restauración y guardería.\n☀ Vacaciones: 23 días laborales (10 a disfrutar en agosto) + 24 y 31 de diciembre.\n Cultura: Ambiente internacional con un equipo multidisciplinar y retos constantes.\n\n¿Qué pasará ahora?\n\nAquí creemos en el toque humano y revisaremos tu candidatura personalmente (nada de algoritmos fríos). Si vemos que hay chispa, te contactaremos para una entrevista virtual.\n\nEn Jungle y WeAI celebramos la diversidad. Buscamos talento sin etiquetas, valorando cada perspectiva única.",
+ "screenshot": {
+  "sha256": "5dc8106bf78a5fd9dfd3f9488f8667d9ac793fd818b4aaef5394a8b8403c6e34",
+  "sha256_match": true,
+  "bytes": 1050265,
+  "width": 804,
+  "height": 8826,
+  "received": "2026-12-27T02:03:29Z",
+  "captured_client": "2026-12-27T02:03:15.088Z",
+  "text_sha256": "03e718c42106b713a62f43c1bc89ae76f56294791303068ef5bdf27bfc42871b",
+  "case": "261226-014749",
+  "file": "4504709256.jpg"
+ }
+}

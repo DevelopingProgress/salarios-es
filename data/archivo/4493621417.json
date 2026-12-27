@@ -1,0 +1,26 @@
+{
+ "id": "4493621417",
+ "url": "https://www.linkedin.com/jobs/view/4493621417/",
+ "source": "linkedin",
+ "captured": "2026-12-27T02:10:41Z",
+ "case": "",
+ "title": "SysOps (100% Teletrabajo)",
+ "company": "BCNC GROUP",
+ "location": "España",
+ "salary": "",
+ "criteria": [
+  {
+   "k": "Nivel de antigüedad",
+   "v": "Intermedio"
+  },
+  {
+   "k": "Tipo de empleo",
+   "v": "Jornada completa"
+  },
+  {
+   "k": "Sectores",
+   "v": "Servicios y consultoría de TI y Servicios de ingeniería"
+  }
+ ],
+ "description": "En BCNC Group estamos buscando incorporar al equipo perfiles SysOps con experiencia en labores de Operación y Despliegues para trabajar en modalidad 100% teletrabajo en proyectos tecnológicamente innovadores en compañía multinacional.\n\nRequisitos:\n\n• Experiencia de al menos 3 años trabajando con Kubernetes a nivel de operación y análisis de ficheros.\n• Experiencia en plataformas públicas ó privadas (preferible Azure) y stack ELK.\n• Experiencia en soporte N2/N3, despliegues, capacidad de ánalisis y resolución de incidencias bajo ecosistema de observabilidad.\n• Dominio de herramientas de monitorización (despliegue, funcionamiento, creación de dashboards): Grafana, Prometheus, Zabbix,Kibana, Splunk, FluentDB.\n• Experiencia en realización de documentación: Confluence.\n• Linux y Scripting (Python Bash, Shell).\n• Disponibilidad para realizar guardias.\n\nFunciones:\n\n• Supervisión proactiva en el entorno de producción para comprobar los arreglos instalados recientemente.\n• Generación de guiones para mejorar la operatividad del servicio.\n• Asistir a todas las cuestiones relacionadas con e2e, actuando como un único punto de contacto en 24/7.\n• Ayudar a los administradores de servicios y a los administradores de entrega a obtener toda la información que necesitan sobre los servicios que se están operando.\n• Despliegue de Plataformas globales.\n• Verificación y garantía de la correcta realización de despliegues.\n• Capacitar a otros equipos de soporte y definir procedimientos para asegurar que solo un número mínimo de problemas se escalan al soporte de nivel 2.\n• Asistencia a ciertas pruebas o configuraciones de sistemas de parches en el entorno de preproducción, si es necesario.\n\n¿Qué ofrecemos?\n\n• Contrato Indefinido.\n• Flexibilidad Horaria y Jornada intensiva de verano (desde mitad de Junio a mitad de Septiembre).\n• 100% Teletrabajo.\n• Estabilidad laboral.\n• Trabajar en importantes proyectos con las tecnologías más punteras.\n• Posibilidad de realizar proyectos internacionales.\n• Desarrollo de carrera real y formación.\n\nBCNC GROUP (https://bcncgroup.com) es una empresa de ingeniería y tecnología con operaciones en España, UK, Alemania, Francia y Suecia. Trabajamos con las multinacionales más prestigiosas de Europa ayudándoles a implementar sus proyectos estratégicos."
+}

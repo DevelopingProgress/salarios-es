@@ -1,0 +1,26 @@
+{
+ "id": "4503475422",
+ "url": "https://www.linkedin.com/jobs/view/4503475422/",
+ "source": "linkedin",
+ "captured": "2026-12-27T02:10:41Z",
+ "case": "",
+ "title": "Data Scientist - Permanent",
+ "company": "Collective.work",
+ "location": "Madrid",
+ "salary": "",
+ "criteria": [
+  {
+   "k": "Nivel de antigüedad",
+   "v": "No corresponde"
+  },
+  {
+   "k": "Tipo de empleo",
+   "v": "Jornada completa"
+  },
+  {
+   "k": "Sectores",
+   "v": "Desarrollo de software"
+  }
+ ],
+ "description": "Contexto\n\nCollective tiene como objetivo convertirse en el mejor agente de IA para el sourcing y la selección de talento, diseñado para ayudar a los recruiters a encontrar a los profesionales adecuados de forma más rápida y eficiente. Para los profesionales, la plataforma les permite dar visibilidad a su perfil y estar disponibles para nuevas oportunidades, sin comisiones. Para los recruiters, Collective ofrece Collective Recruiter, una suscripción que proporciona acceso a un conjunto de herramientas basadas en inteligencia artificial (sourcing, publicación de ofertas y matching automático), utilizadas por empresas de servicios IT (ESN), agencias, plataformas y empresas de staffing para identificar y contratar a los mejores perfiles.\n\nNuestra ambición es convertirnos en la principal alternativa a LinkedIn Recruiter para los profesionales de selección. Con más de 30.000 recruiters activos, cientos de millones de perfiles indexados y un fuerte crecimiento en Francia y Europa, buscamos reforzar nuestras capacidades de ciencia de datos.\n\nFundada en 2021 por Jean y Paul, Collective nació dentro del estudio Hexa (anteriormente eFounders). Ese mismo año, la empresa levantó 10 millones de euros para acelerar su crecimiento y construir el futuro del recruiting.\n\nCifras Clave\n\n• Más de 30.000 recruiters profesionales activos\n• Más de 70.000 búsquedas realizadas cada semana\n• Más de 10.000 ofertas de empleo publicadas cada semana\n• 800 millones de perfiles profesionales indexados en todo el mundo\n\nMisiones\n\n• Analizar grandes volúmenes de datos sobre perfiles, ofertas y búsquedas para detectar patrones útiles.\n• Desarrollar modelos predictivos que mejoren el matching entre talento y ofertas.\n• Formular hipótesis y validarlas mediante experimentos y tests A/B.\n• Definir métricas para evaluar la calidad de las búsquedas y las recomendaciones.\n• Preparar, limpiar y transformar datos procedentes de distintas fuentes.\n• Aplicar técnicas de NLP para interpretar currículums y descripciones de puestos.\n• Detectar y reducir posibles sesgos en los modelos y en los datos.\n• Colaborar con ingeniería para llevar los modelos a producción y seguir su rendimiento.\n• Presentar resultados y recomendaciones de forma clara a los equipos de producto y negocio.\n\nHerramientas y entorno\n\n• Lenguajes: Python y SQL.\n• Librerías: pandas, scikit-learn, PyTorch o equivalentes.\n• Análisis: Jupyter, estadística aplicada y experimentación.\n• Datos: PostgreSQL, BigQuery, Snowflake o similar.\n• Visualización: Metabase, Looker, Tableau o equivalente.\n• Colaboración: Git, Notion, Slack.\n\nCondiciones de trabajo\n\n• Puesto: Data Scientist.\n• Enfoque: modelización, experimentación y análisis avanzado de datos.\n• Ubicación: Madrid, España.\n• Entorno: equipo de producto y tecnología orientado a datos, en pleno crecimiento."
+}

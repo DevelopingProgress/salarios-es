@@ -1,0 +1,25 @@
+{
+ "id": "4445749609",
+ "url": "https://www.linkedin.com/jobs/view/4445749609/",
+ "source": "denunciante",
+ "captured": "2026-12-27T02:00:58Z",
+ "case": "261226-014735",
+ "title": "DevOps Engineer",
+ "company": "",
+ "location": "",
+ "salary": "",
+ "criteria": [],
+ "description": "Publicado el 21/04/2026\n\nCONTRATO INDEFINIDO / SII Spain East\n\nMISIÓN\n\nDesde SII Group Spain buscamos un/a Ingeniero DevOps para formar parte del equipo de Barcelona en la zona del 22@.\n\n¿Quieres embarcarte en nuevos proyectos ? ¡Sin duda querrás conocer más sobre esta oportunidad! 😁\n\nOperar y evolucionar la infraestructura basada en Kubernetes y microservicios, garantizando estabilidad, seguridad y despliegues fiables.\nOperación diaria de clusters K8s. Salud, upgrades controlados, capacity, troubleshooting.\nDespliegues y releases con Helm, Kustomize y pipelines CI CD.\nObservabilidad. Alertado y trazas Prometheus, Grafana, ELK.Loki, OpenTelemetry.\nNetworking en K8s. Ingress, Service Mesh si aplica, DNS, TLS, certificados, políticas de red.\nSeguridad básica. RBAC, namespaces, secrets, hardening de imágenes, escaneo y parches.\nAutomatización IaC. Terraform, Ansible, GitOps con ArgoCD, Flux si aplica.\nSoporte a equipos de dev: entornos, troubleshooting, buenas prácticas de despliegue.\n\nPROFIL\n\n3 años de experiencia en ingeniería DevOps incluyendo: Linux, redes, scripting Bash y Python.\nExperiencia real con Kubernetes en producción.\nContenedores Docker, registro de imágenes, versionado y rollback.\nNivel de inglés alto.\n\nNUESTRA AGENCIA\n\n¿Quiénes somos?\n\nSomos una multinacional francesa que ofrece servicios y soluciones IT en todo el mundo, con presencia en 21 países, por lo que podrás disfrutar de movilidad geográfica si quieres vivir una experiencia internacional, así como participar en proyectos internacionales de gran envergadura, como en este caso.\n\n💙¡SOMOS UN EXCELENTE LUGAR DE TRABAJO! Certificados por Great Place to Work.💙\n\n¿Listo/a para el siguiente paso en tu carrera?\n\n¡Queremos conocerte, Let's Tech Together💙!\n\nGROUPE SII\n\nEn SII Group Spain respondemos a las necesidades de diversas industrias a través de Servicios y Soluciones Digitales, IT e Ingeniería. Combinamos experiencia en IT y desarrollo de software con capacidades en ingeniería de fabricación, sistemas, mecánica y eléctrica, así como en sistemas embebidos, ofreciendo soluciones integrales que impulsan la transformación digital y la innovación, alineadas con nuestros pilares estratégicos: Growth, People & ESG.\n\nBuscamos ser el mejor lugar para trabajar, un reconocimiento respaldado por la certificación Great Place to Work por cuarto año consecutivo, gracias a la valoración positiva de nuestros/as profesionales en credibilidad, respeto, honestidad, orgullo y compañerismo.\n\nGROUPE SII\n\nEn SII Group Spain respondemos a las necesidades de diversas industrias a través de Servicios y Soluciones Digitales, IT e Ingeniería. Combinamos experiencia en IT y desarrollo de software con capacidades en ingeniería de fabricación, sistemas, mecánica y eléctrica, así como en sistemas embebidos, ofreciendo soluciones integrales que impulsan la transformación digital y la innovación, alineadas con nuestros pilares estratégicos: Growth, People & ESG.\n\nBuscamos ser el mejor lugar para trabajar, un reconocimiento respaldado por la certificación Great Place to Work por cuarto año consecutivo, gracias a la valoración positiva de nuestros/as profesionales en credibilidad, respeto, honestidad, orgullo y compañerismo.",
+ "screenshot": {
+  "sha256": "d1a9fa76d46d26d9d45929f3e81512401a2354936dacda89415362098fa42fa7",
+  "sha256_match": true,
+  "bytes": 1106321,
+  "width": 804,
+  "height": 7810,
+  "received": "2026-12-27T02:00:58Z",
+  "captured_client": "2026-12-27T02:00:43.067Z",
+  "text_sha256": "7fcdeb3b9f8db0daf30bf64941de3ab517d5c090f0a74d41e6ae4dfa56d255d9",
+  "case": "261226-014735",
+  "file": "4445749609.jpg"
+ }
+}

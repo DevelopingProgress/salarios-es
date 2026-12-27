@@ -1,0 +1,25 @@
+{
+ "id": "4490745889",
+ "url": "https://www.linkedin.com/jobs/view/4490745889/",
+ "source": "denunciante",
+ "captured": "2026-12-27T02:04:19Z",
+ "case": "261226-014754",
+ "title": "Software Engineer Technical Lead – Kubernetes Platform",
+ "company": "Cisco",
+ "location": "Barcelona",
+ "salary": "",
+ "criteria": [],
+ "description": "Your Impact\n\nAs a Senior Software Engineer, you will architect and deliver core components of a highly scalable platform for Cisco Hypershield. You will focus on extending platform availability across multiple hypervisors, directly removing barriers to customer adoption and increasing market reach. Working with senior technical leadership, you will translate architectural goals into robust, high-performance code, ensuring the platform meets rigorous scalability and security standards while coordinating delivery across engineering and infrastructure teams.\n\nResponsibilities\n\nPartner with application teams and infrastructure providers to understand workload requirements and hypervisor constraints. Use technical feedback, performance metrics, and system signals to validate architectural decisions and ensure desired platform outcomes.\n\nContribute to the technical roadmap and own the implementation of a defined feature set or workstream for the Hypershield platform. Translate high-level priorities into technical requirements, success metrics (SLIs/SLOs), and execution plans.\n\nCollaborate with Engineering, Security, and Data teams to design and build dynamic scalability and a hardened security posture. Clarify technical tradeoffs, manage cross-functional dependencies, track risks, and proactively resolve blockers within the development lifecycle.\n\nSupport platform readiness and operational excellence by assisting with technical documentation and resolving complex customer escalations. Monitor platform health, stability, and adoption post-deployment, using telemetry and incident data to recommend architectural improvements.\n\nUse AI tools responsibly to accelerate software development, code analysis, and prototyping. Share engineering best practices and design patterns that strengthen team collaboration and improve overall platform quality.\n\nMinimum Qualifications\n\n9+ years' experience building software systems in one or more programming languages such as Go, Python.\nTechnical leadership experience in a software engineering environment\nAgile experience\nBachelor's degree with 11+ years of related experience, Master's with 9+ years, PhD with 4+ years, or equivalent combination of education and experience. In lieu of a degree, a minimum of 10 years of relevant professional experience\n\nPreferred Qualifications\n\nProficiency in Computer Science foundational areas, including algorithms, systems, databases, performance engineering and security architecture\nExperience with large-scale event processing architectures\nExperience in systems programming and performance engineering\nExperience working with security architecture and distributed systems\nKubernetes experience using Kubernetes Cluster API, Gateway APIs Operators\nExperience deploying solutions for cloud architectures for AWS, Azure, or GCP\nA professional who embraces agile methodologies that involve rapid prototyping by feedback gathered from customers, peers and technical solution architects, customer enablement engineers and support engineers.\nA technically skilled leader who enjoys architecting, designing, analyzing, and brainstorming solutions that improve the product and produce customer-facing capabilities\n\nWhy Cisco?\n\nAt Cisco, we’re revolutionizing how data and infrastructure connect and protect organizations in the AI era – and beyond. We’ve been innovating fearlessly for 40 years to create solutions that power how humans and technology work together across the physical and digital worlds. These solutions provide customers with unparalleled security, visibility, and insights across the entire digital footprint.\n\nFueled by the depth and breadth of our technology, we experiment and create meaningful solutions. Add to that our worldwide network of doers and experts, and you’ll see that the opportunities to grow and build are limitless. We work as a team, collaborating with empathy to make really big things happen on a global scale. Because our solutions are everywhere, our impact is everywhere.\n\nWe are Cisco, and our power starts with you.",
+ "screenshot": {
+  "sha256": "cbb0b9640a03ce98bed770167c2aed71b91e267eb37c4d88e71b71e6bf719280",
+  "sha256_match": true,
+  "bytes": 1378643,
+  "width": 804,
+  "height": 10078,
+  "received": "2026-12-27T02:04:19Z",
+  "captured_client": "2026-12-27T02:04:03.849Z",
+  "text_sha256": "2eeb5224e352159494c10eaf78e82eb3b4bdd79b40ec73806622321750d1dee9",
+  "case": "261226-014754",
+  "file": "4490745889.jpg"
+ }
+}

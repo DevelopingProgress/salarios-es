@@ -1,0 +1,25 @@
+{
+ "id": "4473151047",
+ "url": "https://www.linkedin.com/jobs/view/4473151047/",
+ "source": "denunciante",
+ "captured": "2026-12-27T01:57:20Z",
+ "case": "261226-014712",
+ "title": "Cloud Security & DevSecOps (País Vasco)",
+ "company": "Excelia",
+ "location": "Pozuelo de Alarcón",
+ "salary": "",
+ "criteria": [],
+ "description": "En Excelia, firma multinacional de Consultoría, Tecnología y Servicios Profesionales, contamos con más de 25 años de experiencia y presencia en más de 50 países de Europa, América Latina y Estados Unidos, a través de nuestras 9 oficinas propias.\n\nBuscamos un/a Ingeniero/a de Cloud Security & DevSecOps, especializado/a en Azure y GCP, para participar en proyectos de ciberseguridad en entornos cloud modernos, donde la automatización, los microservicios y la Inteligencia Artificial forman parte de la arquitectura.\n\nBuscamos un perfil técnico y hands-on, orientado a la ejecución, automatización e integración de la seguridad dentro del ciclo de desarrollo.\n\n🛠 Responsabilidades\n\nAseguramiento y monitorización de entornos Microsoft Azure y Google Cloud Platform.\nGestión de identidades, control de accesos y configuración segura de servicios cloud.\nIdentificación y remediación de misconfiguraciones y exposiciones de riesgo en entornos cloud.\nIntegración de controles de seguridad en pipelines CI/CD: análisis de código, dependencias, secretos y firma de imágenes.\nHardening y monitorización de Kubernetes y entornos de contenedores, incluyendo RBAC y network policies.\nDesarrollo y mantenimiento de Infraestructura como Código (IaC) segura mediante Terraform.\nGestión segura de APIs y arquitecturas de microservicios, incluyendo autenticación, autorización y monitorización.\nAutomatización de tareas de seguridad mediante GitHub Actions y herramientas DevOps.\nIdentificación y mitigación de riesgos específicos de entornos de IA/ML, como exposición de datos, APIs de inferencia, prompt injection o model poisoning.\nInstrumentación y análisis de telemetría de seguridad en entornos cloud e IA.\nConfiguración de alertas, dashboards y flujos de respuesta ante incidentes en plataformas SIEM/SOAR.\nColaboración con equipos de Datos y Machine Learning para integrar la seguridad desde las fases iniciales del diseño.\n\n🎯 Requisitos\n\nExperiencia profesional en Cloud Security y/o DevSecOps.\nExperiencia práctica trabajando con Microsoft Azure, especialmente:\nEntra ID\nDefender for Cloud\nKey Vault\nNSGs\nAzure Policy\nExperiencia con Google Cloud Platform, especialmente:\nIAM\nSecurity Command Center\nVPC Service Controls\nCloud Armor\nExperiencia con Kubernetes, incluyendo hardening, RBAC, network policies y monitorización de runtime.\nExperiencia con contenedores, construcción segura de imágenes, escaneo y registros privados.\nExperiencia con Terraform u otras herramientas IaC y herramientas de análisis como tfsec o Checkov.\nExperiencia con GitHub / GitHub Actions e integración de controles de seguridad en CI/CD.\nConocimientos de seguridad de APIs y arquitecturas de microservicios.\nConocimientos de los principales riesgos de seguridad en sistemas IA/ML, como OWASP LLM Top 10.\nExperiencia o conocimientos en telemetría y monitorización de seguridad en entornos cloud.\nNivel de inglés: B2 mínimo.\nTitulación universitaria o formación técnica relacionada con Informática, Telecomunicaciones, Ciberseguridad o similar.\n⭐ Se valorará\n\nCertificaciones de seguridad cloud como AZ-500, Google Professional Cloud Security Engineer o CKS.\nExperiencia con plataformas de IA cloud como Azure OpenAI o Vertex AI.\nExperiencia en proyectos de ciberseguridad dentro del sector financiero o entornos altamente regulados.\nConocimiento de frameworks como ISO 27017, ENS o DORA.\nExperiencia con herramientas CSPM/CNAPP, como Prisma Cloud, Wiz o Defender for Cloud.\nConocimientos de seguridad aplicada a modelos de IA, pipelines de ML o entornos de inferencia.\n\n📍 Modalidad de trabajo\n\nModelo híbrido en País Vasco (Bilbao, Donostia o Vitoria)\nProyecto estable en entorno tecnológico y de ciberseguridad.\n\n¿Qué ofrecemos? 🌟\n\n📝 Contratación estable en compañía internacional.\n\n💰 Banda salarial acorde a tu experiencia.\n\n📊 Retribución flexible.\n\n📖 Formación continua y desarrollo profesional.\n\n🚀 Participación en proyectos de Cloud Security, DevSecOps e Inteligencia Artificial.\n\n⏰ Modelo híbrido y estabilidad horaria.\n\n📩 Si te interesa desarrollar tu carrera en Cloud Security y DevSecOps, trabajando con Azure, GCP, Kubernetes e Inteligencia Artificial, ¡nos encantará conocerte!",
+ "screenshot": {
+  "sha256": "e50345ff8086b2e838a262aa37390b3c2a5a43804b91bc71e6e1c959fcc6acfa",
+  "sha256_match": true,
+  "bytes": 1395907,
+  "width": 804,
+  "height": 9416,
+  "received": "2026-12-27T01:57:20Z",
+  "captured_client": "2026-12-27T01:57:03.202Z",
+  "text_sha256": "930fb37a1021c50cfb470d5e48baf956099f60ea354d2fea1f298eba39e92efa",
+  "case": "261226-014712",
+  "file": "4473151047.jpg"
+ }
+}

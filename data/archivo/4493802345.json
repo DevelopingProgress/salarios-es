@@ -1,0 +1,26 @@
+{
+ "id": "4493802345",
+ "url": "https://www.linkedin.com/jobs/view/4493802345/",
+ "source": "linkedin",
+ "captured": "2026-12-27T02:10:42Z",
+ "case": "",
+ "title": "Senior DevOps / Platform Engineer",
+ "company": "Heymondo",
+ "location": "España",
+ "salary": "",
+ "criteria": [
+  {
+   "k": "Nivel de antigüedad",
+   "v": "Intermedio"
+  },
+  {
+   "k": "Tipo de empleo",
+   "v": "Jornada completa"
+  },
+  {
+   "k": "Sectores",
+   "v": "Seguros"
+  }
+ ],
+ "description": "Heymondo is a rapidly growing travel insurance company known for its dynamic and collaborative work environment. We value the expertise and contributions of all our team members, fostering a culture of learning, innovation, and continuous improvement. Our mission is simple: making life easier for travellers.\nWe are currently seeking a Senior DevOps / Platform Engineer to own the evolution of our cloud platform as we transition our core insurance platform from a monolith to a modular architecture. You will set the technical direction for infrastructure, CI/CD, and observability, raise the bar on reliability and security, and enable our 30+ person engineering team to ship faster and more safely. This role will report directly to the CTO.\nMission: Lead the architectural evolution and scaling of Heymondo’s cloud infrastructure, establishing resilient, secure, and automated platform foundations that empower engineering teams to deliver high-quality software rapidly and reliably.\n\nKey activities/responsibilities to perform:\n\n• Architecture and evolution of our AWS platform (EKS, EC2, RDS, S3), all managed as code with Terraform.\n• GitOps delivery with ArgoCD and Github Pipelines, including on-demand ephemeral environments per branch.\n• Observability strategy (Prometheus, Grafana, Loki), SLOs, alerting, and incident response.\n• Security and compliance foundations for ISO 27001 and partner security audits (IAM, secrets, hardening, DR).\n• Cost visibility and optimization across environments.\n• Mentoring engineers, writing standards, and driving DevOps practices across the SDLC.\nRequirements:\n\n• 6+ years in DevOps, SRE, or Platform roles, including 3+ years running Kubernetes in production.\n• Deep AWS experience and production-grade Terraform.\n• A track record of designing CI/CD and GitOps workflows (GitHub Pipelines, ArgoCD), not just maintaining them.\n• Solid observability and incident management experience.\n• Strong Linux, networking, and container fundamentals.\n• Ownership: you've made architecture decisions and lived with the consequences.\n• Istio or service mesh experience\n• Redis/Valkey operational experience\nNice to have:\n\n• Experience in regulated environments (ISO 27001, SOC 2, insurance, fintech).\n• Zero-downtime migrations and disaster recovery design.\n• Knowledge of Laravel/PHP or Node.js ecosystems.\n• Interest or experience in ML/AI pipelines or AI-assisted engineering workflows.\n\nKey Skills:\n\n• Proactive, solution-oriented mindset.\n• Good communicator with documentation habits.\n• Strong sense of ownership and resilience in incident situations.\nSchedule: Full-time\n\n• Flexible hours (7.5 hours a day)\n• 100% Remote (we have a very nice office right next to Torre Agbar in Barcelona in case you want to work from there too)\n• Eligibility: Must reside in Spain and have the legal right to work\n\nOur value proposition\n\n• Flexible and collaborative work environment.\n• Possibility to evolve your role with the maturity of our company and the growth of your skills + achieved goals.\n• Flexible remuneration: Cobee.\n• Pension Plan.\n\nIn alignment with our commitment to the Diversity Charter, we ensure an inclusive workplace where all individuals are treated with dignity and respect, without discrimination regarding gender, age, sexual orientation, background, or any other personal trait."
+}
