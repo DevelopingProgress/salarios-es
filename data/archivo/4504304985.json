@@ -1,0 +1,26 @@
+{
+ "id": "4504304985",
+ "url": "https://www.linkedin.com/jobs/view/4504304985/",
+ "source": "linkedin",
+ "captured": "2026-12-27T04:10:13Z",
+ "case": "",
+ "title": "Senior Site Reliability Engineer (SRE) – Application Observability & Readiness (Azure)",
+ "company": "Coforge",
+ "location": "Medellín",
+ "salary": "",
+ "criteria": [
+  {
+   "k": "Nivel de antigüedad",
+   "v": "No corresponde"
+  },
+  {
+   "k": "Tipo de empleo",
+   "v": "Jornada completa"
+  },
+  {
+   "k": "Sectores",
+   "v": "Servicios y consultoría de TI"
+  }
+ ],
+ "description": "Job Title: Senior Site Reliability Engineer (SRE) – Application Observability & Readiness (Azure)\n\nKey Skills: Azure IaaS, Azure Monitor, Application Insights, New Relic, Databricks, DBT, SQL, Azure DevOps, GitHub Actions, Site Reliability Engineering (SRE), Application Performance Monitoring (APM), Log Analytics (KQL), Observability, Distributed Tracing, Structured Logging\n\nExperience: 5+ years of experience in Site Reliability Engineering, Cloud Operations, or related roles. Mandatory minimum of 1 year of hands-on experience with DBT, Databricks, and SQL.\n\nLocation: Legal residents of Peru, Colombia, Bolivia, Costa Rica, Mexico, and Brazil.\n\nWork Mode: Remote\n\nAt Coforge, we are looking for a Senior Site Reliability Engineer (SRE) – Application Observability & Readiness (Azure) (#21013-18-1) with the following profile.\n\nMain Responsibilities\n\n• Collaborate with development teams to design and implement monitoring, alerting, dashboards, and APM instrumentation across applications and services.\n• Lead the implementation, configuration, and optimization of Application Performance Monitoring (APM) solutions.\n• Apply observability best practices using tools such as Azure Monitor, Application Insights, New Relic, and Log Analytics (KQL).\n• Enable code-level instrumentation, distributed tracing, and structured logging to improve application visibility and reliability.\n• Design and maintain application-level monitoring dashboards and operational health metrics.\n• Define and implement Service Level Indicators (SLIs), Service Level Objectives (SLOs), and effective alerting strategies based on latency, error rates, traffic, and resource saturation.\n• Continuously improve monitoring and alerting mechanisms through production insights and incident learnings.\n• Participate in production readiness reviews, identifying operational risks, observability gaps, and potential failure scenarios before deployment.\n• Support incident analysis and post-incident improvements through enhanced telemetry and monitoring practices.\n• Partner with engineering teams to ensure applications are reliable, scalable, and production-ready.\n\nMandatory Requirements\n\n• Strong experience supporting and operating applications in Microsoft Azure IaaS environments.\n• Hands-on experience with application observability, monitoring, and reliability engineering practices.\n• Mandatory experience with DBT, Databricks, and SQL (minimum 1 year of experience).\n• Experience implementing and managing APM solutions such as Application Insights, New Relic, or similar platforms.\n• Experience designing dashboards and monitoring solutions using Azure Monitor, Application Insights, and Log Analytics (KQL).\n• Familiarity with CI/CD environments including Azure DevOps and GitHub Actions.\n• Solid understanding of cloud-native architectures and distributed application systems.\n• Practical SRE mindset with experience in incident analysis, root cause investigation, and proactive problem prevention.\n• Strong verbal and written English communication skills, with the ability to collaborate effectively with global teams.\n\nPreferred Requirements\n\n• Experience with scripting and automation using PowerShell and/or Bash.\n• Knowledge of scalability, availability, and resilience patterns in modern cloud environments.\n• Experience driving production readiness and operational excellence initiatives.\n• Exposure to reliability engineering best practices in enterprise-scale environments.\n\nPosted on: 28-09-2026\n\nAt Coforge, we hire professionals solely based on their skills and qualifications and do not discriminate on the basis of age, disability, religion, gender, sexual orientation, socioeconomic status, or nationality."
+}
