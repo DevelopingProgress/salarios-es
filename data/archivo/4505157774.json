@@ -1,0 +1,26 @@
+{
+ "id": "4505157774",
+ "url": "https://www.linkedin.com/jobs/view/4505157774/",
+ "source": "linkedin",
+ "captured": "2026-12-27T01:10:02Z",
+ "case": "",
+ "title": "Salesforce Engineer | Barcelona",
+ "company": "Talent-C",
+ "location": "Barcelona",
+ "salary": "",
+ "criteria": [
+  {
+   "k": "Nivel de antigüedad",
+   "v": "Intermedio"
+  },
+  {
+   "k": "Tipo de empleo",
+   "v": "Jornada completa"
+  },
+  {
+   "k": "Sectores",
+   "v": "Seguros"
+  }
+ ],
+ "description": "🌍 The opportunity\nJoin an international, fast-growing company as a Salesforce Engineer, working with the Salesforce Tech Lead and collaborating with product, data and business teams across several European markets.\nYou’ll help design, build and run Salesforce solutions and the integrations that connect the platform to the wider information system. The role combines hands-on development, technical problem-solving and close collaboration with business stakeholders.\n\n🛠️ What you’ll do\n\n• Develop and maintain Salesforce components using Apex and Lightning Web Components (LWC).\n• Build and manage integrations with MuleSoft, including REST/SOAP APIs and DataWeave transformations.\n• Contribute to API-led architecture and integration patterns, including event-driven solutions and Platform Events.\n• Ensure data quality, security and performance across Salesforce and connected systems.\n• Follow development best practices, including CI/CD, version control and code reviews.\n• Monitor integrations, troubleshoot incidents and continuously improve the platform.\n• Use an AI-guided development approach to support your technical work.\n\n🎯 What we’re looking for\n\n• 4–5+ years of hands-on Salesforce experience in production environments.\n• Strong experience with Apex and LWC.\n• Practical experience building and running integrations with MuleSoft.\n• Knowledge of REST/SOAP APIs, DataWeave and Salesforce security, including OAuth, SSO, Profiles and Permission Sets.\n• Experience with CI/CD, version control and code reviews.\n• Salesforce Certified Administrator and Platform Developer I certifications.\n• Good spoken and written English.\n• A proactive, autonomous approach, with the communication skills to understand business needs and turn them into technical solutions.\n\n✨ Nice to have\n\n• Experience with AI coding tools such as Claude Code, Codex or similar.\n• CTI experience with Service Cloud.\n• Salesforce Architect or Agentforce certifications.\n\n📩 Interested?\nSend me a message or apply to learn more."
+}

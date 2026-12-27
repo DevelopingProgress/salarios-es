@@ -1,0 +1,26 @@
+{
+ "id": "4491167794",
+ "url": "https://www.linkedin.com/jobs/view/4491167794/",
+ "source": "linkedin",
+ "captured": "2026-12-27T01:10:02Z",
+ "case": "",
+ "title": "Salesforce Development | Service Cloud",
+ "company": "Lawrence Harvey",
+ "location": "Barcelona y alrededores",
+ "salary": "",
+ "criteria": [
+  {
+   "k": "Nivel de antigüedad",
+   "v": "Intermedio"
+  },
+  {
+   "k": "Tipo de empleo",
+   "v": "Jornada completa"
+  },
+  {
+   "k": "Sectores",
+   "v": "Tecnología, información y medios de comunicación"
+  }
+ ],
+ "description": "Salesforce Service Cloud Developer\nExperience: 3–4 Years | Salesforce Development | Service Cloud | Apex | Lightning Web Components\nAbout the Opportunity\nWe are looking for a Salesforce Service Cloud Developer to join a growing technology team working on the development, customization, and continuous improvement of Salesforce solutions within an international enterprise environment.\nThis is an exciting opportunity for a developer with 3–4 years of experience who enjoys building scalable Salesforce applications, improving customer service processes, and collaborating with cross-functional teams to deliver high-quality technical solutions.\nYou will work primarily with Salesforce Service Cloud, developing custom functionality, integrations, and automation to support business-critical customer service operations.\nKey Responsibilities\n\n• Design, develop, and maintain Salesforce Service Cloud solutions.\n• Build custom functionality using Apex, Lightning Web Components (LWC), SOQL, and Salesforce Flows.\n• Customize Service Cloud capabilities, including Cases, Queues, Assignment Rules, Escalation Rules, and Service Console.\n• Develop and maintain integrations between Salesforce and external systems using REST/SOAP APIs.\n• Implement automation to optimize customer service workflows and operational efficiency.\n• Troubleshoot technical issues, debug existing functionality, and support production environments.\n• Participate in code reviews, testing, deployments, and release management.\n• Collaborate with Product Owners, Business Analysts, QA, and other developers to translate business requirements into technical solutions.\n• Ensure development follows Salesforce best practices for security, performance, scalability, and maintainability.\nTechnical Requirements\nMust Have\n\n• 3–4 years of hands-on experience in Salesforce development.\n• Practical experience developing solutions within Salesforce Service Cloud.\n• Strong knowledge of Apex, Triggers, Lightning Web Components (LWC), and SOQL.\n• Experience with Salesforce Flows and declarative automation.\n• Understanding of Service Cloud functionality, particularly Case Management, Service Console, Queues, and Assignment Rules.\n• Experience integrating Salesforce with external applications using APIs.\n• Familiarity with Salesforce development tools, including Salesforce CLI, VS Code, and Git.\n• Experience with debugging, unit testing, and deployment processes.\n• Good understanding of Salesforce security, permissions, and data models.\n• Strong problem-solving skills and ability to work collaboratively.\nNice to Have\n\n• Salesforce Platform Developer I certification.\n• Salesforce Service Cloud Consultant certification.\n• Experience with Omni-Channel, Knowledge Management, Entitlements, or Milestones.\n• Familiarity with Salesforce DX and CI/CD pipelines.\n• Experience with asynchronous Apex, Batch Apex, or Platform Events.\n• Exposure to Salesforce Experience Cloud.\n• Knowledge of Agile/Scrum methodologies.\n• Experience working in international or enterprise-scale Salesforce environments.\nWhat Makes This Role Interesting?\n\n• Work on enterprise Salesforce solutions used across business-critical customer service operations.\n• Combine hands-on development with technical problem-solving and platform improvements.\n• Gain exposure to complex Salesforce integrations and automation.\n• Collaborate with international engineering and product teams.\n• Contribute to the evolution of a modern Salesforce ecosystem.\nIdeal Candidate\nA hands-on Salesforce Developer with approximately 3–4 years of experience, a strong foundation in Apex and LWC, and practical exposure to Service Cloud.\nSomeone comfortable working across both custom development and declarative configuration, who understands how Salesforce supports customer service operations and enjoys building reliable, scalable solutions."
+}
