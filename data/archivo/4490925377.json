@@ -1,0 +1,26 @@
+{
+ "id": "4490925377",
+ "url": "https://www.linkedin.com/jobs/view/4490925377/",
+ "source": "linkedin",
+ "captured": "2026-12-27T12:09:59Z",
+ "case": "",
+ "title": "Staff/ Tech Lead Net Software Engineer (full remote)",
+ "company": "Wizeline",
+ "location": "Barcelona",
+ "salary": "",
+ "criteria": [
+  {
+   "k": "Nivel de antigüedad",
+   "v": "Intermedio"
+  },
+  {
+   "k": "Tipo de empleo",
+   "v": "Jornada completa"
+  },
+  {
+   "k": "Sectores",
+   "v": "Servicios y consultoría de TI, Servicios financieros y Consultoría y servicios a empresas"
+  }
+ ],
+ "description": "We are:\nWizeline, a global AI-centric technology solutions provider, develops cutting-edge, AI-powered digital products and platforms. We partner with clients to leverage data and AI, accelerating market entry and driving business transformation. As a global community of innovators, we foster a culture of growth, collaboration, and impact.\n\nWith the right people and the right ideas, there’s no limit to what we can achieve\nAre you a fit?\nSounds awesome, right? Now, let’s make sure you’re a good fit for the role:\n\nResponsibilities:\n1. Distributed Systems & Event-Driven Architecture\n\n• Architectural Trade-offs: Evaluate and articulate the trade-offs of asynchronous vs. synchronous communication, decoupling strategies, fault isolation, and scalability in distributed environments.\n• Reliable Messaging & Data Consistency: Design and implement mechanisms that guarantee data consistency across distributed boundary lines (addressing challenges such as dual-writes, transactional integrity, and message handling guarantees).\n• Resilience & Failure Recovery: Engineer robust fault-tolerance strategies beyond basic retries, ensuring systems gracefully handle partial failures, network partitions, and cascading outages.\n2. System Design & Technical Communication\n\n• End-to-End System Design: Lead system design initiatives for complex banking scenarios with minimal supervision—taking raw business requirements and turning them into scalable architectures.\n• Visual & Verbal Clarity: Translate abstract concepts into structured architectural diagrams, presenting clear design rationales during technical refinements and discussions.\n3. Software Delivery & Engineering Standards\n\n• Production Code Quality: Write, maintain, and test high-throughput, secure backend applications using modern .NET / C#.\n• Cloud & Platform Operations: Work with distributed cloud infrastructure, containerized environments, and continuous delivery pipelines to ensure reliable deployments and system observability.\n• Testing Strategies: Build comprehensive testing suites tailored for distributed systems, ensuring reliability across integration boundaries and asynchronous workflows.\n\nMust-have Skills\nTo be successful in this role, you must have:\n\n• Senior-Level Experience: Proven track record building enterprise-grade backend systems using modern .NET / C# in production environments.\n• Distributed Cloud Systems: Strong overall experience engineering applications on modern cloud platforms (e.g., Azure, AWS, or GCP), with practical familiarity with containerization, cloud networking, infrastructure provisioning, and continuous integration/deployment.\n• Asynchronous & Messaging Concepts: Deep practical understanding of distributed messaging systems, event streams, and the operational challenges of managing decoupled services.\n• Language & Communication (Strict Requirement): English C1 (Fluent). You must be able to express technical ideas fluidly on the spot, navigate ambiguous architectural questions, and collaborate seamlessly in real-time technical refinements.\n• AI-Assisted Workflow (Nice to have): Practical experience integrating modern AI development tools into your daily workflow to optimize productivity.\n\nNice-to-have:\n\n• Payment Cards experience a distinct advantage\n• Kubernetes (ideally Azure kubernetes solutions)\n• Azure storage technologies\n• Monitoring and Alerting (ideally Azure Insights)\n• \"The Why Behind the How\": You don't just consume cloud services or libraries—you know the trade-offs of using them. You can explain why an asynchronous pattern fits a specific workload better than a REST API, and how that choice impacts overall system resilience.\n• First-Principles Thinking: When discussing failure scenarios, you think in terms of network boundaries, transactional state, and idempotency—not just quoting tool features or framework configurations.\n• Architecturing for Failure: You design systems assuming network drops, service outages, and duplicate events will happen, and you build the safeguards to handle them cleanly.\n\nWhat we offer:\n\n• Competitive compensation & total rewards\n• Health benefits & wellness programs\n• Savings & retirement plans\n• Global mobility opportunities\n• Flexible work policy and remote-friendly approach\n• Happy hours, gaming tournaments, sports activities & more\n• Continuous learning & training programs with WizeAcademy\n• Free certifications in cloud technologies and coding languages\n• This is a B2B full remote role based in Spain\n\nFind out more about our culture here."
+}
