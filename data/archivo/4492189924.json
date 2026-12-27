@@ -1,0 +1,26 @@
+{
+ "id": "4492189924",
+ "url": "https://www.linkedin.com/jobs/view/4492189924/",
+ "source": "linkedin",
+ "captured": "2026-12-27T17:10:00Z",
+ "case": "",
+ "title": "Senior .Net Developer",
+ "company": "Wizeline",
+ "location": "España",
+ "salary": "",
+ "criteria": [
+  {
+   "k": "Nivel de antigüedad",
+   "v": "Intermedio"
+  },
+  {
+   "k": "Tipo de empleo",
+   "v": "Jornada completa"
+  },
+  {
+   "k": "Sectores",
+   "v": "Tecnología, información y medios de comunicación y Desarrollo de software personalizado de sistemas de TI"
+  }
+ ],
+ "description": "We are\nWizeline is a global AI-native technology solutions provider that develops cutting-edge, AI-powered digital products and platforms. We partner with clients to leverage data and AI, accelerating market entry and driving business transformation. As a global community of innovators, we foster a culture of growth, collaboration, and impact.\n\nWith the right people and the right ideas, there’s no limit to what we can achieve.\nAre you a fit?\n\nWe're looking for a Senior .NET Developer with a passion for building scalable, cloud-native applications and distributed systems. In this role, you'll design, develop, and maintain high-quality backend solutions using modern .NET technologies while collaborating with cross-functional teams to deliver reliable, secure, and high-performing software.\n\nYou'll play a key role in designing microservices, implementing event-driven architectures, improving CI/CD pipelines, and contributing to technical decisions that shape the future of our platform.\n\nIf you're passionate about software craftsmanship, cloud technologies, and building resilient distributed systems, we'd love to meet you.\n\nQualifications:\n\n• Excellent communication and collaboration skills. English B2 Advanced or C1\n• Proven experience as a .NET Core Developer (.Net 6 / 8)\n• Card payment experience\n• Strong understanding of object-oriented programming principles\n• Proficiency in C#\n• DevOps experience, pipeline, releases. (ideally with AzureDevOps)\n• Unit tests, integration and end to end testing experience\n• Cloud computing and related concepts (ideally with Azure)\n• Messaging systems (ideally Azure Services Bus brokered, topics and queues)\n• Experience with Event driven and/or microservices Architecture and related patterns\n• Experience with Distributed Systems and related patterns, focusing on fault-tolerant environments:\n• Idempotency\n• Circuit Breaker\n• Sagas\n• Inbox\n• Outbox\n• Experience integrating with internal and external Apis\n• Experience with Terraform or Infrastructure as Code (IaC)\n\nNice-to-have\n\n• AI Tooling Proficiency: Leverage one or more AI tools to optimize and augment day-to-day work, including drafting, analysis, research, or process automation. Provide recommendations on effective AI use and identify opportunities to streamline workflows.\n\nWhy You'll Love This Role\n\n• Build modern cloud-native applications using the latest .NET and Azure technologies.\n• Work on scalable, event-driven, and distributed architectures.\n• Collaborate with highly skilled engineers in an AI-native technology company.\n• Influence technical decisions and contribute to engineering best practices.\n• Enjoy continuous learning, professional development, and global collaboration opportunities.\n\nWhat We Offer\n\n• A High-Impact Environment\n• Commitment to Professional Development\n• Flexible and Collaborative Culture\n• Global Opportunities\n• Vibrant Community\n• Total Rewards\n\nSpecific benefits are determined by employment type and location.\nFind out more about our culture here"
+}
