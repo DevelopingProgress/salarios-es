@@ -1,0 +1,26 @@
+{
+ "id": "3083001906",
+ "url": "https://www.linkedin.com/jobs/view/3083001906/",
+ "source": "linkedin",
+ "captured": "2026-12-27T09:40:00Z",
+ "case": "",
+ "title": "Software Engineer (Java)",
+ "company": "Revolut",
+ "location": "España",
+ "salary": "",
+ "criteria": [
+  {
+   "k": "Nivel de antigüedad",
+   "v": "Intermedio"
+  },
+  {
+   "k": "Tipo de empleo",
+   "v": "Jornada completa"
+  },
+  {
+   "k": "Sectores",
+   "v": "Servicios financieros"
+  }
+ ],
+ "description": "About Revolut\n\nPeople deserve more from their money. More visibility, more control, and more freedom. Since 2015, Revolut has been on a mission to deliver just that. Our powerhouse of products — including spending, saving, investing, exchanging, travelling, and more — help our 85+ million customers get more from their money every day.\n\nAs we continue our lightning-fast growth,‌ 2 things are essential to our success: our people and our culture. In recognition of our outstanding employee experience, we've been certified as a Great Place to Work™. So far, we have 15,000+ people working around the world, from our offices and remotely, to help us achieve our mission. And we're looking for more brilliant people. People who love building great products, redefining success, and turning the complexity of a chaotic world into the simplicity of a beautiful solution.\n\nAbout The Role\n\nOur Technology team builds the systems and experiences that keep Revolut moving. From the infrastructure behind our innovative app to the features used by millions of people around the world, they bring sharp thinking, speed, and a focus on meaningful impact to everything they do.\n\nWe’re looking for a Mid/Senior Backend Engineer to join a team that keeps frameworks lean and focuses on what matters: clean, maintainable code, shipped fast with TDD, DDD, and continuous integration and delivery.\n\nOur stack includes Java 17/21, GCP, Kubernetes, Grafana, Prometheus, NewRelic, PostgreSQL, Redis, Spock, jOOQ, and Flyway.\n\nUp to shape what's next in finance? Let's get in touch.\n\nWhat You’ll Be Doing\n\n• Building mobile APIs\n• Developing microservices to evolve our architecture\n• Perfecting systems that our business depends on, like risk management, fraud detection, and payment processing\n• Focusing on greenfield development and improvement of existing systems\n\nWhat You'll Need\n\n• Fluency with Java\n• 4+ years of experience in backend development\n• A bachelor's degree in computer science, maths, physics, or similar field\n• To be a quick learner with an ambitious attitude and results-driven personality\n• The ability to work well as part of a team in a fast-paced environment\n• Excellent communication and organisational skills\n• Fluency in English\n\nNice to have\n\n• Proficiency with Kotlin or Scala\n• A background in finance\n• Experience in a startup or scale-up\n• Experience in a product-focused environment\n\nBuilding a global financial super app isn’t enough. Our Revoluters are a priority, and that’s why in 2021 we launched our inaugural D&I Framework, designed to help us thrive and grow everyday. We're not just doing this because it's the right thing to do. We’re doing it because we know that seeking out diverse talent and creating an inclusive workplace is the way to create exceptional, innovative products and services for our customers. That’s why we encourage applications from people with diverse backgrounds and experiences to join this multicultural, hard-working team.\n\nImportant notice for candidates:\n\nJob scams are on the rise. Please keep these guidelines in mind when applying for any open roles.\n\n•  Only apply through official Revolut channels. We don’t use any third-party services or platforms for our recruitment.\n•  Always double-check the emails you receive. Make sure all communications are being done through official Revolut emails, with an @revolut.com domain.\n\nWe won't ask for payment or personal financial information during the hiring process. If anyone does ask you for this, it’s a scam. Report it immediately.\n\nBy submitting this application, I confirm that all the information given by me in this application for employment and any additional documents attached hereto are true to the best of my knowledge and that I have not wilfully suppressed any material fact. I confirm I have disclosed if applicable any previous employment with Revolut. I accept that if any of the information given by me in this application is in any way false or incorrect, my application may be rejected, any offer of employment may be withdrawn or my employment with Revolut may be terminated summarily or I may be dismissed. By submitting this application, I agree that my personal data will be processed in accordance with Revolut's Candidate Privacy Notice"
+}
