@@ -1,0 +1,25 @@
+{
+ "id": "4504468705",
+ "url": "https://www.linkedin.com/jobs/view/4504468705/",
+ "source": "denunciante",
+ "captured": "2026-12-27T20:15:04Z",
+ "case": "261227-012438",
+ "title": "CloudOps Engineer - Evinova",
+ "company": "Evinova",
+ "location": "Barcelona",
+ "salary": "",
+ "criteria": [],
+ "description": "This is an in-office role based in Barcelona, ES, with a requirement to work a minimum of three days per week on-site. Remote or travel flexibility is not available.\n\nAre you ready to shape the future of healthcare?\n\nEvinova, a healthtech leader under the AstraZeneca Group, is transforming its SaaS platform infrastructure and operations alongside our global teams. We leverage cutting-edge technology, data, and AI to revolutionize life sciences and improve billions of lives globally.As a CloudOps Engineer, you’ll play a key role in the daily operations of our SaaS platform—supporting CI/CD pipelines, ensuring system reliability, optimizing costs, and helping manage cloud resources across multiple AWS accounts. You’ll bring practical DevOps skills, an operations-first mindset, and working experience with MongoDB to help us deliver a secure, reliable, and cost-efficient platform. Key Responsibilities\n\nCloud Operations\n\nSupport day-to-day AWS operations (EC2, RDS, EKS, S3, IAM, VPC).\nPerform lifecycle management tasks such as patching, scaling, and backups.\nParticipate in incident response, troubleshooting, and on-call rotations.\n\nCI/CD & Automation\n\nOperate and maintain CI/CD pipelines (ArgoCD, GitHub Actions, Jenkins).\nImprove deployment reliability through automation and scripting.\nSupport engineering teams in deploying services and environments.\n\nFinOps & Cost Management\n\nMonitor cloud usage and support cost-optimization initiatives.\nAssist in identifying opportunities for savings (e.g., right-sizing, compute migrations, storage tiering).\nPartner with senior engineers to report and track cost efficiency.\n\nDatabase & Data Support\n\nOperate and monitor MongoDB / RDS Aurora clusters (performance, backups, scaling).\nTroubleshoot database issues in collaboration with senior engineers.\nSupport integration of MongoDB and/or RDS Aurora with application workloads.\n\nObservability & Monitoring\n\nConfigure monitoring and alerting with Splunk, Grafana, CloudWatch, and OpenTelemetry.\nContribute to incident detection and response playbooks.\nHelp define operational runbooks and dashboards.\n\nSecurity & Compliance\n\nFollow IAM security practices and apply least-privilege policies.\nSupport patching, logging, and compliance tasks (SOC 2, ISO, HIPAA).\nWork with security engineers to maintain audit readiness.\n\nRequired Experience & Qualifications\n\n3–5+ years in CloudOps, DevOps, or SRE roles.\nSolid op erational knowledge of AWS (EC2, RDS, IAM, S3, CloudWatch).\nHands-on experience with MongoDB/RDS Aurora in production environments.\nExposure to CI/CD pipelines and automation (ArgoCD, GitHub Actions, Jenkins).\nStrong scripting ability (Python, Bash, or similar).\nFamiliarity with monitoring and observability tools (Splunk, Grafana, OpenTelemetry).\nGood communication and teamwork skills.\nOperations-first: enjoys ensuring systems run smoothly and reliably.\nDetail-oriented: diligent in monitoring, troubleshooting, and documenting.\nCollaborative: works well with global teams and cross-functional partners.\nGrowth mindset: eag er to learn new technologies and grow into senior roles.\n\nDesired Experience & Qualifications\n\nKubernetes operations (Amazon EKS).\nAWS cost management tools and FinOps practices.\nExperience with other databases (PostgreSQL, MySQL, Kafka).\nExposure to healthcare compliance (HIPAA, GDPR, NIST).\n\nJoin Evinova and redefine healthcare with us. Apply now to be part of a team that’s transforming life sciences with technology, data, and innovation.\n\nDate Posted\n\n22-dic-2026\n\nClosing Date\n\n14-ene-2027\n\nAstraZeneca embraces diversity and equality of opportunity. We are committed to building an inclusive and diverse team representing all backgrounds, with as wide a range of perspectives as possible, and harnessing industry-leading skills. We believe that the more inclusive we are, the better our work will be. We welcome and consider applications to join our team from all qualified candidates, regardless of their characteristics. We comply with all applicable laws and regulations on non-discrimination in employment (and recruitment), as well as work authorization and employment eligibility verification requirements.",
+ "screenshot": {
+  "sha256": "244ba9187ba78e31ffb4574e2802f580c48c93ea5720157b88789592f2f8befb",
+  "sha256_match": true,
+  "bytes": 1223567,
+  "width": 804,
+  "height": 9686,
+  "received": "2026-12-27T20:15:04Z",
+  "captured_client": "2026-12-27T20:14:49.791Z",
+  "text_sha256": "706769bdfb347df56328f86585c28d410d1143c552fa64ddf76dcfc3df8aa7cb",
+  "case": "261227-012438",
+  "file": "4504468705.jpg"
+ }
+}

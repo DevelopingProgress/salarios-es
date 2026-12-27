@@ -1,0 +1,25 @@
+{
+ "id": "4505179172",
+ "url": "https://www.linkedin.com/jobs/view/4505179172/",
+ "source": "denunciante",
+ "captured": "2026-12-27T20:16:14Z",
+ "case": "261227-012464",
+ "title": "Senior Infrastructure Engineer",
+ "company": "Sysdig",
+ "location": "España",
+ "salary": "",
+ "criteria": [],
+ "description": "AI has moved from assisting to acting. Sysdig AI Defense gives security teams the platform they need to see, stop, and prove what agents do.\n\nAnd we're not starting from scratch. Our roots are in the cloud. We created Falco, the open standard for cloud threat detection, and built an industry-leading CNAPP on runtime intelligence. Now that same intelligence powers AI Defense too. Come help write what's next.\n\nGreat products come from great teams. Diversity fuels stronger ideas, and open dialogue drives sharper decisions.\n\nIf you have the passion to dig deeper, the desire to challenge convention, and the curiosity to build something better, Sysdig is the right place for you.\n\nWhat You Will Do\n\nDesign, scale, and maintain Sysdig’s multi-cloud (AWS, GCP, Azure) and on-premise infrastructure using Infrastructure as Code.\nDrive system reliability, performance, and scalability in close collaboration with software development teams.\nParticipate in on-call rotations, lead incident response, perform root cause analyses, and engineer long-term preventive solutions.\nEnforce robust cloud security, data protection standards, and regulatory compliance across all environments.\n\nWhat You Will Bring With You\n\n5+ years of hands-on experience designing and managing large-scale, high-availability production infrastructure.\nExperience defining and managing infrastructure by leveraging Infra-as-Code, such a terraform and terragunt.\nStrong expertise in container orchestration and runtime technologies, specifically Kubernetes and Docker.\nProficiency with major cloud providers (AWS and GCP) and enterprise observability frameworks.\n\nWhat We Look For\n\nAdvanced scripting or software development skills in Python, Go, or Bash within Linux environments.\nDeep foundational knowledge of distributed systems, microservices architectures, cloud-native infrastructure, and advanced networking.\nA proactive problem-solver dedicated to continuous improvement, automation, and operational excellence.\nAdaptable self-starter who thrives, learns quickly, and delivers results in fast-paced, evolving environments.\n\nWhen You Join Sysdig, You Can Expect\n\nExtra days off to prioritize your well-being\nMental health support for you and your family through the Modern Health app\nGreat compensation package\n\nWe would love for you to join us! Please reach out even if your experience doesn't perfectly match the job description. We can always explore other options after starting the conversation. Your background and passion will set you apart, especially if your career path is different.\n\nSome of our Hiring Managers are globally distributed, an English version of your CV will be appreciated.\n\nSysdig values a diverse workplace and encourages women, people of color, LGBTQIA+ individuals, people with disabilities, members of ethnic minorities, foreign-born residents, and veterans to apply. Sysdig is an equal-opportunity employer. Sysdig does not discriminate on the basis of race, color, religion, sex, national origin, age, disability, genetic information, sexual orientation, gender identity, or any other legally protected status.\n\nSysdig may use responsible AI tools in connection with its recruitment and hiring efforts. These tools may be used to help Sysdig identify and shortlist talent for current and future job postings. You can opt-out of this practice at any time by [email protected] . To learn more about how this works and your rights, please see the Sysdig Global Applicant and Employee Privacy Notice: https://cdn.prod.website-files.com/681a1c8e5b6ebfc0f8529533/683d7a57fc05b32bae08c0f9_sysdig-global-employee-privacy-notice.pdf",
+ "screenshot": {
+  "sha256": "008c861f17de7079e93440870223834d99b82bfc6b403314713603cb71c24a37",
+  "sha256_match": true,
+  "bytes": 1288796,
+  "width": 804,
+  "height": 9886,
+  "received": "2026-12-27T20:16:14Z",
+  "captured_client": "2026-12-27T20:15:59.645Z",
+  "text_sha256": "5bc55bd7d2286032aa432e8e4ecde5e4ac12978fd97bddb847e082d0e95e0601",
+  "case": "261227-012464",
+  "file": "4505179172.jpg"
+ }
+}

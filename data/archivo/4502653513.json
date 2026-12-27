@@ -1,0 +1,26 @@
+{
+ "id": "4502653513",
+ "url": "https://www.linkedin.com/jobs/view/4502653513/",
+ "source": "linkedin",
+ "captured": "2026-12-27T20:40:51Z",
+ "case": "",
+ "title": "Site Reliability Engineer (SRE) - Permanent",
+ "company": "Collective.work",
+ "location": "Barcelona",
+ "salary": "",
+ "criteria": [
+  {
+   "k": "Nivel de antigüedad",
+   "v": "No corresponde"
+  },
+  {
+   "k": "Tipo de empleo",
+   "v": "Jornada completa"
+  },
+  {
+   "k": "Sectores",
+   "v": "Desarrollo de software"
+  }
+ ],
+ "description": "Contexto\n\nCollective tiene como objetivo convertirse en el mejor agente de IA para el sourcing y la selección de talento, diseñado para ayudar a los recruiters a encontrar a los profesionales adecuados de forma más rápida y eficiente. Para los profesionales, la plataforma les permite dar visibilidad a su perfil y estar disponibles para nuevas oportunidades, sin comisiones. Para los recruiters, Collective ofrece Collective Recruiter, una suscripción que proporciona acceso a un conjunto de herramientas basadas en inteligencia artificial (sourcing, publicación de ofertas y matching automático), utilizadas por empresas de servicios IT (ESN), agencias, plataformas y empresas de staffing para identificar y contratar a los mejores perfiles.\n\nNuestra ambición es convertirnos en la principal alternativa a LinkedIn Recruiter para los profesionales de selección. Con más de 30.000 recruiters activos, cientos de millones de perfiles indexados y un fuerte crecimiento en Francia y Europa, buscamos reforzar nuestras capacidades de fiabilidad, observabilidad y rendimiento de la plataforma.\n\nFundada en 2021 por Jean y Paul, Collective nació dentro del estudio Hexa (anteriormente eFounders). Ese mismo año, la empresa levantó 10 millones de euros para acelerar su crecimiento y construir el futuro del recruiting.\n\nCifras Clave\n\n• Más de 30.000 recruiters profesionales activos\n• Más de 70.000 búsquedas realizadas cada semana\n• Más de 10.000 ofertas de empleo publicadas cada semana\n• 800 millones de perfiles profesionales indexados en todo el mundo\n\nMisiones\n\n• Garantizar la disponibilidad, la fiabilidad y el rendimiento de los servicios en producción.\n• Definir y hacer seguimiento de los SLI, SLO y error budgets junto con los equipos de producto e ingeniería.\n• Diseñar una estrategia de observabilidad completa: métricas, logs y trazas.\n• Gestionar las incidencias críticas, desde la detección hasta la resolución.\n• Liderar los postmortems y asegurar la puesta en marcha de las acciones correctivas.\n• Automatizar las tareas operativas repetitivas para reducir el toil.\n• Planificar la capacidad y anticipar las necesidades de escalado de la plataforma.\n• Realizar pruebas de carga y de resiliencia para identificar puntos débiles.\n• Definir y probar los planes de backup y de recuperación ante desastres.\n• Asesorar a los equipos de desarrollo en el diseño de servicios robustos y escalables.\n\nHerramientas y entorno\n\n• Observabilidad: Prometheus, Grafana, OpenTelemetry, Datadog o equivalente.\n• Orquestación: Kubernetes, Docker.\n• Infrastructure as Code: Terraform o similar.\n• Cloud: AWS, GCP o Azure.\n• Gestión de incidencias: PagerDuty, Opsgenie o equivalente.\n• Lenguajes y scripting: Python, Go, Bash.\n\nCondiciones de trabajo\n\n• Puesto: Site Reliability Engineer (SRE).\n• Enfoque: fiabilidad, observabilidad y gestión de incidencias.\n• Ubicación: Barcelona, España.\n• Entorno: plataforma de IA con gran volumen de datos y tráfico, en una scale-up en plena expansión europea."
+}

@@ -1,0 +1,26 @@
+{
+ "id": "4502539733",
+ "url": "https://www.linkedin.com/jobs/view/4502539733/",
+ "source": "linkedin",
+ "captured": "2026-12-27T20:40:51Z",
+ "case": "",
+ "title": "DevSecOps",
+ "company": "Capitole",
+ "location": "España",
+ "salary": "",
+ "criteria": [
+  {
+   "k": "Nivel de antigüedad",
+   "v": "Algo de responsabilidad"
+  },
+  {
+   "k": "Tipo de empleo",
+   "v": "Jornada completa"
+  },
+  {
+   "k": "Sectores",
+   "v": "Servicios y consultoría de TI"
+  }
+ ],
+ "description": "Capitole is one of the best IT consulting companies and the place you want to be. Why?\n\n🤝 People in the center. We believe in a different model, more human, with the employee in the center of our company\n👨 💻 Interesting projects. Cutting-edge technologies. Agile methologies\n😁 Happiness and low turnover rate\n🎓 €1200 per year training budget\n⌚ Flexible working hours\n🌏 More than 900 skilled professionals, from more than 27 nationalities\n🎯 Tailored career path\n📆 Monthly follow-ups. 360º continuous evaluation\n🩺 Private health insurance\n💰 Flexible retribution program\n🏋️ ♂️ Wellhub: access to fitness, wellness, and mental health support\n📄 Processing of the work permit for you to come to Spain with your family\n📢 Technological communities\n🥳 Lots of amazing events\n\nCapitole Consulting keeps growing and we want to do it with you!\n\nWe're looking for a DevSecOps Engineer with strong experience in DevOps practices, CI/CD automation and security integration to join our amazing team.\nYou'll be part of a Core Engineering team, helping integrate security into development workflows, improve vulnerability management and reduce technical debt.\n\n🔵 Responsibilities:\n\n• Design, maintain and optimize CI/CD pipelines, integrating security checks into development and deployment processes.\n• Work with GitHub pipelines to support automated security operations and secure software delivery.\n• Coordinate security-related activities across the Core Engineering team.\n• Monitor identified vulnerabilities and follow up on remediation activities, ensuring security fixes are properly tracked and addressed.\n• Collaborate with development and infrastructure teams to prioritize and coordinate security fixes.\n• Help identify, manage and reduce technical debt related to security vulnerabilities.\n• Support the integration and use of security scanning tools within development workflows.\n• Improve automation and DevSecOps practices to strengthen application and infrastructure security.\n• Act as a coordination point between technical teams to ensure security remediation activities progress effectively.\n\n🔵 Requirements:\n\n• Solid experience in DevOps or DevSecOps engineering, with a strong interest in security.\n• Hands-on experience with CI/CD pipelines, particularly GitHub-based workflows.\n• Knowledge of security scanning and vulnerability detection tools, such as:\n• Wiz\n• Coverity or similar tools\n• Black Duck\n• Polaris\n• Understanding of SAST (Static Application Security Testing) and software security scanning practices.\n• Experience or knowledge in integrating security checks into CI/CD pipelines.\n• Understanding of vulnerability management and security remediation processes.\n• Familiarity with infrastructure automation and DevOps environments.\n• Ability to track technical issues, coordinate remediation activities and collaborate with development teams.\n\n🔵 What we're looking for in you:\n\n• A DevOps-oriented professional with a strong interest in security, rather than a purely cybersecurity-focused specialist.\n• Strong organizational and coordination skills, with the ability to follow up on security remediation activities.\n• Proactive mindset and ability to drive technical issues towards resolution.\n• Good communication skills and ability to work closely with development, infrastructure and security teams.\n• Problem-solving skills and a continuous improvement mindset.\n• Ability to balance security requirements with development and operational needs.\n\n🔵 Additional relevant information:\n\n• The position is part of the Core Engineering team, rather than a cross-functional security team.\n• The main focus is on DevOps practices, security tooling, vulnerability remediation coordination and technical debt reduction.\n• The role involves monitoring security findings and coordinating their resolution with the relevant technical teams.\n• The position is not intended to be a dedicated Security Champion or a purely cybersecurity-focused role.\n\n👍Conditions:\n\nLanguage: English (C1).\nLocation: FULLREMOTE in Spain\nTimetable: 40h/week. Flexible.\n\nWant to know more? Click here 🖱️ and find out!\n\nSee what people say about us 🕵️ ♀️ Glassdoor Reviews\n\nFeel free to send us your profile, we are excited to meet you! 💙\n\nThe employee will adhere to information security policies:\n-Will have access to confidential information related to Capitole and the project they are working on.\n-Must comply with the security policies and internal policies of the company and the client.\n-Must sign an NDA."
+}

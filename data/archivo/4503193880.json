@@ -1,0 +1,25 @@
+{
+ "id": "4503193880",
+ "url": "https://www.linkedin.com/jobs/view/4503193880/",
+ "source": "denunciante",
+ "captured": "2026-12-27T20:34:23Z",
+ "case": "261227-012797",
+ "title": "Platform Engineer",
+ "company": "Plexus Tech",
+ "location": "España",
+ "salary": "",
+ "criteria": [],
+ "description": "Somos Plexus Tech, una compañía tecnológica con más de 5.000 profesionales y más de 25 años de experiencia desarrollando productos y servicios de innovación que mejoran la vida de personas y empresas.\n\nCon más de 20 centros de trabajo en España y presencia global, colaboramos con casi el 80% de las compañías del IBEX35, liderando proyectos tecnológicos en sectores clave.\n\nNecesitamos incorporar profesionales con visión, experiencia y ganas de formar parte de proyectos reales, complejos y con impacto.\n\n¿Qué buscamos?\n\nEn PLEXUS buscamos a un perfil de PLATFORM ENGINEER con nivel alto de inglés para realizar funciones de desarrollo y gestión de plataforma bancaria en uno de nuestros clientes.\n\nEs obligatoria experiencia previa en sector bancario.\n\nModalidad de teletrabajo con disponibilidad para acudir una semana al mes a las oficinas de cliente (Bilbao o Madrid).\n\nTecnologías necesarias:\n\nGoogle Cloud y Kubernetes (GKE) en producción.\nInfraestructura como código con Terraform.\nGitOps y CI/CD, con Argo CD y GitHub Actions o equivalentes.\nProgramación en Python, Go o Java.\nObservabilidad y gestión operativa de los servicios que desarrollan.\n\nLo que ofrecemos:\n\n-Te unirás a Plexus, un equipo de +4500 personas desarrollando soluciones tecnológicas con flexibilidad laboral, planes de carrera y formación.\n\n-Incorporación inmediata.\n\n-Contratación Indefinida.\n\n-Beneficios sociales.\n\n-Convenio aplicable: XIX Convenio colectivo estatal de empresas de consultoría, tecnologías de la información y estudios de mercado y de la opinión pública.\n\nCompromiso con la igualdad\n\nPlexus Tech mantiene un compromiso firme con las políticas de Igualdad de empresa. Todos nuestros procesos de selección tienen en cuenta la igualdad de oportunidades entre hombres y mujeres de forma transversal, quedando esto reflejado en nuestro Plan de Igualdad.\n\nFomentamos la igualdad de trato y de oportunidades para toda persona, de modo que ninguna razón de nacimiento, raza, sexo, religión, opinión o cualquier otra condición o circunstancia personal o social cause discriminación. En particular, la organización está comprometida con la creación de un contexto favorable a la diversidad y avance en la erradicación de la discriminación de las personas LGTBI, independientemente de su orientación e identidad sexual o su expresión de género.",
+ "screenshot": {
+  "sha256": "3ea8298afdb26e6dde6e79ed689e28363ff0881103da55c14ce38ccc9d356eb1",
+  "sha256_match": true,
+  "bytes": 780943,
+  "width": 804,
+  "height": 7810,
+  "received": "2026-12-27T20:34:23Z",
+  "captured_client": "2026-12-27T20:34:11.341Z",
+  "text_sha256": "3e4e5ac96943153bbf097d50ecc667eb060eefb964bb5432ef7f1e9fc8eaac37",
+  "case": "261227-012797",
+  "file": "4503193880.jpg"
+ }
+}
