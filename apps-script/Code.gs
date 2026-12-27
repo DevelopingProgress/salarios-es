@@ -208,19 +208,20 @@ const LIVE_EVERY_REMOVED_H = 6; // LinkedIn dice que la ha retirado: se confirma
 const LIVE_RECHECK_H = 1;
 const RE_CLOSED = /closed-job|no longer accepting applications|ya no se aceptan solicitudes/i;
 
+/** Estado de la oferta en LinkedIn y, si se ha podido leer, su HTML (para el archivo). */
 function liveCheck_(id) {
   try {
     const r = UrlFetchApp.fetch('https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/' + id, {
       muteHttpExceptions: true, followRedirects: true, headers: { 'Accept-Language': 'es-ES,es;q=0.9' },
     });
     const code = r.getResponseCode();
-    if (code === 404 || code === 410) return 'gone';
-    if (code !== 200) return null; // bloqueo o error temporal: no se cambia nada
+    if (code === 404 || code === 410) return { st: 'gone' };
+    if (code !== 200) return { st: null }; // bloqueo o error temporal: no se cambia nada
     const html = r.getContentText();
-    if (RE_CLOSED.test(html)) return 'closed';
-    return parseJobHtml_(html) ? 'active' : null;
+    if (RE_CLOSED.test(html)) return { st: 'closed', html: html };
+    return parseJobHtml_(html) ? { st: 'active', html: html } : { st: null };
   } catch (e) {
-    return null;
+    return { st: null };
   }
 }
 
@@ -248,7 +249,7 @@ function saidRemoved_(j) {
   return (j.reports || []).some((r) => r.decision === 'retirada' || r.appeal_result === 'retirada') ? 1 : 0;
 }
 
-function checkLive_(jobs, props) {
+function checkLive_(jobs, props, arch) {
   const nowH = Math.floor(Date.now() / 3600000);
   const map = readLiveMap_(props);
   const due = (j) => {
@@ -264,7 +265,13 @@ function checkLive_(jobs, props) {
     .sort((a, b) => (saidRemoved_(b) - saidRemoved_(a)) || ((map[a.id] || { h: 0 }).h - (map[b.id] || { h: 0 }).h))
     .slice(0, LIVE_PER_RUN)
     .forEach((j) => {
-      const st = liveCheck_(j.id);
+      const res = liveCheck_(j.id);
+      const st = res.st;
+      // Primera vez que se lee la oferta y nadie ha enviado su copia: se archiva la de LinkedIn.
+      if (res.html && !j.archive && arch) {
+        const a = archiveFromHtml_(j, res.html);
+        if (a) { putArchive_(arch, j, a); }
+      }
       if (st === null) { // no se ha podido comprobar: se reintenta en unas horas, sin bloquear a las demás
         map[j.id] = { h: nowH - LIVE_EVERY_H + 3, g: Boolean(map[j.id] && map[j.id].g) };
         return;
@@ -280,6 +287,285 @@ function checkLive_(jobs, props) {
     });
   writeLiveMap_(props, map);
   return changed;
+}
+
+// ------------------------------ archivo ------------------------------------
+
+// Copia de cada oferta denunciada, para que la prueba quede aunque la empresa o LinkedIn la
+// borren. Dos fuentes:
+//  - «denunciante»: el userscript la envía (doPost, ev:'archive') al rellenar la denuncia, tal
+//    como la ve quien denuncia. Se guarda en la hoja «archivo» y solo se publica cuando LinkedIn
+//    confirma por correo una denuncia de esa oferta hecha alrededor de esa hora (así nadie puede
+//    publicar nada sin denunciar). Gana la primera.
+//  - «linkedin»: si no llega la del userscript, la primera vez que checkLive_ lee la oferta en la
+//    API pública de LinkedIn se guarda esa.
+// Se publica en data/archivo/<id de la oferta>.json y en denunciadas.json se marca j.archive.
+const ARCHIVE_DIR = 'data/archivo/';
+const ARCHIVE_SHEET = 'archivo';
+const ARCHIVE_KEEP_MS = 3 * 86400000;       // copias sin denuncia confirmada: se borran a los 3 días
+const ARCHIVE_BEFORE_MS = 10 * 60000;       // la denuncia puede llegar hasta 10 min «antes» (relojes)
+const ARCHIVE_AFTER_MS = 2 * 86400000;      // … y hasta 2 días después de rellenar el formulario
+const ARCHIVE_MAX_ROWS = 3000;
+const ARCHIVE_DESC_MAX = 30000;
+
+const cut_ = (s, n) => String(s == null ? '' : s).replace(/\u0000/g, '').trim().slice(0, n);
+
+/** HTML de la descripción → texto con saltos de línea. */
+function html2text_(html) {
+  return String(html || '')
+    .replace(/<\s*br\s*\/?>/gi, '\n')
+    .replace(/<\s*li[^>]*>/gi, '\n• ')
+    .replace(/<\/\s*(p|div|ul|ol|h[1-6])\s*>/gi, '\n')
+    .replace(/<[^>]*>/g, '')
+    .replace(/&nbsp;/g, ' ').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"')
+    .replace(/&#39;|&apos;/g, "'").replace(/&#(\d+);/g, (m, n) => String.fromCharCode(Number(n)))
+    .replace(/&amp;/g, '&')
+    .replace(/[ \t]+\n/g, '\n').replace(/\n[ \t]+/g, '\n').replace(/\n{3,}/g, '\n\n').trim();
+}
+
+/** Copia de la oferta a partir del HTML de la API pública de LinkedIn (o null si no hay descripción). */
+function archiveFromHtml_(j, html) {
+  // La descripción va de <div class="show-more-less-html__markup…"> al último </div> antes del
+  // botón «Ver más» (puede llevar <div> dentro).
+  let description = '';
+  const open = html.search(/<div[^>]*show-more-less-html__markup/);
+  if (open !== -1) {
+    const start = html.indexOf('>', open) + 1;
+    let end = html.indexOf('show-more-less-html__button', start);
+    if (end === -1) end = html.indexOf('</section', start);
+    if (end !== -1) end = html.lastIndexOf('</div>', end);
+    if (end > start) description = html2text_(html.slice(start, end));
+  }
+  if (description.length < 40) return null;
+  const info = parseJobHtml_(html) || {};
+  const criteria = [];
+  const re = /job-criteria-subheader[^>]*>([\s\S]*?)<\/h3>\s*<span[^>]*job-criteria-text[^>]*>([\s\S]*?)<\/span>/g;
+  let c;
+  while ((c = re.exec(html))) criteria.push({ k: cut_(html2text_(c[1]), 80), v: cut_(html2text_(c[2]), 200) });
+  const sal = html.match(/compensation__salary[^>]*>([\s\S]*?)<\/div>/);
+  return {
+    id: j.id,
+    url: 'https://www.linkedin.com/jobs/view/' + j.id + '/',
+    source: 'linkedin',
+    captured: isoZ_(new Date()),
+    case: '',
+    title: cut_(info.title || j.title, 300),
+    company: cut_(info.company || j.company, 300),
+    location: cut_(info.location || j.location, 300),
+    salary: sal ? cut_(html2text_(sal[1]), 200) : '',
+    criteria: criteria.slice(0, 12),
+    description: cut_(description, ARCHIVE_DESC_MAX),
+  };
+}
+
+function putArchive_(arch, j, a) {
+  arch.files[ARCHIVE_DIR + j.id + '.json'] = JSON.stringify(a, null, 1) + '\n';
+  j.archive = { captured: a.captured, source: a.source };
+  arch.n++;
+}
+
+function archiveSheet_() {
+  const ss = joinSheet_().getParent();
+  let sh = ss.getSheetByName(ARCHIVE_SHEET);
+  if (!sh) {
+    sh = ss.insertSheet(ARCHIVE_SHEET);
+    sh.appendRow(['recibida', 'oferta', 'datos']);
+    sh.setFrozenRows(1);
+  }
+  return sh;
+}
+
+// Capturas de pantalla (userscript 2.5.0+): JPEG del panel de la oferta con una franja de datos.
+// Se guardan en una carpeta PRIVADA de Google Drive de esta cuenta (pueden verse cosas de la
+// cuenta de quien denuncia que el script no haya sabido tapar); en la web solo se publica su
+// SHA-256 y sus datos, para poder demostrar ante un juzgado o la Inspección que no se han tocado.
+const SHOTS_FOLDER_PROP = 'CAPTURAS_FOLDER';
+const SHOT_MAX_BYTES = 5 * 1024 * 1024;
+
+function shotsFolder_() {
+  const props = PropertiesService.getScriptProperties();
+  const id = props.getProperty(SHOTS_FOLDER_PROP);
+  if (id) {
+    try { return DriveApp.getFolderById(id); } catch (e) { /* borrada: se crea otra */ }
+  }
+  const f = DriveApp.createFolder('Salario Claro – capturas de ofertas (privado)');
+  props.setProperty(SHOTS_FOLDER_PROP, f.getId());
+  return f;
+}
+
+const hex_ = (bytes) => bytes.map((b) => ('0' + (b & 0xff).toString(16)).slice(-2)).join('');
+const stamp_ = (d) => Utilities.formatDate(d, 'UTC', "yyyyMMdd'T'HHmmss'Z'");
+
+function saveShot_(id, shot, got) {
+  const b64 = String(shot.image || '');
+  if (!/^\/9j\//.test(b64)) throw new Error('no es un JPEG');
+  const bytes = Utilities.base64Decode(b64);
+  if (bytes.length > SHOT_MAX_BYTES) throw new Error('demasiado grande');
+  const sha = hex_(Utilities.computeDigest(Utilities.DigestAlgorithm.SHA_256, bytes));
+  const m = shot.meta || {};
+  const meta = {
+    job_id: id,
+    received: isoZ_(got),
+    sha256: sha,
+    sha256_client: cut_(m.image_sha256, 64),
+    bytes: bytes.length,
+    width: Number(m.width) || 0,
+    height: Number(m.height) || 0,
+    captured_client: cut_(m.captured_client, 40),
+    tz: cut_(m.tz, 60),
+    utc_offset_min: Number(m.utc_offset_min) || 0,
+    page_url: cut_(m.page_url, 300),
+    user_agent: cut_(m.user_agent, 300),
+    viewport: cut_(m.viewport, 40),
+    script: cut_(m.script, 30),
+    text_sha256: cut_(m.text_sha256, 64),
+  };
+  const file = shotsFolder_().createFile(
+    Utilities.newBlob(bytes, 'image/jpeg', id + '_pendiente_' + stamp_(got) + '.jpg'));
+  file.setDescription(JSON.stringify(meta));
+  meta.file = file.getId();
+  return meta;
+}
+
+/** Lo que se publica de una captura: nunca el archivo, solo su huella y sus datos. */
+function shotPublic_(m) {
+  return {
+    sha256: m.sha256,
+    sha256_match: m.sha256 === m.sha256_client,
+    bytes: m.bytes, width: m.width, height: m.height,
+    received: m.received, captured_client: m.captured_client, tz: m.tz,
+    text_sha256: m.text_sha256,
+  };
+}
+
+function shotFile_(m) {
+  try { return m && m.file ? DriveApp.getFileById(m.file) : null; } catch (e) { return null; }
+}
+
+/** Denuncia confirmada: el nombre del archivo y su descripción llevan el número de caso. */
+function shotConfirm_(m, caseNo) {
+  const f = shotFile_(m);
+  if (!f) return;
+  f.setName(m.job_id + '_caso-' + caseNo + '_' + stamp_(new Date(m.received)) + '.jpg');
+  f.setDescription(JSON.stringify(Object.assign({}, m, { file: undefined, case: caseNo })));
+}
+
+function shotTrash_(m) {
+  const f = shotFile_(m);
+  if (f) f.setTrashed(true);
+}
+
+/** Ejecútalo una vez a mano tras pegar este Code.gs: pide el permiso de Google Drive y crea la carpeta. */
+function setupCapturas() {
+  Logger.log('Carpeta de capturas: ' + shotsFolder_().getUrl());
+}
+
+/** Copia enviada por el userscript: se valida y se deja pendiente en la hoja. */
+function archiveReceive_(data) {
+  const job = data.job || {};
+  const id = String(job.id || '');
+  const description = cut_(job.description, ARCHIVE_DESC_MAX);
+  if (!/^\d{6,20}$/.test(id) || description.length < 40) return json_({ ok: false });
+  const rec = {
+    title: cut_(job.title, 300),
+    company: cut_(job.company, 300),
+    location: cut_(job.location, 300),
+    salary: cut_(job.salary, 200),
+    lang: cut_(job.lang, 10),
+    v: cut_(data.v, 30),
+    description: description,
+  };
+  const lock = LockService.getScriptLock();
+  if (!lock.tryLock(10000)) return json_({ ok: false });
+  try {
+    const sh = archiveSheet_();
+    const rows = sh.getLastRow() - 1;
+    if (rows >= ARCHIVE_MAX_ROWS) return json_({ ok: false, full: true });
+    // Como mucho 3 copias pendientes por oferta (reintentos, varias personas).
+    const ids = rows > 0 ? sh.getRange(2, 2, rows, 1).getValues() : [];
+    if (ids.filter((r) => String(r[0]) === id).length >= 3) return json_({ ok: true });
+    const got = new Date();
+    if (job.shot && job.shot.image) {
+      try {
+        rec.shot = saveShot_(id, job.shot, got);
+      } catch (err) {
+        rec.shot_err = cut_(err.message || err, 200);
+        console.warn('Captura de ' + id + ': ' + rec.shot_err);
+      }
+    } else if (job.shot && job.shot.err) {
+      rec.shot_err = cut_(job.shot.err, 200);
+    }
+    sh.appendRow([got, "'" + id, JSON.stringify(rec)]);
+  } finally {
+    lock.releaseLock();
+  }
+  return json_({ ok: true });
+}
+
+/**
+ * Publica las copias del userscript cuya denuncia ya ha confirmado LinkedIn. Sustituye una copia
+ * «linkedin» (posterior) pero nunca otra «denunciante». Borra de la hoja lo publicado y lo caducado.
+ */
+function publishPendingArchives_(jobs, arch, branch) {
+  const sh = archiveSheet_();
+  const n = sh.getLastRow() - 1;
+  if (n < 1) return;
+  const rows = sh.getRange(2, 1, n, 3).getValues();
+  const drop = [];
+  rows.forEach((r, i) => {
+    const got = r[0] instanceof Date ? r[0] : new Date(r[0]);
+    const id = String(r[1]).replace(/^'/, '');
+    const j = jobs[id];
+    const t = got.getTime();
+    let rec = null;
+    try { rec = JSON.parse(r[2]); } catch (e) { rec = null; }
+    const rep = j && (j.reports || []).slice().sort((a, b) => (a.reported < b.reported ? -1 : 1)).find((x) => {
+      const d = Date.parse(x.reported);
+      return d >= t - ARCHIVE_BEFORE_MS && d <= t + ARCHIVE_AFTER_MS;
+    });
+    if (!rep || !rec) {
+      if (Date.now() - t > ARCHIVE_KEEP_MS || isNaN(t) || !rec) {
+        if (rec && rec.shot) { try { shotTrash_(rec.shot); } catch (e) { /* nada */ } }
+        drop.push(i);
+      }
+      return;
+    }
+    if (rec.shot) { try { shotConfirm_(rec.shot, rep.case); } catch (e) { console.warn('Captura ' + id + ': ' + e.message); } }
+    const path = ARCHIVE_DIR + id + '.json';
+    if (!j.archive || (j.archive.source === 'linkedin' && t < Date.parse(j.archive.captured))) {
+      const a = {
+        id: id,
+        url: 'https://www.linkedin.com/jobs/view/' + id + '/',
+        source: 'denunciante',
+        captured: isoZ_(got),
+        case: rep.case,
+        // Puesto/empresa/ubicación ya conocidos (correo o LinkedIn) mandan; lo del userscript es el respaldo.
+        title: j.title || rec.title || '',
+        company: j.company || rec.company || '',
+        location: j.location || rec.location || '',
+        salary: rec.salary || '',
+        criteria: [],
+        description: rec.description,
+      };
+      if (rec.shot) a.screenshot = Object.assign(shotPublic_(rec.shot), { case: rep.case });
+      putArchive_(arch, j, a);
+      if (a.screenshot) j.archive.shot = true;
+    } else if (rec.shot && !j.archive.shot) {
+      // Ya hay copia del texto, pero sin captura: se le añade esta.
+      const raw = arch.files[path] || readFile_(path, branch);
+      if (raw) {
+        const a = JSON.parse(raw);
+        a.screenshot = Object.assign(shotPublic_(rec.shot), { case: rep.case });
+        arch.files[path] = JSON.stringify(a, null, 1) + '\n';
+        j.archive.shot = true;
+        arch.n++;
+      }
+    }
+    // Las demás capturas de denuncias confirmadas se quedan en Drive (con su caso) como prueba extra.
+    drop.push(i);
+  });
+  // De abajo arriba para que no se muevan las filas que quedan por borrar.
+  drop.reverse().forEach((i) => sh.deleteRow(i + 2));
 }
 
 // ------------------------------ casos -------------------------------------
@@ -645,14 +931,23 @@ function importLinkedInMail() {
       .forEach((j) => { if (enrich_(j)) enriched++; });
 
     // ¿Siguen publicadas en LinkedIn?
+    // Copias enviadas por el userscript cuya denuncia ya está confirmada (antes de checkLive_,
+    // que archiva la versión de LinkedIn solo si no hay otra).
+    const arch = { files: files, n: 0 };
+    try {
+      publishPendingArchives_(jobs, arch, branch);
+    } catch (err) {
+      console.warn('Archivo (copias del userscript): ' + err.message);
+    }
+
     let liveChanged = 0;
     try {
-      liveChanged = checkLive_(Object.keys(jobs).map((k) => jobs[k]), props);
+      liveChanged = checkLive_(Object.keys(jobs).map((k) => jobs[k]), props, arch);
     } catch (err) {
       console.warn('Comprobación de ofertas publicadas: ' + err.message);
     }
 
-    if (newReports || enriched || updatedCases || liveChanged) {
+    if (newReports || enriched || updatedCases || liveChanged || arch.n) {
       const out = Object.keys(jobs).map((k) => jobs[k]).sort((a, b) => (a.last < b.last ? 1 : -1));
       files[DATA_PATH] = JSON.stringify({ updated: isoZ_(new Date()), total: out.length, jobs: out }, null, 1) + '\n';
       const parts = [];
@@ -660,6 +955,7 @@ function importLinkedInMail() {
       if (updatedCases) parts.push('update ' + updatedCases + ' case(s)');
       if (enriched) parts.push('job details for ' + enriched + ' job(s)');
       if (liveChanged) parts.push('LinkedIn availability for ' + liveChanged + ' job(s)');
+      if (arch.n) parts.push('archive ' + arch.n + ' job ad(s)');
       const msg = parts.join('; ');
       commitFiles_(branch, files, msg.charAt(0).toUpperCase() + msg.slice(1));
     }
@@ -670,7 +966,7 @@ function importLinkedInMail() {
     }
     console.log(Object.keys(found).length + ' casos leídos, ' + newReports + ' denuncias nuevas, ' +
       newJobs.length + ' ofertas nuevas, ' + updatedCases + ' casos actualizados, ' + enriched + ' ofertas completadas, ' +
-      liveChanged + ' cambios de publicación.');
+      liveChanged + ' cambios de publicación, ' + arch.n + ' ofertas archivadas.');
   } finally {
     lock.releaseLock();
   }
@@ -718,10 +1014,11 @@ function joinCount_() {
   return Object.keys(ids).length;
 }
 
-/** Recibe un clic en «¡Me uno!» (navigator.sendBeacon, texto JSON). */
+/** Recibe un clic en «¡Me uno!» (navigator.sendBeacon, texto JSON) o una copia de oferta del userscript (ev:'archive'). */
 function doPost(e) {
   let data = {};
   try { data = JSON.parse((e && e.postData && e.postData.contents) || '{}'); } catch (err) { data = {}; }
+  if (data.ev === 'archive') return archiveReceive_(data);
   const id = String(data.id || '');
   if (!/^[a-f0-9]{32}$/.test(id) || data.ev !== 'join') return json_({ ok: false });
   const lock = LockService.getScriptLock();

@@ -117,6 +117,7 @@
     border: 1px solid var(--border); color: var(--text); font-variant-numeric: tabular-nums; }
   a.vb:hover, a.vb:focus-visible { border-color: var(--accent); background: var(--accent-soft); }
   tr.disputed td { opacity: .6; }
+  .arch { font-size: 13px; font-weight: 600; white-space: nowrap; }
   .badge { display: inline-block; font-size: 12px; font-weight: 700; color: var(--warn); background: var(--warn-soft);
     border-radius: 999px; padding: 0 8px; margin-left: 6px; }
   .badge.off { color: var(--muted); background: var(--border); margin: 4px 0 0; }
@@ -433,7 +434,7 @@
   <h2>El mensaje que se envía</h2>
   <blockquote>Esta oferta está dirigida a España y no muestra el rango salarial ni la retribución inicial. Desde el 19 de noviembre de 2026, el Real Decreto-ley 39/2026 (que modifica el art. 5.g de la Ley 3/2023, de Empleo y el art. 28 del Estatuto de los Trabajadores) exige transparencia salarial previa al empleo en España. Solicito su revisión por posible contenido ilegal en España.</blockquote>
   <p>Puedes cambiarlo en el panel <strong>⚙ Config. denuncia</strong>, abajo a la izquierda en las páginas de empleo. El correo <code>salarios.es.rangos@gmail.com</code> es fijo.</p>
-  <p class="note"><strong>Qué pasa con tu denuncia:</strong> LinkedIn envía la confirmación a <code>salarios.es.rangos@gmail.com</code>. Desde ese correo, el enlace de la oferta se publica automáticamente en la <a href="#denunciadas">lista de ofertas denunciadas</a>. No se publica nada sobre ti: ni tu nombre ni tu cuenta.</p>
+  <p class="note"><strong>Qué pasa con tu denuncia:</strong> LinkedIn envía la confirmación a <code>salarios.es.rangos@gmail.com</code>. Desde ese correo, el enlace de la oferta se publica automáticamente en la <a href="#denunciadas">lista de ofertas denunciadas</a>. No se publica nada sobre ti: ni tu nombre ni tu cuenta. Al denunciar, el script guarda también una copia del texto de la oferta y una captura de pantalla como prueba. En la captura tapa tu nombre y las fotos, y la imagen no se publica: se guarda en privado por si la pide un juzgado o la Inspección de Trabajo.</p>
 
   <div class="note"><strong>Úsalo con criterio.</strong> Denuncia solo las ofertas dirigidas a España que de verdad no indican el salario ni en la descripción ni en los datos de la oferta.</div>
 
@@ -789,6 +790,12 @@
       if (disputed(j)) td.append(el('span', 'en duda', 'badge'));
       if (j.company) { td.append(el('br'), el('span', j.company, 'company')); }
       liveBadge(td, j);
+      if (j.archive) {
+        const ar = el('a', 'Archivo', 'arch');
+        ar.href = 'archivo.html?id=' + encodeURIComponent(j.id) + '';
+        ar.title = 'Copia de la oferta guardada al denunciarla';
+        td.append(' ', ar);
+      }
       const d = new Date(j.last);
       tr.append(
         td,

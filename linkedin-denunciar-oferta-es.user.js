@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         LinkedIn – Denunciar oferta sin salario (España)
 // @namespace    linkedin-denunciar-oferta-es
-// @version      2.3.2-es.1
+// @version      2.5.0-es.1
 // @description  Botón en la fila "Solicitar / Guardar" de la oferta: abre "Denunciar empleo", elige "Contenido ilegal" y rellena el formulario para España. Se detiene ANTES de enviar.
 // @author       raizer88 (original); adaptación para España
 // @match        *://*.linkedin.com/*
@@ -10,6 +10,11 @@
 // @grant        GM_setValue
 // @grant        GM_addStyle
 // @grant        GM_registerMenuCommand
+// @grant        GM_xmlhttpRequest
+// @grant        GM.xmlHttpRequest
+// @connect      script.google.com
+// @connect      script.googleusercontent.com
+// @require      https://developingprogress.github.io/salarios-es/vendor/html2canvas-1.4.1-tt.min.js#sha256=a13746946f31210134bd54ab983a2c59c2e8eedebc2f3c72511987bb99744b06
 // @license      MIT
 // @noframes
 // ==/UserScript==
@@ -63,6 +68,15 @@
  * vivo. Se un passaggio si ferma, guarda il messaggio nel pannello/toast.
  *
  * Cronologia:
+ *  v2.5.0-es — captura de pantalla del panel de la oferta (html2canvas) con
+ *           una franja de datos al pie (enlace, fecha UTC y local, navegador,
+ *           SHA-256 del texto). Oculta fotos, avisos personalizados y el nombre
+ *           de quien denuncia. Se guarda en privado; en la web, solo el SHA-256.
+ *  v2.4.0-es — archivo: al pulsar el botón copia la oferta (puesto, empresa,
+ *           ubicación, salario visible y descripción completa) y, una vez
+ *           rellenado el formulario, la envía a la aplicación de Apps Script
+ *           del proyecto (GM_xmlhttpRequest a script.google.com). Se publica
+ *           en la web solo cuando LinkedIn confirma la denuncia por correo.
  *  v2.1.3 — @match esteso a tutto linkedin.com perché LinkedIn è una SPA:
  *           partendo da /feed o simili e navigando a un annuncio, con il
  *           match ristretto a /jobs/* lo script non veniva più iniettato.
@@ -889,6 +903,346 @@
     await waitFor(() => isChecked(target), 'casilla de confirmación marcada (segundo intento)', 1500);
   }
 
+  // ------------------------------ archivo -----------------------------------
+  // Al rellenar la denuncia se guarda una copia de la oferta tal como se ve
+  // ahora (puesto, empresa, ubicación, salario si LinkedIn lo muestra y
+  // descripción completa) y se envía a la aplicación de Apps Script del
+  // proyecto. Allí queda pendiente y solo se publica en la web cuando LinkedIn
+  // confirma por correo la denuncia de esta oferta. No se envía nada sobre
+  // quien denuncia: ni nombre, ni cuenta, ni el texto del formulario. Si el
+  // envío falla, se reintenta en la siguiente página de LinkedIn (cola en
+  // Tampermonkey, como mucho ARCHIVE_QUEUE_MAX copias).
+  const ARCHIVE_URL = 'https://script.google.com/macros/s/AKfycbySPVXnUbuThl_ghIEY6CQbVDT7Xq1ecggulU5ZUit9G8GIC-KG4zQgVAFpc_AYzdxdWA/exec';
+  const ARCHIVE_QUEUE = 'liDenunciaES.archiveQueue';
+  const ARCHIVE_QUEUE_MAX = 10;
+  const ARCHIVE_MAX_TRIES = 6;
+  const ABOUT_HEADINGS = ['acerca del empleo', 'acerca de este empleo', 'about the job', "informazioni sull'offerta di lavoro", 'descrizione del lavoro'];
+  const SCRIPT_VERSION = (typeof GM_info === 'object' && GM_info && GM_info.script && GM_info.script.version) || '';
+
+  function currentJobId() {
+    const m = window.location.pathname.match(/\/jobs\/view\/(?:[^/]*?-)?(\d{6,20})/);
+    if (m) return m[1];
+    const q = new URLSearchParams(window.location.search).get('currentJobId');
+    return q && /^\d{6,20}$/.test(q) ? q : '';
+  }
+
+  const textOf = (el) => String((el && (el.innerText || el.textContent)) || '')
+    .replace(/\r/g, '').replace(/[ \t]+\n/g, '\n').replace(/\n{3,}/g, '\n\n').trim();
+
+  // Bloque "Acerca del empleo": por clases conocidas y, si cambian, por el título.
+  function findDescriptionEl() {
+    const known = document.querySelector(
+      '#job-details, .jobs-description__content, .jobs-description-content__text, .jobs-box__html-content, [data-testid="expandable-text-box"]'
+    );
+    if (known && textOf(known).length > 80) return known;
+    const heads = Array.from(document.querySelectorAll('h1, h2, h3, h4, p, span, div'))
+      .filter((el) => el.childElementCount <= 2 && ABOUT_HEADINGS.indexOf(norm(el.textContent)) !== -1);
+    for (const hd of heads) {
+      let box = hd.parentElement;
+      for (let i = 0; box && i < 5; i++, box = box.parentElement) {
+        const len = textOf(box).length;
+        if (len > norm(hd.textContent).length + 80) return len < 60000 ? box : null;
+      }
+    }
+    return null;
+  }
+
+  // Abre "… más" / "Ver más" dentro de la descripción para copiarla entera.
+  async function expandDescription(box) {
+    const more = Array.from(box.querySelectorAll('button, [role="button"]')).find((b) =>
+      /^(…|\.\.\.)?\s*(ver |mostrar )?(más|more|altro|see more|show more|mostra di più)$/.test(norm(b.textContent)) ||
+      /^(ver|mostrar) más|^(see|show) more|^mostra (di più|altro)/.test(norm(b.getAttribute('aria-label') || ''))
+    );
+    if (more && isVisible(more)) { clickEl(more); await sleep(500); }
+  }
+
+  // Ubicación: en la cabecera de la oferta, la línea "Lugar · hace 2 días · …".
+  function findLocation(company) {
+    const title = findJobTitleEl();
+    let top = title;
+    for (let i = 0; top && i < 8 && !findSaveButton(top); i++) top = top.parentElement;
+    if (!top) return '';
+    const desc = findDescriptionEl();
+    const line = Array.from(top.querySelectorAll('div, span, p'))
+      .filter((el) => !(desc && desc.contains(el))).map((el) => textOf(el))
+      .find((t) => t.indexOf(' · ') !== -1 && t.length < 300 && t.indexOf('\n') === -1);
+    if (!line) return '';
+    const parts = line.split(' · ').map((s) => s.trim()).filter(Boolean);
+    const first = parts[0] && norm(parts[0]) === norm(company) ? parts[1] : parts[0];
+    return first && !/\d+\s*(h|d|min|sem|hora|día|dia|week|day|hour)/i.test(first) ? first : '';
+  }
+
+  // Salario que LinkedIn muestra en la cabecera (casi siempre vacío en estas ofertas).
+  function findSalary() {
+    const title = findJobTitleEl();
+    let top = title;
+    for (let i = 0; top && i < 8 && !findSaveButton(top); i++) top = top.parentElement;
+    if (!top) return '';
+    const desc = findDescriptionEl();
+    const hit = Array.from(top.querySelectorAll('span, li, button, div'))
+      .filter((el) => !(desc && desc.contains(el))).map((el) => textOf(el))
+      .find((t) => t.length < 120 && /(€|eur\b|\$|£)\s?\d|\d\s?(k|mil)?\s?(€|eur\b)/i.test(t) && /\d/.test(t));
+    return hit || '';
+  }
+
+  async function captureJob() {
+    const id = currentJobId();
+    if (!id) return null;
+    const box = findDescriptionEl();
+    if (!box) return null;
+    try { await expandDescription(box); } catch (e) { /* se copia lo visible */ }
+    const description = textOf(findDescriptionEl() || box)
+      .replace(/\n?\s*(…|\.\.\.)?\s*(ver |mostrar )?(más|more|see more|show more)\s*$/i, '').slice(0, 30000);
+    if (description.length < 40) return null;
+    const parts = String(document.title || '').split('|').map((s) => s.trim());
+    const titleEl = findJobTitleEl();
+    const title = (titleEl && textOf(titleEl)) || parts[0] || '';
+    const company = parts.length >= 3 ? parts[1] : '';
+    return {
+      id,
+      title: title.slice(0, 300),
+      company: company.slice(0, 300),
+      location: findLocation(company).slice(0, 300),
+      salary: findSalary().slice(0, 200),
+      lang: (document.documentElement.lang || '').slice(0, 10),
+      description,
+    };
+  }
+
+  function gmPost(url, body) {
+    return new Promise((resolve, reject) => {
+      const xhr = typeof GM_xmlhttpRequest === 'function' ? GM_xmlhttpRequest
+        : (typeof GM === 'object' && GM && typeof GM.xmlHttpRequest === 'function' ? GM.xmlHttpRequest : null);
+      if (!xhr) { reject(new Error('GM_xmlhttpRequest no disponible')); return; }
+      xhr({
+        method: 'POST',
+        url,
+        data: body,
+        headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+        timeout: 20000,
+        onload: (r) => (r.status >= 200 && r.status < 400 && /"ok"\s*:\s*true/.test(r.responseText || '')
+          ? resolve() : reject(new Error('respuesta ' + r.status))),
+        onerror: () => reject(new Error('error de red')),
+        ontimeout: () => reject(new Error('tiempo agotado')),
+      });
+    });
+  }
+
+  function archiveQueue() {
+    const q = storeGet(ARCHIVE_QUEUE, []);
+    return Array.isArray(q) ? q : [];
+  }
+
+  async function sendArchive(job) {
+    const body = JSON.stringify({ ev: 'archive', v: SCRIPT_VERSION, job });
+    try {
+      await gmPost(ARCHIVE_URL, body);
+      return true;
+    } catch (e) {
+      console.warn('[DenunciaLinkedInES] archivo: ' + e.message + ' (se reintentará)');
+      const q = archiveQueue().filter((x) => x && x.job && x.job.id !== job.id);
+      // Una captura grande no se guarda en la cola de Tampermonkey (se envía solo el texto).
+      const queued = job.shot && job.shot.image && job.shot.image.length > SHOT_QUEUE_B64
+        ? Object.assign({}, job, { shot: { meta: job.shot.meta, err: 'demasiado grande para la cola' } }) : job;
+      q.push({ job: queued, tries: 1 });
+      storeSet(ARCHIVE_QUEUE, q.slice(-ARCHIVE_QUEUE_MAX));
+      return false;
+    }
+  }
+
+  let flushing = false;
+  async function flushArchiveQueue() {
+    if (flushing) return;
+    const q = archiveQueue();
+    if (!q.length) return;
+    flushing = true;
+    try {
+      const left = [];
+      for (const item of q) {
+        if (!item || !item.job) continue;
+        try {
+          await gmPost(ARCHIVE_URL, JSON.stringify({ ev: 'archive', v: SCRIPT_VERSION, job: item.job }));
+        } catch (e) {
+          if ((item.tries || 0) + 1 < ARCHIVE_MAX_TRIES) left.push({ job: item.job, tries: (item.tries || 0) + 1 });
+        }
+      }
+      storeSet(ARCHIVE_QUEUE, left);
+    } finally {
+      flushing = false;
+    }
+  }
+
+  // ------------------------- captura de pantalla ----------------------------
+  // Imagen del panel de la oferta (cabecera + descripción completa) hecha con
+  // html2canvas (copia en vendor/, adaptada a los Trusted Types de LinkedIn),
+  // con una franja al pie con los datos de la captura: enlace, fecha y hora
+  // (UTC y hora local), navegador, ventana, versión del script y SHA-256 del
+  // texto de la oferta. Antes de dibujarla se quitan, solo en la copia que se
+  // fotografía, las fotos, la barra de LinkedIn, los avisos personalizados
+  // (contactos, Premium, "tu perfil"…) y el nombre de quien denuncia. La
+  // imagen se guarda en privado (Google Drive del proyecto): en la web solo se
+  // publica su SHA-256, para poder demostrar luego que no se ha cambiado.
+  const SHOT_MAX_PIXELS = 12e6;          // límite de canvas seguro también en iPhone
+  const SHOT_MAX_B64 = 6 * 1024 * 1024;  // ~4,5 MB de JPEG
+  const SHOT_QUEUE_B64 = 2.5 * 1024 * 1024;
+  const RE_PERSONAL = /(\d+\s+(contactos?|conexiones|connections?)|contactos? (que )?trabaja|connections? work|antiguos alumnos|alumni|premium|tu perfil|your profile|coinciden con tu|match your|buen candidato|top applicant|good fit|comp[aá]rate|see how you compare)/i;
+  const DESC_MARK = 'data-salarios-desc';
+
+  async function sha256Hex(data) {
+    const buf = typeof data === 'string' ? new TextEncoder().encode(data) : data;
+    const d = await crypto.subtle.digest('SHA-256', buf);
+    return Array.from(new Uint8Array(d)).map((b) => b.toString(16).padStart(2, '0')).join('');
+  }
+
+  // Nombre de quien denuncia, tal como sale en la barra de LinkedIn (foto de "Yo").
+  function reporterNames() {
+    const out = new Set();
+    document.querySelectorAll('header img[alt], nav img[alt], img.global-nav__me-photo, [class*="global-nav__me"] img').forEach((img) => {
+      const a = String(img.getAttribute('alt') || '').trim();
+      if (a.length >= 3 && a.length <= 80 && !/linkedin|logo/i.test(a)) out.add(a);
+    });
+    return Array.from(out);
+  }
+
+  // Panel de la oferta: el antepasado común del título y de la descripción.
+  function findJobPane() {
+    const desc = findDescriptionEl();
+    const title = findJobTitleEl();
+    if (!desc) return null;
+    let pane = desc.parentElement;
+    while (pane && title && !pane.contains(title)) pane = pane.parentElement;
+    if (!pane || pane === document.body || pane === document.documentElement ||
+        pane.querySelector('#global-nav, header.global-nav')) {
+      pane = desc;
+    }
+    return pane;
+  }
+
+  function maskClone(doc, root, names) {
+    root.querySelectorAll('img, picture, video, iframe, svg image').forEach((n) => n.remove());
+    ['#' + BTN_ID, '#' + WRAP_ID, '#' + PANEL_ID, '#' + TOAST_ID, '#' + FAB_ID].forEach((s) => {
+      const n = root.querySelector(s);
+      if (n) n.remove();
+    });
+    // Avisos personalizados de LinkedIn: bloques pequeños que hablan de quien mira la oferta.
+    // La descripción de la oferta no se toca nunca.
+    Array.from(root.querySelectorAll('div, li, p, span, section, a, button')).forEach((n) => {
+      if (!n.isConnected || n.closest('[' + DESC_MARK + ']') || n.querySelector('[' + DESC_MARK + ']')) return;
+      const t = n.textContent || '';
+      if (t.length < 200 && n.childElementCount <= 8 && RE_PERSONAL.test(t)) n.remove();
+    });
+    if (!names.length) return;
+    const esc = names.map((n) => n.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'));
+    const re = new RegExp(esc.join('|'), 'gi');
+    const walker = doc.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+    const nodes = [];
+    while (walker.nextNode()) nodes.push(walker.currentNode);
+    nodes.forEach((t) => { if (re.test(t.data)) { re.lastIndex = 0; t.data = t.data.replace(re, '[denunciante]'); } re.lastIndex = 0; });
+  }
+
+  function wrapLines(ctx, text, width) {
+    const out = [];
+    String(text).split('\n').forEach((para) => {
+      let line = '';
+      para.split(/(\s+)/).forEach((w) => {
+        const tryLine = line + w;
+        if (ctx.measureText(tryLine).width > width && line) { out.push(line.trimEnd()); line = w.trimStart(); }
+        else line = tryLine;
+      });
+      // Palabras más largas que la línea (URL, user agent): se cortan.
+      while (ctx.measureText(line).width > width && line.length > 10) {
+        let n = line.length;
+        while (n > 10 && ctx.measureText(line.slice(0, n)).width > width) n--;
+        out.push(line.slice(0, n));
+        line = line.slice(n);
+      }
+      out.push(line);
+    });
+    return out;
+  }
+
+  async function captureScreenshot(job) {
+    if (typeof html2canvas !== 'function') return { err: 'html2canvas no cargado' };
+    const pane = findJobPane();
+    if (!pane) return { err: 'panel de la oferta no encontrado' };
+    const names = reporterNames();
+    const descEl = findDescriptionEl();
+    if (descEl) descEl.setAttribute(DESC_MARK, '1');
+    const w = Math.max(320, pane.scrollWidth || pane.offsetWidth || 0);
+    const hgt = Math.max(200, pane.scrollHeight || pane.offsetHeight || 0);
+    let scale = Math.min(window.devicePixelRatio || 1, 2);
+    while (scale > 0.5 && w * hgt * scale * scale > SHOT_MAX_PIXELS) scale -= 0.25;
+    const shot = await html2canvas(pane, {
+      scale,
+      backgroundColor: '#ffffff',
+      logging: false,
+      useCORS: false,
+      allowTaint: false,
+      imageTimeout: 2000,
+      windowWidth: document.documentElement.clientWidth,
+      ignoreElements: (el) => /^(IMG|PICTURE|VIDEO|IFRAME)$/.test(el.tagName) || el.id === BTN_ID || el.id === PANEL_ID || el.id === TOAST_ID || el.id === FAB_ID,
+      onclone: (doc, el) => maskClone(doc, el, names),
+    }).finally(() => { if (descEl) descEl.removeAttribute(DESC_MARK); });
+
+    const now = new Date();
+    const tz = (Intl.DateTimeFormat().resolvedOptions().timeZone) || '';
+    const textSha = await sha256Hex(job.description || '');
+    const meta = {
+      captured_client: now.toISOString(),
+      tz,
+      utc_offset_min: -now.getTimezoneOffset(),
+      page_url: location.origin + location.pathname + (currentJobId() && !/\/jobs\/view\//.test(location.pathname) ? '?currentJobId=' + currentJobId() : ''),
+      user_agent: navigator.userAgent.slice(0, 300),
+      viewport: window.innerWidth + 'x' + window.innerHeight + '@' + (window.devicePixelRatio || 1),
+      script: SCRIPT_VERSION,
+      text_sha256: textSha,
+    };
+    const lines = [
+      'Salario Claro · captura de la oferta en el momento de denunciarla',
+      'Oferta: https://www.linkedin.com/jobs/view/' + job.id + '/   (página: ' + meta.page_url + ')',
+      'Fecha: ' + now.toISOString() + ' (UTC) · ' + now.toLocaleString('es-ES', { timeZoneName: 'short' }) + (tz ? ' · ' + tz : ''),
+      'Navegador: ' + meta.user_agent,
+      'Ventana: ' + meta.viewport + ' · Script: ' + (SCRIPT_VERSION || '?') + ' · Nombre de quien denuncia y fotos ocultos',
+      'SHA-256 del texto de la oferta: ' + textSha,
+    ];
+    const pad = Math.round(12 * scale);
+    const font = Math.round(12 * scale);
+    const lh = Math.round(16 * scale);
+    const m = document.createElement('canvas').getContext('2d');
+    m.font = font + 'px monospace';
+    const wrapped = [].concat(...lines.map((l) => wrapLines(m, l, shot.width - 2 * pad)));
+    const footH = pad * 2 + wrapped.length * lh;
+    const out = document.createElement('canvas');
+    out.width = shot.width;
+    out.height = shot.height + footH;
+    const ctx = out.getContext('2d');
+    ctx.fillStyle = '#ffffff';
+    ctx.fillRect(0, 0, out.width, out.height);
+    ctx.drawImage(shot, 0, 0);
+    ctx.fillStyle = '#f2f2f2';
+    ctx.fillRect(0, shot.height, out.width, footH);
+    ctx.fillStyle = '#c00000';
+    ctx.fillRect(0, shot.height, out.width, Math.max(2, Math.round(2 * scale)));
+    ctx.fillStyle = '#111111';
+    ctx.font = font + 'px monospace';
+    ctx.textBaseline = 'top';
+    wrapped.forEach((l, i) => ctx.fillText(l, pad, shot.height + pad + i * lh));
+
+    let q = 0.85;
+    let url = out.toDataURL('image/jpeg', q);
+    while (url.length > SHOT_MAX_B64 && q > 0.4) { q -= 0.15; url = out.toDataURL('image/jpeg', q); }
+    if (url.length > SHOT_MAX_B64) return { err: 'captura demasiado grande' };
+    const b64 = url.slice(url.indexOf(',') + 1);
+    const bin = atob(b64);
+    const bytes = new Uint8Array(bin.length);
+    for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+    meta.image_sha256 = await sha256Hex(bytes);
+    meta.width = out.width;
+    meta.height = out.height;
+    meta.bytes = bytes.length;
+    return { image: b64, meta };
+  }
+
   // ------------------------------ flusso completo ---------------------------
   async function runReport() {
     if (running) return;
@@ -906,16 +1260,41 @@
         setStatus(wait, 'err');
         return;
       }
+      // Copia de la oferta antes de abrir el diálogo (el diálogo tapa la página).
+      let snapshot = null;
+      let shotErr = '';
+      try {
+        setStatus('Guardo una copia de la oferta para el archivo…');
+        snapshot = await captureJob();
+      } catch (e) {
+        console.warn('[DenunciaLinkedInES] copia de la oferta:', e);
+      }
+      if (snapshot) {
+        try {
+          setStatus('Hago la captura de pantalla de la oferta (como prueba)…');
+          const s = await captureScreenshot(snapshot);
+          if (s.image) snapshot.shot = s; else shotErr = s.err || 'error';
+        } catch (e) {
+          shotErr = (e && e.message) || String(e);
+          console.warn('[DenunciaLinkedInES] captura de pantalla:', e);
+        }
+      }
       for (let attempt = 1; attempt <= MAX_ATTEMPTS; attempt++) {
         try {
           const warnings = [];
           await attemptReport(getCfg(), warnings, attempt);
           recordReport();
           const extra = warnings.length ? '\n' + warnings.join('\n') : '';
-          setStatus(
-            'Hecho: formulario rellenado. Revisa los campos y pulsa tú "Enviar" — el script se detiene aquí.' + extra,
-            'ok'
-          );
+          const done = 'Hecho: formulario rellenado. Revisa los campos y pulsa tú "Enviar" — el script se detiene aquí.' + extra;
+          setStatus(done, 'ok');
+          if (!snapshot) {
+            setStatus(done + '\nNo he podido copiar la oferta para el archivo (se copiará desde LinkedIn más tarde).', 'ok');
+          } else {
+            const shotNote = snapshot.shot ? ' (con captura de pantalla)' : ' (sin captura de pantalla: ' + shotErr + ')';
+            sendArchive(snapshot).then((sent) => setStatus(done + (sent
+              ? '\nCopia de la oferta guardada' + shotNote + ': se publicará en el archivo cuando LinkedIn confirme la denuncia.'
+              : '\nLa copia de la oferta no se ha podido enviar; se reintentará sola.'), 'ok'));
+          }
           return;
         } catch (err) {
           lastErr = err;
@@ -1117,6 +1496,7 @@
   function init() {
     ensureStyle();
     syncUi();
+    setTimeout(() => { flushArchiveQueue().catch(() => {}); }, 5000);
     if (typeof GM_registerMenuCommand === 'function') {
       GM_registerMenuCommand('Configurar denuncia en LinkedIn…', () => togglePanel());
     }
