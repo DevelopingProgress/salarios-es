@@ -112,3 +112,17 @@ allow Google Drive (if `appsscript.json` lists `oauthScopes`, add
 `https://www.googleapis.com/auth/drive` first). Then **Deploy → Manage deployments → Edit → New
 version**. Without the Drive permission the text copy still works; the screenshot is skipped and
 the reason is stored in the sheet as `shot_err`.
+
+### Sin personas en las capturas publicadas
+
+Only captures made with userscript **2.8.3 or later** are published (`SHOT_PUBLIC_MIN` in
+`Code.gs`, read from the Drive file's metadata). From that version the capture removes, outside the
+ad description, the "People you can reach out to" / "Meet the hiring team" blocks, the reporter's
+network, any block with a profile link (`/in/…`) or a connection degree (`· 2nd`), and every icon or
+photo. Older captures stay in the private Drive folder: the 90 that had been published were removed
+from the site (`screenshot.withdrawn: true` in their JSON, SHA-256 kept). They are still in the git
+history of this repository.
+
+### Capturas antiguas editadas
+
+Las 90 capturas hechas antes de la versión 2.8.3 se publicaron de nuevo el 2026-12-28. En 33 se taparon a mano (con OCR y revisión) los bloques con personas, o en una de ellas los datos técnicos del navegador, y se publican como `data/archivo/<id>-editada.jpg`; su JSON lleva `screenshot.edited` con el SHA-256 de la versión editada, mientras que `screenshot.sha256` sigue siendo el del original, que se queda en privado en Drive. Las otras 57 no mostraban a nadie y se publican tal cual.

@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         LinkedIn – Denunciar oferta sin salario (España)
 // @namespace    linkedin-denunciar-oferta-es
-// @version      2.8.2-es.1
+// @version      2.8.3-es.1
 // @description  Botón en la fila "Solicitar / Guardar" de la oferta: abre "Denunciar empleo", elige "Contenido ilegal" y rellena el formulario para España. Se detiene ANTES de enviar.
 // @author       raizer88 (original); adaptación para España
 // @match        *://*.linkedin.com/*
@@ -69,6 +69,10 @@
  * vivo. Se un passaggio si ferma, guarda il messaggio nel pannello/toast.
  *
  * Cronologia:
+ *  v2.8.3-es — captura sin personas: quita los bloques «Personas con las que
+ *           puedes contactar», «Conoce al equipo de contratación», los
+ *           contactos de tu red y cualquier enlace a un perfil, y todos los
+ *           iconos y fotos de la cabecera.
  *  v2.8.1-es — se ve que el script trabaja: botón gris con "Denunciando…" y
  *           círculo girando hasta que termina (también si LinkedIn redibuja la
  *           fila) y aviso fijo con el paso actual, pintado antes de la captura.
@@ -1207,6 +1211,45 @@
     return a ? textOf(a).split('\n')[0] : '';
   }
 
+  // Personas: ni nombres ni fotos de reclutadores, de quien publicó la oferta o de
+  // contactos de quien denuncia. Se quitan, fuera de la descripción:
+  //  - los bloques «Personas con las que puedes contactar» / «Conoce al equipo
+  //    de contratación» / «… y otros en tu red», desde su título;
+  //  - cualquier bloque con un enlace a un perfil (/in/…) o con el grado de
+  //    contacto («· 2nd», «· 3.er»…).
+  const RE_PEOPLE_HEAD = /^(people you can reach out to|meet the hiring team|hiring team|job poster|personas? (a las que|con las que|con quien(es)?) puedes (contactar|dirigirte)|conoce al equipo( de contrataci[oó]n)?|equipo de contrataci[oó]n|anunciante( del empleo)?|persona que (ha )?publica(do)? (el|este) empleo|conosci il team|persone che puoi contattare)$/i;
+  const RE_NETWORK = /(and others? in your network|y otr[ao]s? (personas? )?(en|de) tu red|e altr[ie] nella tua rete|[•·]\s*(1st|2nd|3rd\+?|[123]\.?º|[123]\.?er|[123]°)(?!\w)|school alum|antiguo alumno|antigua alumna|company alum)/i;
+  function removePeople(root, descClone) {
+    // Un bloque que contiene el enlace a la oferta o sus botones es la cabecera: no se sube más.
+    const RE_ACTION = /^(solicitar|solicitud sencilla|apply|easy apply|guardar|save|candidati|candidatura semplice|salva)\b/i;
+    const job = (el) => el.querySelector('a[href*="/jobs/view/"]') ||
+      Array.from(el.querySelectorAll('button, a')).some((b) => RE_ACTION.test((b.textContent || '').trim()));
+    const climb = (n, maxLen) => {
+      let top = n;
+      for (let p = n.parentElement; p && p !== root; p = p.parentElement) {
+        if (descClone && p.contains(descClone)) break;
+        if (job(p) || (p.textContent || '').length > maxLen) break;
+        top = p;
+      }
+      return top;
+    };
+    const outside = (n) => !(descClone && (descClone === n || descClone.contains(n) || n.contains(descClone)));
+    Array.from(root.querySelectorAll('h1, h2, h3, h4, p, span, div, strong')).forEach((n) => {
+      if (!n.isConnected || !outside(n) || n.childElementCount > 3) return;
+      const t = (n.textContent || '').replace(/\s+/g, ' ').trim();
+      if (t.length < 80 && RE_PEOPLE_HEAD.test(t)) climb(n, 1500).remove();
+    });
+    Array.from(root.querySelectorAll('a[href*="/in/"], a[href*="/talent/profile/"]')).forEach((a) => {
+      if (a.isConnected && outside(a)) climb(a, 500).remove();
+    });
+    Array.from(root.querySelectorAll('span, div, p, li')).forEach((n) => {
+      if (!n.isConnected || !outside(n) || n.childElementCount > 4) return;
+      if (n.closest('a[href*="/jobs/view/"]') || job(n)) return; // nunca el título de la oferta
+      const t = n.textContent || '';
+      if (t.length < 160 && RE_NETWORK.test(t)) climb(n, 500).remove();
+    });
+  }
+
   function maskClone(doc, root, names) {
     // En la copia: sin cajas con scroll ni alturas fijas, para que salga todo el texto.
     [root].concat(Array.from(root.querySelectorAll('*'))).forEach((n) => {
@@ -1245,7 +1288,10 @@
       const t = n.textContent || '';
       if (t.length < 600 && RE_UPSELL.test(t)) n.remove();
     });
-    root.querySelectorAll('img, picture, video, iframe, svg image').forEach((n) => n.remove());
+    removePeople(root, descClone);
+    root.querySelectorAll('img, picture, video, iframe, svg, canvas, [role="img"]').forEach((n) => {
+      if (!(descClone && descClone.contains(n))) n.remove();
+    });
     ['#' + BTN_ID, '#' + WRAP_ID, '#' + PANEL_ID, '#' + TOAST_ID, '#' + FAB_ID, '#' + NEWS_ID].forEach((s) => {
       const n = root.querySelector(s);
       if (n) n.remove();

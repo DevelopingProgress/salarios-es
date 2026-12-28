@@ -20,6 +20,16 @@
   "captured_client": "2026-12-27T02:04:03.849Z",
   "text_sha256": "2eeb5224e352159494c10eaf78e82eb3b4bdd79b40ec73806622321750d1dee9",
   "case": "261226-014754",
-  "file": "4490745889.jpg"
+  "file": "4490745889-editada.jpg",
+  "edited": {
+   "sha256": "4cddc396b60e6416fcd69a2687cf3b4e9ee82dd68c69a08cbf7e3542e426db49",
+   "bytes": 965470,
+   "width": 804,
+   "height": 10177,
+   "date": "2026-12-28",
+   "hidden": [
+    "datos de personas (reclutadores, contactos)"
+   ]
+  }
  }
 }

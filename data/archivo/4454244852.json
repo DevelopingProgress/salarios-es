@@ -20,6 +20,16 @@
   "captured_client": "2026-12-27T01:14:29.101Z",
   "text_sha256": "4b55802341bde2306c077e06099dd34786d016d94a92e6c7f90076ac6168203d",
   "case": "261226-014405",
-  "file": "4454244852.jpg"
+  "file": "4454244852-editada.jpg",
+  "edited": {
+   "sha256": "fffa596d78f1bc2b71cf32af263d102b5bf3e45cdce9c43ccb03766879ac18ed",
+   "bytes": 1755329,
+   "width": 804,
+   "height": 11260,
+   "date": "2026-12-28",
+   "hidden": [
+    "datos técnicos de quien denunció"
+   ]
+  }
  }
 }
