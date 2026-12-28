@@ -1,10 +1,12 @@
 # Abre un issue de votación por cada oferta de data/denunciadas.json que aún no lo tenga.
 # Los votos son reacciones 👍 / 👎 en el issue (hace falta cuenta de GitHub);
 # index.html lee los recuentos directamente de la API de GitHub.
+# Después, scripts/votar.mjs vota las ofertas sin votos cuya copia en data/archivo no deja dudas
+# y etiqueta el resto con «revisar» para que las vote una persona.
 name: Issues de votación
 on:
   push:
-    paths: ['data/denunciadas.json']
+    paths: ['data/denunciadas.json', 'data/archivo/*.json', 'scripts/votar*.mjs', '.github/workflows/votos.yml']
   schedule:
     - cron: '17 * * * *'
   workflow_dispatch:
@@ -16,6 +18,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   issues:
+    if: github.event_name != 'push' || github.ref_name == github.event.repository.default_branch
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -59,7 +62,7 @@ jobs:
                   '',
                   '**Vota con una reacción en este mensaje** (no hace falta comentar):',
                   '- 👍 la oferta de verdad **no** indica el salario',
-                  '- 👎 la oferta **sí** indica el salario: la denuncia es un error',
+                  '- 👎 la oferta **sí** indica el salario o no es para España: la denuncia es un error',
                   '',
                   'Si votas 👎, un comentario que diga dónde aparece el salario ayuda a revisarla.',
                 ].join('\n'),
@@ -67,3 +70,11 @@ jobs:
               created++;
             }
             core.info(created + ' issues nuevos, ' + have.size + ' ya existían.');
+      - name: Probar las reglas de voto
+        run: node --test scripts/votar.test.mjs
+      - name: Votar las ofertas claras
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const { votar } = await import(`${process.env.GITHUB_WORKSPACE}/scripts/votar.mjs`);
+            await votar({ github, context, core });
