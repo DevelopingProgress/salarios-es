@@ -22,7 +22,7 @@
 
   if (en) {
     // La página no se ve hasta que está traducida, para que no aparezca un momento en español.
-    document.write('<style id="i18n-wait">body { visibility: hidden; }</style><script src="i18n-en.js"><\/script><script src="sectores-en.js"><\/script>');
+    document.write('<style id="i18n-wait">body { visibility: hidden; }</style><script src="i18n-en.js"><\/script>');
   }
 
   const norm = (s) => s.replace(/\s+/g, ' ').replace(/=""/g, '').trim();
