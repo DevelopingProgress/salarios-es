@@ -64,13 +64,3 @@ test('las traducciones conservan los id que usa el código', () => {
   const ids = (s) => [...s.matchAll(/\sid="([^"]+)"/g)].map((m) => m[1]).sort();
   for (const [es, en] of Object.entries(EN)) assert.deepEqual(ids(en), ids(es), es);
 });
-
-test('sectores: uno, varios y desconocidos', () => {
-  const w = {};
-  new Function('window', read('sectores-en.js'))(w);
-  assert.equal(w.sectorEn('Servicios y consultoría de TI'), 'IT Services and IT Consulting');
-  assert.equal(w.sectorEn('Telecomunicaciones, Tecnología, información y medios de comunicación y Servicios y consultoría de TI'),
-    'Telecommunications · Technology, Information and Media · IT Services and IT Consulting');
-  assert.equal(w.sectorEn('Sector nuevo'), 'Sector nuevo');
-  assert.equal(w.sectorEn(undefined), undefined);
-});

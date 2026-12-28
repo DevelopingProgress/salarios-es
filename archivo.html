@@ -6,6 +6,7 @@
 <title>Copia archivada de la oferta · Salario Claro</title>
 <meta name="robots" content="noindex">
 <script src="i18n.js"></script>
+<script src="sectores.js"></script>
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#0a66c2">
 <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
@@ -104,9 +105,9 @@
   const el = (tag, text, cls) => { const e = document.createElement(tag); if (text != null) e.textContent = text; if (cls) e.className = cls; return e; };
   const fmt = new Intl.DateTimeFormat(LOCALE, { dateStyle: 'long', timeStyle: 'short' });
   const fdt = (iso) => { const d = new Date(iso); return isNaN(d) ? '' : fmt.format(d); };
-  // Datos de LinkedIn que se repiten en casi todas las ofertas; los sectores están en sectores-en.js y la descripción queda como en LinkedIn.
+  // Datos de LinkedIn que se repiten en casi todas las ofertas; los sectores están en sectores.js y la descripción queda como en LinkedIn.
   const TERMS = {
-    'Nivel de antigüedad': 'Seniority level', 'Tipo de empleo': 'Employment type', 'Sectores': 'Industries',
+    'Nivel de antigüedad': 'Seniority level', 'Tipo de empleo': 'Employment type',
     'Jornada completa': 'Full-time', 'Media jornada': 'Part-time', 'Contrato por obra': 'Contract', 'Temporal': 'Temporary',
     'Prácticas': 'Internship', 'Voluntario': 'Volunteer', 'Otro': 'Other', 'No corresponde': 'Not applicable',
     'Sin experiencia': 'Entry level', 'Algo de responsabilidad': 'Associate', 'Intermedio': 'Mid-senior level',
@@ -136,7 +137,12 @@
         const add = (k, v) => { if (v == null || v === '') return; const dd = el('dd'); if (v instanceof Node) dd.append(v); else dd.textContent = v; dl.append(el('dt', k), dd); };
         add(t('Ubicación', 'Location'), a.location);
         add(t('Salario en LinkedIn', 'Pay on LinkedIn'), a.salary || t('No se mostraba', 'Not shown'));
-        (a.criteria || []).forEach((c) => add(term(c.k), c.k === 'Sectores' && window.sectorEn ? sectorEn(c.v) : term(c.v)));
+        (a.criteria || []).forEach((c) => {
+          if (c.k !== 'Sectores') { add(term(c.k), term(c.v)); return; }
+          // El sector general de la lista y, como prueba, el que indicaba LinkedIn.
+          add('Sector', sectorGroups(c.v, t(false, true)).join(' · '));
+          add(t('Sectores en LinkedIn', 'Industries on LinkedIn'), t(c.v, sectorEn(c.v)));
+        });
         add(t('Copia guardada', 'Copy saved'), fdt(a.captured));
         if (a.case) {
           const c = el('a', a.case);

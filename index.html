@@ -8,6 +8,7 @@
 <link rel="manifest" href="manifest.webmanifest">
 <script src="stats-config.js"></script>
 <script src="i18n.js"></script>
+<script src="sectores.js"></script>
 <script>
   // Se registra lo antes posible para no perder el aviso de instalación de Chrome/Edge,
   // que puede llegar antes de que cargue el resto de la página.
@@ -762,10 +763,12 @@
     return String(loc || '').split(',')[0].replace(/\(.*?\)/g, '').trim();
   }
   const val = (j, key) => (key === 'location' ? place(j.location) : String(j[key] || '').trim());
+  // Valores para filtrar y contar: una oferta puede estar en varios sectores.
+  const vals = (j, key) => (key === 'sector' ? j.sectors : [val(j, key)].filter(Boolean));
 
   function counts(list, key) {
     const m = new Map();
-    list.forEach((j) => { const v = val(j, key); if (v) m.set(v, (m.get(v) || 0) + 1); });
+    list.forEach((j) => vals(j, key).forEach((v) => m.set(v, (m.get(v) || 0) + 1)));
     return Array.from(m.entries()).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], 'es'));
   }
 
@@ -821,7 +824,7 @@
         o.value = v;
         opts.push(o);
       });
-      if (jobs.some((j) => !val(j, f.key))) {
+      if (jobs.some((j) => !vals(j, f.key).length)) {
         const o = el('option', t('Sin datos', 'No data'));
         o.value = NONE;
         opts.push(o);
@@ -854,8 +857,8 @@
       if ($('f-state').value && !jobStates(j).has($('f-state').value)) return false;
       return FILTERS.every((f) => {
         if (f.key === except || !f.sel.value) return true;
-        const v = val(j, f.key);
-        return f.sel.value === NONE ? !v : v === f.sel.value;
+        const v = vals(j, f.key);
+        return f.sel.value === NONE ? !v.length : v.includes(f.sel.value);
       });
     });
   }
@@ -1003,7 +1006,7 @@
       tr.append(
         td,
         el('td', j.location || '—', 'loc' + (j.location ? '' : ' muted')),
-        el('td', j.sector || '—', 'sec' + (j.sector ? '' : ' muted')),
+        sectorCell(j),
         el('td', isNaN(d) ? '' : fmt.format(d), 'date'),
         casesCell(j),
         voteCell(j)
@@ -1047,6 +1050,12 @@
   }
   const fmtDT = new Intl.DateTimeFormat(LOCALE, { dateStyle: 'medium', timeStyle: 'short' });
   const fdt = (iso) => { const d = new Date(iso); return isNaN(d) ? '' : fmtDT.format(d); };
+
+  function sectorCell(j) {
+    const td = el('td', j.sectors.join(' · ') || '—', 'sec' + (j.sectors.length ? '' : ' muted'));
+    if (j.sector) td.title = t('En LinkedIn: ', 'On LinkedIn: ') + t(j.sector, sectorEn(j.sector));
+    return td;
+  }
 
   function casesCell(j) {
     const td = el('td', null, 'num');
@@ -1216,7 +1225,8 @@
       .then(([data]) => {
         setLoading(false);
         jobs = (data.jobs || []).filter((j) => /^\d{6,20}$/.test(String(j.id)));
-        if (window.sectorEn) jobs.forEach((j) => { j.sector = sectorEn(j.sector); });
+        // Sectores generales (sectores.js); el original de LinkedIn queda en j.sector.
+        jobs.forEach((j) => { j.sectors = sectorGroups(j.sector, t(false, true)); });
         fillSelects();
         render();
         const u = new Date(data.updated);
