@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Copia archivada de la oferta · Salario Claro</title>
 <meta name="robots" content="noindex">
+<script src="i18n.js"></script>
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#0a66c2">
 <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
@@ -31,7 +32,11 @@
     font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
   main { max-width: 1040px; margin: 0 auto; padding: 32px 28px 80px; }
   a { color: var(--accent); }
-  .back { display: inline-block; margin-bottom: 20px; font-weight: 600; text-decoration: none; }
+  .lang-btn { font: inherit; font-size: 14px; font-weight: 600; color: var(--accent); background: none; border: 1px solid var(--border);
+    border-radius: 999px; padding: 6px 12px; cursor: pointer; white-space: nowrap; }
+  .lang-btn:hover, .lang-btn:focus-visible { background: var(--accent-soft); border-color: var(--accent); }
+  .topbar { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 20px; }
+  .back { display: inline-block; font-weight: 600; text-decoration: none; }
   h1 { font-size: 1.8rem; line-height: 1.2; margin: 0 0 8px; }
   .job { color: var(--muted); margin: 0 0 20px; overflow-wrap: anywhere; }
   .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 16px 20px; }
@@ -70,7 +75,10 @@
 </head>
 <body>
 <main>
-  <a class="back" id="back" href="index.html#denunciadas">← Ofertas denunciadas</a>
+  <div class="topbar">
+    <a class="back" id="back" href="index.html#denunciadas">← Ofertas denunciadas</a>
+    <button type="button" class="lang-btn" lang="en" hidden>English</button>
+  </div>
   <h1 id="title">Copia archivada de la oferta</h1>
   <p class="job" id="job"></p>
   <div class="card" id="facts" hidden><dl id="dl"></dl><p class="src" id="src"></p></div>
@@ -85,25 +93,39 @@
   <p class="muted" id="status" aria-live="polite">Cargando…</p>
   <p class="note">Copia del texto de la oferta guardada al denunciarla, para que siga disponible aunque la empresa o LinkedIn la borren. No incluye nada de quien la denunció. El enlace a LinkedIn puede dejar de funcionar; esta copia no. Si hay captura de pantalla, se puede descargar el archivo; su huella SHA-256 permite comprobar que es exactamente la imagen que se guardó ese día. Algunas capturas antiguas se publican editadas, con las personas tapadas; su original se conserva en privado. En la captura no aparece ninguna persona: se quitan quien denunció, los reclutadores, quien publicó la oferta, los contactos y todas las fotos.</p>
 </main>
+<script>if (window.translatePage) translatePage();</script>
 <script>
   if (new URLSearchParams(location.search).get('from') === 'linkedin') document.getElementById('back').href = 'linkedin.html';
 </script>
 <script>
+  const t = window.t || ((es) => es);
+  const LOCALE = window.LOCALE || 'es-ES';
   const $ = (id) => document.getElementById(id);
   const el = (tag, text, cls) => { const e = document.createElement(tag); if (text != null) e.textContent = text; if (cls) e.className = cls; return e; };
-  const fmt = new Intl.DateTimeFormat('es-ES', { dateStyle: 'long', timeStyle: 'short' });
+  const fmt = new Intl.DateTimeFormat(LOCALE, { dateStyle: 'long', timeStyle: 'short' });
   const fdt = (iso) => { const d = new Date(iso); return isNaN(d) ? '' : fmt.format(d); };
+  // Datos de LinkedIn que se repiten en casi todas las ofertas; el resto (sector, descripción) queda como en LinkedIn.
+  const TERMS = {
+    'Nivel de antigüedad': 'Seniority level', 'Tipo de empleo': 'Employment type', 'Sectores': 'Industries',
+    'Jornada completa': 'Full-time', 'Media jornada': 'Part-time', 'Contrato por obra': 'Contract', 'Temporal': 'Temporary',
+    'Prácticas': 'Internship', 'Voluntario': 'Volunteer', 'Otro': 'Other', 'No corresponde': 'Not applicable',
+    'Sin experiencia': 'Entry level', 'Algo de responsabilidad': 'Associate', 'Intermedio': 'Mid-senior level',
+    'Director': 'Director', 'Ejecutivo': 'Executive',
+    'datos de personas (reclutadores, contactos)': 'personal data (recruiters, contacts)',
+    'datos técnicos de quien denunció': 'technical data of the reporter',
+  };
+  const term = (s) => t(s, TERMS[s] || s);
   const from = new URLSearchParams(location.search).get('from') === 'linkedin' ? '&from=linkedin' : '';
 
   const id = new URLSearchParams(location.search).get('id') || '';
   if (!/^\d{6,20}$/.test(id)) {
-    $('status').textContent = 'Falta el número de la oferta o no es válido.';
+    $('status').textContent = t('Falta el número de la oferta o no es válido.', 'The job ad number is missing or not valid.');
   } else {
     fetch('data/archivo/' + id + '.json', { cache: 'no-cache' })
       .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
       .then((a) => {
-        const title = a.title || 'Oferta ' + id;
-        document.title = title + ' · Copia archivada · Salario Claro';
+        const title = a.title || t('Oferta ', 'Job ad ') + id;
+        document.title = title + t(' · Copia archivada · Salario Claro', ' · Archived copy · Salario Claro');
         $('title').textContent = title;
         const link = el('a', 'linkedin.com/jobs/view/' + id);
         link.href = 'https://www.linkedin.com/jobs/view/' + id + '/';
@@ -112,14 +134,14 @@
         $('job').append(a.company ? a.company + ' · ' : '', 'Original: ', link);
         const dl = $('dl');
         const add = (k, v) => { if (v == null || v === '') return; const dd = el('dd'); if (v instanceof Node) dd.append(v); else dd.textContent = v; dl.append(el('dt', k), dd); };
-        add('Ubicación', a.location);
-        add('Salario en LinkedIn', a.salary || 'No se mostraba');
-        (a.criteria || []).forEach((c) => add(c.k, c.v));
-        add('Copia guardada', fdt(a.captured));
+        add(t('Ubicación', 'Location'), a.location);
+        add(t('Salario en LinkedIn', 'Pay on LinkedIn'), a.salary || t('No se mostraba', 'Not shown'));
+        (a.criteria || []).forEach((c) => add(term(c.k), term(c.v)));
+        add(t('Copia guardada', 'Copy saved'), fdt(a.captured));
         if (a.case) {
           const c = el('a', a.case);
           c.href = 'caso.html?id=' + encodeURIComponent(a.case) + from;
-          add('Denuncia', c);
+          add(t('Denuncia', 'Report'), c);
         }
         if (a.screenshot && a.screenshot.sha256) {
           const sc = a.screenshot;
@@ -130,13 +152,13 @@
           if (sc.file && /^\d{6,20}(-editada)?\.jpg$/.test(sc.file)) {
             const url = 'data/archivo/' + sc.file;
             const esize = ed ? ' (' + ed.width + ' × ' + ed.height + ' px, ' + Math.round(ed.bytes / 1024) + ' KB)' : size;
-            const dl = el('a', (ed ? 'Descargar la versión editada' : 'Descargar el original') + esize);
+            const dl = el('a', (ed ? t('Descargar la versión editada', 'Download the edited version') : t('Descargar el original', 'Download the original')) + esize);
             dl.href = url;
             dl.download = 'captura-oferta-' + id + (a.case ? '-caso-' + a.case : '') + (ed ? '-editada' : '') + '.jpg';
-            add('Captura de pantalla', dl);
+            add(t('Captura de pantalla', 'Screenshot'), dl);
             const img = el('img');
             img.src = url;
-            img.alt = 'Captura de la oferta ' + title + ' al denunciarla';
+            img.alt = t('Captura de la oferta ' + title + ' al denunciarla', 'Screenshot of the ad ' + title + ' when it was reported');
             img.loading = 'lazy';
             const link = el('a');
             link.href = url;
@@ -145,23 +167,25 @@
             link.append(img);
             $('shot').replaceChildren(link);
             if (ed) {
-              const hid = (ed.hidden || []).join(' y ') || 'datos personales';
-              $('shot-src').textContent = 'Versión editada el ' + ed.date + ': se han tapado ' + hid + '. El original, sin editar, se conserva en privado y se entrega a un juzgado o a la Inspección de Trabajo si lo piden. El SHA-256 de la versión editada tiene que coincidir con el de arriba; el del original permite comprobar después que es la imagen guardada ese día.';
+              const hid = (ed.hidden || []).map(term).join(t(' y ', ' and ')) || t('datos personales', 'personal data');
+              $('shot-src').textContent = t(
+                'Versión editada el ' + ed.date + ': se han tapado ' + hid + '. El original, sin editar, se conserva en privado y se entrega a un juzgado o a la Inspección de Trabajo si lo piden. El SHA-256 de la versión editada tiene que coincidir con el de arriba; el del original permite comprobar después que es la imagen guardada ese día.',
+                'Version edited on ' + ed.date + ': ' + hid + ' covered. The unedited original is kept private and is handed over to a court or the Labour Inspectorate on request. The SHA-256 of the edited version has to match the one above; that of the original makes it possible to check later that it is the image saved that day.');
             }
             $('shot-h').hidden = $('shot-card').hidden = false;
           } else {
-            add('Captura de pantalla', 'Recibida el ' + fdt(sc.received) + size + '. Se conserva en privado: se hizo con una versión del script que no ocultaba a las personas (reclutadores, contactos), así que la imagen no se publica. Se entrega a un juzgado o a la Inspección de Trabajo si la piden.');
+            add(t('Captura de pantalla', 'Screenshot'), t('Recibida el ', 'Received on ') + fdt(sc.received) + size + t('. Se conserva en privado: se hizo con una versión del script que no ocultaba a las personas (reclutadores, contactos), así que la imagen no se publica. Se entrega a un juzgado o a la Inspección de Trabajo si la piden.', '. Kept private: it was taken with a version of the script that did not hide people (recruiters, contacts), so the image is not published. It is handed over to a court or the Labour Inspectorate on request.'));
           }
           if (ed) {
             const ecode = el('code', ed.sha256);
             ecode.style.overflowWrap = 'anywhere';
-            add('SHA-256 de la versión editada', ecode);
-            add('SHA-256 del original (privado)', code);
-          } else add('SHA-256 de la captura', code);
+            add(t('SHA-256 de la versión editada', 'SHA-256 of the edited version'), ecode);
+            add(t('SHA-256 del original (privado)', 'SHA-256 of the original (private)'), code);
+          } else add(t('SHA-256 de la captura', 'SHA-256 of the screenshot'), code);
         }
         $('src').textContent = a.source === 'denunciante'
-          ? 'Copiada del navegador de quien denunció, en el momento de rellenar la denuncia.'
-          : 'Copiada de la página pública de la oferta en LinkedIn, la primera vez que se comprobó tras la denuncia.';
+          ? t('Copiada del navegador de quien denunció, en el momento de rellenar la denuncia.', 'Copied from the reporter’s browser while the report was being filled in.')
+          : t('Copiada de la página pública de la oferta en LinkedIn, la primera vez que se comprobó tras la denuncia.', 'Copied from the ad’s public page on LinkedIn, the first time it was checked after the report.');
         $('facts').hidden = false;
         $('desc').textContent = a.description || '';
         $('desc-h').hidden = $('desc-card').hidden = !a.description;
@@ -174,14 +198,14 @@
           const p = ((list.jobs || []).find((j) => j.id === id) || {}).pay_added;
           if (!b || !p) return;
           const row = (k, v) => $('later-dl').append(el('dt', k), el('dd', v));
-          row(p.where === 'campo' ? 'Salario en LinkedIn' : 'Salario en la descripción', p.text);
-          row('Detectado', fdt(p.at));
+          row(p.where === 'campo' ? t('Salario en LinkedIn', 'Pay on LinkedIn') : t('Salario en la descripción', 'Pay in the description'), p.text);
+          row(t('Detectado', 'Detected'), fdt(p.at));
           $('later-desc').textContent = b.description || '';
           $('later-h').hidden = $('later-card').hidden = false;
         }).catch(() => { /* la copia original ya se ve */ });
       })
       .catch(() => {
-        $('status').textContent = 'Todavía no hay copia archivada de esta oferta.';
+        $('status').textContent = t('Todavía no hay copia archivada de esta oferta.', 'There is no archived copy of this ad yet.');
       });
   }
 </script>

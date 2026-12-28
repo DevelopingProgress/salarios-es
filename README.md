@@ -39,7 +39,7 @@ Cuando hay una versión nueva, el script (desde la 2.6.0) lo avisa en las págin
 ### Publicar una versión nueva
 
 1. Sube `@version` en [`linkedin-denunciar-oferta-es.user.js`](linkedin-denunciar-oferta-es.user.js).
-2. Añade la versión al principio de [`novedades.json`](novedades.json), con los cambios explicados para quien usa el script. De ahí salen los dos avisos y el [historial de cambios](https://developingprogress.github.io/salarios-es/#historial).
+2. Añade la versión al principio de [`novedades.json`](novedades.json), con los cambios explicados para quien usa el script, en español (`changes`) y en inglés (`changes_en`). De ahí salen los dos avisos y el [historial de cambios](https://developingprogress.github.io/salarios-es/#historial).
 
 [`scripts/check-novedades.mjs`](scripts/check-novedades.mjs) lo comprueba en cada pull request: falla si el script cambia sin versión nueva o si la versión no tiene novedades.
 
@@ -49,6 +49,12 @@ La página principal ([`index.html`](index.html)) es la lista de ofertas denunci
 
 La web se puede instalar en el móvil como aplicación (PWA): [`manifest.webmanifest`](manifest.webmanifest), iconos en [`icons/`](icons) y un service worker mínimo ([`sw.js`](sw.js)) que siempre pide la versión de la red y solo usa la copia guardada sin conexión. La pestaña **Instalar la app** (`#app`) explica los pasos para Android e iPhone/iPad.
 
+## Idiomas
+
+La web está en español y en inglés: el botón **English** / **Español** de arriba cambia el idioma y el navegador lo recuerda. `?lang=en` en la dirección abre la web directamente en inglés. El script de Tampermonkey y el mensaje a LinkedIn siguen en español.
+
+El texto fijo se escribe en español en el HTML y su traducción va en [`i18n-en.js`](i18n-en.js), con el texto español como clave; los textos que crea el JavaScript usan `t('español', 'English')` ([`i18n.js`](i18n.js)). [`scripts/i18n.test.mjs`](scripts/i18n.test.mjs) falla en el pull request si a un texto le falta la traducción.
+
 ## Si algo falla
 
 Los textos de LinkedIn en español pueden cambiar. Si un paso no encuentra un elemento, el aviso dice cuál y el formulario queda abierto para que lo termines a mano.
@@ -57,6 +63,7 @@ Los textos de LinkedIn en español pueden cambiar. Si un paso no encuentra un el
 
 # English
 
+The website is also available in English: [developingprogress.github.io/salarios-es/?lang=en](https://developingprogress.github.io/salarios-es/?lang=en).
 
 Spanish adaptation of [raizer88/fai-impazzire-hr](https://github.com/raizer88/fai-impazzire-hr) (MIT licence, see LICENSE).
 A Tampermonkey userscript: on a LinkedIn job page it adds a blue **⚑ Denunciar (auto)** button next to Apply/Save.
@@ -87,8 +94,8 @@ pastes the message below, fills the email field with **salarios.es.rangos@gmail.
 ## Update
 
 From 2.6.0 on, the script shows a notice on LinkedIn job pages when a new version is out, with the changes and a link to the
-[update guide](https://developingprogress.github.io/salarios-es/#actualizar) (in Spanish); the site shows the same notice and the full [version history](https://developingprogress.github.io/salarios-es/#historial). It never updates itself.
-To release a version, bump `@version` and add an entry at the top of [`novedades.json`](novedades.json); a pull request check enforces both.
+[update guide](https://developingprogress.github.io/salarios-es/#actualizar); the site shows the same notice and the full [version history](https://developingprogress.github.io/salarios-es/#historial). It never updates itself.
+To release a version, bump `@version` and add an entry at the top of [`novedades.json`](novedades.json), in Spanish and English; a pull request check enforces both.
 
 ## Caveat
 

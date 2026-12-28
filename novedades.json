@@ -5,6 +5,9 @@
       "date": "2026-12-28",
       "changes": [
         "Corregido: en la página de una oferta (linkedin.com/jobs/view/…) la captura podía empezar en «Acerca del empleo», sin el título ni la empresa. Ahora la cabecera sale siempre."
+      ],
+      "changes_en": [
+        "Fixed: on a job ad’s own page (linkedin.com/jobs/view/…) the screenshot could start at “About the job”, without the job title or the company. The header is now always included."
       ]
     },
     {
@@ -12,6 +15,9 @@
       "date": "2026-12-28",
       "changes": [
         "La captura de la oferta ya no muestra a ninguna persona: ni reclutadores, ni quien publicó la oferta, ni tus contactos, ni sus fotos."
+      ],
+      "changes_en": [
+        "The screenshot of the ad no longer shows any person: no recruiters, no one who posted the ad, none of your contacts, and none of their photos."
       ]
     },
     {
@@ -19,6 +25,9 @@
       "date": "2026-12-28",
       "changes": [
         "Corregido: en las ofertas que ya no aceptan solicitudes, la copia archivada podía llevar el salario de otra oferta de la misma página, o «On-site» en lugar del puesto."
+      ],
+      "changes_en": [
+        "Fixed: for ads that no longer accept applications, the archived copy could contain the pay of another ad on the same page, or “On-site” instead of the job title."
       ]
     },
     {
@@ -26,6 +35,9 @@
       "date": "2026-12-28",
       "changes": [
         "Al pulsar «Denunciar (auto)» se ve que el script está trabajando: el botón se vuelve gris con «Denunciando…» y un círculo que gira, y un aviso fijo dice en qué paso está, también durante la captura de pantalla."
+      ],
+      "changes_en": [
+        "When you click “Denunciar (auto)” you can see that the script is working: the button turns grey with “Denunciando…” and a spinning circle, and a fixed notice says which step it is on, also while the screenshot is being taken."
       ]
     },
     {
@@ -33,6 +45,9 @@
       "date": "2026-12-27",
       "changes": [
         "Ya no hay límite de 10 denuncias por hora. La espera entre una denuncia y la siguiente baja de 30 a 10 segundos."
+      ],
+      "changes_en": [
+        "There is no longer a limit of 10 reports per hour. The wait between one report and the next goes down from 30 to 10 seconds."
       ]
     },
     {
@@ -41,6 +56,10 @@
       "changes": [
         "Cambio importante: cuando LinkedIn confirma la denuncia, la captura de pantalla de la oferta se publica en la web y se puede descargar el archivo original (antes solo se publicaba su huella SHA-256). Tu nombre y las fotos siguen tapados en la captura.",
         "La franja al pie de la captura ya no muestra tu navegador, el tamaño de la ventana, tu hora local ni tu zona horaria: solo la hora UTC."
+      ],
+      "changes_en": [
+        "Important change: when LinkedIn confirms the report, the screenshot of the ad is published on the site and the original file can be downloaded (previously only its SHA-256 fingerprint was published). Your name and the photos are still covered in the screenshot.",
+        "The strip at the bottom of the screenshot no longer shows your browser, window size, local time or time zone: only the UTC time."
       ]
     },
     {
@@ -49,6 +68,10 @@
       "changes": [
         "Después de copiar y fotografiar la oferta, el script vuelve a lo alto de la página antes de abrir la denuncia, como pide LinkedIn.",
         "La captura muestra solo la cabecera y la descripción de la oferta, con las etiquetas legibles y sin la publicidad de Premium."
+      ],
+      "changes_en": [
+        "After copying and photographing the ad, the script goes back to the top of the page before opening the report, as LinkedIn requires.",
+        "The screenshot shows only the ad’s header and description, with readable labels and without the Premium advertising."
       ]
     },
     {
@@ -56,6 +79,9 @@
       "date": "2026-12-27",
       "changes": [
         "El script avisa en LinkedIn cuando hay una versión nueva, con lo que ha cambiado y cómo actualizar."
+      ],
+      "changes_en": [
+        "The script tells you on LinkedIn when there is a new version, with what has changed and how to update."
       ]
     },
     {
@@ -63,6 +89,9 @@
       "date": "2026-12-27",
       "changes": [
         "La captura incluye siempre la cabecera de la oferta, también en los resultados de búsqueda y en el móvil, y ya no corta la última línea."
+      ],
+      "changes_en": [
+        "The screenshot always includes the ad’s header, also in search results and on mobile, and no longer cuts off the last line."
       ]
     },
     {
@@ -70,6 +99,9 @@
       "date": "2026-12-27",
       "changes": [
         "Al denunciar se guarda una captura de la oferta como prueba, sin tu nombre ni las fotos. La imagen no se publica: en la web solo aparece su huella digital (SHA-256). Desde la 2.7.0 sí se publica."
+      ],
+      "changes_en": [
+        "When you report, a screenshot of the ad is saved as evidence, without your name or the photos. The image is not published: only its fingerprint (SHA-256) appears on the site. Since 2.7.0 it is published."
       ]
     },
     {
@@ -77,6 +109,9 @@
       "date": "2026-12-27",
       "changes": [
         "Al denunciar se archiva una copia del texto de la oferta, por si la cambian o la borran. Se publica en la web cuando LinkedIn confirma la denuncia."
+      ],
+      "changes_en": [
+        "When you report, a copy of the ad’s text is archived in case it is changed or deleted. It is published on the site when LinkedIn confirms the report."
       ]
     },
     {
@@ -84,6 +119,9 @@
       "date": "2026-12-17",
       "changes": [
         "El script ya no añade los datos de la oferta (puesto, empresa, ubicación y sector) al mensaje de la denuncia: en los resultados de búsqueda podía tomar los de otra parte de la página."
+      ],
+      "changes_en": [
+        "The script no longer adds the ad’s details (job title, company, location and sector) to the report message: in search results it could take them from another part of the page."
       ]
     },
     {
@@ -91,6 +129,9 @@
       "date": "2026-12-17",
       "changes": [
         "Corregido: en los resultados de búsqueda se tomaba la frase buscada como título de la oferta, y a veces faltaba el sector."
+      ],
+      "changes_en": [
+        "Fixed: in search results the search phrase was taken as the ad’s title, and the sector was sometimes missing."
       ]
     },
     {
@@ -98,6 +139,9 @@
       "date": "2026-12-17",
       "changes": [
         "El mensaje de la denuncia incluye el puesto, la empresa, la ubicación y el sector de la oferta (retirado en la 2.3.2)."
+      ],
+      "changes_en": [
+        "The report message includes the ad’s job title, company, location and sector (removed in 2.3.2)."
       ]
     },
     {
@@ -105,6 +149,9 @@
       "date": "2026-12-17",
       "changes": [
         "El correo del formulario pasa a ser salarios.es.rangos@gmail.com y queda bloqueado: así la confirmación de LinkedIn llega siempre ahí y la oferta aparece en la lista pública."
+      ],
+      "changes_en": [
+        "The email in the form becomes salarios.es.rangos@gmail.com and is locked: LinkedIn’s confirmation always arrives there and the ad appears in the public list."
       ]
     },
     {
@@ -113,6 +160,10 @@
       "changes": [
         "Si un paso falla, el script lo reintenta hasta 5 veces antes de mostrar el error.",
         "Límite de ritmo para reducir el riesgo de bloqueo de la cuenta: 30 segundos entre denuncias y 10 por hora (cambiado en la 2.8.0)."
+      ],
+      "changes_en": [
+        "If a step fails, the script retries it up to 5 times before showing the error.",
+        "Rate limit to reduce the risk of the account being blocked: 30 seconds between reports and 10 per hour (changed in 2.8.0)."
       ]
     },
     {
@@ -121,6 +172,10 @@
       "changes": [
         "Nuevo mensaje por defecto, que cita el Real Decreto-ley 39/2026, la Ley de Empleo y el Estatuto de los Trabajadores.",
         "El correo del formulario pasa a ser fijo."
+      ],
+      "changes_en": [
+        "New default message, citing Royal Decree-law 39/2026, the Employment Act and the Workers’ Statute.",
+        "The email in the form becomes fixed."
       ]
     },
     {
@@ -128,6 +183,9 @@
       "date": "2026-12-17",
       "changes": [
         "Primera versión para España, adaptada del script italiano fai-impazzire-hr: el botón «Denunciar (auto)» rellena la denuncia de LinkedIn y se detiene antes de enviarla."
+      ],
+      "changes_en": [
+        "First version for Spain, adapted from the Italian script fai-impazzire-hr: the “Denunciar (auto)” button fills in the LinkedIn report and stops before submitting it."
       ]
     }
   ]

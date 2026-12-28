@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Correspondencia de la denuncia · Salario Claro</title>
 <meta name="robots" content="noindex">
+<script src="i18n.js"></script>
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#0a66c2">
 <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
@@ -31,7 +32,11 @@
     font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
   main { max-width: 1040px; margin: 0 auto; padding: 32px 28px 80px; }
   a { color: var(--accent); }
-  .back { display: inline-block; margin-bottom: 20px; font-weight: 600; text-decoration: none; }
+  .lang-btn { font: inherit; font-size: 14px; font-weight: 600; color: var(--accent); background: none; border: 1px solid var(--border);
+    border-radius: 999px; padding: 6px 12px; cursor: pointer; white-space: nowrap; }
+  .lang-btn:hover, .lang-btn:focus-visible { background: var(--accent-soft); border-color: var(--accent); }
+  .topbar { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 20px; }
+  .back { display: inline-block; font-weight: 600; text-decoration: none; }
   h1 { font-size: 1.8rem; line-height: 1.2; margin: 0 0 8px; }
   .job { color: var(--muted); margin: 0 0 20px; overflow-wrap: anywhere; }
   .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 16px 20px; }
@@ -66,7 +71,10 @@
 </head>
 <body>
 <main>
-  <a class="back" id="back" href="index.html#denunciadas">← Ofertas denunciadas</a>
+  <div class="topbar">
+    <a class="back" id="back" href="index.html#denunciadas">← Ofertas denunciadas</a>
+    <button type="button" class="lang-btn" lang="en" hidden>English</button>
+  </div>
   <h1 id="title">Correspondencia de la denuncia</h1>
   <p class="job" id="job"></p>
   <div class="card" id="facts" hidden><dl id="dl"></dl></div>
@@ -75,30 +83,33 @@
   <p class="muted" id="status" aria-live="polite">Cargando…</p>
   <p class="note">Correos tal como los recibe <code>salarios.es.rangos@gmail.com</code>, con los datos personales ocultos: nombres de quien denuncia, direcciones de correo, teléfonos y enlaces privados aparecen como <em>[denunciante]</em>, <em>[correo]</em>, <em>[teléfono]</em> o <em>[enlace]</em>. El estado se deduce del texto de los correos de LinkedIn.</p>
 </main>
+<script>if (window.translatePage) translatePage();</script>
 <script>
   // Desde linkedin.html, volver a esa página.
   if (new URLSearchParams(location.search).get('from') === 'linkedin') document.getElementById('back').href = 'linkedin.html';
 </script>
 <script>
+  const t = window.t || ((es) => es);
+  const LOCALE = window.LOCALE || 'es-ES';
   const $ = (id) => document.getElementById(id);
   const el = (tag, text, cls) => { const e = document.createElement(tag); if (text != null) e.textContent = text; if (cls) e.className = cls; return e; };
-  const fmt = new Intl.DateTimeFormat('es-ES', { dateStyle: 'long', timeStyle: 'short' });
+  const fmt = new Intl.DateTimeFormat(LOCALE, { dateStyle: 'long', timeStyle: 'short' });
   const fdt = (iso) => { const d = new Date(iso); return isNaN(d) ? '' : fmt.format(d); };
   const DAY = 86400000;
-  const days = (ms) => { const d = Math.floor(ms / DAY); if (d < 1) { const h = Math.max(1, Math.round(ms / 3600000)); return h + (h === 1 ? ' hora' : ' horas'); } return d + (d === 1 ? ' día' : ' días'); };
+  const days = (ms) => { const d = Math.floor(ms / DAY); if (d < 1) { const h = Math.max(1, Math.round(ms / 3600000)); return h + t((h === 1 ? ' hora' : ' horas'), (h === 1 ? ' hour' : ' hours')); } return d + t((d === 1 ? ' día' : ' días'), (d === 1 ? ' day' : ' days')); };
   const STATUS = {
-    recibida: ['Recibida, sin decisión', 'st-recibida'],
-    respondida: ['LinkedIn ha respondido', 'st-respondida'],
-    retirada: ['Oferta retirada', 'st-retirada'],
-    rechazada: ['Denuncia rechazada', 'st-rechazada'],
+    recibida: [t('Recibida, sin decisión', 'Received, no decision'), 'st-recibida'],
+    respondida: [t('LinkedIn ha respondido', 'LinkedIn replied'), 'st-respondida'],
+    retirada: [t('Oferta retirada', 'Ad removed'), 'st-retirada'],
+    rechazada: [t('Denuncia rechazada', 'Report rejected'), 'st-rechazada'],
   };
 
   const id = new URLSearchParams(location.search).get('id') || '';
   if (!/^\d[\d-]{2,30}$/.test(id)) {
-    $('status').textContent = 'Falta el número de caso o no es válido.';
+    $('status').textContent = t('Falta el número de caso o no es válido.', 'The case number is missing or not valid.');
   } else {
-    document.title = 'Caso ' + id + ' · Correspondencia de la denuncia · Salario Claro';
-    $('title').textContent = 'Caso ' + id;
+    document.title = t('Caso ' + id + ' · Correspondencia de la denuncia · Salario Claro', 'Case ' + id + ' · Report correspondence · Salario Claro');
+    $('title').textContent = t('Caso ', 'Case ') + id;
     Promise.all([
       fetch('data/casos/' + encodeURIComponent(id) + '.json', { cache: 'no-cache' }).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }),
       fetch('data/denunciadas.json', { cache: 'no-cache' }).then((r) => r.json()).catch(() => ({ jobs: [] })),
@@ -106,29 +117,29 @@
       const job = (list.jobs || []).find((j) => String(j.id) === String(c.job && c.job.id)) || c.job || {};
       const jid = String(job.id || '');
       if (/^\d{6,20}$/.test(jid)) {
-        const a = el('a', job.title || 'Oferta ' + jid);
+        const a = el('a', job.title || t('Oferta ', 'Job ad ') + jid);
         a.href = 'https://www.linkedin.com/jobs/view/' + jid + '/';
         a.target = '_blank';
         a.rel = 'noopener nofollow';
-        $('job').append('Oferta: ', a, job.company ? ' · ' + job.company : '');
+        $('job').append(t('Oferta: ', 'Job ad: '), a, job.company ? ' · ' + job.company : '');
       }
       const st = c.status === 'resuelta' && STATUS[c.decision] ? c.decision : (STATUS[c.status] ? c.status : 'recibida');
       const dl = $('dl');
       const add = (k, v) => { if (v == null || v === '') return; const dd = el('dd'); if (v instanceof Node) dd.append(v); else dd.textContent = v; dl.append(el('dt', k), dd); };
-      add('Número de caso', c.case);
-      add('Estado', el('span', STATUS[st][0], 'st ' + STATUS[st][1]));
-      add('Denunciada', fdt(c.reported));
+      add(t('Número de caso', 'Case number'), c.case);
+      add(t('Estado', 'Status'), el('span', STATUS[st][0], 'st ' + STATUS[st][1]));
+      add(t('Denunciada', 'Reported'), fdt(c.reported));
       const t0 = new Date(c.reported).getTime();
-      if (c.decided) { add('Decisión', fdt(c.decided)); add('Tiempo hasta la decisión', days(new Date(c.decided).getTime() - t0)); }
-      else add('Tiempo sin decisión', days(Date.now() - t0));
-      if (c.appeal) add('Recurso', fdt(c.appeal) + (c.appeal_result && STATUS[c.appeal_result] ? ' → ' + STATUS[c.appeal_result][0].toLowerCase() : ' (pendiente)'));
-      add('Mensajes', String((c.messages || []).length));
+      if (c.decided) { add(t('Decisión', 'Decision'), fdt(c.decided)); add(t('Tiempo hasta la decisión', 'Time to decision'), days(new Date(c.decided).getTime() - t0)); }
+      else add(t('Tiempo sin decisión', 'Time without a decision'), days(Date.now() - t0));
+      if (c.appeal) add(t('Recurso', 'Appeal'), fdt(c.appeal) + (c.appeal_result && STATUS[c.appeal_result] ? ' → ' + STATUS[c.appeal_result][0].toLowerCase() : t(' (pendiente)', ' (pending)')));
+      add(t('Mensajes', 'Messages'), String((c.messages || []).length));
       $('facts').hidden = false;
       $('msgs-h').hidden = false;
       $('msgs').replaceChildren(...(c.messages || []).map((m) => {
         const li = el('li', null, 'msg' + (m.from === 'linkedin' ? '' : ' me'));
         const head = el('div', null, 'msg-head');
-        head.append(el('strong', m.from === 'linkedin' ? 'LinkedIn' + (m.auto ? ' (respuesta automática)' : '') : 'Denunciante'), el('span', fdt(m.date)));
+        head.append(el('strong', m.from === 'linkedin' ? 'LinkedIn' + (m.auto ? t(' (respuesta automática)', ' (automatic reply)') : '') : t('Denunciante', 'Reporter')), el('span', fdt(m.date)));
         li.append(head);
         if (m.subject) li.append(el('p', m.subject, 'msg-subj'));
         li.append(el('pre', m.text || '', 'msg-text'));
@@ -136,7 +147,7 @@
       }));
       $('status').textContent = '';
     }).catch(() => {
-      $('status').textContent = 'No hay correspondencia guardada para este caso (puede ser una denuncia anterior al seguimiento).';
+      $('status').textContent = t('No hay correspondencia guardada para este caso (puede ser una denuncia anterior al seguimiento).', 'There is no saved correspondence for this case (the report may predate the tracking).');
     });
   }
 </script>

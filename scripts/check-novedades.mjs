@@ -28,6 +28,9 @@ versions.forEach((v, i) => {
   if (!Array.isArray(v.changes) || !v.changes.length || v.changes.some((c) => typeof c !== 'string' || !c.trim())) {
     fail(v.version + ': explica al menos un cambio en «changes».');
   }
+  if (!Array.isArray(v.changes_en) || v.changes_en.length !== v.changes.length || v.changes_en.some((c) => typeof c !== 'string' || !c.trim())) {
+    fail(v.version + ': traduce cada cambio al inglés en «changes_en» (lo muestra la web en inglés).');
+  }
   if (i && cmp(versions[i - 1].version, v.version) <= 0) fail('Ordena las versiones de la más nueva a la más antigua.');
 });
 if (versions[0].version !== current) {

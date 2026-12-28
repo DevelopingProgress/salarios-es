@@ -1,8 +1,8 @@
-# Pruebas de las reglas de voto y de la detección del salario añadido después de la denuncia.
+# Pruebas de las reglas de voto, de la traducción de la web y de la detección del salario añadido después de la denuncia.
 name: Pruebas
 on:
   pull_request:
-    paths: ['apps-script/Code.gs', 'scripts/**', '.github/workflows/pruebas.yml']
+    paths: ['apps-script/Code.gs', 'scripts/**', '*.html', 'i18n*.js', '.github/workflows/pruebas.yml']
 permissions:
   contents: read
 jobs:
