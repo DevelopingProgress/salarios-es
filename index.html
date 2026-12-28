@@ -293,6 +293,19 @@
   #actualizar { scroll-margin-top: 76px; }
   .versions h3 { margin: 16px 0 4px; font-size: 1rem; }
   .versions ul { margin: 0; padding-left: 20px; }
+  /* Mientras se cargan las ofertas: siluetas grises en cifras, resumen y filas. */
+  .sk { display: block; height: 12px; border-radius: 6px; background: var(--border); animation: sk 1.4s ease-in-out infinite; }
+  .sk + .sk { margin-top: 8px; }
+  @keyframes sk { 50% { opacity: .45; } }
+  .loading .tv { width: 2.2em; max-width: 100%; border-radius: 6px; background: var(--border); color: transparent; animation: sk 1.4s ease-in-out infinite; }
+  .loading .filters { opacity: .55; }
+  .loading .count[aria-live] { display: flex; align-items: center; gap: 10px; color: var(--text); font-size: 1.05rem; font-weight: 600; }
+  .loading .count[aria-live]::before { content: ""; flex: none; width: 22px; height: 22px; border-radius: 50%;
+    border: 3px solid var(--border); border-top-color: var(--accent); animation: spin .8s linear infinite; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  tr.sk-row td { padding-top: 14px; padding-bottom: 14px; }
+  @media (max-width: 899px) { tr.sk-row td { padding: 4px 0; margin: 0; } tr.sk-row td + td { display: none; } }
+  @media (prefers-reduced-motion: reduce) { .sk, .loading .tv { animation: none; } .loading .count[aria-live]::before { animation-duration: 3s; } }
   footer { margin-top: 56px; color: var(--muted); font-size: 14px; }
 </style>
 </head>
@@ -340,7 +353,7 @@
     <select id="f-state" aria-label="Estado"></select>
     <button type="button" class="btn" id="f-reset">Quitar filtros</button>
   </div>
-  <p class="count" id="count" aria-live="polite">Cargando…</p>
+  <p class="count" id="count" aria-live="polite">Cargando ofertas…</p>
   <p class="disputed-toggle" id="unvoted-wrap" hidden><label><input type="checkbox" id="only-unvoted"> Solo ofertas sin votos todavía (<span id="unvoted-n"></span>): ni 👍 ni 👎.</label></p>
   <p class="disputed-toggle" id="disputed-wrap" hidden><label><input type="checkbox" id="show-disputed"> Mostrar también <span id="disputed-n"></span> en duda (al menos 3 votos 👎 y más 👎 que 👍).</label></p>
 
@@ -1089,7 +1102,15 @@
       votes = out;
       votesOk = true;
       try { sessionStorage.setItem(KEY, JSON.stringify({ t: Date.now(), v: out })); } catch (e) { /* ignora */ }
-    } catch (e) { /* sin votos: la lista se muestra igual */ }
+    } catch (e) {
+      // Límite de la API agotado o sin respuesta: la copia que guarda votos.yml.
+      try {
+        const r = await fetch('data/votos.json', { cache: 'no-cache' });
+        if (!r.ok) throw new Error(r.status);
+        votes = await r.json();
+        votesOk = true;
+      } catch (e2) { /* sin votos */ }
+    }
   }
   qEl.addEventListener('input', refresh);
   $('show-disputed').addEventListener('change', refresh);
@@ -1104,6 +1125,32 @@
     refresh();
   });
 
+  // Pantalla de carga: siluetas en lugar de la lista y filtros desactivados hasta que lleguen los datos.
+  function skeleton(...widths) {
+    return widths.map((w) => { const s = el('span', null, 'sk'); s.style.width = w; return s; });
+  }
+  function setLoading(on) {
+    $('denunciadas').classList.toggle('loading', on);
+    $('denunciadas').setAttribute('aria-busy', String(on));
+    document.querySelectorAll('.filters input, .filters select, .filters button').forEach((c) => { c.disabled = on; });
+    rowsEl.replaceChildren(...Array.from({ length: on ? 8 : 0 }, (_, i) => {
+      const tr = el('tr', null, 'sk-row');
+      tr.setAttribute('aria-hidden', 'true');
+      for (let c = 0; c < 6; c++) {
+        const td = el('td');
+        td.append(...(c ? skeleton('70%') : skeleton(['85%', '65%', '75%'][i % 3], '40%')));
+        tr.append(td);
+      }
+      return tr;
+    }));
+    FILTERS.forEach((f) => f.rank.replaceChildren(...Array.from({ length: on ? 8 : 0 }, (_, i) => {
+      const li = el('li');
+      li.setAttribute('aria-hidden', 'true');
+      li.append(...skeleton('60%', (95 - i * 10) + '%'));
+      return li;
+    })));
+  }
+
   let loaded = false;
   function loadList() {
   if (loaded) return;
@@ -1112,15 +1159,17 @@
     countEl.textContent = 'La lista aún no está conectada.';
   } else {
     document.getElementById('raw').href = ENDPOINT;
+    setLoading(true);
     Promise.all([fetch(ENDPOINT, { cache: 'no-cache' }).then((r) => r.json()), loadVotes()])
       .then(([data]) => {
+        setLoading(false);
         jobs = (data.jobs || []).filter((j) => /^\d{6,20}$/.test(String(j.id)));
         fillSelects();
         render();
         const u = new Date(data.updated);
         if (!isNaN(u)) document.getElementById('updated').textContent = ' Actualizada el ' + fmt.format(u) + '.';
       })
-      .catch(() => { countEl.textContent = 'No se ha podido cargar la lista. Inténtalo más tarde.'; });
+      .catch(() => { setLoading(false); countEl.textContent = 'No se ha podido cargar la lista. Inténtalo más tarde.'; });
   }
   }
 
