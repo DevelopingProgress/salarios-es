@@ -1,6 +1,6 @@
 // Votación automática de las ofertas nuevas a partir de su copia en data/archivo/<id>.json.
 // Solo vota cuando el texto no deja dudas: 👍 si no hay rastro de ningún importe y 👎 si el
-// salario aparece de forma explícita. El resto se queda sin voto, con la etiqueta «revisar».
+// salario aparece de forma explícita o la oferta está en otro país. El resto se queda sin voto, con la etiqueta «revisar».
 // Lo ejecuta .github/workflows/votos.yml con la cuenta github-actions[bot].
 import { existsSync, readFileSync } from 'node:fs';
 
@@ -26,6 +26,19 @@ const NOT_PAY = /formaci|training|learning|budget|presupuesto|b[oó]nus|referral
 const ABROAD = /\b(?:franc\w+|german\w*|alemania|poland|polonia|portugal|ital\w+|netherlands|ireland|irlanda|uk|united kingdom|reino unido|united states|usa?|estados unidos|canada|m[eé]xico|india|romania)\b/i;
 const CUT_OFF = /(?:…|\.\.\.)\s*(?:ver )?(?:m[aá]s|more)\s*$/i;
 
+// LinkedIn añade el país a las ubicaciones de fuera: «Reading, Inglaterra, Reino Unido».
+const SPAIN = /(?:^|,\s*)(?:españa|spain)$/i;
+const OTHER_COUNTRY = /(?:^|,\s*)(?:reino unido|united kingdom|irlanda|ireland|francia|france|alemania|germany|portugal|italia|italy|andorra|suiza|switzerland|austria|b[eé]lgica|belgium|pa[ií]ses bajos|netherlands|luxemburgo|luxembourg|polonia|poland|chequia|rep[uú]blica checa|czechia|rumania|rumanía|romania|bulgaria|grecia|greece|hungr[ií]a|hungary|suecia|sweden|noruega|norway|dinamarca|denmark|finlandia|finland|estados unidos|united states|canad[aá]|m[eé]xico|colombia|argentina|chile|per[uú]|brasil|brazil|india|marruecos|morocco)$/i;
+
+/** 'es' | 'fuera' | 'duda'. Una ciudad sin país es de España: así la muestra LinkedIn aquí. */
+function country(location) {
+  const l = String(location || '').trim();
+  if (SPAIN.test(l)) return 'es';
+  if (OTHER_COUNTRY.test(l)) return 'fuera';
+  if (!l || l.includes(',') || /europ|emea|latam|worldwide|mundo/i.test(l)) return 'duda';
+  return 'es';
+}
+
 /** Importe anual, mensual u horario creíble como sueldo (y no, por ejemplo, «11 EUR»). */
 function plausible(amount) {
   const m = amount.match(new RegExp(NUM));
@@ -38,6 +51,8 @@ function plausible(amount) {
 /** Decide el voto de una copia: { voto: '+1' | '-1' | null, motivo }. */
 export function juzgar(a) {
   const duda = (motivo) => ({ voto: null, motivo });
+  const where = country(a.location);
+  if (where === 'fuera') return { voto: '-1', motivo: 'Ubicación fuera de España: ' + a.location };
   const salary = String(a.salary || '').trim();
   if (FIELD.test(salary)) return { voto: '-1', motivo: 'Campo de salario: ' + salary.replace(/\s+/g, ' ').slice(0, 120) };
   if (salary) return duda('El campo de salario tiene un texto que no se entiende');
@@ -57,6 +72,7 @@ export function juzgar(a) {
   if (hit) {
     return duda('Posible importe: ' + rest.slice(Math.max(0, hit.index - 60), hit.index + hit[0].length + 60).replace(/\s+/g, ' ').trim());
   }
+  if (where === 'duda') return duda('Ubicación sin confirmar en España: ' + (a.location || 'vacía'));
   return { voto: '+1', motivo: 'Ningún importe en el texto' };
 }
 

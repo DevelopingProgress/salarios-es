@@ -62,7 +62,7 @@ jobs:
                   '',
                   '**Vota con una reacción en este mensaje** (no hace falta comentar):',
                   '- 👍 la oferta de verdad **no** indica el salario',
-                  '- 👎 la oferta **sí** indica el salario: la denuncia es un error',
+                  '- 👎 la oferta **sí** indica el salario o no es para España: la denuncia es un error',
                   '',
                   'Si votas 👎, un comentario que diga dónde aparece el salario ayuda a revisarla.',
                 ].join('\n'),
