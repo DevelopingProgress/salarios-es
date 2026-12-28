@@ -54,8 +54,11 @@ export function juzgar(a) {
   const where = country(a.location);
   if (where === 'fuera') return { voto: '-1', motivo: 'Ubicación fuera de España: ' + a.location };
   const salary = String(a.salary || '').trim();
-  if (FIELD.test(salary)) return { voto: '-1', motivo: 'Campo de salario: ' + salary.replace(/\s+/g, ' ').slice(0, 120) };
-  if (salary) return duda('El campo de salario tiene un texto que no se entiende');
+  // En las copias del userscript el campo puede venir de la tarjeta de otra oferta de la página:
+  // no basta para votar 👎.
+  const fromReporter = a.source === 'denunciante';
+  if (!fromReporter && FIELD.test(salary)) return { voto: '-1', motivo: 'Campo de salario: ' + salary.replace(/\s+/g, ' ').slice(0, 120) };
+  if (salary && !fromReporter) return duda('El campo de salario tiene un texto que no se entiende');
 
   const text = String(a.description || '').replace(/\u00a0/g, ' ');
   if (text.length < 400) return duda('Texto demasiado corto');
@@ -67,6 +70,7 @@ export function juzgar(a) {
       return { voto: '-1', motivo: 'El texto dice: ' + m[0].replace(/\s+/g, ' ').slice(0, 160) };
     }
   }
+  if (salary) return duda('Campo de salario sin confirmar: ' + salary.replace(/\s+/g, ' ').slice(0, 120));
   const rest = text.replace(BIG, ' ');
   const hit = rest.match(ANY_MONEY) || rest.match(PAY_NUMBER);
   if (hit) {
@@ -102,17 +106,30 @@ export async function votar({ github, context, core, nuevos = [] }) {
     if (!m || !is.user || is.user.login !== BOT) continue;
     const labelled = is.labels.some((l) => l.name === REVIEW);
     const unlabel = () => github.rest.issues.removeLabel({ owner, repo, issue_number: is.number, name: REVIEW });
-    if (is.reactions['+1'] + is.reactions['-1'] > 0) { // ya hay votos: no se toca
-      if (labelled) await unlabel();
-      continue;
-    }
+    let r = null;
     const file = `data/archivo/${m[1]}.json`;
-    let r;
     if (existsSync(file)) {
       const a = JSON.parse(readFileSync(file, 'utf8'));
       r = juzgar({ ...a, location: places[m[1]] || a.location });
-    } else if (Date.now() - Date.parse(is.created_at) < ARCHIVE_WAIT_MS) continue;
-    else r = { voto: null, motivo: 'No hay copia del texto' };
+    }
+    let total = is.reactions['+1'] + is.reactions['-1'];
+    // Un 👎 propio que ya no se sostiene (regla o copia corregidas) se retira y se vuelve a decidir.
+    if (total === 1 && is.reactions['-1'] === 1 && r && r.voto !== '-1') {
+      const { data } = await github.rest.reactions.listForIssue({ owner, repo, issue_number: is.number, content: '-1' });
+      const own = data.find((x) => x.user && x.user.login === BOT);
+      if (own) {
+        await github.rest.reactions.deleteForIssue({ owner, repo, issue_number: is.number, reaction_id: own.id });
+        total = 0;
+      }
+    }
+    if (total > 0) { // ya hay votos: no se toca
+      if (labelled) await unlabel();
+      continue;
+    }
+    if (!r) {
+      if (Date.now() - Date.parse(is.created_at) < ARCHIVE_WAIT_MS) continue;
+      r = { voto: null, motivo: 'No hay copia del texto' };
+    }
 
     if (r.voto) {
       if (votes >= MAX_VOTES) { core.info('Límite alcanzado; el resto en la próxima ejecución.'); break; }
