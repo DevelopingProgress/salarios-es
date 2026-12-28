@@ -1,0 +1,26 @@
+{
+ "id": "4495596964",
+ "url": "https://www.linkedin.com/jobs/view/4495596964/",
+ "source": "linkedin",
+ "captured": "2026-12-28T00:40:07Z",
+ "case": "",
+ "title": ".NET Backend Engineer (f/m/d)",
+ "company": "Axpo Group",
+ "location": "Madrid",
+ "salary": "",
+ "criteria": [
+  {
+   "k": "Nivel de antigüedad",
+   "v": "No corresponde"
+  },
+  {
+   "k": "Tipo de empleo",
+   "v": "Jornada completa"
+  },
+  {
+   "k": "Sectores",
+   "v": "Servicios públicos"
+  }
+ ],
+ "description": "Energy trading moves fast, and the systems behind it need to keep up. You will join one of our product teams building and running business-critical trading applications, from intraday trading to balancing, gas & optimizations. Your focus is the backend: fast, reliable .NET services that run in the cloud and handle real business complexity. You will work on new development as well as evolving and modernizing existing systems, with real users and real impact.\n\nWhat you will do:\n\n• Design, build and maintain ASP.NET Core APIs, background services and integrations.\n• Build backend services that perform under load: efficient data access, caching, asynchronous processing and messaging.\n• Model complex business logic in clean, testable .NET code.\n• Deploy and run your services on Azure, with observability, security and cost in mind.\n• Understand, own and evolve existing applications.\n• Deliver change requests, bug fixes and new features that add business value.\n• Provide L2 support: diagnose production issues, find root causes and implement fixes.\n• Ensure quality through automated testing and solid CI/CD practices.\n• Collaborate with analysts, architects and engineers to plan and deliver iteratively.\n• Use AI-assisted tools (LLMs, Copilot) to accelerate development and refactoring.\n\nWhat you bring & who you are:\n\nMust-have:\n\n• University degree in Software Engineering or a quantitative subject.\n• 3+ years of backend development with C#/.NET (ASP.NET Core, RESTful APIs); strong OOP and clean code practices.\n• A focus on performance: asynchronous programming, efficient data access and profiling.\n• Experience building and running services in the cloud, preferably Azure.\n• Experience with automated testing and CI/CD pipelines (Azure DevOps or GitHub Actions).\n• Comfortable working with complex business domains and systems.\n• Effective use of AI coding assistants to boost productivity.\n• Proficiency in English.\n\nNice-to-have:\n\n• Experience with React or other modern frontend frameworks.\n• Knowledge of messaging systems (RabbitMQ, Azure Service Bus, Kafka) and real-time, high-throughput systems (e.g. SignalR).\n• Experience with ORM tools (e.g. Entity Framework Core) and data access patterns.\n• Familiarity with containerization and orchestration (Docker, Kubernetes/AKS) and infrastructure as code (Terraform).\n• Experience with observability tools (OpenTelemetry, Elastic Cloud, Application Insights) and application modernization projects.\n• Experience with trading systems in the energy or financial sectors.\n• Strong analytical and problem-solving skills, clear communication, teamwork, and a willingness to learn and embrace new technologies.\n• Spanish language skills.\n\nAbout the team:\n\nWe are a close-knit team driving innovation in energy trading technology. We value curiosity, mutual support, and open communication, and we welcome perspectives from all backgrounds to help us grow together.\n\nBenefits:\n\nAt our company, we strive to create a culture of continuous learning, personal growth, and inter- national community involvement. We're passionate about providing our employees with the tools and resources they need to succeed, and we're confident that you'll love being part of our team!\n\n• Working Hours We offer flexible working hours to accommodate your work schedule. We can work part of our time remotely and the rest at our offices in Madrid, Torre Europa.\n• Meal allowances\n\nYou can enjoy delicious meals on us, no matter if you are working remotely or on-site.\n\n• Option to use it for public transportation or childcare instead.\n• Internet Compensation We cover the cost of your home internet connection, as we understand how essential connectivity is in the modern workplace.\n• Training courses Our company is committed to helping our employees grow and develop their skills, which is why we offer a variety of industry- specific training courses and a learning channel.\n• Gym Coverage Stay active and healthy with our 90% coverage benefit, which provides access to the nearby gym: Forus Selection to keep you energized throughout the day\n• Health Insurance We take the health and well-being of our employees seriously, which is why we offer a comprehensive health insurance plan and the option to extend it to your spouse and children.\n\nAt Axpo Group, we are dedicated to fostering a culture of non-discrimination, tolerance, and inclusion. As an equal opportunity employer, we welcome applications regardless of race and ethnicity, gender identity and expression, sexual orientation, age, disability, as well as socioeconomic, cultural, and religious background. We are committed to ensuring a respectful and inclusive recruiting process and workplace for everyone."
+}
