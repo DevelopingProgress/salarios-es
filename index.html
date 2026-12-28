@@ -7,6 +7,7 @@
 <meta name="description" content="Guía para instalar Tampermonkey y el script que rellena la denuncia de ofertas de LinkedIn sin salario en España.">
 <link rel="manifest" href="manifest.webmanifest">
 <script src="stats-config.js"></script>
+<script src="i18n.js"></script>
 <script>
   // Se registra lo antes posible para no perder el aviso de instalación de Chrome/Edge,
   // que puede llegar antes de que cargue el resto de la página.
@@ -283,6 +284,12 @@
     .about-btn .ab-s { display: inline; }
     .about-btn { padding: 5px 10px; }
   }
+  .lang-btn { font: inherit; font-size: 14px; font-weight: 600; color: var(--accent); background: none; border: 1px solid var(--border);
+    border-radius: 999px; padding: 6px 12px; cursor: pointer; white-space: nowrap; }
+  .lang-btn:hover, .lang-btn:focus-visible { background: var(--accent-soft); border-color: var(--accent); }
+  .top-actions { display: flex; align-items: center; gap: 8px; }
+  .intro-lang { margin: 0 0 14px; }
+  @media (max-width: 599px) { .lang-btn { padding: 5px 10px; } .top-actions { gap: 6px; } }
   .news { position: relative; background: var(--accent-soft); border: 1px solid var(--accent); border-radius: 12px;
     padding: 16px 56px 16px 20px; margin: 0 0 28px; font-size: 15px; }
   .news h2 { margin: 0 0 4px; font-size: 1.05rem; }
@@ -322,8 +329,11 @@
 <body>
 <main>
   <div class="topbar">
-    <a class="brand" href="#denunciadas"><img src="icons/icon.svg" alt="" width="28" height="28"> Salario Claro</a>
-    <button type="button" class="about-btn" id="about-btn" aria-haspopup="dialog">ℹ️ <span class="ab-l">Qué es y por qué</span><span class="ab-s">¿Qué es?</span></button>
+    <a class="brand" href="#denunciadas" translate="no"><img src="icons/icon.svg" alt="" width="28" height="28"> Salario Claro</a>
+    <div class="top-actions">
+      <button type="button" class="lang-btn" lang="en" hidden>English</button>
+      <button type="button" class="about-btn" id="about-btn" aria-haspopup="dialog">ℹ️ <span class="ab-l">Qué es y por qué</span><span class="ab-s">¿Qué es?</span></button>
+    </div>
   </div>
   <nav class="tabs" role="tablist">
     <a href="#denunciadas" role="tab" id="t-denunciadas" aria-controls="denunciadas" aria-selected="true"><span class="tab-ico" aria-hidden="true">📋</span><span class="tab-l">Ofertas denunciadas</span><span class="tab-s">Ofertas</span></a>
@@ -400,7 +410,7 @@
     <p style="margin:0 0 6px"><strong>Correo para el formulario</strong></p>
     <p style="margin:0"><code id="m-email">salarios.es.rangos@gmail.com</code> <button class="btn copy" type="button" data-copy="m-email" hidden>Copiar correo</button></p>
     <p style="margin:16px 0 6px"><strong>Mensaje para «otros detalles»</strong></p>
-    <blockquote id="m-msg">Esta oferta está dirigida a España y no muestra el rango salarial ni la retribución inicial. Desde el 19 de noviembre de 2026, el Real Decreto-ley 39/2026 (que modifica el art. 5.g de la Ley 3/2023, de Empleo y el art. 28 del Estatuto de los Trabajadores) exige transparencia salarial previa al empleo en España. Solicito su revisión por posible contenido ilegal en España.</blockquote>
+    <blockquote id="m-msg" lang="es">Esta oferta está dirigida a España y no muestra el rango salarial ni la retribución inicial. Desde el 19 de noviembre de 2026, el Real Decreto-ley 39/2026 (que modifica el art. 5.g de la Ley 3/2023, de Empleo y el art. 28 del Estatuto de los Trabajadores) exige transparencia salarial previa al empleo en España. Solicito su revisión por posible contenido ilegal en España.</blockquote>
     <p style="margin:8px 0 0"><button class="btn copy" type="button" data-copy="m-msg" hidden>Copiar mensaje</button> <span class="copy-status" aria-live="polite"></span></p>
   </div>
 
@@ -462,7 +472,7 @@
     <li>
       <h3>Instala Tampermonkey</h3>
       <p>Es una extensión gratuita para ejecutar scripts de usuario. Elige tu navegador:</p>
-      <div class="browsers">
+      <div class="browsers" translate="no">
         <a class="btn" href="https://chromewebstore.google.com/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo" target="_blank" rel="noopener">Chrome</a>
         <a class="btn" href="https://microsoftedge.microsoft.com/addons/detail/tampermonkey/iikmkjmpaadaobahmlepeloendndfphd" target="_blank" rel="noopener">Edge</a>
         <a class="btn" href="https://addons.mozilla.org/es/firefox/addon/tampermonkey/" target="_blank" rel="noopener">Firefox</a>
@@ -514,7 +524,7 @@
   <p>Lo que ha cambiado en cada versión: <a href="#historial">historial de cambios del script</a>.</p>
 
   <h2>El mensaje que se envía</h2>
-  <blockquote>Esta oferta está dirigida a España y no muestra el rango salarial ni la retribución inicial. Desde el 19 de noviembre de 2026, el Real Decreto-ley 39/2026 (que modifica el art. 5.g de la Ley 3/2023, de Empleo y el art. 28 del Estatuto de los Trabajadores) exige transparencia salarial previa al empleo en España. Solicito su revisión por posible contenido ilegal en España.</blockquote>
+  <blockquote lang="es">Esta oferta está dirigida a España y no muestra el rango salarial ni la retribución inicial. Desde el 19 de noviembre de 2026, el Real Decreto-ley 39/2026 (que modifica el art. 5.g de la Ley 3/2023, de Empleo y el art. 28 del Estatuto de los Trabajadores) exige transparencia salarial previa al empleo en España. Solicito su revisión por posible contenido ilegal en España.</blockquote>
   <p>Puedes cambiarlo en el panel <strong>⚙ Config. denuncia</strong>, abajo a la izquierda en las páginas de empleo. El correo <code>salarios.es.rangos@gmail.com</code> es fijo.</p>
   <p class="note"><strong>Qué pasa con tu denuncia:</strong> LinkedIn envía la confirmación a <code>salarios.es.rangos@gmail.com</code>. Desde ese correo, el enlace de la oferta se publica automáticamente en la <a href="#denunciadas">lista de ofertas denunciadas</a>. No se publica nada sobre ti: ni tu nombre ni tu cuenta. Al denunciar, el script guarda también una copia del texto de la oferta y una captura de pantalla como prueba. En la captura no aparece ninguna persona: ni tú, ni reclutadores, ni tus contactos, ni fotos. Cuando LinkedIn confirma la denuncia, la captura se publica en el archivo de la oferta para que cualquiera, también un juzgado o la Inspección de Trabajo, pueda descargarla y comprobarla.</p>
 
@@ -594,6 +604,7 @@
   <dialog id="intro" aria-labelledby="intro-h">
     <form method="dialog" class="intro-x-wrap"><button class="intro-x" value="close" aria-label="Cerrar">✕</button></form>
     <div class="intro-body">
+      <p class="intro-lang"><button type="button" class="lang-btn" lang="en" hidden>English</button></p>
       <p class="intro-kicker">Bienvenida · Qué es Salario Claro</p>
       <h2 id="intro-h">Una oferta de empleo sin salario ya no es legal en España</h2>
       <p class="intro-lead">Desde el <strong>19 de noviembre de 2026</strong>, toda oferta de empleo en España debe indicar la <strong>retribución inicial</strong> del puesto. Aun así, gran parte de las ofertas de LinkedIn siguen sin decir cuánto se paga. Esta web recoge las denuncias que hacemos a LinkedIn por esas ofertas y sigue lo que LinkedIn decide en cada caso.</p>
@@ -671,10 +682,13 @@
 
   <footer>Adaptación española de <a href="https://github.com/raizer88/fai-impazzire-hr">fai-impazzire-hr</a> (licencia MIT). <a href="#historial">Historial de cambios del script</a>.</footer>
 </main>
+<script>if (window.translatePage) translatePage();</script>
 <script>
+  const t = window.t || ((es) => es);
+  const LOCALE = window.LOCALE || 'es-ES';
   // Botones «Copiar» (instalar y actualizar): solo funcionan cuando la página se sirve por http(s) junto al script.
-  [['copy', 'Copiado. Pégalo en el nuevo script de Tampermonkey.'],
-    ['copy-update', 'Copiado. Pégalo en lugar del código anterior.']].forEach(([id, done]) => {
+  [['copy', t('Copiado. Pégalo en el nuevo script de Tampermonkey.', 'Copied. Paste it into the new Tampermonkey script.')],
+    ['copy-update', t('Copiado. Pégalo en lugar del código anterior.', 'Copied. Paste it over the old code.')]].forEach(([id, done]) => {
     const btn = document.getElementById(id);
     const status = document.getElementById(id + '-status');
     if (!location.protocol.startsWith('http') || !navigator.clipboard) return;
@@ -686,7 +700,7 @@
         await navigator.clipboard.writeText(await res.text());
         status.textContent = done;
       } catch (e) {
-        status.textContent = 'No se pudo copiar. Abre el archivo y cópialo a mano.';
+        status.textContent = t('No se pudo copiar. Abre el archivo y cópialo a mano.', 'Could not copy. Open the file and copy it by hand.');
       }
     });
   });
@@ -707,9 +721,9 @@
   const countEl = $('count');
   const qEl = $('q');
   const FILTERS = [
-    { key: 'company', sel: $('f-company'), rank: $('r-company'), all: 'Todas las empresas' },
-    { key: 'sector', sel: $('f-sector'), rank: $('r-sector'), all: 'Todos los sectores' },
-    { key: 'location', sel: $('f-location'), rank: $('r-location'), all: 'Todas las ubicaciones' },
+    { key: 'company', sel: $('f-company'), rank: $('r-company'), all: t('Todas las empresas', 'All companies') },
+    { key: 'sector', sel: $('f-sector'), rank: $('r-sector'), all: t('Todos los sectores', 'All sectors') },
+    { key: 'location', sel: $('f-location'), rank: $('r-location'), all: t('Todas las ubicaciones', 'All locations') },
   ];
   const NONE = '__none__';
   let jobs = [];
@@ -722,8 +736,8 @@
   } catch (e) { /* sin almacenamiento */ }
   let page = 1;
 
-  const fmt = new Intl.DateTimeFormat('es-ES', { dateStyle: 'medium' });
-  const nf = new Intl.NumberFormat('es-ES');
+  const fmt = new Intl.DateTimeFormat(LOCALE, { dateStyle: 'medium' });
+  const nf = new Intl.NumberFormat(LOCALE);
   function el(tag, text, cls) {
     const e = document.createElement(tag);
     if (text != null) e.textContent = text;
@@ -732,7 +746,7 @@
   }
   // Ubicación para agrupar: la ciudad ("Madrid, Comunidad de Madrid, España" -> "Madrid").
   function place(loc) {
-    if (/remot|remote/i.test(String(loc || ''))) return 'En remoto';
+    if (/remot|remote/i.test(String(loc || ''))) return t('En remoto', 'Remote');
     return String(loc || '').split(',')[0].replace(/\(.*?\)/g, '').trim();
   }
   const val = (j, key) => (key === 'location' ? place(j.location) : String(j[key] || '').trim());
@@ -745,7 +759,7 @@
 
   // Estado de las denuncias (decisión de LinkedIn) y de la oferta en LinkedIn. Una oferta con
   // varias denuncias puede estar en varios estados a la vez.
-  const STATES = [['Decisión de LinkedIn', [['recibida', 'Sin decisión'], ['respondida', 'LinkedIn ha respondido'], ['retirada', 'Oferta retirada'], ['rechazada', 'Denuncia rechazada'], ['recurso', 'Con recurso']]], ['¿Sigue en LinkedIn?', [['live-active', 'Sigue publicada'], ['said-live', 'Retirada según LinkedIn, pero sigue publicada'], ['live-closed', 'Cerrada en LinkedIn'], ['live-gone', 'Ya no está en LinkedIn'], ['live-none', 'Sin comprobar todavía']]], ['Salario', [['pay-added', 'Añadió el salario tras la denuncia']]]];
+  const STATES = [[t('Decisión de LinkedIn', 'LinkedIn decision'), [['recibida', t('Sin decisión', 'No decision yet')], ['respondida', t('LinkedIn ha respondido', 'LinkedIn replied')], ['retirada', t('Oferta retirada', 'Ad removed')], ['rechazada', t('Denuncia rechazada', 'Report rejected')], ['recurso', t('Con recurso', 'Appealed')]]], [t('¿Sigue en LinkedIn?', 'Still on LinkedIn?'), [['live-active', t('Sigue publicada', 'Still live')], ['said-live', t('Retirada según LinkedIn, pero sigue publicada', 'Removed per LinkedIn, but still live')], ['live-closed', t('Cerrada en LinkedIn', 'Closed on LinkedIn')], ['live-gone', t('Ya no está en LinkedIn', 'No longer on LinkedIn')], ['live-none', t('Sin comprobar todavía', 'Not checked yet')]]], [t('Salario', 'Pay'), [['pay-added', t('Añadió el salario tras la denuncia', 'Pay added after the report')]]]];
   function jobStates(j) {
     const s = new Set();
     const reps = j.reports || [];
@@ -765,7 +779,7 @@
   function fillStates() {
     const sel = $('f-state');
     const keep = sel.value;
-    const all = el('option', 'Todos los estados');
+    const all = el('option', t('Todos los estados', 'All statuses'));
     all.value = '';
     const opts = [all];
     STATES.forEach(([label, items]) => {
@@ -796,7 +810,7 @@
         opts.push(o);
       });
       if (jobs.some((j) => !val(j, f.key))) {
-        const o = el('option', 'Sin datos');
+        const o = el('option', t('Sin datos', 'No data'));
         o.value = NONE;
         opts.push(o);
       }
@@ -836,14 +850,14 @@
 
   function renderRank(f, list) {
     const top = counts(list, f.key).slice(0, 8);
-    if (!top.length) { f.rank.replaceChildren(el('li', 'Sin datos todavía.', 'empty')); return; }
+    if (!top.length) { f.rank.replaceChildren(el('li', t('Sin datos todavía.', 'No data yet.'), 'empty')); return; }
     const max = top[0][1];
     f.rank.replaceChildren(...top.map(([v, n]) => {
       const li = el('li');
       const b = el('button');
       b.type = 'button';
       b.setAttribute('aria-pressed', String(f.sel.value === v));
-      b.title = v + ': ' + n + (n === 1 ? ' oferta' : ' ofertas') + '. Pulsa para filtrar.';
+      b.title = v + ': ' + n + t((n === 1 ? ' oferta' : ' ofertas') + '. Pulsa para filtrar.', (n === 1 ? ' ad' : ' ads') + '. Click to filter.');
       const row = el('span', null, 'rl');
       row.append(el('span', v), el('span', nf.format(n)));
       const bar = el('span', null, 'rb');
@@ -860,12 +874,12 @@
   }
 
   // ¿Sigue publicada en LinkedIn? Lo comprueba apps-script/Code.gs una vez al día.
-  const LIVE = { closed: ['Cerrada en LinkedIn', 'LinkedIn indica «Ya no se aceptan solicitudes»'], gone: ['Ya no está en LinkedIn', 'La oferta ya no existe en LinkedIn'] };
+  const LIVE = { closed: [t('Cerrada en LinkedIn', 'Closed on LinkedIn'), t('LinkedIn indica «Ya no se aceptan solicitudes»', 'LinkedIn shows “No longer accepting applications”')], gone: [t('Ya no está en LinkedIn', 'No longer on LinkedIn'), t('La oferta ya no existe en LinkedIn', 'The ad no longer exists on LinkedIn')] };
   function liveBadge(td, j) {
     const said = (j.reports || []).some((r) => r.decision === 'retirada' || r.appeal_result === 'retirada');
     if (said && j.live === 'active') {
-      const w = el('span', 'Retirada según LinkedIn, pero sigue publicada', 'badge');
-      w.title = 'LinkedIn ha comunicado que retiró la oferta, pero en la última comprobación seguía publicada' + '.';
+      const w = el('span', t('Retirada según LinkedIn, pero sigue publicada', 'Removed per LinkedIn, but still live'), 'badge');
+      w.title = t('LinkedIn ha comunicado que retiró la oferta, pero en la última comprobación seguía publicada', 'LinkedIn said it removed the ad, but it was still live at the last check') + '.';
       w.style.marginLeft = '0';
       td.append(el('br'), w);
       return;
@@ -873,16 +887,16 @@
     if (!LIVE[j.live]) return;
     const b = el('span', LIVE[j.live][0], 'badge off');
     const since = new Date(j.live_since);
-    b.title = LIVE[j.live][1] + (isNaN(since) ? '' : ' (detectado el ' + fmt.format(since) + ')') + '.';
+    b.title = LIVE[j.live][1] + (isNaN(since) ? '' : t(' (detectado el ', ' (detected ') + fmt.format(since) + ')') + '.';
     td.append(el('br'), b);
   }
 
   // La empresa editó la oferta y añadió el salario después de la denuncia (checkPayAdded_ en Code.gs).
   function payBadge(td, j) {
     if (!j.pay_added) return;
-    const b = el('span', 'Añadió el salario tras la denuncia', 'badge ok');
+    const b = el('span', t('Añadió el salario tras la denuncia', 'Pay added after the report'), 'badge ok');
     const at = new Date(j.pay_added.at);
-    b.title = 'La copia archivada no indicaba el salario; la oferta ahora sí' + (isNaN(at) ? '' : ' (detectado el ' + fmt.format(at) + ')') + ': ' + j.pay_added.text;
+    b.title = t('La copia archivada no indicaba el salario; la oferta ahora sí', 'The archived copy did not state the pay; the ad now does') + (isNaN(at) ? '' : t(' (detectado el ', ' (detected ') + fmt.format(at) + ')') + ': ' + j.pay_added.text;
     td.append(el('br'), b);
   }
 
@@ -897,18 +911,18 @@
       $('pager-top').focus({ preventScroll: true });
       $('pager-top').scrollIntoView();
     };
-    const prev = el('button', '‹ Anterior');
-    const next = el('button', 'Siguiente ›');
+    const prev = el('button', t('‹ Anterior', '‹ Previous'));
+    const next = el('button', t('Siguiente ›', 'Next ›'));
     prev.type = next.type = 'button';
     prev.addEventListener('click', () => go(page - 1));
     next.addEventListener('click', () => go(page + 1));
     const pageSel = el('select');
     pageSel.addEventListener('change', () => go(Number(pageSel.value)));
     const total = el('span');
-    const pageLabel = el('label', 'Página ');
+    const pageLabel = el('label', t('Página ', 'Page '));
     pageLabel.append(pageSel, total);
     const sizeSel = el('select');
-    sizeSel.setAttribute('aria-label', 'Ofertas por página');
+    sizeSel.setAttribute('aria-label', t('Ofertas por página', 'Ads per page'));
     sizeSel.append(...PAGE_SIZES.map((n) => el('option', String(n))));
     sizeSel.addEventListener('change', () => {
       const first = (page - 1) * pageSize; // la primera oferta visible sigue en la página
@@ -917,7 +931,7 @@
       go(Math.floor(first / pageSize) + 1);
     });
     const sizeLabel = el('label');
-    sizeLabel.append(sizeSel, ' por página');
+    sizeLabel.append(sizeSel, t(' por página', ' per page'));
     const box = el('div', null, 'pager-nav');
     box.append(prev, pageLabel, next);
     nav.append(box, sizeLabel);
@@ -930,7 +944,7 @@
       p.next.disabled = page >= pages;
       if (p.pageSel.length !== pages) p.pageSel.replaceChildren(...Array.from({ length: pages }, (_, i) => el('option', String(i + 1))));
       p.pageSel.value = String(page);
-      p.total.textContent = ' de ' + nf.format(pages);
+      p.total.textContent = t(' de ', ' of ') + nf.format(pages);
       p.sizeSel.value = String(pageSize);
     });
   }
@@ -958,19 +972,19 @@
     rowsEl.replaceChildren(...shown.map((j) => {
       const tr = el('tr');
       const td = el('td');
-      const a = el('a', j.title || 'Oferta ' + j.id);
+      const a = el('a', j.title || t('Oferta ', 'Job ad ') + j.id);
       a.href = 'https://www.linkedin.com/jobs/view/' + encodeURIComponent(j.id) + '/';
       a.target = '_blank';
       a.rel = 'noopener nofollow';
       td.append(a);
-      if (disputed(j)) td.append(el('span', 'en duda', 'badge'));
+      if (disputed(j)) td.append(el('span', t('en duda', 'disputed'), 'badge'));
       if (j.company) { td.append(el('br'), el('span', j.company, 'company')); }
       liveBadge(td, j);
       payBadge(td, j);
       if (j.archive) {
-        const ar = el('a', 'Archivo', 'arch');
+        const ar = el('a', t('Archivo', 'Archive'), 'arch');
         ar.href = 'archivo.html?id=' + encodeURIComponent(j.id) + '';
-        ar.title = 'Copia de la oferta guardada al denunciarla';
+        ar.title = t('Copia de la oferta guardada al denunciarla', 'Copy of the ad saved when it was reported');
         td.append(' ', ar);
       }
       const d = new Date(j.last);
@@ -982,7 +996,7 @@
         casesCell(j),
         voteCell(j)
       );
-      const labels = ['Oferta', 'Ubicación', 'Sector', 'Última denuncia', 'Denuncias', '¿Sin salario?'];
+      const labels = t(['Oferta', 'Ubicación', 'Sector', 'Última denuncia', 'Denuncias', '¿Sin salario?'], ['Job ad', 'Location', 'Sector', 'Last report', 'Reports', 'No pay stated?']);
       Array.from(tr.children).forEach((c, i) => c.setAttribute('data-label', labels[i]));
       if (disputed(j)) tr.className = 'disputed';
       if (!openJobs.has(j.id)) return tr;
@@ -990,36 +1004,36 @@
       frag.append(tr, casesRow(j));
       return frag;
     }));
-    const n = (k) => nf.format(k) + (k === 1 ? ' oferta' : ' ofertas');
+    const n = (k) => nf.format(k) + t((k === 1 ? ' oferta' : ' ofertas'), (k === 1 ? ' ad' : ' ads'));
     const active = qEl.value.trim() || $('only-unvoted').checked || $('f-state').value || FILTERS.some((f) => f.sel.value);
-    countEl.textContent = !jobs.length ? 'Todavía no hay ofertas en la lista.'
-      : !list.length ? 'Mostrando 0 de ' + n(jobs.length) + '.'
-        : 'Mostrando ' + nf.format(start + 1) + '–' + nf.format(start + shown.length) + ' de ' + n(list.length) +
-          (list.length !== jobs.length ? ' (' + nf.format(jobs.length) + ' en total)' : '') + '.';
+    countEl.textContent = !jobs.length ? t('Todavía no hay ofertas en la lista.', 'There are no ads in the list yet.')
+      : !list.length ? t('Mostrando 0 de ', 'Showing 0 of ') + n(jobs.length) + '.'
+        : t('Mostrando ', 'Showing ') + nf.format(start + 1) + '–' + nf.format(start + shown.length) + t(' de ', ' of ') + n(list.length) +
+          (list.length !== jobs.length ? ' (' + nf.format(jobs.length) + t(' en total)', ' in total)') : '') + '.';
     $('f-reset').hidden = !active;
     $('unvoted-wrap').hidden = !votesOk; // sin recuentos de GitHub, el filtro no diría la verdad
     $('unvoted-n').textContent = nf.format(jobs.filter(unvoted).length);
     const nd = jobs.filter(disputed).length;
     $('disputed-wrap').hidden = !nd;
-    $('disputed-n').textContent = nd === 1 ? '1 oferta' : nf.format(nd) + ' ofertas';
+    $('disputed-n').textContent = t(nd === 1 ? '1 oferta' : nf.format(nd) + ' ofertas', nd === 1 ? '1 ad' : nf.format(nd) + ' ads');
   }
 
   // ---- Seguimiento de cada denuncia (caso de LinkedIn) ----
   const openJobs = new Set();
   const DAY = 86400000;
   const STATUS = {
-    recibida: ['Recibida, sin decisión', 'st-recibida'],
-    respondida: ['LinkedIn ha respondido', 'st-respondida'],
-    retirada: ['Oferta retirada', 'st-retirada'],
-    rechazada: ['Denuncia rechazada', 'st-rechazada'],
+    recibida: [t('Recibida, sin decisión', 'Received, no decision'), 'st-recibida'],
+    respondida: [t('LinkedIn ha respondido', 'LinkedIn replied'), 'st-respondida'],
+    retirada: [t('Oferta retirada', 'Ad removed'), 'st-retirada'],
+    rechazada: [t('Denuncia rechazada', 'Report rejected'), 'st-rechazada'],
   };
   const statusOf = (r) => (r.status === 'resuelta' && STATUS[r.decision] ? r.decision : (STATUS[r.status] ? r.status : 'recibida'));
   function days(ms) {
     const d = Math.floor(ms / DAY);
-    if (d < 1) { const h = Math.max(1, Math.round(ms / 3600000)); return h + (h === 1 ? ' hora' : ' horas'); }
-    return d + (d === 1 ? ' día' : ' días');
+    if (d < 1) { const h = Math.max(1, Math.round(ms / 3600000)); return h + t((h === 1 ? ' hora' : ' horas'), (h === 1 ? ' hour' : ' hours')); }
+    return d + t((d === 1 ? ' día' : ' días'), (d === 1 ? ' day' : ' days'));
   }
-  const fmtDT = new Intl.DateTimeFormat('es-ES', { dateStyle: 'medium', timeStyle: 'short' });
+  const fmtDT = new Intl.DateTimeFormat(LOCALE, { dateStyle: 'medium', timeStyle: 'short' });
   const fdt = (iso) => { const d = new Date(iso); return isNaN(d) ? '' : fmtDT.format(d); };
 
   function casesCell(j) {
@@ -1028,7 +1042,7 @@
     const b = el('button', null, 'cases-btn');
     b.type = 'button';
     b.setAttribute('aria-expanded', String(openJobs.has(j.id)));
-    b.title = 'Ver las denuncias de esta oferta';
+    b.title = t('Ver las denuncias de esta oferta', 'Show the reports for this ad');
     b.append(document.createTextNode(nf.format(n) + ' '), el('span', '▾', 'chev'));
     b.addEventListener('click', () => {
       if (openJobs.has(j.id)) openJobs.delete(j.id); else openJobs.add(j.id);
@@ -1048,29 +1062,29 @@
       const c = el('div', null, 'case');
       const head = el('div', null, 'case-head');
       const st = statusOf(r);
-      head.append(el('span', 'Caso ' + r.case, 'case-id'), el('span', STATUS[st][0], 'st ' + STATUS[st][1]));
+      head.append(el('span', t('Caso ', 'Case ') + r.case, 'case-id'), el('span', STATUS[st][0], 'st ' + STATUS[st][1]));
       const dl = el('dl', null, 'case-facts');
       const add = (k, v) => { if (v) dl.append(el('dt', k), el('dd', v)); };
       const t0 = new Date(r.reported).getTime();
-      add('Denunciada', fdt(r.reported));
+      add(t('Denunciada', 'Reported'), fdt(r.reported));
       if (r.decided) {
-        add('Decisión', fdt(r.decided));
-        add('Tiempo hasta la decisión', days(new Date(r.decided).getTime() - t0));
+        add(t('Decisión', 'Decision'), fdt(r.decided));
+        add(t('Tiempo hasta la decisión', 'Time to decision'), days(new Date(r.decided).getTime() - t0));
       } else {
-        add('Tiempo sin decisión', days(Date.now() - t0));
+        add(t('Tiempo sin decisión', 'Time without a decision'), days(Date.now() - t0));
       }
-      if (r.appeal) add('Recurso', fdt(r.appeal) + (r.appeal_result ? ' → ' + STATUS[r.appeal_result][0].toLowerCase() : ' (pendiente)'));
-      add('Último mensaje', fdt(r.last_message));
-      add('Mensajes', String(r.messages || 1));
-      const a = el('a', 'Ver toda la correspondencia →', 'corr');
+      if (r.appeal) add(t('Recurso', 'Appeal'), fdt(r.appeal) + (r.appeal_result ? ' → ' + STATUS[r.appeal_result][0].toLowerCase() : t(' (pendiente)', ' (pending)')));
+      add(t('Último mensaje', 'Last message'), fdt(r.last_message));
+      add(t('Mensajes', 'Messages'), String(r.messages || 1));
+      const a = el('a', t('Ver toda la correspondencia →', 'See the full correspondence →'), 'corr');
       a.href = 'caso.html?id=' + encodeURIComponent(r.case);
       c.append(head, dl, a);
       box.append(c);
     });
     const legacy = (Number(j.count) || 0) - reps.length;
-    if (legacy > 0) box.append(el('p', (legacy === 1 ? '1 denuncia anterior' : legacy + ' denuncias anteriores') +
-      ' sin seguimiento: llegó antes de que se guardara la correspondencia.', 'muted'));
-    if (!reps.length && legacy <= 0) box.append(el('p', 'Todavía no hay datos de seguimiento.', 'muted'));
+    if (legacy > 0) box.append(el('p', (t(legacy === 1 ? '1 denuncia anterior' : legacy + ' denuncias anteriores', legacy === 1 ? '1 earlier report' : legacy + ' earlier reports')) +
+      t(' sin seguimiento: llegó antes de que se guardara la correspondencia.', ' without tracking: received before the correspondence was being saved.'), 'muted'));
+    if (!reps.length && legacy <= 0) box.append(el('p', t('Todavía no hay datos de seguimiento.', 'There is no tracking data yet.'), 'muted'));
     td.append(box);
     tr.append(td);
     return tr;
@@ -1085,19 +1099,19 @@
     $('s-pending').textContent = nf.format(st.filter((x) => x === 'recibida' || x === 'respondida').length);
     $('s-removed').textContent = nf.format(st.filter((x) => x === 'retirada').length);
     $('s-rejected').textContent = nf.format(st.filter((x) => x === 'rechazada').length);
-    $('s-days').textContent = avg === null ? '–' : new Intl.NumberFormat('es-ES', { maximumFractionDigits: 1 }).format(avg);
+    $('s-days').textContent = avg === null ? '–' : new Intl.NumberFormat(LOCALE, { maximumFractionDigits: 1 }).format(avg);
   }
 
   function voteCell(j) {
     const td = el('td', null, 'votes');
     const v = votes[j.id];
-    if (!v) { td.append(el('span', '—', 'muted')); td.title = 'La votación se abre en menos de una hora.'; return td; }
-    [['👍', v.up, 'No indica el salario'], ['👎', v.down, 'Sí indica el salario']].forEach(([icon, n, label]) => {
+    if (!v) { td.append(el('span', '—', 'muted')); td.title = t('La votación se abre en menos de una hora.', 'Voting opens within an hour.'); return td; }
+    [['👍', v.up, t('No indica el salario', 'Does not state the pay')], ['👎', v.down, t('Sí indica el salario', 'States the pay')]].forEach(([icon, n, label]) => {
       const a = el('a', icon + ' ' + nf.format(n), 'vb');
       a.href = v.url;
       a.target = '_blank';
       a.rel = 'noopener';
-      a.title = label + ': ' + n + '. Vota en GitHub con una reacción.';
+      a.title = label + ': ' + n + t('. Vota en GitHub con una reacción.', '. Vote on GitHub with a reaction.');
       td.append(a);
     });
     return td;
@@ -1182,7 +1196,7 @@
   if (loaded) return;
   loaded = true;
   if (!ENDPOINT) {
-    countEl.textContent = 'La lista aún no está conectada.';
+    countEl.textContent = t('La lista aún no está conectada.', 'The list is not connected yet.');
   } else {
     document.getElementById('raw').href = ENDPOINT;
     setLoading(true);
@@ -1193,9 +1207,9 @@
         fillSelects();
         render();
         const u = new Date(data.updated);
-        if (!isNaN(u)) document.getElementById('updated').textContent = ' Actualizada el ' + fmt.format(u) + '.';
+        if (!isNaN(u)) document.getElementById('updated').textContent = t(' Actualizada el ', ' Updated on ') + fmt.format(u) + '.';
       })
-      .catch(() => { setLoading(false); countEl.textContent = 'No se ha podido cargar la lista. Inténtalo más tarde.'; });
+      .catch(() => { setLoading(false); countEl.textContent = t('No se ha podido cargar la lista. Inténtalo más tarde.', 'The list could not be loaded. Try again later.'); });
   }
   }
 
@@ -1272,9 +1286,9 @@
         const st = document.querySelector('#manual .copy-status');
         try {
           await navigator.clipboard.writeText(document.getElementById(b.dataset.copy).textContent.trim());
-          st.textContent = 'Copiado.';
+          st.textContent = t('Copiado.', 'Copied.');
         } catch (e) {
-          st.textContent = 'No se pudo copiar: selecciónalo y cópialo a mano.';
+          st.textContent = t('No se pudo copiar: selecciónalo y cópialo a mano.', 'Could not copy: select it and copy it by hand.');
         }
       });
     });
@@ -1307,15 +1321,15 @@
     const KEY = 'novedades-vista-v1';
     const MAX = 4; // versiones como máximo en el aviso; el resto, en el historial
     const short = (v) => v.replace(/-es\.1$/, '');
-    const items = (v) => v.changes.map((c) => el('li', c));
+    const items = (v) => t(v.changes, v.changes_en || v.changes).map((c) => el('li', c));
     fetch('novedades.json', { cache: 'no-cache' }).then((r) => r.json()).then(({ versions }) => {
       const latest = versions[0].version;
       $('latest-version').textContent = latest;
-      const day = new Intl.DateTimeFormat('es-ES', { dateStyle: 'long' });
+      const day = new Intl.DateTimeFormat(LOCALE, { dateStyle: 'long' });
       $('versions-list').replaceChildren(...versions.flatMap((v, n) => {
         const card = el('div', null, 'card');
-        const h3 = el('h3', 'Versión ' + short(v.version));
-        if (!n) h3.append(el('span', 'última', 'badge latest'));
+        const h3 = el('h3', t('Versión ', 'Version ') + short(v.version));
+        if (!n) h3.append(el('span', t('última', 'latest'), 'badge latest'));
         const ul = el('ul');
         ul.append(...items(v));
         card.append(h3, ul);
@@ -1328,7 +1342,7 @@
       const i = versions.findIndex((v) => v.version === seen);
       const fresh = versions.slice(0, i < 0 ? MAX : Math.min(i, MAX));
       if (!fresh.length) return;
-      $('news-h').textContent = 'Nueva versión del script: ' + short(latest);
+      $('news-h').textContent = t('Nueva versión del script: ', 'New version of the script: ') + short(latest);
       $('news-list').replaceChildren(...fresh.flatMap(items));
       $('news-more').open = window.matchMedia('(min-width: 720px)').matches; // plegado en el móvil
       $('news').hidden = false;
@@ -1339,7 +1353,7 @@
       // El aviso aparece encima y desplaza la página: se vuelve a colocar la sección.
       if (location.hash === '#actualizar') $('actualizar').scrollIntoView();
     }).catch(() => {
-      if (!$('versions-list').querySelector('.card')) $('versions-list').textContent = 'No se ha podido cargar el historial. Inténtalo más tarde.';
+      if (!$('versions-list').querySelector('.card')) $('versions-list').textContent = t('No se ha podido cargar el historial. Inténtalo más tarde.', 'The history could not be loaded. Try again later.');
     });
   })();
 
@@ -1351,7 +1365,7 @@
     const show = () => { $('join-btn').hidden = true; $('join-done').hidden = false; };
     const setCount = (n) => {
       if (!(n > 0)) return;
-      $('join-count').textContent = n === 1 ? 'Ya se ha unido 1 persona.' : 'Ya se han unido ' + n.toLocaleString('es-ES') + ' personas.';
+      $('join-count').textContent = n === 1 ? t('Ya se ha unido 1 persona.', '1 person has joined so far.') : t('Ya se han unido ' + n.toLocaleString(LOCALE) + ' personas.', n.toLocaleString(LOCALE) + ' people have joined so far.');
       $('join-count').hidden = false;
     };
     let count = 0;
