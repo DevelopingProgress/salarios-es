@@ -37,7 +37,7 @@ window.I18N_EN = {
   'Ofertas denunciadas por no indicar el salario':
     'Job ads reported for not stating pay',
   'Ofertas de LinkedIn dirigidas a España denunciadas <a href="#manual">a mano</a> o <a href="#instrucciones">con Tampermonkey</a> por no mostrar la retribución inicial, como exige el Real Decreto-ley 39/2026. Solo aparecen las denuncias cuya recepción ha confirmado LinkedIn por correo.':
-    'LinkedIn job ads aimed at Spain, reported <a href="#manual">by hand</a> or <a href="#instrucciones">with Tampermonkey</a> for not showing the starting pay, as required by Royal Decree-law 39/2026. Only reports whose receipt LinkedIn has confirmed by email are listed. Job titles, sectors and locations appear as they are on LinkedIn, often in Spanish.',
+    'LinkedIn job ads aimed at Spain, reported <a href="#manual">by hand</a> or <a href="#instrucciones">with Tampermonkey</a> for not showing the starting pay, as required by Royal Decree-law 39/2026. Only reports whose receipt LinkedIn has confirmed by email are listed. Job titles and locations appear as they are on LinkedIn, often in Spanish.',
   'ofertas':
     'job ads',
   'denuncias':

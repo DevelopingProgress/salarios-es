@@ -53,7 +53,7 @@ La web se puede instalar en el móvil como aplicación (PWA): [`manifest.webmani
 
 La web está en español y en inglés: el botón **English** / **Español** de arriba cambia el idioma y el navegador lo recuerda. `?lang=en` en la dirección abre la web directamente en inglés. El script de Tampermonkey y el mensaje a LinkedIn siguen en español.
 
-El texto fijo se escribe en español en el HTML y su traducción va en [`i18n-en.js`](i18n-en.js), con el texto español como clave; los textos que crea el JavaScript usan `t('español', 'English')` ([`i18n.js`](i18n.js)). [`scripts/i18n.test.mjs`](scripts/i18n.test.mjs) falla en el pull request si a un texto le falta la traducción.
+El texto fijo se escribe en español en el HTML y su traducción va en [`i18n-en.js`](i18n-en.js), con el texto español como clave; los nombres de los sectores están en [`sectores-en.js`](sectores-en.js) (uno que falte se ve en español); los textos que crea el JavaScript usan `t('español', 'English')` ([`i18n.js`](i18n.js)). [`scripts/i18n.test.mjs`](scripts/i18n.test.mjs) falla en el pull request si a un texto le falta la traducción.
 
 ## Si algo falla
 

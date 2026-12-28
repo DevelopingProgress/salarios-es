@@ -405,6 +405,7 @@
   <p class="count"><span id="updated"></span></p>
   </section>
 </main>
+<script src="sectores-en.js"></script>
 <script>
   // Lo actualiza apps-script/Code.gs a partir de los correos de confirmación de LinkedIn.
   const ENDPOINT = 'data/denunciadas.json';
@@ -906,6 +907,7 @@
           return;
         }
         jobs = (data.jobs || []).filter((j) => /^\d{6,20}$/.test(String(j.id)) && verified(j));
+        if (window.sectorEn) jobs.forEach((j) => { j.sector = sectorEn(j.sector); });
         fillSelects();
         render();
         const u = new Date(data.updated);
