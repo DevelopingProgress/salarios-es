@@ -78,6 +78,10 @@
   <div class="card" id="shot-card" hidden><div id="shot"></div><p class="src" id="shot-src">Archivo original tal como se guardó: su SHA-256 tiene que coincidir con el de arriba (por ejemplo, <code>sha256sum</code> en Linux o <code>shasum -a 256</code> en Mac).</p></div>
   <h2 id="desc-h" hidden>Descripción de la oferta</h2>
   <div class="card" id="desc-card" hidden><p class="desc" id="desc"></p></div>
+  <h2 id="later-h" hidden>Versión posterior, con salario</h2>
+  <div class="card" id="later-card" hidden><dl id="later-dl"></dl>
+    <p class="src">La oferta no indicaba el salario en la copia de arriba y después se editó para añadirlo. Esta versión se copió de la página pública de LinkedIn al detectar el cambio, que pudo hacerse antes.</p>
+    <details><summary>Descripción completa de esta versión</summary><p class="desc" id="later-desc"></p></details></div>
   <p class="muted" id="status" aria-live="polite">Cargando…</p>
   <p class="note">Copia del texto de la oferta guardada al denunciarla, para que siga disponible aunque la empresa o LinkedIn la borren. No incluye nada de quien la denunció. El enlace a LinkedIn puede dejar de funcionar; esta copia no. Si hay captura de pantalla, se puede descargar el archivo; su huella SHA-256 permite comprobar que es exactamente la imagen que se guardó ese día. Algunas capturas antiguas se publican editadas, con las personas tapadas; su original se conserva en privado. En la captura no aparece ninguna persona: se quitan quien denunció, los reclutadores, quien publicó la oferta, los contactos y todas las fotos.</p>
 </main>
@@ -162,6 +166,19 @@
         $('desc').textContent = a.description || '';
         $('desc-h').hidden = $('desc-card').hidden = !a.description;
         $('status').textContent = '';
+        // Solo existe si la empresa añadió el salario después (checkPayAdded_ en apps-script/Code.gs).
+        return Promise.all([
+          fetch('data/archivo/' + id + '-con-salario.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)),
+          fetch('data/denunciadas.json').then((r) => r.json()),
+        ]).then(([b, list]) => {
+          const p = ((list.jobs || []).find((j) => j.id === id) || {}).pay_added;
+          if (!b || !p) return;
+          const row = (k, v) => $('later-dl').append(el('dt', k), el('dd', v));
+          row(p.where === 'campo' ? 'Salario en LinkedIn' : 'Salario en la descripción', p.text);
+          row('Detectado', fdt(p.at));
+          $('later-desc').textContent = b.description || '';
+          $('later-h').hidden = $('later-card').hidden = false;
+        }).catch(() => { /* la copia original ya se ve */ });
       })
       .catch(() => {
         $('status').textContent = 'Todavía no hay copia archivada de esta oferta.';
