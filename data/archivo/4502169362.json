@@ -1,0 +1,26 @@
+{
+ "id": "4502169362",
+ "url": "https://www.linkedin.com/jobs/view/4502169362/",
+ "source": "linkedin",
+ "captured": "2026-12-28T02:40:00Z",
+ "case": "",
+ "title": "Software Engineer .NET",
+ "company": "TeamSystem España",
+ "location": "Madrid",
+ "salary": "",
+ "criteria": [
+  {
+   "k": "Nivel de antigüedad",
+   "v": "No corresponde"
+  },
+  {
+   "k": "Tipo de empleo",
+   "v": "Jornada completa"
+  },
+  {
+   "k": "Sectores",
+   "v": "Desarrollo de software"
+  }
+ ],
+ "description": "Sobre la posición\n\nBuscamos un/a Software Engineer .NET para mantener y evolucionar las aplicaciones de gestión de escritorio de la Suite DELSOL (facturación, contabilidad, nóminas y TPV). Tu foco será la estabilidad del producto y su adaptación a los cambios normativos, en una solución con muchos años de desarrollo y una amplia base de clientes.\n\nNo buscamos solo a alguien que ejecute tareas. Buscamos a una persona que se responsabilice de la calidad de lo que entrega, que cuide los cambios que afectan a clientes y que sepa traducir los requisitos normativos en soluciones concretas.\n\nQué harás\n\n• Mantener y evolucionar un producto con muchos años de desarrollo en VB.NET y Windows Forms: corrección de incidencias, mejoras y funcionalidades nuevas.\n• Implementar cambios normativos fiscales, contables y laborales, como Verifactu, SII, Facturae, TicketBAI y los que vayan surgiendo.\n• Refactorizar de forma incremental, con pruebas de regresión que aseguren que no se rompe lo que ya funciona.\n• Trabajar el acceso a datos sobre SQL Server y Access, cuidando permisos y seguridad.\n• Mantener informes, listados y exportaciones (PDF, Excel).\n• Integrar la aplicación con servicios cloud (APIs REST, identidad OAuth) cuando la normativa o el producto lo requieran.\n\nQué buscamos\n\n• Más de 3 años de desarrollo .NET en aplicaciones de escritorio.\n• Experiencia en mantenimiento de proyectos con largo recorrido.\n• VB.NET, o C# con disposición a trabajar en VB.NET; .NET Framework 4.x; programación asíncrona (Async/Await).\n• Windows Forms.\n• SQL Server y acceso a datos con ADO.NET.\n• Consumo de APIs REST, JSON y HttpClient.\n• Pruebas de regresión para refactorizar sin romper funcionalidad existente.\n• Visual Studio, MSBuild, NuGet, Git y pull requests.\n• Inglés técnico para leer documentación y escribir textos técnicos.\n\nSoft skills\n\n• Motivación por mantener y mejorar un producto consolidado.\n• Rigor con la calidad: revisión de código, pruebas y cuidado con los cambios que afectan a clientes.\n• Autonomía y comunicación con negocio y soporte para aterrizar requisitos normativos.\n\nValorable\n\n• C# y .NET moderno (.NET 8 o superior).\n• Suites de controles de terceros (ComponentOne o similares) y WebView2.\n• Microsoft Access / OleDb.\n• OAuth 2.0; SOAP/WCF; COM interop y Office Interop.\n• Automatización de pruebas en aplicaciones de escritorio.\n• Certificados digitales, firma electrónica, generación de informes, PDF y Excel.\n• Instaladores (InstallShield) y despliegue de aplicaciones de escritorio.\n• Git Flow y Jira.\n• Experiencia con asistentes de IA en desarrollo, con criterio para revisar y verificar lo que generan.\n• Conocimiento de software de gestión (ERP, facturación, contabilidad, nóminas o TPV).\n• Normativa fiscal española (Verifactu, SII, Facturae, TicketBAI) y dominio contable y laboral (contabilidad general, nóminas y Seguridad Social).\n\nQué ofrecemos\n\n• Contrato indefinido.\n• Incorporación a un equipo que mantiene un producto consolidado con impacto directo en miles de empresas, con un rol visible en el cumplimiento de la normativa."
+}
