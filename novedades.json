@@ -1,6 +1,13 @@
 {
   "versions": [
     {
+      "version": "2.8.4-es.1",
+      "date": "2026-12-28",
+      "changes": [
+        "Corregido: en la página de una oferta (linkedin.com/jobs/view/…) la captura podía empezar en «Acerca del empleo», sin el título ni la empresa. Ahora la cabecera sale siempre."
+      ]
+    },
+    {
       "version": "2.8.3-es.1",
       "date": "2026-12-28",
       "changes": [
