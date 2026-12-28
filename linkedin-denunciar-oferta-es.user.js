@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         LinkedIn – Denunciar oferta sin salario (España)
 // @namespace    linkedin-denunciar-oferta-es
-// @version      2.8.1-es.1
+// @version      2.8.2-es.1
 // @description  Botón en la fila "Solicitar / Guardar" de la oferta: abre "Denunciar empleo", elige "Contenido ilegal" y rellena el formulario para España. Se detiene ANTES de enviar.
 // @author       raizer88 (original); adaptación para España
 // @match        *://*.linkedin.com/*
@@ -1035,16 +1035,17 @@
   }
 
   // Salario que LinkedIn muestra en la cabecera (casi siempre vacío en estas ofertas).
+  // Solo cuenta lo que está en el panel de esta oferta y antes de la descripción: el resto
+  // de la página puede llevar tarjetas de otras ofertas con su propio salario.
   function findSalary() {
-    const title = findJobTitleEl();
-    let top = title;
-    for (let i = 0; top && i < 8 && !findSaveButton(top); i++) top = top.parentElement;
-    if (!top) return '';
+    const pane = findJobPane();
     const desc = findDescriptionEl();
-    const hit = Array.from(top.querySelectorAll('span, li, button, div'))
-      .filter((el) => !(desc && desc.contains(el))).map((el) => textOf(el))
-      .find((t) => t.length < 120 && /(€|eur\b|\$|£)\s?\d|\d\s?(k|mil)?\s?(€|eur\b)/i.test(t) && /\d/.test(t));
-    return hit || '';
+    if (!pane || !desc || pane === desc) return '';
+    const hits = Array.from(pane.querySelectorAll('span, li, a, button, div'))
+      .filter((el) => !el.contains(desc) && (el.compareDocumentPosition(desc) & Node.DOCUMENT_POSITION_FOLLOWING))
+      .map((el) => textOf(el))
+      .filter((t) => t.length < 120 && /(€|eur\b|\$|£)\s?\d|\d\s?(k|mil)?\s?(€|eur\b)/i.test(t) && /\d/.test(t));
+    return hits.sort((a, b) => a.length - b.length)[0] || ''; // el elemento más concreto
   }
 
   async function captureJob() {
@@ -1058,7 +1059,10 @@
     if (description.length < 40) return null;
     const parts = String(document.title || '').split('|').map((s) => s.trim());
     const titleEl = findJobTitleEl();
-    const title = headerTitle(findJobPane(), id) || (isJobViewPath() && titleEl && textOf(titleEl)) || (isJobViewPath() ? parts[0] : '') || '';
+    // En la página de la oferta manda document.title («Puesto | Empresa | LinkedIn»): el primer
+    // enlace de la cabecera puede ser una etiqueta como «On-site».
+    const pageTitle = isJobViewPath() && parts.length >= 3 ? parts[0].replace(/^\(\d+\+?\)\s*/, '') : '';
+    const title = pageTitle || headerTitle(findJobPane(), id) || (isJobViewPath() && titleEl && textOf(titleEl)) || (isJobViewPath() ? parts[0] : '') || '';
     const company = isJobViewPath() && parts.length >= 3 ? parts[1] : '';
     return {
       id,

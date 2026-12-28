@@ -112,5 +112,6 @@ The same workflow then runs [`scripts/votar.mjs`](scripts/votar.mjs), which vote
 or the location is in another country. Anything
 else gets no vote and the label
 [`revisar`](https://github.com/developingprogress/salarios-es/issues?q=label%3Arevisar), which is
-removed once someone votes. Jobs without an archived copy wait 24 hours before getting the label.
+removed once someone votes. A pay shown only in the salary field of a userscript copy also counts as
+doubtful, and the program withdraws its own 👎 if the rules or the copy no longer support it. Jobs without an archived copy wait 24 hours before getting the label.
 The reason for each decision is in the run summary.

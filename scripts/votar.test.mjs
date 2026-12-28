@@ -22,6 +22,13 @@ test('👎 si la oferta está fuera de España', () => {
   assert.equal(voto('', '', 'Madrid, Community of Madrid, Spain'), '+1');
 });
 
+test('el salario copiado por el userscript no basta para 👎', () => {
+  const a = { source: 'denunciante', location: 'Linares', description: relleno };
+  assert.equal(juzgar({ ...a, salary: '25K EUR/yr + Commission\n\nActively reviewing applicants' }).voto, null);
+  assert.equal(juzgar({ ...a, salary: '' }).voto, '+1');
+  assert.equal(juzgar({ ...a, salary: '', description: relleno + '\nSalary range: between 45,000 and 50,000 euros gross\n' }).voto, '-1');
+});
+
 test('sin voto si hay dudas', () => {
   assert.equal(voto('', '', 'Unión Europea'), null);
   assert.equal(voto('', '', ''), null);
