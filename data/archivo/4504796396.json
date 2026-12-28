@@ -1,0 +1,25 @@
+{
+ "id": "4504796396",
+ "url": "https://www.linkedin.com/jobs/view/4504796396/",
+ "source": "denunciante",
+ "captured": "2026-12-28T21:47:28Z",
+ "case": "261228-020212",
+ "title": "Arquitecto/a DevOps",
+ "company": "Oxigent Technologies",
+ "location": "Barcelona",
+ "salary": "",
+ "criteria": [],
+ "description": "¿Te interesaría seguir desarrollándote como Arquitecto/a DevOps Senior en un entorno tecnológico de alto rendimiento, participando en proyectos complejos e innovadores en los sectores tecnológico, servicios financieros y transformación digital?\n\nEn Oxigent Technologies buscamos un/a Arquitecto/a DevOps Senior para incorporarse a nuestra área de Arquitectura y Cloud. Formarás parte de un equipo ubicado en el área metropolitana de Barcelona (alrededores de Barcelona y el Vallès) que desarrolla proyectos internacionales de gran envergadura para clientes líderes del sector, y actuarás como referente técnico en el diseño y gobierno de arquitecturas DevOps.\n\n¿Cuáles serán tus funciones principales?\n\n• Definir, diseñar y evolucionar arquitecturas tecnológicas escalables, seguras y resilientes, alineadas con los objetivos de negocio y orientadas a plataformas Cloud Native.\n\n• Establecer estándares, patrones de referencia y buenas prácticas de desarrollo, integración y despliegue (APIs, arquitectura orientada a eventos y microservicios).\n\n• Definir la estrategia, estructura y gobierno de los pipelines CI/CD corporativos, impulsando prácticas DevSecOps, Infrastructure as Code (IaC) y GitOps.\n\n• Garantizar el cumplimiento de requisitos no funcionales: rendimiento, seguridad, observabilidad, mantenibilidad y alta disponibilidad.\n\n• Colaborar estrechamente con los equipos de desarrollo (Back-end y Front-end), operaciones, seguridad y producto para asegurar la correcta implantación de las soluciones.\n\n• Elaborar documentación de arquitectura, diagramas técnicos y hojas de ruta tecnológicas, liderando decisiones técnicas transversales.\n\nPara ello, ¿qué vas a necesitar?\n\n• Formación universitaria en Ingeniería Informática, Telecomunicaciones o titulación técnica superior equivalente.\n\n• Mínimo de 5 a 7 años de experiencia demostrable en arquitectura de software y entornos DevOps empresariales complejos.\n\n• Amplia experiencia aplicando principios Cloud Native (Kubernetes, microservicios, escalabilidad horizontal y tolerancia a fallos) sobre plataformas Cloud públicas o híbridas (Azure, AWS o GCP).\n\n• Dominio imprescindible de herramientas de integración y despliegue continuo como Jenkins y Ansible, así como conocimientos de Infrastructure as Code (Terraform).\n\n• Experiencia en prácticas DevSecOps, diseño de APIs, arquitecturas orientadas a eventos y ciclo completo de vida del software (SDLC).\n\n• Nivel nativo o bilingüe de español y nivel profesional/técnico de inglés.\n\n• Se valorará muy positivamente contar con experiencia en ArgoCD / GitOps, herramientas de observabilidad (Grafana, Prometheus, ELK, Dynatrace, Datadog) y certificaciones Cloud o Kubernetes (CKA / CKAD).\n\n• Mentalidad y lenguaje de arquitecto/a, con liderazgo técnico, pensamiento estratégico y excelentes habilidades de comunicación con perfiles técnicos y de negocio.\n\n¿Qué te ofrecemos?\n\n• Estabilidad desde el primer día, con contratación indefinida a través de Oxigent.\n\n• Salario competitivo acorde al perfil y a la experiencia aportada (entre 55.000 y 63.000 euros brutos anuales por jornada completa).\n\n• Horario flexible y jornada intensiva los viernes y durante los meses de verano.\n\n• Modelo híbrido de trabajo en el área metropolitana de Barcelona.\n\n• Cheque de Formación anual para desarrollarte en las áreas profesionales que más te interesen.\n\n• Seguro médico privado.\n\n• Retribución flexible aplicable a seguro médico, restaurante, transporte, guardería y formación.\n\n• Plan de pensiones con aportación empresarial complementaria.\n\n• App de bienestar con acceso a gimnasios, actividades deportivas y profesionales especializados a precios reducidos.\n\n• Eventos, afterworks y actividades solidarias para desconectar, compartir y conocer al equipo.\n\n• ¡Y muchos otros beneficios!\n\n¡Únete al equipo de Oxigent! Empresa comprometida con la sostenibilidad y la igualdad de oportunidades, donde el talento y la tecnología no entienden de género.",
+ "screenshot": {
+  "sha256": "829124f36e3d33c0031ee75a2364f96b31643bfd8f1e7801f34c8563ee9d0884",
+  "sha256_match": true,
+  "bytes": 256473,
+  "width": 677,
+  "height": 2688,
+  "received": "2026-12-28T21:47:28Z",
+  "captured_client": "2026-12-28T21:47:32.716Z",
+  "text_sha256": "07cad46854ca41467334888001d994f74b2ad82d19f18ca17a4358e038249a26",
+  "case": "261228-020212",
+  "file": "4504796396.jpg"
+ }
+}

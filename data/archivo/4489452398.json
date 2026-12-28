@@ -1,0 +1,25 @@
+{
+ "id": "4489452398",
+ "url": "https://www.linkedin.com/jobs/view/4489452398/",
+ "source": "denunciante",
+ "captured": "2026-12-28T21:51:58Z",
+ "case": "261228-020286",
+ "title": "INGENIERO DEVSECOPS",
+ "company": "SEGULA Technologies",
+ "location": "Madrid",
+ "salary": "",
+ "criteria": [],
+ "description": "Some imagine the future. At SEGULA, we build it!\n\nAmplia tu campo de acción con un grupo de ingeniería global en rápido crecimiento. En SEGULA Technologies, tendrás la oportunidad de trabajar en proyectos apasionantes y dar forma al futuro dentro de una empresa para la que la innovación es inseparable de la ingeniería. Nuevas formas de movilidad, vehículos autónomos, la fábrica del futuro, realidad aumentada... estas son las preocupaciones diarias de nuestros 15 000 ingeniosos talentos en más de 30 países.\n\nTanto si eres estudiante, recién graduado o tienes experiencia, ingeniero o gestor de proyectos, en SEGULA encontrarás la oportunidad que dará un nuevo sentido a tu carrera. ¡Da el paso, únete a nosotros!\n\nTrabajamos en un ambiente inclusivo y respetuoso, donde todas las personas son valoradas y tienen igualdad de oportunidades para desarrollar su potencial.\n\nDesde SEGULA Technologies buscamos a un Ingeniero DevSecOps para participar en proyectos en Madrid en torrejon de ardoz, málaga o Barcelona.\n\nResponsabilidades y Funciones Principales\n\nPlataforma de Desarrollo (SCM): Configuración y administración del entorno de control de versiones en Bitbucket (gestión de permisos, gobernanza, reglas de ramas y flujos Gitflow).\nPlataforma de Validación: Diseño, despliegue y mantenimiento del entorno de validación e integración continua para el segmento terreno de programas espaciales (Galileo).\nPipelines CI/CD Seguras: Automatización end-to-end integrando Jenkins con Bitbucket, ejecutando análisis de calidad/seguridad (SonarQube) y pruebas automáticas.\nOrquestación y Despliegue: Despliegue y escalado de servicios contenedores en Kubernetes para entornos de validación.\nAutomatización & Scripting: Creación de herramientas internas, conectores y scripts de automatización mediante Python y Bash.\n\nRequisitos Imprescindibles\n\nTitulación: Ingeniería Electrónica/Automática, Telecomunicaciones o similar.\nExperiencia: Mínimo 5 años en funciones de DevSecOps, arquitectura de plataformas e infraestructura crítica.\nHabilitación de Seguridad: Capacidad para obtener Habilitación Personal de Seguridad (HPS).\n\nConocimientos Técnicos Deseables:\n\nDevSecOps & CI/CD: Jenkins, SonarQube, Coverity, HashiCorp Vault.\nContenedores & Virtualización: Kubernetes, Docker, VMware.\nControl de versiones & Scripting: Bitbucket, Git, Python, Bash.\nIdiomas: Inglés medio-alto (lectura/comprensión de documentación técnica internacional).\n\n¿Qué Ofrecemos ?\n\nModalidad de trabajo presencial.\nSalario en función de valía y experiencia aportada por el candidato.\nFormación continua.\nBuen ambiente de trabajo: profesional y muy especializado.\n\nSEGULA Technologies is a global engineering group, boosting the competitiveness of all major industrial sectors: automotive, aerospace, energy, rail, naval, life sciences, and telecoms. With a presence in more than 30 countries and 140 locations worldwide, the Group prioritizes close relationships with its clients, driven by the expertise of its 15,000 employees. As a leading engineering player putting innovation at the heart of its strategy, SEGULA Technologies manages large-scale projects, ranging from initial studies to industrialization and production. SEGULA TECHNOLOGIES is dedicated to gender balance and diversity, recognizing and recruiting talent of all backgrounds.",
+ "screenshot": {
+  "sha256": "0a7655adbf0c4bd31bdfb5d9689d4639b803faae1874f96324288796c322d8c9",
+  "sha256_match": true,
+  "bytes": 234343,
+  "width": 677,
+  "height": 3224,
+  "received": "2026-12-28T21:51:58Z",
+  "captured_client": "2026-12-28T21:52:03.342Z",
+  "text_sha256": "aad6427ac5eff0b4541407d2a1822305b4eb36ecb8e28df67a057cdd858d6f6c",
+  "case": "261228-020286",
+  "file": "4489452398.jpg"
+ }
+}

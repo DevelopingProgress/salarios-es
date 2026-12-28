@@ -1,0 +1,25 @@
+{
+ "id": "4504771943",
+ "url": "https://www.linkedin.com/jobs/view/4504771943/",
+ "source": "denunciante",
+ "captured": "2026-12-28T21:54:04Z",
+ "case": "261228-020319",
+ "title": "Arquitecto/a de Soluciones Cloud",
+ "company": "Sword Iberia",
+ "location": "España",
+ "salary": "",
+ "criteria": [],
+ "description": "En Sword Iberia buscamos un/a Arquitecto/a de Soluciones Cloud con experiencia en arquitectura de soluciones e infraestructura cloud para participar en un proyecto de carreteras y Big Data. La persona seleccionada diseñará plataformas seguras y escalables, y será una referencia técnica en ámbitos como cloud, contenedores, redes y seguridad. Se valorará también la experiencia con infraestructura propia o híbrida, más allá de los entornos cloud.\n\nFunciones\n\nDiseño y definición de arquitecturas cloud para plataformas de datos y servicios asociados a proyectos de carreteras.\nDefinición de arquitecturas de red, conectividad entre entornos, segmentación, balanceo y controles de acceso.\nDiseño de soluciones basadas en contenedores y plataformas de orquestación para el despliegue de servicios.\nIncorporación de requisitos de seguridad desde el diseño: gestión de identidades, permisos, secretos, cifrado y protección de comunicaciones.\nEvaluación de requisitos de disponibilidad, escalabilidad, rendimiento, monitorización y recuperación ante fallos.\nElaboración de documentación técnica y acompañamiento a los equipos durante la implantación y puesta en marcha de las soluciones.\nColaboración con los equipos de datos, desarrollo, sistemas y ciberseguridad en la toma de decisiones técnicas.\n\nRequisitos:\n\nExperiencia en diseño de arquitecturas cloud o de soluciones de infraestructura.\nExperiencia trabajando con al menos una plataforma cloud pública: Google Cloud Platform o AWS.\nExperiencia con contenedores, especialmente Docker, y plataformas de orquestación como Kubernetes.\nConocimientos sólidos de redes, conectividad, segmentación y seguridad de infraestructuras.\nConocimientos de alta disponibilidad, monitorización y operación de sistemas en entornos productivos.\nCapacidad para documentar soluciones y comunicar decisiones técnicas a equipos multidisciplinares.\n\nValorables\n\nExperiencia en entornos híbridos, on-premise o con infraestructura tradicional, además de cloud.\nExperiencia con infraestructura como código y automatización de despliegues.\nConocimientos de plataformas Big Data y arquitecturas distribuidas.\nExperiencia en proyectos de carreteras, ITS, transporte, túneles, movilidad o sistemas desplegados en campo.\nConocimientos de edge computing o integración de sistemas distribuidos.\n\n¿Qué ofrecemos?\n\nContrato indefinido\nProyecto estable\nTrabajo en remoto 100x100\nHorario flexible\nBuen entorno técnico y colaborativo\n\nSi te apasiona la gestión de proyectos tecnológicos y quieres seguir desarrollándote profesionalmente en el ámbito de los datos, ¡nos encantará conocerte!",
+ "screenshot": {
+  "sha256": "869234127bc21716e17b8d463e1b693d4de8bfb15af12eda6dbee566a87cfe7f",
+  "sha256_match": true,
+  "bytes": 195646,
+  "width": 677,
+  "height": 2538,
+  "received": "2026-12-28T21:54:04Z",
+  "captured_client": "2026-12-28T21:54:08.908Z",
+  "text_sha256": "4f81f71eee57782075d61d764246af2527dd991db02054195ba33b02fcaf07d7",
+  "case": "261228-020319",
+  "file": "4504771943.jpg"
+ }
+}

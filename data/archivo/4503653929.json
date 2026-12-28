@@ -1,0 +1,25 @@
+{
+ "id": "4503653929",
+ "url": "https://www.linkedin.com/jobs/view/4503653929/",
+ "source": "denunciante",
+ "captured": "2026-12-28T21:56:19Z",
+ "case": "261228-020353",
+ "title": "Software Engineer",
+ "company": "Triple",
+ "location": "Madrid",
+ "salary": "",
+ "criteria": [],
+ "description": "Looking for\n\nAn engineer who wants to build the core product itself: the payment data intelligence and transaction enrichment engine that banks and fintechs rely on in real time, the APIs their systems call, and the data pipelines and models underneath both. You will build and scale the platform that turns raw payment data into clean, actionable intelligence for millions of cardholders.\n\nAbout Triple\n\nTriple is building the intelligence layer for financial services. Triple is building the intelligence layer for financial operations. From our roots in merchant transaction data, we’ve expanded to solve one of the industry's biggest challenges: payment disputes. We are deploying AI agents to fully automate this for top-tier card issuers.\n\nWith $10M in funding and a global footprint spanning over 60 banks and fintechs (including Airwallex, Qonto, and Trade Republic), we are a fast-moving, experienced team. Join us to help shape the future of banking operations.\n\nWhat you will do\n\nShape the architecture for many banks and fintechs at once: tenancy, throughput, reliability and cost per case.\nBuild how banks plug AI into their dispute operations: APIs, embedded intake, integrations with their support tools and core systems.\nRun AI agents in production to the standard a bank expects: evaluation, guardrails, tracing, model and cost management, and a record that each decision followed the scheme rules.\nOwn the domain model for disputes, evidence, case history and scheme deadlines, and evolve it on live client data.\nBuild the reporting that shows a bank what its dispute operation costs and where it is stuck.\nOwn what you ship in production: deploys, incidents, on-call.\nWork AI-first, as all of Triple does. We use and build our own agent tooling every day: coding and QA harnesses, knowledge graphs, synthetic customers, among others.\n\nWhat you need\n\n6+ years building production systems, including at least one you took through serious growth in load, data or customers.\nFull-stack range across backend, data, frontend and infrastructure. Strong TypeScript; Go, Python or another backend language is a plus. Today we run TypeScript, Next.js, Postgres and Temporal on Google Cloud, and that will change as we scale.\nDeep relational database experience: schema design, query performance, migrations on live data.\nDistributed systems in practice: queues, workflows, idempotency, failure handling.\nYou have built or integrated platforms that other companies, ideally financial institutions, run their operations on.\nYou have shipped LLM features to production and know where they fail.\nYou move fast and verify what matters. Where money, deadlines or client data are involved, you prove it works before it ships.\nEnglish proficiency is required. Spanish is a plus.\n\nConditions\n\nThis is a hybrid role based in Madrid, with an office in a prime location and flexibility to work remotely. Competitive salary, and equity. We are an AI-native company: every engineer here works with coding agents daily, and you will have the AI tools you need without usage limits. We build client-led, which means you will sit close to the banks using what you ship. The chance to shape how the world's largest banks run operations with AI.\n\nJoin Triple and help us build the intelligence platform for banking operations.\n\nPlease kindly apply through LinkedIn.",
+ "screenshot": {
+  "sha256": "7a5150af2ce96d93d683a49674bf301c2741885f8105a76c3dc420d8ac435cf7",
+  "sha256_match": true,
+  "bytes": 222316,
+  "width": 677,
+  "height": 2308,
+  "received": "2026-12-28T21:56:19Z",
+  "captured_client": "2026-12-28T21:56:23.317Z",
+  "text_sha256": "6c0702d1281544d7b9e08c162a4ca8a94616aedfd1bc0f73d714b1374cfce0a7",
+  "case": "261228-020353",
+  "file": "4503653929.jpg"
+ }
+}

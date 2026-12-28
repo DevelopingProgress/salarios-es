@@ -1,7 +1,1206 @@
 {
- "updated": "2026-12-28T21:40:02Z",
- "total": 607,
+ "updated": "2026-12-28T22:11:49Z",
+ "total": 642,
  "jobs": [
+  {
+   "id": "4503983399",
+   "url": "https://www.linkedin.com/jobs/view/4503983399/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-28T22:09:51Z",
+   "last": "2026-12-28T22:09:51Z",
+   "count": 1,
+   "cases": [
+    "e79271a791debf6e"
+   ],
+   "reports": [
+    {
+     "case": "261228-020621",
+     "reported": "2026-12-28T22:09:51Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-28T22:09:51Z",
+     "sig": "a1a4ae7e1f34d960"
+    }
+   ],
+   "archive": {
+    "captured": "2026-12-28T22:09:51Z",
+    "source": "denunciante",
+    "shot": true,
+    "file": true
+   }
+  },
+  {
+   "id": "4503344073",
+   "url": "https://www.linkedin.com/jobs/view/4503344073/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-28T22:09:22Z",
+   "last": "2026-12-28T22:09:22Z",
+   "count": 1,
+   "cases": [
+    "b6a2d41674a4797f"
+   ],
+   "reports": [
+    {
+     "case": "261228-020613",
+     "reported": "2026-12-28T22:09:22Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-28T22:09:22Z",
+     "sig": "82bb17b111df2e6f"
+    }
+   ],
+   "archive": {
+    "captured": "2026-12-28T22:09:23Z",
+    "source": "denunciante",
+    "shot": true,
+    "file": true
+   }
+  },
+  {
+   "id": "4503322202",
+   "url": "https://www.linkedin.com/jobs/view/4503322202/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-28T22:08:45Z",
+   "last": "2026-12-28T22:08:45Z",
+   "count": 1,
+   "cases": [
+    "629e129d83247263"
+   ],
+   "reports": [
+    {
+     "case": "261228-020603",
+     "reported": "2026-12-28T22:08:45Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-28T22:08:45Z",
+     "sig": "d923b6c26e3f8832"
+    }
+   ],
+   "archive": {
+    "captured": "2026-12-28T22:08:44Z",
+    "source": "denunciante",
+    "shot": true,
+    "file": true
+   }
+  },
+  {
+   "id": "4503312869",
+   "url": "https://www.linkedin.com/jobs/view/4503312869/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-28T22:08:17Z",
+   "last": "2026-12-28T22:08:17Z",
+   "count": 1,
+   "cases": [
+    "37f86932c8835d9d"
+   ],
+   "reports": [
+    {
+     "case": "261228-020594",
+     "reported": "2026-12-28T22:08:17Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-28T22:08:17Z",
+     "sig": "88cd2776883c976c"
+    }
+   ],
+   "archive": {
+    "captured": "2026-12-28T22:08:17Z",
+    "source": "denunciante",
+    "shot": true,
+    "file": true
+   }
+  },
+  {
+   "id": "4503311350",
+   "url": "https://www.linkedin.com/jobs/view/4503311350/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-28T22:07:41Z",
+   "last": "2026-12-28T22:07:41Z",
+   "count": 1,
+   "cases": [
+    "b4e120d87674f437"
+   ],
+   "reports": [
+    {
+     "case": "261228-020579",
+     "reported": "2026-12-28T22:07:41Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-28T22:07:41Z",
+     "sig": "e4729f581bf01b1d"
+    }
+   ],
+   "archive": {
+    "captured": "2026-12-28T22:07:40Z",
+    "source": "denunciante",
+    "shot": true,
+    "file": true
+   }
+  },
+  {
+   "id": "4503310428",
+   "url": "https://www.linkedin.com/jobs/view/4503310428/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-28T22:07:16Z",
+   "last": "2026-12-28T22:07:16Z",
+   "count": 1,
+   "cases": [
+    "ac16ce1b24d8abf3"
+   ],
+   "reports": [
+    {
+     "case": "261228-020570",
+     "reported": "2026-12-28T22:07:16Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-28T22:07:16Z",
+     "sig": "f41c4dd6f106c8d4"
+    }
+   ],
+   "archive": {
+    "captured": "2026-12-28T22:07:17Z",
+    "source": "denunciante",
+    "shot": true,
+    "file": true
+   }
+  },
+  {
+   "id": "4503307472",
+   "url": "https://www.linkedin.com/jobs/view/4503307472/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-28T22:06:50Z",
+   "last": "2026-12-28T22:06:50Z",
+   "count": 1,
+   "cases": [
+    "4e482f42b26fbb34"
+   ],
+   "reports": [
+    {
+     "case": "261228-020559",
+     "reported": "2026-12-28T22:06:50Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-28T22:06:50Z",
+     "sig": "0513340f4df3e2cf"
+    }
+   ],
+   "archive": {
+    "captured": "2026-12-28T22:06:50Z",
+    "source": "denunciante",
+    "shot": true,
+    "file": true
+   }
+  },
+  {
+   "id": "4502994643",
+   "url": "https://www.linkedin.com/jobs/view/4502994643/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-28T22:06:23Z",
+   "last": "2026-12-28T22:06:23Z",
+   "count": 1,
+   "cases": [
+    "f5d747b4e3e3d624"
+   ],
+   "reports": [
+    {
+     "case": "261228-020546",
+     "reported": "2026-12-28T22:06:23Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-28T22:06:23Z",
+     "sig": "f497eeba6c4f728d"
+    }
+   ],
+   "archive": {
+    "captured": "2026-12-28T22:06:23Z",
+    "source": "denunciante",
+    "shot": true,
+    "file": true
+   }
+  },
+  {
+   "id": "4502990700",
+   "url": "https://www.linkedin.com/jobs/view/4502990700/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-28T22:05:52Z",
+   "last": "2026-12-28T22:05:52Z",
+   "count": 1,
+   "cases": [
+    "1433b80e3be206ba"
+   ],
+   "reports": [
+    {
+     "case": "261228-020538",
+     "reported": "2026-12-28T22:05:52Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-28T22:05:52Z",
+     "sig": "022916980e487d2c"
+    }
+   ],
+   "archive": {
+    "captured": "2026-12-28T22:05:51Z",
+    "source": "denunciante",
+    "shot": true,
+    "file": true
+   }
+  },
+  {
+   "id": "4502970366",
+   "url": "https://www.linkedin.com/jobs/view/4502970366/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-28T22:05:20Z",
+   "last": "2026-12-28T22:05:20Z",
+   "count": 1,
+   "cases": [
+    "08a59e5e1ee731cb"
+   ],
+   "reports": [
+    {
+     "case": "261228-020536",
+     "reported": "2026-12-28T22:05:20Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-28T22:05:20Z",
+     "sig": "e2f07855aea1dfe4"
+    }
+   ],
+   "archive": {
+    "captured": "2026-12-28T22:05:20Z",
+    "source": "denunciante",
+    "shot": true,
+    "file": true
+   }
+  },
+  {
+   "id": "4502964104",
+   "url": "https://www.linkedin.com/jobs/view/4502964104/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-28T22:04:51Z",
+   "last": "2026-12-28T22:04:51Z",
+   "count": 1,
+   "cases": [
+    "6b777db8bb3d249f"
+   ],
+   "reports": [
+    {
+     "case": "261228-020524",
+     "reported": "2026-12-28T22:04:51Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-28T22:04:51Z",
+     "sig": "cb02fe135f192787"
+    }
+   ],
+   "archive": {
+    "captured": "2026-12-28T22:04:50Z",
+    "source": "denunciante",
+    "shot": true,
+    "file": true
+   }
+  },
+  {
+   "id": "4502964083",
+   "url": "https://www.linkedin.com/jobs/view/4502964083/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-28T22:04:26Z",
+   "last": "2026-12-28T22:04:26Z",
+   "count": 1,
+   "cases": [
+    "2333d869dca3e0c9"
+   ],
+   "reports": [
+    {
+     "case": "261228-020519",
+     "reported": "2026-12-28T22:04:26Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-28T22:04:26Z",
+     "sig": "e4f1226ef9c5aa05"
+    }
+   ],
+   "archive": {
+    "captured": "2026-12-28T22:04:24Z",
+    "source": "denunciante",
+    "shot": true,
+    "file": true
+   }
+  },
+  {
+   "id": "4502946948",
+   "url": "https://www.linkedin.com/jobs/view/4502946948/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-28T22:03:45Z",
+   "last": "2026-12-28T22:03:45Z",
+   "count": 1,
+   "cases": [
+    "c9d1f69f1d881f70"
+   ],
+   "reports": [
+    {
+     "case": "261228-020509",
+     "reported": "2026-12-28T22:03:45Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-28T22:03:45Z",
+     "sig": "7ddcacbf7766f144"
+    }
+   ],
+   "archive": {
+    "captured": "2026-12-28T22:03:45Z",
+    "source": "denunciante",
+    "shot": true,
+    "file": true
+   }
+  },
+  {
+   "id": "4502946925",
+   "url": "https://www.linkedin.com/jobs/view/4502946925/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-28T22:03:08Z",
+   "last": "2026-12-28T22:03:08Z",
+   "count": 1,
+   "cases": [
+    "6da7d362cd2e56df"
+   ],
+   "reports": [
+    {
+     "case": "261228-020504",
+     "reported": "2026-12-28T22:03:08Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-28T22:03:08Z",
+     "sig": "1369b2e2a7bcfa47"
+    }
+   ],
+   "archive": {
+    "captured": "2026-12-28T22:03:04Z",
+    "source": "denunciante",
+    "shot": true,
+    "file": true
+   }
+  },
+  {
+   "id": "4502929608",
+   "url": "https://www.linkedin.com/jobs/view/4502929608/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-28T22:02:34Z",
+   "last": "2026-12-28T22:02:34Z",
+   "count": 1,
+   "cases": [
+    "916b6436a42c3419"
+   ],
+   "reports": [
+    {
+     "case": "261228-020491",
+     "reported": "2026-12-28T22:02:34Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-28T22:02:34Z",
+     "sig": "0ea06c94e904513c"
+    }
+   ],
+   "archive": {
+    "captured": "2026-12-28T22:02:33Z",
+    "source": "denunciante",
+    "shot": true,
+    "file": true
+   }
+  },
+  {
+   "id": "4502540044",
+   "url": "https://www.linkedin.com/jobs/view/4502540044/",
+   "title": "Product Manager (Assets + Opportunities)",
+   "company": "PropHero",
+   "location": "Madrid",
+   "sector": "Bienes inmuebles",
+   "first": "2026-12-28T22:01:37Z",
+   "last": "2026-12-28T22:01:37Z",
+   "count": 1,
+   "cases": [
+    "1ed68a17dd6016af"
+   ],
+   "reports": [
+    {
+     "case": "261228-020476",
+     "reported": "2026-12-28T22:01:37Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-28T22:01:37Z",
+     "sig": "580878d854b78974"
+    }
+   ],
+   "archive": {
+    "captured": "2026-12-28T22:01:36Z",
+    "source": "denunciante",
+    "shot": true,
+    "file": true
+   }
+  },
+  {
+   "id": "4502532224",
+   "url": "https://www.linkedin.com/jobs/view/4502532224/",
+   "title": "Optimization Consultant",
+   "company": "OGA.ai",
+   "location": "Camas",
+   "sector": "Desarrollo de software",
+   "first": "2026-12-28T22:00:51Z",
+   "last": "2026-12-28T22:00:51Z",
+   "count": 1,
+   "cases": [
+    "2dfcc0df4d6a8163"
+   ],
+   "reports": [
+    {
+     "case": "261228-020461",
+     "reported": "2026-12-28T22:00:51Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-28T22:00:51Z",
+     "sig": "eb3f0a4374020f5e"
+    }
+   ],
+   "archive": {
+    "captured": "2026-12-28T22:00:50Z",
+    "source": "denunciante",
+    "shot": true,
+    "file": true
+   }
+  },
+  {
+   "id": "4502530924",
+   "url": "https://www.linkedin.com/jobs/view/4502530924/",
+   "title": "Social Media Specialist – Evercom Barcelona",
+   "company": "evercom lift",
+   "location": "Barcelona",
+   "sector": "Servicios de relaciones públicas y comunicaciones",
+   "first": "2026-12-28T22:00:15Z",
+   "last": "2026-12-28T22:00:15Z",
+   "count": 1,
+   "cases": [
+    "a1fdedeac6e5e5a7"
+   ],
+   "reports": [
+    {
+     "case": "261228-020434",
+     "reported": "2026-12-28T22:00:15Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-28T22:00:15Z",
+     "sig": "3f609cd20af8c827"
+    }
+   ],
+   "archive": {
+    "captured": "2026-12-28T22:00:11Z",
+    "source": "denunciante",
+    "shot": true,
+    "file": true
+   }
+  },
+  {
+   "id": "4502526562",
+   "url": "https://www.linkedin.com/jobs/view/4502526562/",
+   "title": "Legal Advisor (M/H/D)",
+   "company": "OK Mobility",
+   "location": "Palma",
+   "sector": "Transporte terrestre de pasajeros",
+   "first": "2026-12-28T21:59:46Z",
+   "last": "2026-12-28T21:59:46Z",
+   "count": 1,
+   "cases": [
+    "e11cf17d3afe59b2"
+   ],
+   "reports": [
+    {
+     "case": "261228-020423",
+     "reported": "2026-12-28T21:59:46Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-28T21:59:46Z",
+     "sig": "f8dd1d395d58a8b5"
+    }
+   ],
+   "archive": {
+    "captured": "2026-12-28T21:59:47Z",
+    "source": "denunciante",
+    "shot": true,
+    "file": true
+   }
+  },
+  {
+   "id": "4502517975",
+   "url": "https://www.linkedin.com/jobs/view/4502517975/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-28T21:59:21Z",
+   "last": "2026-12-28T21:59:21Z",
+   "count": 1,
+   "cases": [
+    "be5eebe906fef048"
+   ],
+   "reports": [
+    {
+     "case": "261228-020421",
+     "reported": "2026-12-28T21:59:21Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-28T21:59:21Z",
+     "sig": "8431770db1810f3e"
+    }
+   ],
+   "info_err": "view 429, guest 429",
+   "info_tries": 1,
+   "info_next": "2026-12-28T22:25:16Z",
+   "archive": {
+    "captured": "2026-12-28T21:59:20Z",
+    "source": "denunciante",
+    "shot": true,
+    "file": true
+   }
+  },
+  {
+   "id": "4502516961",
+   "url": "https://www.linkedin.com/jobs/view/4502516961/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-28T21:58:51Z",
+   "last": "2026-12-28T21:58:51Z",
+   "count": 1,
+   "cases": [
+    "2bbb5e77eed93b8d"
+   ],
+   "reports": [
+    {
+     "case": "261228-020407",
+     "reported": "2026-12-28T21:58:51Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-28T21:58:51Z",
+     "sig": "a2bd7861881f3c7f"
+    }
+   ],
+   "info_err": "view 429, guest 429",
+   "info_tries": 1,
+   "info_next": "2026-12-28T22:25:16Z",
+   "archive": {
+    "captured": "2026-12-28T21:58:49Z",
+    "source": "denunciante",
+    "shot": true,
+    "file": true
+   }
+  },
+  {
+   "id": "4454148584",
+   "url": "https://www.linkedin.com/jobs/view/4454148584/",
+   "title": "Software Engineer (Backend/Frontend/Fullstack)",
+   "company": "adidas",
+   "location": "Zaragoza",
+   "sector": "Industria manufacturera, Comercio al por menor y Fabricación de artículos de deporte",
+   "first": "2026-12-28T21:57:38Z",
+   "last": "2026-12-28T21:57:38Z",
+   "count": 1,
+   "cases": [
+    "498089d883f2c1ed"
+   ],
+   "reports": [
+    {
+     "case": "261228-020380",
+     "reported": "2026-12-28T21:57:38Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-28T21:57:38Z",
+     "sig": "bbb2f146eb333df1"
+    }
+   ],
+   "archive": {
+    "captured": "2026-12-28T21:57:37Z",
+    "source": "denunciante",
+    "shot": true,
+    "file": true
+   }
+  },
+  {
+   "id": "4503653929",
+   "url": "https://www.linkedin.com/jobs/view/4503653929/",
+   "title": "Software Engineer",
+   "company": "Triple",
+   "location": "Madrid",
+   "sector": "Desarrollo de software",
+   "first": "2026-12-28T21:56:20Z",
+   "last": "2026-12-28T21:56:20Z",
+   "count": 1,
+   "cases": [
+    "998388396b9dfb4c"
+   ],
+   "reports": [
+    {
+     "case": "261228-020353",
+     "reported": "2026-12-28T21:56:20Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-28T21:56:20Z",
+     "sig": "5519c32bc21567b2"
+    }
+   ],
+   "archive": {
+    "captured": "2026-12-28T21:56:19Z",
+    "source": "denunciante",
+    "shot": true,
+    "file": true
+   }
+  },
+  {
+   "id": "4505002744",
+   "url": "https://www.linkedin.com/jobs/view/4505002744/",
+   "title": "Senior Software Engineer",
+   "company": "Ohpen",
+   "location": "Barcelona",
+   "sector": "Servicios y consultoría de TI",
+   "first": "2026-12-28T21:55:46Z",
+   "last": "2026-12-28T21:55:46Z",
+   "count": 1,
+   "cases": [
+    "6ff37e3f0abe3646"
+   ],
+   "reports": [
+    {
+     "case": "261228-020344",
+     "reported": "2026-12-28T21:55:46Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-28T21:55:46Z",
+     "sig": "23ddc9c37dc6cb6c"
+    }
+   ],
+   "archive": {
+    "captured": "2026-12-28T21:55:48Z",
+    "source": "denunciante",
+    "shot": true,
+    "file": true
+   }
+  },
+  {
+   "id": "4505558664",
+   "url": "https://www.linkedin.com/jobs/view/4505558664/",
+   "title": "Senior DevOps Engineer",
+   "company": "Grupo TECDATA Engineering",
+   "location": "Madrid y alrededores",
+   "sector": "Servicios y consultoría de TI",
+   "first": "2026-12-28T21:54:43Z",
+   "last": "2026-12-28T21:54:43Z",
+   "count": 1,
+   "cases": [
+    "ad7c8a00e71145e3"
+   ],
+   "reports": [
+    {
+     "case": "261228-020328",
+     "reported": "2026-12-28T21:54:43Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-28T21:54:43Z",
+     "sig": "df78400f4c5e5ab3"
+    }
+   ],
+   "archive": {
+    "captured": "2026-12-28T21:54:37Z",
+    "source": "denunciante",
+    "shot": true,
+    "file": true
+   }
+  },
+  {
+   "id": "4504771943",
+   "url": "https://www.linkedin.com/jobs/view/4504771943/",
+   "title": "Arquitecto/a de Soluciones Cloud",
+   "company": "Sword Iberia",
+   "location": "España",
+   "sector": "Servicios y consultoría de TI",
+   "first": "2026-12-28T21:54:03Z",
+   "last": "2026-12-28T21:54:03Z",
+   "count": 1,
+   "cases": [
+    "9d69145ea3a47577"
+   ],
+   "reports": [
+    {
+     "case": "261228-020319",
+     "reported": "2026-12-28T21:54:03Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-28T21:54:03Z",
+     "sig": "4736b36c1ab8e159"
+    }
+   ],
+   "archive": {
+    "captured": "2026-12-28T21:54:04Z",
+    "source": "denunciante",
+    "shot": true,
+    "file": true
+   }
+  },
+  {
+   "id": "4505004249",
+   "url": "https://www.linkedin.com/jobs/view/4505004249/",
+   "title": "JR Devops Engineer (con Inglés)",
+   "company": "Aubay Spain",
+   "location": "Barcelona",
+   "sector": "Servicios y consultoría de TI",
+   "first": "2026-12-28T21:53:34Z",
+   "last": "2026-12-28T21:53:34Z",
+   "count": 1,
+   "cases": [
+    "276c7b9f09321ef2"
+   ],
+   "reports": [
+    {
+     "case": "261228-020308",
+     "reported": "2026-12-28T21:53:34Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-28T21:53:34Z",
+     "sig": "8c4ad22d6c67bfee"
+    }
+   ],
+   "archive": {
+    "captured": "2026-12-28T21:53:32Z",
+    "source": "denunciante",
+    "shot": true,
+    "file": true
+   }
+  },
+  {
+   "id": "4506655929",
+   "url": "https://www.linkedin.com/jobs/view/4506655929/",
+   "title": "Senior AI Engineer",
+   "company": "GamblingCareers.com",
+   "location": "Barcelona",
+   "sector": "Casinos y centros de apuestas",
+   "first": "2026-12-28T21:52:44Z",
+   "last": "2026-12-28T21:52:44Z",
+   "count": 1,
+   "cases": [
+    "6eaf308725cbfab9"
+   ],
+   "reports": [
+    {
+     "case": "261228-020296",
+     "reported": "2026-12-28T21:52:44Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-28T21:52:44Z",
+     "sig": "90845e12a9f014c7"
+    }
+   ],
+   "archive": {
+    "captured": "2026-12-28T21:52:44Z",
+    "source": "denunciante",
+    "shot": true,
+    "file": true
+   }
+  },
+  {
+   "id": "4489452398",
+   "url": "https://www.linkedin.com/jobs/view/4489452398/",
+   "title": "INGENIERO DEVSECOPS",
+   "company": "SEGULA Technologies",
+   "location": "Madrid",
+   "sector": "Servicios de ingeniería",
+   "first": "2026-12-28T21:51:59Z",
+   "last": "2026-12-28T21:51:59Z",
+   "count": 1,
+   "cases": [
+    "e7102963ffdb4662"
+   ],
+   "reports": [
+    {
+     "case": "261228-020286",
+     "reported": "2026-12-28T21:51:59Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-28T21:51:59Z",
+     "sig": "c686702b2691150f"
+    }
+   ],
+   "archive": {
+    "captured": "2026-12-28T21:51:58Z",
+    "source": "denunciante",
+    "shot": true,
+    "file": true
+   }
+  },
+  {
+   "id": "4505806464",
+   "url": "https://www.linkedin.com/jobs/view/4505806464/",
+   "title": "Staff AI Engineer (AI & RD)",
+   "company": "dLocal",
+   "location": "Barcelona",
+   "sector": "Servicios y consultoría de TI",
+   "first": "2026-12-28T21:51:07Z",
+   "last": "2026-12-28T21:51:07Z",
+   "count": 1,
+   "cases": [
+    "02fe0ca9150cb120"
+   ],
+   "reports": [
+    {
+     "case": "261228-020277",
+     "reported": "2026-12-28T21:51:07Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-28T21:51:07Z",
+     "sig": "77e909fa967f3338"
+    }
+   ],
+   "archive": {
+    "captured": "2026-12-28T21:51:07Z",
+    "source": "denunciante",
+    "shot": true,
+    "file": true
+   }
+  },
+  {
+   "id": "4503965874",
+   "url": "https://www.linkedin.com/jobs/view/4503965874/",
+   "title": "Senior DevOps (100% remoto)",
+   "company": "SEGULA Technologies",
+   "location": "Madrid",
+   "sector": "Servicios de ingeniería",
+   "first": "2026-12-28T21:50:13Z",
+   "last": "2026-12-28T21:50:13Z",
+   "count": 1,
+   "cases": [
+    "67d014bbb1b5f62c"
+   ],
+   "reports": [
+    {
+     "case": "261228-020260",
+     "reported": "2026-12-28T21:50:13Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-28T21:50:13Z",
+     "sig": "93eb0b50955e9069"
+    }
+   ],
+   "archive": {
+    "captured": "2026-12-28T21:50:11Z",
+    "source": "denunciante",
+    "shot": true,
+    "file": true
+   }
+  },
+  {
+   "id": "4505016957",
+   "url": "https://www.linkedin.com/jobs/view/4505016957/",
+   "title": "",
+   "company": "",
+   "location": "",
+   "sector": "",
+   "first": "2026-12-28T21:49:17Z",
+   "last": "2026-12-28T21:49:17Z",
+   "count": 1,
+   "cases": [
+    "5091da381a5ec387"
+   ],
+   "reports": [
+    {
+     "case": "261228-020247",
+     "reported": "2026-12-28T21:49:17Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-28T21:49:17Z",
+     "sig": "de0641b947e332fc"
+    }
+   ],
+   "info_err": "view 429, guest 429",
+   "info_tries": 1,
+   "info_next": "2026-12-28T22:25:09Z",
+   "archive": {
+    "captured": "2026-12-28T21:49:17Z",
+    "source": "denunciante",
+    "shot": true,
+    "file": true
+   }
+  },
+  {
+   "id": "4506696618",
+   "url": "https://www.linkedin.com/jobs/view/4506696618/",
+   "title": "DevOps Engineer (Azure DevOps & GitHub) – IA Agéntica",
+   "company": "BIP Spain",
+   "location": "Madrid",
+   "sector": "Consultoría y servicios a empresas",
+   "first": "2026-12-28T21:48:36Z",
+   "last": "2026-12-28T21:48:36Z",
+   "count": 1,
+   "cases": [
+    "e2d428ad0cfcb6da"
+   ],
+   "reports": [
+    {
+     "case": "261228-020231",
+     "reported": "2026-12-28T21:48:36Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-28T21:48:36Z",
+     "sig": "84a0eff91f426a94"
+    }
+   ],
+   "archive": {
+    "captured": "2026-12-28T21:48:36Z",
+    "source": "denunciante",
+    "shot": true,
+    "file": true
+   }
+  },
+  {
+   "id": "4504796396",
+   "url": "https://www.linkedin.com/jobs/view/4504796396/",
+   "title": "Arquitecto/a DevOps",
+   "company": "Oxigent Technologies",
+   "location": "Barcelona",
+   "sector": "Servicios y consultoría de TI",
+   "first": "2026-12-28T21:47:32Z",
+   "last": "2026-12-28T21:47:32Z",
+   "count": 1,
+   "cases": [
+    "8a1d8e4295cfde49"
+   ],
+   "reports": [
+    {
+     "case": "261228-020212",
+     "reported": "2026-12-28T21:47:32Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-28T21:47:32Z",
+     "sig": "9eb5e582f7f4b793"
+    }
+   ],
+   "archive": {
+    "captured": "2026-12-28T21:47:28Z",
+    "source": "denunciante",
+    "shot": true,
+    "file": true
+   }
+  },
+  {
+   "id": "4506697333",
+   "url": "https://www.linkedin.com/jobs/view/4506697333/",
+   "title": "IS Monitoring Framework Lead",
+   "company": "ABB",
+   "location": "Sant Quirze del Vallès",
+   "sector": "Fabricación de maquinaria de automatización",
+   "first": "2026-12-28T21:46:34Z",
+   "last": "2026-12-28T21:46:34Z",
+   "count": 1,
+   "cases": [
+    "d3fbb176189883b9"
+   ],
+   "reports": [
+    {
+     "case": "261228-020183",
+     "reported": "2026-12-28T21:46:34Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-28T21:46:34Z",
+     "sig": "2e04c1ebeec9d505"
+    }
+   ],
+   "archive": {
+    "captured": "2026-12-28T21:46:34Z",
+    "source": "denunciante",
+    "shot": true,
+    "file": true
+   }
+  },
   {
    "id": "4505821144",
    "url": "https://www.linkedin.com/jobs/view/4505821144/",
@@ -34,7 +1233,9 @@
     "source": "denunciante",
     "shot": true,
     "file": true
-   }
+   },
+   "live": "active",
+   "live_since": "2026-12-28T22:11:46Z"
   },
   {
    "id": "4504785762",
@@ -143,7 +1344,9 @@
     "source": "denunciante",
     "shot": true,
     "file": true
-   }
+   },
+   "live": "active",
+   "live_since": "2026-12-28T22:11:47Z"
   },
   {
    "id": "4505157609",
@@ -13285,9 +14488,43 @@
    }
   },
   {
-   "id": "4475226069",
-   "url": "https://www.linkedin.com/jobs/view/4475226069/",
-   "title": "Técnico de fabricación mecánica",
+   "id": "4489331726",
+   "url": "https://www.linkedin.com/jobs/view/4489331726/",
+   "title": "GTM & Strategy - French Speaking",
+   "company": "THEKER Robotics",
+   "location": "Barcelona",
+   "sector": "Fabricación de robots",
+   "first": "2026-12-19T11:45:12Z",
+   "last": "2026-12-19T11:45:12Z",
+   "count": 1,
+   "cases": [
+    "aad8ed649037f783"
+   ],
+   "reports": [
+    {
+     "case": "261219-005145",
+     "reported": "2026-12-19T11:45:12Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:45:12Z",
+     "sig": "ad57e626b9ed1268"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-19T17:40:02Z",
+   "archive": {
+    "captured": "2026-12-27T08:39:58Z",
+    "source": "linkedin"
+   }
+  },
+  {
+   "id": "4474495267",
+   "url": "https://www.linkedin.com/jobs/view/4474495267/",
+   "title": "Talent Acquisition",
    "company": "THEKER Robotics",
    "location": "Barcelona",
    "sector": "Fabricación de robots",
@@ -13313,121 +14550,16 @@
     }
    ],
    "archive": {
-    "captured": "2026-12-27T00:54:47Z",
+    "captured": "2026-12-27T01:10:58Z",
     "source": "linkedin"
    },
    "live": "active",
-   "live_since": "2026-12-27T00:54:47Z"
+   "live_since": "2026-12-27T01:10:58Z"
   },
   {
-   "id": "4474487535",
-   "url": "https://www.linkedin.com/jobs/view/4474487535/",
-   "title": "Mechanical Engineer",
-   "company": "THEKER Robotics",
-   "location": "Barcelona",
-   "sector": "Fabricación de robots",
-   "first": "2026-12-19T11:45:12Z",
-   "last": "2026-12-19T11:45:12Z",
-   "count": 1,
-   "cases": [
-    "aad8ed649037f783"
-   ],
-   "reports": [
-    {
-     "case": "261219-005145",
-     "reported": "2026-12-19T11:45:12Z",
-     "status": "recibida",
-     "decision": "",
-     "decided": "",
-     "appeal": "",
-     "appeal_result": "",
-     "messages": 1,
-     "last_message": "2026-12-19T11:45:12Z",
-     "sig": "ad57e626b9ed1268",
-     "main": "4489331726"
-    }
-   ],
-   "archive": {
-    "captured": "2026-12-27T00:54:47Z",
-    "source": "linkedin"
-   },
-   "live": "active",
-   "live_since": "2026-12-27T00:54:47Z"
-  },
-  {
-   "id": "4474489513",
-   "url": "https://www.linkedin.com/jobs/view/4474489513/",
-   "title": "Electronics Engineer",
-   "company": "THEKER Robotics",
-   "location": "Barcelona",
-   "sector": "Fabricación de robots",
-   "first": "2026-12-19T11:45:12Z",
-   "last": "2026-12-19T11:45:12Z",
-   "count": 1,
-   "cases": [
-    "aad8ed649037f783"
-   ],
-   "reports": [
-    {
-     "case": "261219-005145",
-     "reported": "2026-12-19T11:45:12Z",
-     "status": "recibida",
-     "decision": "",
-     "decided": "",
-     "appeal": "",
-     "appeal_result": "",
-     "messages": 1,
-     "last_message": "2026-12-19T11:45:12Z",
-     "sig": "ad57e626b9ed1268",
-     "main": "4489331726"
-    }
-   ],
-   "archive": {
-    "captured": "2026-12-27T00:54:47Z",
-    "source": "linkedin"
-   },
-   "live": "active",
-   "live_since": "2026-12-27T00:54:47Z"
-  },
-  {
-   "id": "4474496165",
-   "url": "https://www.linkedin.com/jobs/view/4474496165/",
-   "title": "Industrial design Engineer",
-   "company": "THEKER Robotics",
-   "location": "Barcelona",
-   "sector": "Fabricación de robots",
-   "first": "2026-12-19T11:45:12Z",
-   "last": "2026-12-19T11:45:12Z",
-   "count": 1,
-   "cases": [
-    "aad8ed649037f783"
-   ],
-   "reports": [
-    {
-     "case": "261219-005145",
-     "reported": "2026-12-19T11:45:12Z",
-     "status": "recibida",
-     "decision": "",
-     "decided": "",
-     "appeal": "",
-     "appeal_result": "",
-     "messages": 1,
-     "last_message": "2026-12-19T11:45:12Z",
-     "sig": "ad57e626b9ed1268",
-     "main": "4489331726"
-    }
-   ],
-   "archive": {
-    "captured": "2026-12-27T00:54:47Z",
-    "source": "linkedin"
-   },
-   "live": "active",
-   "live_since": "2026-12-27T00:54:47Z"
-  },
-  {
-   "id": "4474488536",
-   "url": "https://www.linkedin.com/jobs/view/4474488536/",
-   "title": "Robotics Deployment Specialist",
+   "id": "4496800393",
+   "url": "https://www.linkedin.com/jobs/view/4496800393/",
+   "title": "Head of Content",
    "company": "THEKER Robotics",
    "location": "Barcelona",
    "sector": "Fabricación de robots",
@@ -13460,9 +14592,9 @@
    "live_since": "2026-12-27T11:09:58Z"
   },
   {
-   "id": "4474482890",
-   "url": "https://www.linkedin.com/jobs/view/4474482890/",
-   "title": "Deployment Project Engineer",
+   "id": "4496103548",
+   "url": "https://www.linkedin.com/jobs/view/4496103548/",
+   "title": "Warehouse & Stock Controller",
    "company": "THEKER Robotics",
    "location": "Barcelona",
    "sector": "Fabricación de robots",
@@ -13488,16 +14620,16 @@
     }
    ],
    "archive": {
-    "captured": "2026-12-27T00:54:48Z",
+    "captured": "2026-12-27T11:09:58Z",
     "source": "linkedin"
    },
    "live": "active",
-   "live_since": "2026-12-27T00:54:48Z"
+   "live_since": "2026-12-27T11:09:58Z"
   },
   {
-   "id": "4489338517",
-   "url": "https://www.linkedin.com/jobs/view/4489338517/",
-   "title": "GTM & Strategy",
+   "id": "4495706773",
+   "url": "https://www.linkedin.com/jobs/view/4495706773/",
+   "title": "Técnico/a SAT (Robótica)",
    "company": "THEKER Robotics",
    "location": "Barcelona",
    "sector": "Fabricación de robots",
@@ -13523,51 +14655,16 @@
     }
    ],
    "archive": {
-    "captured": "2026-12-27T00:54:48Z",
+    "captured": "2026-12-27T01:10:59Z",
     "source": "linkedin"
    },
    "live": "active",
-   "live_since": "2026-12-27T00:54:48Z"
+   "live_since": "2026-12-27T01:10:59Z"
   },
   {
-   "id": "4490661016",
-   "url": "https://www.linkedin.com/jobs/view/4490661016/",
-   "title": "People Operations",
-   "company": "THEKER Robotics",
-   "location": "Barcelona",
-   "sector": "Fabricación de robots",
-   "first": "2026-12-19T11:45:12Z",
-   "last": "2026-12-19T11:45:12Z",
-   "count": 1,
-   "cases": [
-    "aad8ed649037f783"
-   ],
-   "reports": [
-    {
-     "case": "261219-005145",
-     "reported": "2026-12-19T11:45:12Z",
-     "status": "recibida",
-     "decision": "",
-     "decided": "",
-     "appeal": "",
-     "appeal_result": "",
-     "messages": 1,
-     "last_message": "2026-12-19T11:45:12Z",
-     "sig": "ad57e626b9ed1268",
-     "main": "4489331726"
-    }
-   ],
-   "archive": {
-    "captured": "2026-12-27T00:54:48Z",
-    "source": "linkedin"
-   },
-   "live": "active",
-   "live_since": "2026-12-27T00:54:48Z"
-  },
-  {
-   "id": "4490647811",
-   "url": "https://www.linkedin.com/jobs/view/4490647811/",
-   "title": "Financial Controller",
+   "id": "4488257784",
+   "url": "https://www.linkedin.com/jobs/view/4488257784/",
+   "title": "Corporate Development & Investor Relations",
    "company": "THEKER Robotics",
    "location": "Barcelona",
    "sector": "Fabricación de robots",
@@ -13635,9 +14732,9 @@
    "live_since": "2026-12-27T00:54:48Z"
   },
   {
-   "id": "4488257784",
-   "url": "https://www.linkedin.com/jobs/view/4488257784/",
-   "title": "Corporate Development & Investor Relations",
+   "id": "4490647811",
+   "url": "https://www.linkedin.com/jobs/view/4490647811/",
+   "title": "Financial Controller",
    "company": "THEKER Robotics",
    "location": "Barcelona",
    "sector": "Fabricación de robots",
@@ -13670,9 +14767,9 @@
    "live_since": "2026-12-27T00:54:48Z"
   },
   {
-   "id": "4495706773",
-   "url": "https://www.linkedin.com/jobs/view/4495706773/",
-   "title": "Técnico/a SAT (Robótica)",
+   "id": "4490661016",
+   "url": "https://www.linkedin.com/jobs/view/4490661016/",
+   "title": "People Operations",
    "company": "THEKER Robotics",
    "location": "Barcelona",
    "sector": "Fabricación de robots",
@@ -13698,16 +14795,86 @@
     }
    ],
    "archive": {
-    "captured": "2026-12-27T01:10:59Z",
+    "captured": "2026-12-27T00:54:48Z",
     "source": "linkedin"
    },
    "live": "active",
-   "live_since": "2026-12-27T01:10:59Z"
+   "live_since": "2026-12-27T00:54:48Z"
   },
   {
-   "id": "4496103548",
-   "url": "https://www.linkedin.com/jobs/view/4496103548/",
-   "title": "Warehouse & Stock Controller",
+   "id": "4489338517",
+   "url": "https://www.linkedin.com/jobs/view/4489338517/",
+   "title": "GTM & Strategy",
+   "company": "THEKER Robotics",
+   "location": "Barcelona",
+   "sector": "Fabricación de robots",
+   "first": "2026-12-19T11:45:12Z",
+   "last": "2026-12-19T11:45:12Z",
+   "count": 1,
+   "cases": [
+    "aad8ed649037f783"
+   ],
+   "reports": [
+    {
+     "case": "261219-005145",
+     "reported": "2026-12-19T11:45:12Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:45:12Z",
+     "sig": "ad57e626b9ed1268",
+     "main": "4489331726"
+    }
+   ],
+   "archive": {
+    "captured": "2026-12-27T00:54:48Z",
+    "source": "linkedin"
+   },
+   "live": "active",
+   "live_since": "2026-12-27T00:54:48Z"
+  },
+  {
+   "id": "4474482890",
+   "url": "https://www.linkedin.com/jobs/view/4474482890/",
+   "title": "Deployment Project Engineer",
+   "company": "THEKER Robotics",
+   "location": "Barcelona",
+   "sector": "Fabricación de robots",
+   "first": "2026-12-19T11:45:12Z",
+   "last": "2026-12-19T11:45:12Z",
+   "count": 1,
+   "cases": [
+    "aad8ed649037f783"
+   ],
+   "reports": [
+    {
+     "case": "261219-005145",
+     "reported": "2026-12-19T11:45:12Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:45:12Z",
+     "sig": "ad57e626b9ed1268",
+     "main": "4489331726"
+    }
+   ],
+   "archive": {
+    "captured": "2026-12-27T00:54:48Z",
+    "source": "linkedin"
+   },
+   "live": "active",
+   "live_since": "2026-12-27T00:54:48Z"
+  },
+  {
+   "id": "4474488536",
+   "url": "https://www.linkedin.com/jobs/view/4474488536/",
+   "title": "Robotics Deployment Specialist",
    "company": "THEKER Robotics",
    "location": "Barcelona",
    "sector": "Fabricación de robots",
@@ -13740,9 +14907,9 @@
    "live_since": "2026-12-27T11:09:58Z"
   },
   {
-   "id": "4496800393",
-   "url": "https://www.linkedin.com/jobs/view/4496800393/",
-   "title": "Head of Content",
+   "id": "4474496165",
+   "url": "https://www.linkedin.com/jobs/view/4474496165/",
+   "title": "Industrial design Engineer",
    "company": "THEKER Robotics",
    "location": "Barcelona",
    "sector": "Fabricación de robots",
@@ -13768,16 +14935,16 @@
     }
    ],
    "archive": {
-    "captured": "2026-12-27T11:09:58Z",
+    "captured": "2026-12-27T00:54:47Z",
     "source": "linkedin"
    },
    "live": "active",
-   "live_since": "2026-12-27T11:09:58Z"
+   "live_since": "2026-12-27T00:54:47Z"
   },
   {
-   "id": "4474495267",
-   "url": "https://www.linkedin.com/jobs/view/4474495267/",
-   "title": "Talent Acquisition",
+   "id": "4474489513",
+   "url": "https://www.linkedin.com/jobs/view/4474489513/",
+   "title": "Electronics Engineer",
    "company": "THEKER Robotics",
    "location": "Barcelona",
    "sector": "Fabricación de robots",
@@ -13803,16 +14970,16 @@
     }
    ],
    "archive": {
-    "captured": "2026-12-27T01:10:58Z",
+    "captured": "2026-12-27T00:54:47Z",
     "source": "linkedin"
    },
    "live": "active",
-   "live_since": "2026-12-27T01:10:58Z"
+   "live_since": "2026-12-27T00:54:47Z"
   },
   {
-   "id": "4489331726",
-   "url": "https://www.linkedin.com/jobs/view/4489331726/",
-   "title": "GTM & Strategy - French Speaking",
+   "id": "4474487535",
+   "url": "https://www.linkedin.com/jobs/view/4474487535/",
+   "title": "Mechanical Engineer",
    "company": "THEKER Robotics",
    "location": "Barcelona",
    "sector": "Fabricación de robots",
@@ -13833,125 +15000,56 @@
      "appeal_result": "",
      "messages": 1,
      "last_message": "2026-12-19T11:45:12Z",
-     "sig": "ad57e626b9ed1268"
+     "sig": "ad57e626b9ed1268",
+     "main": "4489331726"
     }
    ],
-   "live": "active",
-   "live_since": "2026-12-19T17:40:02Z",
    "archive": {
-    "captured": "2026-12-27T08:39:58Z",
+    "captured": "2026-12-27T00:54:47Z",
     "source": "linkedin"
-   }
+   },
+   "live": "active",
+   "live_since": "2026-12-27T00:54:47Z"
   },
   {
-   "id": "4467544332",
-   "url": "https://www.linkedin.com/jobs/view/4467544332/",
-   "title": "Operador CGA -Centro de Gestión Aeroportuaria- Temporal 6 meses",
-   "company": "Vanderlande",
-   "location": "Madrid",
-   "sector": "Fabricación de maquinaria de automatización",
-   "first": "2026-12-19T11:32:47Z",
-   "last": "2026-12-19T11:32:47Z",
+   "id": "4475226069",
+   "url": "https://www.linkedin.com/jobs/view/4475226069/",
+   "title": "Técnico de fabricación mecánica",
+   "company": "THEKER Robotics",
+   "location": "Barcelona",
+   "sector": "Fabricación de robots",
+   "first": "2026-12-19T11:45:12Z",
+   "last": "2026-12-19T11:45:12Z",
    "count": 1,
    "cases": [
-    "31322af65e84d7d7"
+    "aad8ed649037f783"
    ],
    "reports": [
     {
-     "case": "261219-004949",
-     "reported": "2026-12-19T11:32:47Z",
+     "case": "261219-005145",
+     "reported": "2026-12-19T11:45:12Z",
      "status": "recibida",
      "decision": "",
      "decided": "",
      "appeal": "",
      "appeal_result": "",
      "messages": 1,
-     "last_message": "2026-12-19T11:32:47Z",
-     "sig": "d437820fb9a9b62c",
-     "main": "4502038482"
+     "last_message": "2026-12-19T11:45:12Z",
+     "sig": "ad57e626b9ed1268",
+     "main": "4489331726"
     }
    ],
    "archive": {
-    "captured": "2026-12-27T01:35:49Z",
+    "captured": "2026-12-27T00:54:47Z",
     "source": "linkedin"
    },
    "live": "active",
-   "live_since": "2026-12-27T01:35:49Z"
+   "live_since": "2026-12-27T00:54:47Z"
   },
   {
-   "id": "4414110106",
-   "url": "https://www.linkedin.com/jobs/view/4414110106/",
-   "title": "Supervisor/a Operación y Mantenimiento Terminal T4 Barajas",
-   "company": "Vanderlande",
-   "location": "Madrid",
-   "sector": "Fabricación de maquinaria de automatización",
-   "first": "2026-12-19T11:32:47Z",
-   "last": "2026-12-19T11:32:47Z",
-   "count": 1,
-   "cases": [
-    "31322af65e84d7d7"
-   ],
-   "reports": [
-    {
-     "case": "261219-004949",
-     "reported": "2026-12-19T11:32:47Z",
-     "status": "recibida",
-     "decision": "",
-     "decided": "",
-     "appeal": "",
-     "appeal_result": "",
-     "messages": 1,
-     "last_message": "2026-12-19T11:32:47Z",
-     "sig": "d437820fb9a9b62c",
-     "main": "4502038482"
-    }
-   ],
-   "archive": {
-    "captured": "2026-12-27T01:35:49Z",
-    "source": "linkedin"
-   },
-   "live": "active",
-   "live_since": "2026-12-27T01:35:49Z"
-  },
-  {
-   "id": "4502178352",
-   "url": "https://www.linkedin.com/jobs/view/4502178352/",
-   "title": "Jefe / Jefa de Equipo Aeropuerto Barajas",
-   "company": "Vanderlande",
-   "location": "Madrid",
-   "sector": "Fabricación de maquinaria de automatización",
-   "first": "2026-12-19T11:32:47Z",
-   "last": "2026-12-19T11:32:47Z",
-   "count": 1,
-   "cases": [
-    "31322af65e84d7d7"
-   ],
-   "reports": [
-    {
-     "case": "261219-004949",
-     "reported": "2026-12-19T11:32:47Z",
-     "status": "recibida",
-     "decision": "",
-     "decided": "",
-     "appeal": "",
-     "appeal_result": "",
-     "messages": 1,
-     "last_message": "2026-12-19T11:32:47Z",
-     "sig": "d437820fb9a9b62c",
-     "main": "4502038482"
-    }
-   ],
-   "archive": {
-    "captured": "2026-12-27T01:10:59Z",
-    "source": "linkedin"
-   },
-   "live": "active",
-   "live_since": "2026-12-27T01:10:59Z"
-  },
-  {
-   "id": "4498721684",
-   "url": "https://www.linkedin.com/jobs/view/4498721684/",
-   "title": "Supply Execution Coordination",
+   "id": "4502038482",
+   "url": "https://www.linkedin.com/jobs/view/4502038482/",
+   "title": "Service Project Manager",
    "company": "Vanderlande",
    "location": "Barcelona",
    "sector": "Fabricación de maquinaria de automatización y Fabricación de maquinaria industrial",
@@ -13972,21 +15070,20 @@
      "appeal_result": "",
      "messages": 1,
      "last_message": "2026-12-19T11:32:47Z",
-     "sig": "d437820fb9a9b62c",
-     "main": "4502038482"
+     "sig": "d437820fb9a9b62c"
     }
    ],
-   "archive": {
-    "captured": "2026-12-27T01:10:59Z",
-    "source": "linkedin"
-   },
    "live": "active",
-   "live_since": "2026-12-27T01:10:59Z"
+   "live_since": "2026-12-19T11:40:12Z",
+   "archive": {
+    "captured": "2026-12-27T12:40:08Z",
+    "source": "linkedin"
+   }
   },
   {
-   "id": "4499351438",
-   "url": "https://www.linkedin.com/jobs/view/4499351438/",
-   "title": "Oficial de Primera Eléctrico Aeropuerto de Palma de Mallorca",
+   "id": "4468013144",
+   "url": "https://www.linkedin.com/jobs/view/4468013144/",
+   "title": "Senior Project Manager - Palma de Mallorca Airport",
    "company": "Vanderlande",
    "location": "Palma",
    "sector": "Fabricación de maquinaria de automatización",
@@ -14054,9 +15151,9 @@
    "live_since": "2026-12-27T01:10:59Z"
   },
   {
-   "id": "4468013144",
-   "url": "https://www.linkedin.com/jobs/view/4468013144/",
-   "title": "Senior Project Manager - Palma de Mallorca Airport",
+   "id": "4499351438",
+   "url": "https://www.linkedin.com/jobs/view/4499351438/",
+   "title": "Oficial de Primera Eléctrico Aeropuerto de Palma de Mallorca",
    "company": "Vanderlande",
    "location": "Palma",
    "sector": "Fabricación de maquinaria de automatización",
@@ -14089,9 +15186,9 @@
    "live_since": "2026-12-27T01:10:59Z"
   },
   {
-   "id": "4502038482",
-   "url": "https://www.linkedin.com/jobs/view/4502038482/",
-   "title": "Service Project Manager",
+   "id": "4498721684",
+   "url": "https://www.linkedin.com/jobs/view/4498721684/",
+   "title": "Supply Execution Coordination",
    "company": "Vanderlande",
    "location": "Barcelona",
    "sector": "Fabricación de maquinaria de automatización y Fabricación de maquinaria industrial",
@@ -14112,15 +15209,121 @@
      "appeal_result": "",
      "messages": 1,
      "last_message": "2026-12-19T11:32:47Z",
-     "sig": "d437820fb9a9b62c"
+     "sig": "d437820fb9a9b62c",
+     "main": "4502038482"
     }
    ],
-   "live": "active",
-   "live_since": "2026-12-19T11:40:12Z",
    "archive": {
-    "captured": "2026-12-27T12:40:08Z",
+    "captured": "2026-12-27T01:10:59Z",
     "source": "linkedin"
-   }
+   },
+   "live": "active",
+   "live_since": "2026-12-27T01:10:59Z"
+  },
+  {
+   "id": "4502178352",
+   "url": "https://www.linkedin.com/jobs/view/4502178352/",
+   "title": "Jefe / Jefa de Equipo Aeropuerto Barajas",
+   "company": "Vanderlande",
+   "location": "Madrid",
+   "sector": "Fabricación de maquinaria de automatización",
+   "first": "2026-12-19T11:32:47Z",
+   "last": "2026-12-19T11:32:47Z",
+   "count": 1,
+   "cases": [
+    "31322af65e84d7d7"
+   ],
+   "reports": [
+    {
+     "case": "261219-004949",
+     "reported": "2026-12-19T11:32:47Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:32:47Z",
+     "sig": "d437820fb9a9b62c",
+     "main": "4502038482"
+    }
+   ],
+   "archive": {
+    "captured": "2026-12-27T01:10:59Z",
+    "source": "linkedin"
+   },
+   "live": "active",
+   "live_since": "2026-12-27T01:10:59Z"
+  },
+  {
+   "id": "4414110106",
+   "url": "https://www.linkedin.com/jobs/view/4414110106/",
+   "title": "Supervisor/a Operación y Mantenimiento Terminal T4 Barajas",
+   "company": "Vanderlande",
+   "location": "Madrid",
+   "sector": "Fabricación de maquinaria de automatización",
+   "first": "2026-12-19T11:32:47Z",
+   "last": "2026-12-19T11:32:47Z",
+   "count": 1,
+   "cases": [
+    "31322af65e84d7d7"
+   ],
+   "reports": [
+    {
+     "case": "261219-004949",
+     "reported": "2026-12-19T11:32:47Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:32:47Z",
+     "sig": "d437820fb9a9b62c",
+     "main": "4502038482"
+    }
+   ],
+   "archive": {
+    "captured": "2026-12-27T01:35:49Z",
+    "source": "linkedin"
+   },
+   "live": "active",
+   "live_since": "2026-12-27T01:35:49Z"
+  },
+  {
+   "id": "4467544332",
+   "url": "https://www.linkedin.com/jobs/view/4467544332/",
+   "title": "Operador CGA -Centro de Gestión Aeroportuaria- Temporal 6 meses",
+   "company": "Vanderlande",
+   "location": "Madrid",
+   "sector": "Fabricación de maquinaria de automatización",
+   "first": "2026-12-19T11:32:47Z",
+   "last": "2026-12-19T11:32:47Z",
+   "count": 1,
+   "cases": [
+    "31322af65e84d7d7"
+   ],
+   "reports": [
+    {
+     "case": "261219-004949",
+     "reported": "2026-12-19T11:32:47Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:32:47Z",
+     "sig": "d437820fb9a9b62c",
+     "main": "4502038482"
+    }
+   ],
+   "archive": {
+    "captured": "2026-12-27T01:35:49Z",
+    "source": "linkedin"
+   },
+   "live": "active",
+   "live_since": "2026-12-27T01:35:49Z"
   },
   {
    "id": "4489005714",
@@ -14191,9 +15394,43 @@
    }
   },
   {
-   "id": "4499610831",
-   "url": "https://www.linkedin.com/jobs/view/4499610831/",
-   "title": "Administrative Assistant",
+   "id": "4502490093",
+   "url": "https://www.linkedin.com/jobs/view/4502490093/",
+   "title": "Data Science and AI Expert",
+   "company": "Vall d’Hebron Institute of Research (VHIR) - Vall d'Hebron Institut de Recerca",
+   "location": "Barcelona",
+   "sector": "Servicios de investigación",
+   "first": "2026-12-19T11:25:19Z",
+   "last": "2026-12-19T11:25:19Z",
+   "count": 1,
+   "cases": [
+    "db05c44ba4ea27c2"
+   ],
+   "reports": [
+    {
+     "case": "261219-004859",
+     "reported": "2026-12-19T11:25:19Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:25:19Z",
+     "sig": "df47429cd1108729"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-19T17:10:02Z",
+   "archive": {
+    "captured": "2026-12-27T04:10:14Z",
+    "source": "linkedin"
+   }
+  },
+  {
+   "id": "4502999487",
+   "url": "https://www.linkedin.com/jobs/view/4502999487/",
+   "title": "Research Technician (Neuroradiology Research Group)",
    "company": "Vall d’Hebron Institute of Research (VHIR) - Vall d'Hebron Institut de Recerca",
    "location": "Barcelona",
    "sector": "Servicios de investigación",
@@ -14219,16 +15456,16 @@
     }
    ],
    "archive": {
-    "captured": "2026-12-27T01:35:50Z",
+    "captured": "2026-12-27T02:40:18Z",
     "source": "linkedin"
    },
    "live": "active",
-   "live_since": "2026-12-27T01:35:50Z"
+   "live_since": "2026-12-27T02:40:18Z"
   },
   {
-   "id": "4496975384",
-   "url": "https://www.linkedin.com/jobs/view/4496975384/",
-   "title": "Budget Technician",
+   "id": "4503307035",
+   "url": "https://www.linkedin.com/jobs/view/4503307035/",
+   "title": "Documentalist",
    "company": "Vall d’Hebron Institute of Research (VHIR) - Vall d'Hebron Institut de Recerca",
    "location": "Barcelona",
    "sector": "Servicios de investigación",
@@ -14254,16 +15491,16 @@
     }
    ],
    "archive": {
-    "captured": "2026-12-27T01:35:50Z",
+    "captured": "2026-12-27T11:09:58Z",
     "source": "linkedin"
    },
    "live": "active",
-   "live_since": "2026-12-27T01:35:50Z"
+   "live_since": "2026-12-27T11:09:58Z"
   },
   {
-   "id": "4492814063",
-   "url": "https://www.linkedin.com/jobs/view/4492814063/",
-   "title": "R1 Predoctoral Researcher (Cardiovascular Diseases Research Group)",
+   "id": "4502950668",
+   "url": "https://www.linkedin.com/jobs/view/4502950668/",
+   "title": "Laboratory Manager (Group of Biomedical Research in Gynecology)",
    "company": "Vall d’Hebron Institute of Research (VHIR) - Vall d'Hebron Institut de Recerca",
    "location": "Barcelona",
    "sector": "Servicios de investigación",
@@ -14289,16 +15526,16 @@
     }
    ],
    "archive": {
-    "captured": "2026-12-27T01:35:50Z",
+    "captured": "2026-12-27T11:09:58Z",
     "source": "linkedin"
    },
    "live": "active",
-   "live_since": "2026-12-27T01:35:50Z"
+   "live_since": "2026-12-27T11:09:58Z"
   },
   {
-   "id": "4497351132",
-   "url": "https://www.linkedin.com/jobs/view/4497351132/",
-   "title": "Data Manager",
+   "id": "4502468961",
+   "url": "https://www.linkedin.com/jobs/view/4502468961/",
+   "title": "Paediatric and Advanced Therapies Clinical Research Officer",
    "company": "Vall d’Hebron Institute of Research (VHIR) - Vall d'Hebron Institut de Recerca",
    "location": "Barcelona",
    "sector": "Servicios de investigación",
@@ -14324,86 +15561,16 @@
     }
    ],
    "archive": {
-    "captured": "2026-12-27T01:35:50Z",
+    "captured": "2026-12-27T02:40:17Z",
     "source": "linkedin"
    },
    "live": "active",
-   "live_since": "2026-12-27T01:35:50Z"
+   "live_since": "2026-12-27T02:40:17Z"
   },
   {
-   "id": "4498658169",
-   "url": "https://www.linkedin.com/jobs/view/4498658169/",
-   "title": "Data Manager",
-   "company": "Vall d’Hebron Institute of Research (VHIR) - Vall d'Hebron Institut de Recerca",
-   "location": "Barcelona",
-   "sector": "Servicios de investigación",
-   "first": "2026-12-19T11:25:19Z",
-   "last": "2026-12-19T11:25:19Z",
-   "count": 1,
-   "cases": [
-    "db05c44ba4ea27c2"
-   ],
-   "reports": [
-    {
-     "case": "261219-004859",
-     "reported": "2026-12-19T11:25:19Z",
-     "status": "recibida",
-     "decision": "",
-     "decided": "",
-     "appeal": "",
-     "appeal_result": "",
-     "messages": 1,
-     "last_message": "2026-12-19T11:25:19Z",
-     "sig": "df47429cd1108729",
-     "main": "4502490093"
-    }
-   ],
-   "archive": {
-    "captured": "2026-12-27T01:35:50Z",
-    "source": "linkedin"
-   },
-   "live": "active",
-   "live_since": "2026-12-27T01:35:50Z"
-  },
-  {
-   "id": "4501276872",
-   "url": "https://www.linkedin.com/jobs/view/4501276872/",
-   "title": "Clinical Research Project Coordinator",
-   "company": "Vall d’Hebron Institute of Research (VHIR) - Vall d'Hebron Institut de Recerca",
-   "location": "Barcelona",
-   "sector": "Servicios de investigación",
-   "first": "2026-12-19T11:25:19Z",
-   "last": "2026-12-19T11:25:19Z",
-   "count": 1,
-   "cases": [
-    "db05c44ba4ea27c2"
-   ],
-   "reports": [
-    {
-     "case": "261219-004859",
-     "reported": "2026-12-19T11:25:19Z",
-     "status": "recibida",
-     "decision": "",
-     "decided": "",
-     "appeal": "",
-     "appeal_result": "",
-     "messages": 1,
-     "last_message": "2026-12-19T11:25:19Z",
-     "sig": "df47429cd1108729",
-     "main": "4502490093"
-    }
-   ],
-   "archive": {
-    "captured": "2026-12-27T01:35:51Z",
-    "source": "linkedin"
-   },
-   "live": "active",
-   "live_since": "2026-12-27T01:35:51Z"
-  },
-  {
-   "id": "4501832714",
-   "url": "https://www.linkedin.com/jobs/view/4501832714/",
-   "title": "Flow Cytometry Platform Manager",
+   "id": "4502300331",
+   "url": "https://www.linkedin.com/jobs/view/4502300331/",
+   "title": "Study Coordinator",
    "company": "Vall d’Hebron Institute of Research (VHIR) - Vall d'Hebron Institut de Recerca",
    "location": "Barcelona",
    "sector": "Servicios de investigación",
@@ -14471,9 +15638,9 @@
    "live_since": "2026-12-27T01:35:51Z"
   },
   {
-   "id": "4502300331",
-   "url": "https://www.linkedin.com/jobs/view/4502300331/",
-   "title": "Study Coordinator",
+   "id": "4501832714",
+   "url": "https://www.linkedin.com/jobs/view/4501832714/",
+   "title": "Flow Cytometry Platform Manager",
    "company": "Vall d’Hebron Institute of Research (VHIR) - Vall d'Hebron Institut de Recerca",
    "location": "Barcelona",
    "sector": "Servicios de investigación",
@@ -14506,9 +15673,9 @@
    "live_since": "2026-12-27T01:35:51Z"
   },
   {
-   "id": "4502468961",
-   "url": "https://www.linkedin.com/jobs/view/4502468961/",
-   "title": "Paediatric and Advanced Therapies Clinical Research Officer",
+   "id": "4501276872",
+   "url": "https://www.linkedin.com/jobs/view/4501276872/",
+   "title": "Clinical Research Project Coordinator",
    "company": "Vall d’Hebron Institute of Research (VHIR) - Vall d'Hebron Institut de Recerca",
    "location": "Barcelona",
    "sector": "Servicios de investigación",
@@ -14534,16 +15701,16 @@
     }
    ],
    "archive": {
-    "captured": "2026-12-27T02:40:17Z",
+    "captured": "2026-12-27T01:35:51Z",
     "source": "linkedin"
    },
    "live": "active",
-   "live_since": "2026-12-27T02:40:17Z"
+   "live_since": "2026-12-27T01:35:51Z"
   },
   {
-   "id": "4502950668",
-   "url": "https://www.linkedin.com/jobs/view/4502950668/",
-   "title": "Laboratory Manager (Group of Biomedical Research in Gynecology)",
+   "id": "4498658169",
+   "url": "https://www.linkedin.com/jobs/view/4498658169/",
+   "title": "Data Manager",
    "company": "Vall d’Hebron Institute of Research (VHIR) - Vall d'Hebron Institut de Recerca",
    "location": "Barcelona",
    "sector": "Servicios de investigación",
@@ -14569,16 +15736,16 @@
     }
    ],
    "archive": {
-    "captured": "2026-12-27T11:09:58Z",
+    "captured": "2026-12-27T01:35:50Z",
     "source": "linkedin"
    },
    "live": "active",
-   "live_since": "2026-12-27T11:09:58Z"
+   "live_since": "2026-12-27T01:35:50Z"
   },
   {
-   "id": "4503307035",
-   "url": "https://www.linkedin.com/jobs/view/4503307035/",
-   "title": "Documentalist",
+   "id": "4497351132",
+   "url": "https://www.linkedin.com/jobs/view/4497351132/",
+   "title": "Data Manager",
    "company": "Vall d’Hebron Institute of Research (VHIR) - Vall d'Hebron Institut de Recerca",
    "location": "Barcelona",
    "sector": "Servicios de investigación",
@@ -14604,16 +15771,16 @@
     }
    ],
    "archive": {
-    "captured": "2026-12-27T11:09:58Z",
+    "captured": "2026-12-27T01:35:50Z",
     "source": "linkedin"
    },
    "live": "active",
-   "live_since": "2026-12-27T11:09:58Z"
+   "live_since": "2026-12-27T01:35:50Z"
   },
   {
-   "id": "4502999487",
-   "url": "https://www.linkedin.com/jobs/view/4502999487/",
-   "title": "Research Technician (Neuroradiology Research Group)",
+   "id": "4492814063",
+   "url": "https://www.linkedin.com/jobs/view/4492814063/",
+   "title": "R1 Predoctoral Researcher (Cardiovascular Diseases Research Group)",
    "company": "Vall d’Hebron Institute of Research (VHIR) - Vall d'Hebron Institut de Recerca",
    "location": "Barcelona",
    "sector": "Servicios de investigación",
@@ -14639,16 +15806,16 @@
     }
    ],
    "archive": {
-    "captured": "2026-12-27T02:40:18Z",
+    "captured": "2026-12-27T01:35:50Z",
     "source": "linkedin"
    },
    "live": "active",
-   "live_since": "2026-12-27T02:40:18Z"
+   "live_since": "2026-12-27T01:35:50Z"
   },
   {
-   "id": "4502490093",
-   "url": "https://www.linkedin.com/jobs/view/4502490093/",
-   "title": "Data Science and AI Expert",
+   "id": "4496975384",
+   "url": "https://www.linkedin.com/jobs/view/4496975384/",
+   "title": "Budget Technician",
    "company": "Vall d’Hebron Institute of Research (VHIR) - Vall d'Hebron Institut de Recerca",
    "location": "Barcelona",
    "sector": "Servicios de investigación",
@@ -14669,15 +15836,51 @@
      "appeal_result": "",
      "messages": 1,
      "last_message": "2026-12-19T11:25:19Z",
-     "sig": "df47429cd1108729"
+     "sig": "df47429cd1108729",
+     "main": "4502490093"
     }
    ],
-   "live": "active",
-   "live_since": "2026-12-19T17:10:02Z",
    "archive": {
-    "captured": "2026-12-27T04:10:14Z",
+    "captured": "2026-12-27T01:35:50Z",
     "source": "linkedin"
-   }
+   },
+   "live": "active",
+   "live_since": "2026-12-27T01:35:50Z"
+  },
+  {
+   "id": "4499610831",
+   "url": "https://www.linkedin.com/jobs/view/4499610831/",
+   "title": "Administrative Assistant",
+   "company": "Vall d’Hebron Institute of Research (VHIR) - Vall d'Hebron Institut de Recerca",
+   "location": "Barcelona",
+   "sector": "Servicios de investigación",
+   "first": "2026-12-19T11:25:19Z",
+   "last": "2026-12-19T11:25:19Z",
+   "count": 1,
+   "cases": [
+    "db05c44ba4ea27c2"
+   ],
+   "reports": [
+    {
+     "case": "261219-004859",
+     "reported": "2026-12-19T11:25:19Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:25:19Z",
+     "sig": "df47429cd1108729",
+     "main": "4502490093"
+    }
+   ],
+   "archive": {
+    "captured": "2026-12-27T01:35:50Z",
+    "source": "linkedin"
+   },
+   "live": "active",
+   "live_since": "2026-12-27T01:35:50Z"
   },
   {
    "id": "4501684296",
@@ -15021,9 +16224,9 @@
    "live_since": "2026-12-27T04:40:01Z"
   },
   {
-   "id": "4492194524",
-   "url": "https://www.linkedin.com/jobs/view/4492194524/",
-   "title": "Senior Application Engineer (EPM Developer)",
+   "id": "4496940878",
+   "url": "https://www.linkedin.com/jobs/view/4496940878/",
+   "title": "Director - AI Transformation & Analytics, Europe Supply Chain",
    "company": "Schneider Electric",
    "location": "Barcelona",
    "sector": "Fabricación de maquinaria de automatización",
@@ -15044,685 +16247,19 @@
      "appeal_result": "",
      "messages": 1,
      "last_message": "2026-12-19T11:06:55Z",
-     "sig": "c7bbd8fedc94bf90",
-     "main": "4496940878"
+     "sig": "c7bbd8fedc94bf90"
     }
    ],
-   "archive": {
-    "captured": "2026-12-27T04:40:01Z",
-    "source": "linkedin"
-   },
    "live": "active",
-   "live_since": "2026-12-27T04:40:01Z"
-  },
-  {
-   "id": "4498605898",
-   "url": "https://www.linkedin.com/jobs/view/4498605898/",
-   "title": "Regional Technical Process Owner, Production Execution (PEX)",
-   "company": "Schneider Electric",
-   "location": "Barcelona",
-   "sector": "Fabricación de maquinaria de automatización",
-   "first": "2026-12-19T11:06:55Z",
-   "last": "2026-12-19T11:06:55Z",
-   "count": 1,
-   "cases": [
-    "f1b1374395106876"
-   ],
-   "reports": [
-    {
-     "case": "261219-004559",
-     "reported": "2026-12-19T11:06:55Z",
-     "status": "recibida",
-     "decision": "",
-     "decided": "",
-     "appeal": "",
-     "appeal_result": "",
-     "messages": 1,
-     "last_message": "2026-12-19T11:06:55Z",
-     "sig": "c7bbd8fedc94bf90",
-     "main": "4496940878"
-    }
-   ],
+   "live_since": "2026-12-19T11:10:00Z",
    "archive": {
-    "captured": "2026-12-27T04:40:01Z",
+    "captured": "2026-12-27T08:39:59Z",
     "source": "linkedin"
-   },
-   "live": "active",
-   "live_since": "2026-12-27T04:40:01Z"
+   }
   },
   {
-   "id": "4495994967",
-   "url": "https://www.linkedin.com/jobs/view/4495994967/",
-   "title": "Regional Technical Process Owner - Transactional",
-   "company": "Schneider Electric",
-   "location": "Barcelona",
-   "sector": "Fabricación de maquinaria de automatización",
-   "first": "2026-12-19T11:06:55Z",
-   "last": "2026-12-19T11:06:55Z",
-   "count": 1,
-   "cases": [
-    "f1b1374395106876"
-   ],
-   "reports": [
-    {
-     "case": "261219-004559",
-     "reported": "2026-12-19T11:06:55Z",
-     "status": "recibida",
-     "decision": "",
-     "decided": "",
-     "appeal": "",
-     "appeal_result": "",
-     "messages": 1,
-     "last_message": "2026-12-19T11:06:55Z",
-     "sig": "c7bbd8fedc94bf90",
-     "main": "4496940878"
-    }
-   ],
-   "archive": {
-    "captured": "2026-12-27T04:40:02Z",
-    "source": "linkedin"
-   },
-   "live": "active",
-   "live_since": "2026-12-27T04:40:02Z"
-  },
-  {
-   "id": "4500689521",
-   "url": "https://www.linkedin.com/jobs/view/4500689521/",
-   "title": "Tender Engineer",
-   "company": "Schneider Electric",
-   "location": "Barcelona",
-   "sector": "Fabricación de maquinaria de automatización",
-   "first": "2026-12-19T11:06:55Z",
-   "last": "2026-12-19T11:06:55Z",
-   "count": 1,
-   "cases": [
-    "f1b1374395106876"
-   ],
-   "reports": [
-    {
-     "case": "261219-004559",
-     "reported": "2026-12-19T11:06:55Z",
-     "status": "recibida",
-     "decision": "",
-     "decided": "",
-     "appeal": "",
-     "appeal_result": "",
-     "messages": 1,
-     "last_message": "2026-12-19T11:06:55Z",
-     "sig": "c7bbd8fedc94bf90",
-     "main": "4496940878"
-    }
-   ],
-   "archive": {
-    "captured": "2026-12-27T04:40:02Z",
-    "source": "linkedin"
-   },
-   "live": "active",
-   "live_since": "2026-12-27T04:40:02Z"
-  },
-  {
-   "id": "4492159188",
-   "url": "https://www.linkedin.com/jobs/view/4492159188/",
-   "title": "Lead, Digital Workplace Engineer",
-   "company": "Schneider Electric",
-   "location": "Barcelona",
-   "sector": "Fabricación de maquinaria de automatización",
-   "first": "2026-12-19T11:06:55Z",
-   "last": "2026-12-19T11:06:55Z",
-   "count": 1,
-   "cases": [
-    "f1b1374395106876"
-   ],
-   "reports": [
-    {
-     "case": "261219-004559",
-     "reported": "2026-12-19T11:06:55Z",
-     "status": "recibida",
-     "decision": "",
-     "decided": "",
-     "appeal": "",
-     "appeal_result": "",
-     "messages": 1,
-     "last_message": "2026-12-19T11:06:55Z",
-     "sig": "c7bbd8fedc94bf90",
-     "main": "4496940878"
-    }
-   ],
-   "archive": {
-    "captured": "2026-12-27T04:40:02Z",
-    "source": "linkedin"
-   },
-   "live": "active",
-   "live_since": "2026-12-27T04:40:02Z"
-  },
-  {
-   "id": "4496617060",
-   "url": "https://www.linkedin.com/jobs/view/4496617060/",
-   "title": "Regional Technical Process Owner - Project&Equipment",
-   "company": "Schneider Electric",
-   "location": "Barcelona",
-   "sector": "Fabricación de maquinaria de automatización",
-   "first": "2026-12-19T11:06:55Z",
-   "last": "2026-12-19T11:06:55Z",
-   "count": 1,
-   "cases": [
-    "f1b1374395106876"
-   ],
-   "reports": [
-    {
-     "case": "261219-004559",
-     "reported": "2026-12-19T11:06:55Z",
-     "status": "recibida",
-     "decision": "",
-     "decided": "",
-     "appeal": "",
-     "appeal_result": "",
-     "messages": 1,
-     "last_message": "2026-12-19T11:06:55Z",
-     "sig": "c7bbd8fedc94bf90",
-     "main": "4496940878"
-    }
-   ],
-   "archive": {
-    "captured": "2026-12-27T04:40:02Z",
-    "source": "linkedin"
-   },
-   "live": "active",
-   "live_since": "2026-12-27T04:40:02Z"
-  },
-  {
-   "id": "4492152585",
-   "url": "https://www.linkedin.com/jobs/view/4492152585/",
-   "title": "Lead, Digital Workplace Engineer",
-   "company": "Schneider Electric",
-   "location": "Barcelona",
-   "sector": "Fabricación de maquinaria de automatización",
-   "first": "2026-12-19T11:06:55Z",
-   "last": "2026-12-19T11:06:55Z",
-   "count": 1,
-   "cases": [
-    "f1b1374395106876"
-   ],
-   "reports": [
-    {
-     "case": "261219-004559",
-     "reported": "2026-12-19T11:06:55Z",
-     "status": "recibida",
-     "decision": "",
-     "decided": "",
-     "appeal": "",
-     "appeal_result": "",
-     "messages": 1,
-     "last_message": "2026-12-19T11:06:55Z",
-     "sig": "c7bbd8fedc94bf90",
-     "main": "4496940878"
-    }
-   ],
-   "archive": {
-    "captured": "2026-12-27T04:40:02Z",
-    "source": "linkedin"
-   },
-   "live": "active",
-   "live_since": "2026-12-27T04:40:02Z"
-  },
-  {
-   "id": "4500687655",
-   "url": "https://www.linkedin.com/jobs/view/4500687655/",
-   "title": "Lead, Embedded Linux Yocto Developer",
-   "company": "Schneider Electric",
-   "location": "Barcelona",
-   "sector": "Fabricación de maquinaria de automatización",
-   "first": "2026-12-19T11:06:55Z",
-   "last": "2026-12-19T11:06:55Z",
-   "count": 1,
-   "cases": [
-    "f1b1374395106876"
-   ],
-   "reports": [
-    {
-     "case": "261219-004559",
-     "reported": "2026-12-19T11:06:55Z",
-     "status": "recibida",
-     "decision": "",
-     "decided": "",
-     "appeal": "",
-     "appeal_result": "",
-     "messages": 1,
-     "last_message": "2026-12-19T11:06:55Z",
-     "sig": "c7bbd8fedc94bf90",
-     "main": "4496940878"
-    }
-   ],
-   "archive": {
-    "captured": "2026-12-27T04:40:02Z",
-    "source": "linkedin"
-   },
-   "live": "active",
-   "live_since": "2026-12-27T04:40:02Z"
-  },
-  {
-   "id": "4495335946",
-   "url": "https://www.linkedin.com/jobs/view/4495335946/",
-   "title": "Senior Manager – Strategic Learning Partnerships Leader",
-   "company": "Schneider Electric",
-   "location": "Barcelona",
-   "sector": "Fabricación de maquinaria de automatización",
-   "first": "2026-12-19T11:06:55Z",
-   "last": "2026-12-19T11:06:55Z",
-   "count": 1,
-   "cases": [
-    "f1b1374395106876"
-   ],
-   "reports": [
-    {
-     "case": "261219-004559",
-     "reported": "2026-12-19T11:06:55Z",
-     "status": "recibida",
-     "decision": "",
-     "decided": "",
-     "appeal": "",
-     "appeal_result": "",
-     "messages": 1,
-     "last_message": "2026-12-19T11:06:55Z",
-     "sig": "c7bbd8fedc94bf90",
-     "main": "4496940878"
-    }
-   ],
-   "archive": {
-    "captured": "2026-12-27T12:40:10Z",
-    "source": "linkedin"
-   },
-   "live": "closed",
-   "live_since": "2026-12-28T14:09:59Z"
-  },
-  {
-   "id": "4500688558",
-   "url": "https://www.linkedin.com/jobs/view/4500688558/",
-   "title": "Senior Principal, Unified Digital Experience",
-   "company": "Schneider Electric",
-   "location": "Barcelona",
-   "sector": "Fabricación de maquinaria de automatización",
-   "first": "2026-12-19T11:06:55Z",
-   "last": "2026-12-19T11:06:55Z",
-   "count": 1,
-   "cases": [
-    "f1b1374395106876"
-   ],
-   "reports": [
-    {
-     "case": "261219-004559",
-     "reported": "2026-12-19T11:06:55Z",
-     "status": "recibida",
-     "decision": "",
-     "decided": "",
-     "appeal": "",
-     "appeal_result": "",
-     "messages": 1,
-     "last_message": "2026-12-19T11:06:55Z",
-     "sig": "c7bbd8fedc94bf90",
-     "main": "4496940878"
-    }
-   ],
-   "archive": {
-    "captured": "2026-12-27T04:40:03Z",
-    "source": "linkedin"
-   },
-   "live": "active",
-   "live_since": "2026-12-27T04:40:03Z"
-  },
-  {
-   "id": "4500684624",
-   "url": "https://www.linkedin.com/jobs/view/4500684624/",
-   "title": "Senior Principal, Unified Digital Experience",
-   "company": "Schneider Electric",
-   "location": "Barcelona",
-   "sector": "Fabricación de maquinaria de automatización",
-   "first": "2026-12-19T11:06:55Z",
-   "last": "2026-12-19T11:06:55Z",
-   "count": 1,
-   "cases": [
-    "f1b1374395106876"
-   ],
-   "reports": [
-    {
-     "case": "261219-004559",
-     "reported": "2026-12-19T11:06:55Z",
-     "status": "recibida",
-     "decision": "",
-     "decided": "",
-     "appeal": "",
-     "appeal_result": "",
-     "messages": 1,
-     "last_message": "2026-12-19T11:06:55Z",
-     "sig": "c7bbd8fedc94bf90",
-     "main": "4496940878"
-    }
-   ],
-   "archive": {
-    "captured": "2026-12-27T06:40:02Z",
-    "source": "linkedin"
-   },
-   "live": "active",
-   "live_since": "2026-12-27T06:40:02Z"
-  },
-  {
-   "id": "4498446747",
-   "url": "https://www.linkedin.com/jobs/view/4498446747/",
-   "title": "Manufacturing Team Leader",
-   "company": "Schneider Electric",
-   "location": "Capellades",
-   "sector": "Fabricación de maquinaria de automatización",
-   "first": "2026-12-19T11:06:55Z",
-   "last": "2026-12-19T11:06:55Z",
-   "count": 1,
-   "cases": [
-    "f1b1374395106876"
-   ],
-   "reports": [
-    {
-     "case": "261219-004559",
-     "reported": "2026-12-19T11:06:55Z",
-     "status": "recibida",
-     "decision": "",
-     "decided": "",
-     "appeal": "",
-     "appeal_result": "",
-     "messages": 1,
-     "last_message": "2026-12-19T11:06:55Z",
-     "sig": "c7bbd8fedc94bf90",
-     "main": "4496940878"
-    }
-   ],
-   "archive": {
-    "captured": "2026-12-27T06:40:02Z",
-    "source": "linkedin"
-   },
-   "live": "active",
-   "live_since": "2026-12-27T06:40:02Z"
-  },
-  {
-   "id": "4494094193",
-   "url": "https://www.linkedin.com/jobs/view/4494094193/",
-   "title": "Industrialization Methods Engineer",
-   "company": "Schneider Electric",
-   "location": "Capellades",
-   "sector": "Fabricación de maquinaria de automatización",
-   "first": "2026-12-19T11:06:55Z",
-   "last": "2026-12-19T11:06:55Z",
-   "count": 1,
-   "cases": [
-    "f1b1374395106876"
-   ],
-   "reports": [
-    {
-     "case": "261219-004559",
-     "reported": "2026-12-19T11:06:55Z",
-     "status": "recibida",
-     "decision": "",
-     "decided": "",
-     "appeal": "",
-     "appeal_result": "",
-     "messages": 1,
-     "last_message": "2026-12-19T11:06:55Z",
-     "sig": "c7bbd8fedc94bf90",
-     "main": "4496940878"
-    }
-   ],
-   "archive": {
-    "captured": "2026-12-27T21:13:34Z",
-    "source": "linkedin"
-   },
-   "live": "closed",
-   "live_since": "2026-12-27T21:13:34Z"
-  },
-  {
-   "id": "4500694066",
-   "url": "https://www.linkedin.com/jobs/view/4500694066/",
-   "title": "Senior Program Manager - Customer Technical Digital Training",
-   "company": "Schneider Electric",
-   "location": "Barcelona",
-   "sector": "Fabricación de maquinaria de automatización",
-   "first": "2026-12-19T11:06:55Z",
-   "last": "2026-12-19T11:06:55Z",
-   "count": 1,
-   "cases": [
-    "f1b1374395106876"
-   ],
-   "reports": [
-    {
-     "case": "261219-004559",
-     "reported": "2026-12-19T11:06:55Z",
-     "status": "recibida",
-     "decision": "",
-     "decided": "",
-     "appeal": "",
-     "appeal_result": "",
-     "messages": 1,
-     "last_message": "2026-12-19T11:06:55Z",
-     "sig": "c7bbd8fedc94bf90",
-     "main": "4496940878"
-    }
-   ],
-   "archive": {
-    "captured": "2026-12-27T06:40:03Z",
-    "source": "linkedin"
-   },
-   "live": "active",
-   "live_since": "2026-12-27T06:40:03Z"
-  },
-  {
-   "id": "4500674912",
-   "url": "https://www.linkedin.com/jobs/view/4500674912/",
-   "title": "Technical Leader - PreFab Modular Data Center Systems",
-   "company": "Schneider Electric",
-   "location": "Sant Boi de Llobregat",
-   "sector": "Fabricación de maquinaria de automatización",
-   "first": "2026-12-19T11:06:55Z",
-   "last": "2026-12-19T11:06:55Z",
-   "count": 1,
-   "cases": [
-    "f1b1374395106876"
-   ],
-   "reports": [
-    {
-     "case": "261219-004559",
-     "reported": "2026-12-19T11:06:55Z",
-     "status": "recibida",
-     "decision": "",
-     "decided": "",
-     "appeal": "",
-     "appeal_result": "",
-     "messages": 1,
-     "last_message": "2026-12-19T11:06:55Z",
-     "sig": "c7bbd8fedc94bf90",
-     "main": "4496940878"
-    }
-   ],
-   "archive": {
-    "captured": "2026-12-27T06:40:03Z",
-    "source": "linkedin"
-   },
-   "live": "active",
-   "live_since": "2026-12-27T06:40:03Z"
-  },
-  {
-   "id": "4500675853",
-   "url": "https://www.linkedin.com/jobs/view/4500675853/",
-   "title": "SE Intel Data Quality Stream Leader",
-   "company": "Schneider Electric",
-   "location": "Barcelona",
-   "sector": "Fabricación de maquinaria de automatización",
-   "first": "2026-12-19T11:06:55Z",
-   "last": "2026-12-19T11:06:55Z",
-   "count": 1,
-   "cases": [
-    "f1b1374395106876"
-   ],
-   "reports": [
-    {
-     "case": "261219-004559",
-     "reported": "2026-12-19T11:06:55Z",
-     "status": "recibida",
-     "decision": "",
-     "decided": "",
-     "appeal": "",
-     "appeal_result": "",
-     "messages": 1,
-     "last_message": "2026-12-19T11:06:55Z",
-     "sig": "c7bbd8fedc94bf90",
-     "main": "4496940878"
-    }
-   ],
-   "archive": {
-    "captured": "2026-12-27T06:40:03Z",
-    "source": "linkedin"
-   },
-   "live": "active",
-   "live_since": "2026-12-27T06:40:03Z"
-  },
-  {
-   "id": "4499979763",
-   "url": "https://www.linkedin.com/jobs/view/4499979763/",
-   "title": "Technical Leader - PreFab Modular Data Center Systems",
-   "company": "Schneider Electric",
-   "location": "Sant Boi de Llobregat",
-   "sector": "Transmisión, control y distribución de energía eléctrica",
-   "first": "2026-12-19T11:06:55Z",
-   "last": "2026-12-19T11:06:55Z",
-   "count": 1,
-   "cases": [
-    "f1b1374395106876"
-   ],
-   "reports": [
-    {
-     "case": "261219-004559",
-     "reported": "2026-12-19T11:06:55Z",
-     "status": "recibida",
-     "decision": "",
-     "decided": "",
-     "appeal": "",
-     "appeal_result": "",
-     "messages": 1,
-     "last_message": "2026-12-19T11:06:55Z",
-     "sig": "c7bbd8fedc94bf90",
-     "main": "4496940878"
-    }
-   ],
-   "archive": {
-    "captured": "2026-12-27T06:40:03Z",
-    "source": "linkedin"
-   },
-   "live": "active",
-   "live_since": "2026-12-27T06:40:03Z"
-  },
-  {
-   "id": "4496919259",
-   "url": "https://www.linkedin.com/jobs/view/4496919259/",
-   "title": "Senior Project Manager",
-   "company": "Schneider Electric",
-   "location": "Barcelona",
-   "sector": "Fabricación de maquinaria de automatización",
-   "first": "2026-12-19T11:06:55Z",
-   "last": "2026-12-19T11:06:55Z",
-   "count": 1,
-   "cases": [
-    "f1b1374395106876"
-   ],
-   "reports": [
-    {
-     "case": "261219-004559",
-     "reported": "2026-12-19T11:06:55Z",
-     "status": "recibida",
-     "decision": "",
-     "decided": "",
-     "appeal": "",
-     "appeal_result": "",
-     "messages": 1,
-     "last_message": "2026-12-19T11:06:55Z",
-     "sig": "c7bbd8fedc94bf90",
-     "main": "4496940878"
-    }
-   ],
-   "archive": {
-    "captured": "2026-12-27T17:10:00Z",
-    "source": "linkedin"
-   },
-   "live": "active",
-   "live_since": "2026-12-27T17:10:00Z"
-  },
-  {
-   "id": "4501252949",
-   "url": "https://www.linkedin.com/jobs/view/4501252949/",
-   "title": "Industrialization & Methods Engineer",
-   "company": "Schneider Electric",
-   "location": "Capellades",
-   "sector": "Fabricación de maquinaria de automatización",
-   "first": "2026-12-19T11:06:55Z",
-   "last": "2026-12-19T11:06:55Z",
-   "count": 1,
-   "cases": [
-    "f1b1374395106876"
-   ],
-   "reports": [
-    {
-     "case": "261219-004559",
-     "reported": "2026-12-19T11:06:55Z",
-     "status": "recibida",
-     "decision": "",
-     "decided": "",
-     "appeal": "",
-     "appeal_result": "",
-     "messages": 1,
-     "last_message": "2026-12-19T11:06:55Z",
-     "sig": "c7bbd8fedc94bf90",
-     "main": "4496940878"
-    }
-   ],
-   "archive": {
-    "captured": "2026-12-27T08:39:58Z",
-    "source": "linkedin"
-   },
-   "live": "active",
-   "live_since": "2026-12-27T08:39:58Z"
-  },
-  {
-   "id": "4500685696",
-   "url": "https://www.linkedin.com/jobs/view/4500685696/",
-   "title": "Regional Technical Process Owner (Manhattan Active)",
-   "company": "Schneider Electric",
-   "location": "Barcelona",
-   "sector": "Fabricación de maquinaria de automatización",
-   "first": "2026-12-19T11:06:55Z",
-   "last": "2026-12-19T11:06:55Z",
-   "count": 1,
-   "cases": [
-    "f1b1374395106876"
-   ],
-   "reports": [
-    {
-     "case": "261219-004559",
-     "reported": "2026-12-19T11:06:55Z",
-     "status": "recibida",
-     "decision": "",
-     "decided": "",
-     "appeal": "",
-     "appeal_result": "",
-     "messages": 1,
-     "last_message": "2026-12-19T11:06:55Z",
-     "sig": "c7bbd8fedc94bf90",
-     "main": "4496940878"
-    }
-   ],
-   "archive": {
-    "captured": "2026-12-27T15:10:00Z",
-    "source": "linkedin"
-   },
-   "live": "active",
-   "live_since": "2026-12-27T15:10:00Z"
-  },
-  {
-   "id": "4496215111",
-   "url": "https://www.linkedin.com/jobs/view/4496215111/",
+   "id": "4496209383",
+   "url": "https://www.linkedin.com/jobs/view/4496209383/",
    "title": "Data & Analytics Technical Manager",
    "company": "Schneider Electric",
    "location": "Barcelona",
@@ -15791,8 +16328,8 @@
    "live_since": "2026-12-27T08:39:59Z"
   },
   {
-   "id": "4496209383",
-   "url": "https://www.linkedin.com/jobs/view/4496209383/",
+   "id": "4496215111",
+   "url": "https://www.linkedin.com/jobs/view/4496215111/",
    "title": "Data & Analytics Technical Manager",
    "company": "Schneider Electric",
    "location": "Barcelona",
@@ -15826,9 +16363,9 @@
    "live_since": "2026-12-27T08:39:59Z"
   },
   {
-   "id": "4496940878",
-   "url": "https://www.linkedin.com/jobs/view/4496940878/",
-   "title": "Director - AI Transformation & Analytics, Europe Supply Chain",
+   "id": "4500685696",
+   "url": "https://www.linkedin.com/jobs/view/4500685696/",
+   "title": "Regional Technical Process Owner (Manhattan Active)",
    "company": "Schneider Electric",
    "location": "Barcelona",
    "sector": "Fabricación de maquinaria de automatización",
@@ -15849,15 +16386,681 @@
      "appeal_result": "",
      "messages": 1,
      "last_message": "2026-12-19T11:06:55Z",
-     "sig": "c7bbd8fedc94bf90"
+     "sig": "c7bbd8fedc94bf90",
+     "main": "4496940878"
     }
    ],
-   "live": "active",
-   "live_since": "2026-12-19T11:10:00Z",
    "archive": {
-    "captured": "2026-12-27T08:39:59Z",
+    "captured": "2026-12-27T15:10:00Z",
     "source": "linkedin"
-   }
+   },
+   "live": "active",
+   "live_since": "2026-12-27T15:10:00Z"
+  },
+  {
+   "id": "4501252949",
+   "url": "https://www.linkedin.com/jobs/view/4501252949/",
+   "title": "Industrialization & Methods Engineer",
+   "company": "Schneider Electric",
+   "location": "Capellades",
+   "sector": "Fabricación de maquinaria de automatización",
+   "first": "2026-12-19T11:06:55Z",
+   "last": "2026-12-19T11:06:55Z",
+   "count": 1,
+   "cases": [
+    "f1b1374395106876"
+   ],
+   "reports": [
+    {
+     "case": "261219-004559",
+     "reported": "2026-12-19T11:06:55Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:06:55Z",
+     "sig": "c7bbd8fedc94bf90",
+     "main": "4496940878"
+    }
+   ],
+   "archive": {
+    "captured": "2026-12-27T08:39:58Z",
+    "source": "linkedin"
+   },
+   "live": "active",
+   "live_since": "2026-12-27T08:39:58Z"
+  },
+  {
+   "id": "4496919259",
+   "url": "https://www.linkedin.com/jobs/view/4496919259/",
+   "title": "Senior Project Manager",
+   "company": "Schneider Electric",
+   "location": "Barcelona",
+   "sector": "Fabricación de maquinaria de automatización",
+   "first": "2026-12-19T11:06:55Z",
+   "last": "2026-12-19T11:06:55Z",
+   "count": 1,
+   "cases": [
+    "f1b1374395106876"
+   ],
+   "reports": [
+    {
+     "case": "261219-004559",
+     "reported": "2026-12-19T11:06:55Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:06:55Z",
+     "sig": "c7bbd8fedc94bf90",
+     "main": "4496940878"
+    }
+   ],
+   "archive": {
+    "captured": "2026-12-27T17:10:00Z",
+    "source": "linkedin"
+   },
+   "live": "active",
+   "live_since": "2026-12-27T17:10:00Z"
+  },
+  {
+   "id": "4499979763",
+   "url": "https://www.linkedin.com/jobs/view/4499979763/",
+   "title": "Technical Leader - PreFab Modular Data Center Systems",
+   "company": "Schneider Electric",
+   "location": "Sant Boi de Llobregat",
+   "sector": "Transmisión, control y distribución de energía eléctrica",
+   "first": "2026-12-19T11:06:55Z",
+   "last": "2026-12-19T11:06:55Z",
+   "count": 1,
+   "cases": [
+    "f1b1374395106876"
+   ],
+   "reports": [
+    {
+     "case": "261219-004559",
+     "reported": "2026-12-19T11:06:55Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:06:55Z",
+     "sig": "c7bbd8fedc94bf90",
+     "main": "4496940878"
+    }
+   ],
+   "archive": {
+    "captured": "2026-12-27T06:40:03Z",
+    "source": "linkedin"
+   },
+   "live": "active",
+   "live_since": "2026-12-27T06:40:03Z"
+  },
+  {
+   "id": "4500675853",
+   "url": "https://www.linkedin.com/jobs/view/4500675853/",
+   "title": "SE Intel Data Quality Stream Leader",
+   "company": "Schneider Electric",
+   "location": "Barcelona",
+   "sector": "Fabricación de maquinaria de automatización",
+   "first": "2026-12-19T11:06:55Z",
+   "last": "2026-12-19T11:06:55Z",
+   "count": 1,
+   "cases": [
+    "f1b1374395106876"
+   ],
+   "reports": [
+    {
+     "case": "261219-004559",
+     "reported": "2026-12-19T11:06:55Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:06:55Z",
+     "sig": "c7bbd8fedc94bf90",
+     "main": "4496940878"
+    }
+   ],
+   "archive": {
+    "captured": "2026-12-27T06:40:03Z",
+    "source": "linkedin"
+   },
+   "live": "active",
+   "live_since": "2026-12-27T06:40:03Z"
+  },
+  {
+   "id": "4500674912",
+   "url": "https://www.linkedin.com/jobs/view/4500674912/",
+   "title": "Technical Leader - PreFab Modular Data Center Systems",
+   "company": "Schneider Electric",
+   "location": "Sant Boi de Llobregat",
+   "sector": "Fabricación de maquinaria de automatización",
+   "first": "2026-12-19T11:06:55Z",
+   "last": "2026-12-19T11:06:55Z",
+   "count": 1,
+   "cases": [
+    "f1b1374395106876"
+   ],
+   "reports": [
+    {
+     "case": "261219-004559",
+     "reported": "2026-12-19T11:06:55Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:06:55Z",
+     "sig": "c7bbd8fedc94bf90",
+     "main": "4496940878"
+    }
+   ],
+   "archive": {
+    "captured": "2026-12-27T06:40:03Z",
+    "source": "linkedin"
+   },
+   "live": "active",
+   "live_since": "2026-12-27T06:40:03Z"
+  },
+  {
+   "id": "4500694066",
+   "url": "https://www.linkedin.com/jobs/view/4500694066/",
+   "title": "Senior Program Manager - Customer Technical Digital Training",
+   "company": "Schneider Electric",
+   "location": "Barcelona",
+   "sector": "Fabricación de maquinaria de automatización",
+   "first": "2026-12-19T11:06:55Z",
+   "last": "2026-12-19T11:06:55Z",
+   "count": 1,
+   "cases": [
+    "f1b1374395106876"
+   ],
+   "reports": [
+    {
+     "case": "261219-004559",
+     "reported": "2026-12-19T11:06:55Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:06:55Z",
+     "sig": "c7bbd8fedc94bf90",
+     "main": "4496940878"
+    }
+   ],
+   "archive": {
+    "captured": "2026-12-27T06:40:03Z",
+    "source": "linkedin"
+   },
+   "live": "active",
+   "live_since": "2026-12-27T06:40:03Z"
+  },
+  {
+   "id": "4494094193",
+   "url": "https://www.linkedin.com/jobs/view/4494094193/",
+   "title": "Industrialization Methods Engineer",
+   "company": "Schneider Electric",
+   "location": "Capellades",
+   "sector": "Fabricación de maquinaria de automatización",
+   "first": "2026-12-19T11:06:55Z",
+   "last": "2026-12-19T11:06:55Z",
+   "count": 1,
+   "cases": [
+    "f1b1374395106876"
+   ],
+   "reports": [
+    {
+     "case": "261219-004559",
+     "reported": "2026-12-19T11:06:55Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:06:55Z",
+     "sig": "c7bbd8fedc94bf90",
+     "main": "4496940878"
+    }
+   ],
+   "archive": {
+    "captured": "2026-12-27T21:13:34Z",
+    "source": "linkedin"
+   },
+   "live": "closed",
+   "live_since": "2026-12-27T21:13:34Z"
+  },
+  {
+   "id": "4498446747",
+   "url": "https://www.linkedin.com/jobs/view/4498446747/",
+   "title": "Manufacturing Team Leader",
+   "company": "Schneider Electric",
+   "location": "Capellades",
+   "sector": "Fabricación de maquinaria de automatización",
+   "first": "2026-12-19T11:06:55Z",
+   "last": "2026-12-19T11:06:55Z",
+   "count": 1,
+   "cases": [
+    "f1b1374395106876"
+   ],
+   "reports": [
+    {
+     "case": "261219-004559",
+     "reported": "2026-12-19T11:06:55Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:06:55Z",
+     "sig": "c7bbd8fedc94bf90",
+     "main": "4496940878"
+    }
+   ],
+   "archive": {
+    "captured": "2026-12-27T06:40:02Z",
+    "source": "linkedin"
+   },
+   "live": "active",
+   "live_since": "2026-12-27T06:40:02Z"
+  },
+  {
+   "id": "4500684624",
+   "url": "https://www.linkedin.com/jobs/view/4500684624/",
+   "title": "Senior Principal, Unified Digital Experience",
+   "company": "Schneider Electric",
+   "location": "Barcelona",
+   "sector": "Fabricación de maquinaria de automatización",
+   "first": "2026-12-19T11:06:55Z",
+   "last": "2026-12-19T11:06:55Z",
+   "count": 1,
+   "cases": [
+    "f1b1374395106876"
+   ],
+   "reports": [
+    {
+     "case": "261219-004559",
+     "reported": "2026-12-19T11:06:55Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:06:55Z",
+     "sig": "c7bbd8fedc94bf90",
+     "main": "4496940878"
+    }
+   ],
+   "archive": {
+    "captured": "2026-12-27T06:40:02Z",
+    "source": "linkedin"
+   },
+   "live": "active",
+   "live_since": "2026-12-27T06:40:02Z"
+  },
+  {
+   "id": "4500688558",
+   "url": "https://www.linkedin.com/jobs/view/4500688558/",
+   "title": "Senior Principal, Unified Digital Experience",
+   "company": "Schneider Electric",
+   "location": "Barcelona",
+   "sector": "Fabricación de maquinaria de automatización",
+   "first": "2026-12-19T11:06:55Z",
+   "last": "2026-12-19T11:06:55Z",
+   "count": 1,
+   "cases": [
+    "f1b1374395106876"
+   ],
+   "reports": [
+    {
+     "case": "261219-004559",
+     "reported": "2026-12-19T11:06:55Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:06:55Z",
+     "sig": "c7bbd8fedc94bf90",
+     "main": "4496940878"
+    }
+   ],
+   "archive": {
+    "captured": "2026-12-27T04:40:03Z",
+    "source": "linkedin"
+   },
+   "live": "active",
+   "live_since": "2026-12-27T04:40:03Z"
+  },
+  {
+   "id": "4495335946",
+   "url": "https://www.linkedin.com/jobs/view/4495335946/",
+   "title": "Senior Manager – Strategic Learning Partnerships Leader",
+   "company": "Schneider Electric",
+   "location": "Barcelona",
+   "sector": "Fabricación de maquinaria de automatización",
+   "first": "2026-12-19T11:06:55Z",
+   "last": "2026-12-19T11:06:55Z",
+   "count": 1,
+   "cases": [
+    "f1b1374395106876"
+   ],
+   "reports": [
+    {
+     "case": "261219-004559",
+     "reported": "2026-12-19T11:06:55Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:06:55Z",
+     "sig": "c7bbd8fedc94bf90",
+     "main": "4496940878"
+    }
+   ],
+   "archive": {
+    "captured": "2026-12-27T12:40:10Z",
+    "source": "linkedin"
+   },
+   "live": "closed",
+   "live_since": "2026-12-28T14:09:59Z"
+  },
+  {
+   "id": "4500687655",
+   "url": "https://www.linkedin.com/jobs/view/4500687655/",
+   "title": "Lead, Embedded Linux Yocto Developer",
+   "company": "Schneider Electric",
+   "location": "Barcelona",
+   "sector": "Fabricación de maquinaria de automatización",
+   "first": "2026-12-19T11:06:55Z",
+   "last": "2026-12-19T11:06:55Z",
+   "count": 1,
+   "cases": [
+    "f1b1374395106876"
+   ],
+   "reports": [
+    {
+     "case": "261219-004559",
+     "reported": "2026-12-19T11:06:55Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:06:55Z",
+     "sig": "c7bbd8fedc94bf90",
+     "main": "4496940878"
+    }
+   ],
+   "archive": {
+    "captured": "2026-12-27T04:40:02Z",
+    "source": "linkedin"
+   },
+   "live": "active",
+   "live_since": "2026-12-27T04:40:02Z"
+  },
+  {
+   "id": "4492152585",
+   "url": "https://www.linkedin.com/jobs/view/4492152585/",
+   "title": "Lead, Digital Workplace Engineer",
+   "company": "Schneider Electric",
+   "location": "Barcelona",
+   "sector": "Fabricación de maquinaria de automatización",
+   "first": "2026-12-19T11:06:55Z",
+   "last": "2026-12-19T11:06:55Z",
+   "count": 1,
+   "cases": [
+    "f1b1374395106876"
+   ],
+   "reports": [
+    {
+     "case": "261219-004559",
+     "reported": "2026-12-19T11:06:55Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:06:55Z",
+     "sig": "c7bbd8fedc94bf90",
+     "main": "4496940878"
+    }
+   ],
+   "archive": {
+    "captured": "2026-12-27T04:40:02Z",
+    "source": "linkedin"
+   },
+   "live": "active",
+   "live_since": "2026-12-27T04:40:02Z"
+  },
+  {
+   "id": "4496617060",
+   "url": "https://www.linkedin.com/jobs/view/4496617060/",
+   "title": "Regional Technical Process Owner - Project&Equipment",
+   "company": "Schneider Electric",
+   "location": "Barcelona",
+   "sector": "Fabricación de maquinaria de automatización",
+   "first": "2026-12-19T11:06:55Z",
+   "last": "2026-12-19T11:06:55Z",
+   "count": 1,
+   "cases": [
+    "f1b1374395106876"
+   ],
+   "reports": [
+    {
+     "case": "261219-004559",
+     "reported": "2026-12-19T11:06:55Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:06:55Z",
+     "sig": "c7bbd8fedc94bf90",
+     "main": "4496940878"
+    }
+   ],
+   "archive": {
+    "captured": "2026-12-27T04:40:02Z",
+    "source": "linkedin"
+   },
+   "live": "active",
+   "live_since": "2026-12-27T04:40:02Z"
+  },
+  {
+   "id": "4492159188",
+   "url": "https://www.linkedin.com/jobs/view/4492159188/",
+   "title": "Lead, Digital Workplace Engineer",
+   "company": "Schneider Electric",
+   "location": "Barcelona",
+   "sector": "Fabricación de maquinaria de automatización",
+   "first": "2026-12-19T11:06:55Z",
+   "last": "2026-12-19T11:06:55Z",
+   "count": 1,
+   "cases": [
+    "f1b1374395106876"
+   ],
+   "reports": [
+    {
+     "case": "261219-004559",
+     "reported": "2026-12-19T11:06:55Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:06:55Z",
+     "sig": "c7bbd8fedc94bf90",
+     "main": "4496940878"
+    }
+   ],
+   "archive": {
+    "captured": "2026-12-27T04:40:02Z",
+    "source": "linkedin"
+   },
+   "live": "active",
+   "live_since": "2026-12-27T04:40:02Z"
+  },
+  {
+   "id": "4500689521",
+   "url": "https://www.linkedin.com/jobs/view/4500689521/",
+   "title": "Tender Engineer",
+   "company": "Schneider Electric",
+   "location": "Barcelona",
+   "sector": "Fabricación de maquinaria de automatización",
+   "first": "2026-12-19T11:06:55Z",
+   "last": "2026-12-19T11:06:55Z",
+   "count": 1,
+   "cases": [
+    "f1b1374395106876"
+   ],
+   "reports": [
+    {
+     "case": "261219-004559",
+     "reported": "2026-12-19T11:06:55Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:06:55Z",
+     "sig": "c7bbd8fedc94bf90",
+     "main": "4496940878"
+    }
+   ],
+   "archive": {
+    "captured": "2026-12-27T04:40:02Z",
+    "source": "linkedin"
+   },
+   "live": "active",
+   "live_since": "2026-12-27T04:40:02Z"
+  },
+  {
+   "id": "4495994967",
+   "url": "https://www.linkedin.com/jobs/view/4495994967/",
+   "title": "Regional Technical Process Owner - Transactional",
+   "company": "Schneider Electric",
+   "location": "Barcelona",
+   "sector": "Fabricación de maquinaria de automatización",
+   "first": "2026-12-19T11:06:55Z",
+   "last": "2026-12-19T11:06:55Z",
+   "count": 1,
+   "cases": [
+    "f1b1374395106876"
+   ],
+   "reports": [
+    {
+     "case": "261219-004559",
+     "reported": "2026-12-19T11:06:55Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:06:55Z",
+     "sig": "c7bbd8fedc94bf90",
+     "main": "4496940878"
+    }
+   ],
+   "archive": {
+    "captured": "2026-12-27T04:40:02Z",
+    "source": "linkedin"
+   },
+   "live": "active",
+   "live_since": "2026-12-27T04:40:02Z"
+  },
+  {
+   "id": "4498605898",
+   "url": "https://www.linkedin.com/jobs/view/4498605898/",
+   "title": "Regional Technical Process Owner, Production Execution (PEX)",
+   "company": "Schneider Electric",
+   "location": "Barcelona",
+   "sector": "Fabricación de maquinaria de automatización",
+   "first": "2026-12-19T11:06:55Z",
+   "last": "2026-12-19T11:06:55Z",
+   "count": 1,
+   "cases": [
+    "f1b1374395106876"
+   ],
+   "reports": [
+    {
+     "case": "261219-004559",
+     "reported": "2026-12-19T11:06:55Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:06:55Z",
+     "sig": "c7bbd8fedc94bf90",
+     "main": "4496940878"
+    }
+   ],
+   "archive": {
+    "captured": "2026-12-27T04:40:01Z",
+    "source": "linkedin"
+   },
+   "live": "active",
+   "live_since": "2026-12-27T04:40:01Z"
+  },
+  {
+   "id": "4492194524",
+   "url": "https://www.linkedin.com/jobs/view/4492194524/",
+   "title": "Senior Application Engineer (EPM Developer)",
+   "company": "Schneider Electric",
+   "location": "Barcelona",
+   "sector": "Fabricación de maquinaria de automatización",
+   "first": "2026-12-19T11:06:55Z",
+   "last": "2026-12-19T11:06:55Z",
+   "count": 1,
+   "cases": [
+    "f1b1374395106876"
+   ],
+   "reports": [
+    {
+     "case": "261219-004559",
+     "reported": "2026-12-19T11:06:55Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T11:06:55Z",
+     "sig": "c7bbd8fedc94bf90",
+     "main": "4496940878"
+    }
+   ],
+   "archive": {
+    "captured": "2026-12-27T04:40:01Z",
+    "source": "linkedin"
+   },
+   "live": "active",
+   "live_since": "2026-12-27T04:40:01Z"
   },
   {
    "id": "4494662544",
@@ -15884,6 +17087,40 @@
      "messages": 1,
      "last_message": "2026-12-19T10:47:30Z",
      "sig": "8baf403dbf96d5d1"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-19T11:10:00Z",
+   "archive": {
+    "captured": "2026-12-27T17:10:01Z",
+    "source": "linkedin"
+   }
+  },
+  {
+   "id": "4494203067",
+   "url": "https://www.linkedin.com/jobs/view/4494203067/",
+   "title": "Product Engineer - Cloud & Edge",
+   "company": "MTG",
+   "location": "Barcelona",
+   "sector": "Minería",
+   "first": "2026-12-19T10:45:02Z",
+   "last": "2026-12-19T10:45:02Z",
+   "count": 1,
+   "cases": [
+    "bcca7079b078b197"
+   ],
+   "reports": [
+    {
+     "case": "261219-004197",
+     "reported": "2026-12-19T10:45:02Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-19T10:45:02Z",
+     "sig": "17a16e56422aa020"
     }
    ],
    "live": "active",
@@ -15927,40 +17164,6 @@
    },
    "live": "active",
    "live_since": "2026-12-27T08:39:59Z"
-  },
-  {
-   "id": "4494203067",
-   "url": "https://www.linkedin.com/jobs/view/4494203067/",
-   "title": "Product Engineer - Cloud & Edge",
-   "company": "MTG",
-   "location": "Barcelona",
-   "sector": "Minería",
-   "first": "2026-12-19T10:45:02Z",
-   "last": "2026-12-19T10:45:02Z",
-   "count": 1,
-   "cases": [
-    "bcca7079b078b197"
-   ],
-   "reports": [
-    {
-     "case": "261219-004197",
-     "reported": "2026-12-19T10:45:02Z",
-     "status": "recibida",
-     "decision": "",
-     "decided": "",
-     "appeal": "",
-     "appeal_result": "",
-     "messages": 1,
-     "last_message": "2026-12-19T10:45:02Z",
-     "sig": "17a16e56422aa020"
-    }
-   ],
-   "live": "active",
-   "live_since": "2026-12-19T11:10:00Z",
-   "archive": {
-    "captured": "2026-12-27T17:10:01Z",
-    "source": "linkedin"
-   }
   },
   {
    "id": "4495293459",
@@ -17077,9 +18280,9 @@
    }
   },
   {
-   "id": "4464514896",
-   "url": "https://www.linkedin.com/jobs/view/4464514896/",
-   "title": "2026-028-01 Técnico/a animalario",
+   "id": "4495013898",
+   "url": "https://www.linkedin.com/jobs/view/4495013898/",
+   "title": "2026-080-01 Scientific Research Manager",
    "company": "Vall d'Hebron Institute of Oncology (VHIO)",
    "location": "Barcelona",
    "sector": "Servicios de investigación",
@@ -17100,56 +18303,20 @@
      "appeal_result": "",
      "messages": 1,
      "last_message": "2026-12-18T12:16:17Z",
-     "sig": "434b8e49f337ee53",
-     "main": "4495013898"
+     "sig": "434b8e49f337ee53"
     }
    ],
-   "archive": {
-    "captured": "2026-12-27T18:39:58Z",
-    "source": "linkedin"
-   },
-   "live": "active",
-   "live_since": "2026-12-27T18:39:58Z"
-  },
-  {
-   "id": "4495041200",
-   "url": "https://www.linkedin.com/jobs/view/4495041200/",
-   "title": "2026-073-01 Senior PDX and Cell Culture Specialist",
-   "company": "Vall d'Hebron Institute of Oncology (VHIO)",
-   "location": "Barcelona",
-   "sector": "Servicios de investigación",
-   "first": "2026-12-18T12:16:17Z",
-   "last": "2026-12-18T12:16:17Z",
-   "count": 1,
-   "cases": [
-    "9338b4d268b1f352"
-   ],
-   "reports": [
-    {
-     "case": "261218-008111",
-     "reported": "2026-12-18T12:16:17Z",
-     "status": "recibida",
-     "decision": "",
-     "decided": "",
-     "appeal": "",
-     "appeal_result": "",
-     "messages": 1,
-     "last_message": "2026-12-18T12:16:17Z",
-     "sig": "434b8e49f337ee53",
-     "main": "4495013898"
-    }
-   ],
+   "live": "closed",
+   "live_since": "2026-12-27T13:09:58Z",
    "archive": {
     "captured": "2026-12-27T13:09:58Z",
     "source": "linkedin"
-   },
-   "live": "active",
-   "live_since": "2026-12-27T13:09:58Z"
+   }
   },
   {
-   "id": "4497323018",
-   "url": "https://www.linkedin.com/jobs/view/4497323018/",
-   "title": "2026-081-01 Ingeniero/a de Procesos Júnior – IA y Automatización",
+   "id": "4487282680",
+   "url": "https://www.linkedin.com/jobs/view/4487282680/",
+   "title": "2026-075-01 Auxiliar animalario",
    "company": "Vall d'Hebron Institute of Oncology (VHIO)",
    "location": "Barcelona",
    "sector": "Servicios de investigación",
@@ -17217,9 +18384,9 @@
    "live_since": "2026-12-27T13:09:58Z"
   },
   {
-   "id": "4487282680",
-   "url": "https://www.linkedin.com/jobs/view/4487282680/",
-   "title": "2026-075-01 Auxiliar animalario",
+   "id": "4497323018",
+   "url": "https://www.linkedin.com/jobs/view/4497323018/",
+   "title": "2026-081-01 Ingeniero/a de Procesos Júnior – IA y Automatización",
    "company": "Vall d'Hebron Institute of Oncology (VHIO)",
    "location": "Barcelona",
    "sector": "Servicios de investigación",
@@ -17252,9 +18419,9 @@
    "live_since": "2026-12-27T13:09:58Z"
   },
   {
-   "id": "4495013898",
-   "url": "https://www.linkedin.com/jobs/view/4495013898/",
-   "title": "2026-080-01 Scientific Research Manager",
+   "id": "4495041200",
+   "url": "https://www.linkedin.com/jobs/view/4495041200/",
+   "title": "2026-073-01 Senior PDX and Cell Culture Specialist",
    "company": "Vall d'Hebron Institute of Oncology (VHIO)",
    "location": "Barcelona",
    "sector": "Servicios de investigación",
@@ -17275,294 +18442,90 @@
      "appeal_result": "",
      "messages": 1,
      "last_message": "2026-12-18T12:16:17Z",
-     "sig": "434b8e49f337ee53"
+     "sig": "434b8e49f337ee53",
+     "main": "4495013898"
     }
    ],
-   "live": "closed",
-   "live_since": "2026-12-27T13:09:58Z",
    "archive": {
     "captured": "2026-12-27T13:09:58Z",
+    "source": "linkedin"
+   },
+   "live": "active",
+   "live_since": "2026-12-27T13:09:58Z"
+  },
+  {
+   "id": "4464514896",
+   "url": "https://www.linkedin.com/jobs/view/4464514896/",
+   "title": "2026-028-01 Técnico/a animalario",
+   "company": "Vall d'Hebron Institute of Oncology (VHIO)",
+   "location": "Barcelona",
+   "sector": "Servicios de investigación",
+   "first": "2026-12-18T12:16:17Z",
+   "last": "2026-12-18T12:16:17Z",
+   "count": 1,
+   "cases": [
+    "9338b4d268b1f352"
+   ],
+   "reports": [
+    {
+     "case": "261218-008111",
+     "reported": "2026-12-18T12:16:17Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T12:16:17Z",
+     "sig": "434b8e49f337ee53",
+     "main": "4495013898"
+    }
+   ],
+   "archive": {
+    "captured": "2026-12-27T18:39:58Z",
+    "source": "linkedin"
+   },
+   "live": "active",
+   "live_since": "2026-12-27T18:39:58Z"
+  },
+  {
+   "id": "4491197214",
+   "url": "https://www.linkedin.com/jobs/view/4491197214/",
+   "title": "Aerial Robotics Research Engineer – UAV Autonomy & AI",
+   "company": "Eurecat - Centro Tecnológico",
+   "location": "Cerdanyola del Vallès",
+   "sector": "Servicios de investigación",
+   "first": "2026-12-18T12:03:14Z",
+   "last": "2026-12-18T12:03:14Z",
+   "count": 1,
+   "cases": [
+    "e949affeb07a3843"
+   ],
+   "reports": [
+    {
+     "case": "261218-007823",
+     "reported": "2026-12-18T12:03:14Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T12:03:14Z",
+     "sig": "11045b10206ab5c2"
+    }
+   ],
+   "live": "active",
+   "live_since": "2026-12-19T09:10:00Z",
+   "archive": {
+    "captured": "2026-12-27T19:09:58Z",
     "source": "linkedin"
    }
   },
   {
-   "id": "4484874713",
-   "url": "https://www.linkedin.com/jobs/view/4484874713/",
-   "title": "Técnico/a en comunicación científica y diseminación de proyectos I+D+i",
-   "company": "Eurecat - Centro Tecnológico",
-   "location": "Barcelona",
-   "sector": "Servicios de publicidad",
-   "first": "2026-12-18T12:03:14Z",
-   "last": "2026-12-18T12:03:14Z",
-   "count": 1,
-   "cases": [
-    "e949affeb07a3843"
-   ],
-   "reports": [
-    {
-     "case": "261218-007823",
-     "reported": "2026-12-18T12:03:14Z",
-     "status": "recibida",
-     "decision": "",
-     "decided": "",
-     "appeal": "",
-     "appeal_result": "",
-     "messages": 1,
-     "last_message": "2026-12-18T12:03:14Z",
-     "sig": "11045b10206ab5c2",
-     "main": "4491197214"
-    }
-   ],
-   "archive": {
-    "captured": "2026-12-28T20:10:01Z",
-    "source": "linkedin"
-   },
-   "live": "active",
-   "live_since": "2026-12-28T20:10:01Z"
-  },
-  {
-   "id": "4463860827",
-   "url": "https://www.linkedin.com/jobs/view/4463860827/",
-   "title": "Investigador/a avanzado/a en procesos geológicos",
-   "company": "Eurecat - Centro Tecnológico",
-   "location": "Manresa",
-   "sector": "Servicios de investigación",
-   "first": "2026-12-18T12:03:14Z",
-   "last": "2026-12-18T12:03:14Z",
-   "count": 1,
-   "cases": [
-    "e949affeb07a3843"
-   ],
-   "reports": [
-    {
-     "case": "261218-007823",
-     "reported": "2026-12-18T12:03:14Z",
-     "status": "recibida",
-     "decision": "",
-     "decided": "",
-     "appeal": "",
-     "appeal_result": "",
-     "messages": 1,
-     "last_message": "2026-12-18T12:03:14Z",
-     "sig": "11045b10206ab5c2",
-     "main": "4491197214"
-    }
-   ]
-  },
-  {
-   "id": "4473340673",
-   "url": "https://www.linkedin.com/jobs/view/4473340673/",
-   "title": "Técnico/a de Administración de Personal y Nómina",
-   "company": "Eurecat - Centro Tecnológico",
-   "location": "Mataró",
-   "sector": "Fabricación de maquinaria industrial",
-   "first": "2026-12-18T12:03:14Z",
-   "last": "2026-12-18T12:03:14Z",
-   "count": 1,
-   "cases": [
-    "e949affeb07a3843"
-   ],
-   "reports": [
-    {
-     "case": "261218-007823",
-     "reported": "2026-12-18T12:03:14Z",
-     "status": "recibida",
-     "decision": "",
-     "decided": "",
-     "appeal": "",
-     "appeal_result": "",
-     "messages": 1,
-     "last_message": "2026-12-18T12:03:14Z",
-     "sig": "11045b10206ab5c2",
-     "main": "4491197214"
-    }
-   ],
-   "archive": {
-    "captured": "2026-12-27T18:39:59Z",
-    "source": "linkedin"
-   },
-   "live": "active",
-   "live_since": "2026-12-27T18:39:59Z"
-  },
-  {
-   "id": "4470305960",
-   "url": "https://www.linkedin.com/jobs/view/4470305960/",
-   "title": "Business Developer - Packaging",
-   "company": "Eurecat - Centro Tecnológico",
-   "location": "Barcelona",
-   "sector": "Tecnología, información e internet",
-   "first": "2026-12-18T12:03:14Z",
-   "last": "2026-12-18T12:03:14Z",
-   "count": 1,
-   "cases": [
-    "e949affeb07a3843"
-   ],
-   "reports": [
-    {
-     "case": "261218-007823",
-     "reported": "2026-12-18T12:03:14Z",
-     "status": "recibida",
-     "decision": "",
-     "decided": "",
-     "appeal": "",
-     "appeal_result": "",
-     "messages": 1,
-     "last_message": "2026-12-18T12:03:14Z",
-     "sig": "11045b10206ab5c2",
-     "main": "4491197214"
-    }
-   ],
-   "archive": {
-    "captured": "2026-12-27T19:09:59Z",
-    "source": "linkedin"
-   },
-   "live": "active",
-   "live_since": "2026-12-27T19:09:59Z"
-  },
-  {
-   "id": "4495028742",
-   "url": "https://www.linkedin.com/jobs/view/4495028742/",
-   "title": "INVESTIGADOR/A AVANZADO/A EN MATERIALES Y TECNOLOGÍAS DE SEPARACIÓN",
-   "company": "Eurecat - Centro Tecnológico",
-   "location": "Manresa",
-   "sector": "Servicios de investigación",
-   "first": "2026-12-18T12:03:14Z",
-   "last": "2026-12-18T12:03:14Z",
-   "count": 1,
-   "cases": [
-    "e949affeb07a3843"
-   ],
-   "reports": [
-    {
-     "case": "261218-007823",
-     "reported": "2026-12-18T12:03:14Z",
-     "status": "recibida",
-     "decision": "",
-     "decided": "",
-     "appeal": "",
-     "appeal_result": "",
-     "messages": 1,
-     "last_message": "2026-12-18T12:03:14Z",
-     "sig": "11045b10206ab5c2",
-     "main": "4491197214"
-    }
-   ],
-   "archive": {
-    "captured": "2026-12-27T19:09:59Z",
-    "source": "linkedin"
-   },
-   "live": "active",
-   "live_since": "2026-12-27T19:09:59Z"
-  },
-  {
-   "id": "4492173818",
-   "url": "https://www.linkedin.com/jobs/view/4492173818/",
-   "title": "Public Funding Project Manager",
-   "company": "Eurecat - Centro Tecnológico",
-   "location": "Cerdanyola del Vallès",
-   "sector": "Servicios de investigación",
-   "first": "2026-12-18T12:03:14Z",
-   "last": "2026-12-18T12:03:14Z",
-   "count": 1,
-   "cases": [
-    "e949affeb07a3843"
-   ],
-   "reports": [
-    {
-     "case": "261218-007823",
-     "reported": "2026-12-18T12:03:14Z",
-     "status": "recibida",
-     "decision": "",
-     "decided": "",
-     "appeal": "",
-     "appeal_result": "",
-     "messages": 1,
-     "last_message": "2026-12-18T12:03:14Z",
-     "sig": "11045b10206ab5c2",
-     "main": "4491197214"
-    }
-   ],
-   "archive": {
-    "captured": "2026-12-27T19:09:59Z",
-    "source": "linkedin"
-   },
-   "live": "active",
-   "live_since": "2026-12-27T19:09:59Z"
-  },
-  {
-   "id": "4502444573",
-   "url": "https://www.linkedin.com/jobs/view/4502444573/",
-   "title": "Evaluación de tecnologías captura de CO₂",
-   "company": "Eurecat - Centro Tecnológico",
-   "location": "Manresa",
-   "sector": "Servicios de investigación",
-   "first": "2026-12-18T12:03:14Z",
-   "last": "2026-12-18T12:03:14Z",
-   "count": 1,
-   "cases": [
-    "e949affeb07a3843"
-   ],
-   "reports": [
-    {
-     "case": "261218-007823",
-     "reported": "2026-12-18T12:03:14Z",
-     "status": "recibida",
-     "decision": "",
-     "decided": "",
-     "appeal": "",
-     "appeal_result": "",
-     "messages": 1,
-     "last_message": "2026-12-18T12:03:14Z",
-     "sig": "11045b10206ab5c2",
-     "main": "4491197214"
-    }
-   ],
-   "archive": {
-    "captured": "2026-12-27T19:09:59Z",
-    "source": "linkedin"
-   },
-   "live": "active",
-   "live_since": "2026-12-27T19:09:59Z"
-  },
-  {
-   "id": "4469667967",
-   "url": "https://www.linkedin.com/jobs/view/4469667967/",
-   "title": "Aerial Robotics Navigation Software Researcher",
-   "company": "Eurecat - Centro Tecnológico",
-   "location": "Cerdanyola del Vallès",
-   "sector": "Servicios de investigación",
-   "first": "2026-12-18T12:03:14Z",
-   "last": "2026-12-18T12:03:14Z",
-   "count": 1,
-   "cases": [
-    "e949affeb07a3843"
-   ],
-   "reports": [
-    {
-     "case": "261218-007823",
-     "reported": "2026-12-18T12:03:14Z",
-     "status": "recibida",
-     "decision": "",
-     "decided": "",
-     "appeal": "",
-     "appeal_result": "",
-     "messages": 1,
-     "last_message": "2026-12-18T12:03:14Z",
-     "sig": "11045b10206ab5c2",
-     "main": "4491197214"
-    }
-   ],
-   "archive": {
-    "captured": "2026-12-27T19:09:58Z",
-    "source": "linkedin"
-   },
-   "live": "active",
-   "live_since": "2026-12-27T19:09:58Z"
-  },
-  {
-   "id": "4479341876",
-   "url": "https://www.linkedin.com/jobs/view/4479341876/",
-   "title": "SLAM & Autonomous Navigation Researcher",
+   "id": "4457463552",
+   "url": "https://www.linkedin.com/jobs/view/4457463552/",
+   "title": "AI-Robotics Software Engineer - Cognitive Robotics Group",
    "company": "Eurecat - Centro Tecnológico",
    "location": "Cerdanyola del Vallès",
    "sector": "Servicios de investigación",
@@ -17630,9 +18593,9 @@
    "live_since": "2026-12-27T13:09:59Z"
   },
   {
-   "id": "4457463552",
-   "url": "https://www.linkedin.com/jobs/view/4457463552/",
-   "title": "AI-Robotics Software Engineer - Cognitive Robotics Group",
+   "id": "4479341876",
+   "url": "https://www.linkedin.com/jobs/view/4479341876/",
+   "title": "SLAM & Autonomous Navigation Researcher",
    "company": "Eurecat - Centro Tecnológico",
    "location": "Cerdanyola del Vallès",
    "sector": "Servicios de investigación",
@@ -17665,9 +18628,9 @@
    "live_since": "2026-12-27T19:09:58Z"
   },
   {
-   "id": "4491197214",
-   "url": "https://www.linkedin.com/jobs/view/4491197214/",
-   "title": "Aerial Robotics Research Engineer – UAV Autonomy & AI",
+   "id": "4469667967",
+   "url": "https://www.linkedin.com/jobs/view/4469667967/",
+   "title": "Aerial Robotics Navigation Software Researcher",
    "company": "Eurecat - Centro Tecnológico",
    "location": "Cerdanyola del Vallès",
    "sector": "Servicios de investigación",
@@ -17688,20 +18651,364 @@
      "appeal_result": "",
      "messages": 1,
      "last_message": "2026-12-18T12:03:14Z",
-     "sig": "11045b10206ab5c2"
+     "sig": "11045b10206ab5c2",
+     "main": "4491197214"
     }
    ],
-   "live": "active",
-   "live_since": "2026-12-19T09:10:00Z",
    "archive": {
     "captured": "2026-12-27T19:09:58Z",
+    "source": "linkedin"
+   },
+   "live": "active",
+   "live_since": "2026-12-27T19:09:58Z"
+  },
+  {
+   "id": "4502444573",
+   "url": "https://www.linkedin.com/jobs/view/4502444573/",
+   "title": "Evaluación de tecnologías captura de CO₂",
+   "company": "Eurecat - Centro Tecnológico",
+   "location": "Manresa",
+   "sector": "Servicios de investigación",
+   "first": "2026-12-18T12:03:14Z",
+   "last": "2026-12-18T12:03:14Z",
+   "count": 1,
+   "cases": [
+    "e949affeb07a3843"
+   ],
+   "reports": [
+    {
+     "case": "261218-007823",
+     "reported": "2026-12-18T12:03:14Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T12:03:14Z",
+     "sig": "11045b10206ab5c2",
+     "main": "4491197214"
+    }
+   ],
+   "archive": {
+    "captured": "2026-12-27T19:09:59Z",
+    "source": "linkedin"
+   },
+   "live": "active",
+   "live_since": "2026-12-27T19:09:59Z"
+  },
+  {
+   "id": "4492173818",
+   "url": "https://www.linkedin.com/jobs/view/4492173818/",
+   "title": "Public Funding Project Manager",
+   "company": "Eurecat - Centro Tecnológico",
+   "location": "Cerdanyola del Vallès",
+   "sector": "Servicios de investigación",
+   "first": "2026-12-18T12:03:14Z",
+   "last": "2026-12-18T12:03:14Z",
+   "count": 1,
+   "cases": [
+    "e949affeb07a3843"
+   ],
+   "reports": [
+    {
+     "case": "261218-007823",
+     "reported": "2026-12-18T12:03:14Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T12:03:14Z",
+     "sig": "11045b10206ab5c2",
+     "main": "4491197214"
+    }
+   ],
+   "archive": {
+    "captured": "2026-12-27T19:09:59Z",
+    "source": "linkedin"
+   },
+   "live": "active",
+   "live_since": "2026-12-27T19:09:59Z"
+  },
+  {
+   "id": "4495028742",
+   "url": "https://www.linkedin.com/jobs/view/4495028742/",
+   "title": "INVESTIGADOR/A AVANZADO/A EN MATERIALES Y TECNOLOGÍAS DE SEPARACIÓN",
+   "company": "Eurecat - Centro Tecnológico",
+   "location": "Manresa",
+   "sector": "Servicios de investigación",
+   "first": "2026-12-18T12:03:14Z",
+   "last": "2026-12-18T12:03:14Z",
+   "count": 1,
+   "cases": [
+    "e949affeb07a3843"
+   ],
+   "reports": [
+    {
+     "case": "261218-007823",
+     "reported": "2026-12-18T12:03:14Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T12:03:14Z",
+     "sig": "11045b10206ab5c2",
+     "main": "4491197214"
+    }
+   ],
+   "archive": {
+    "captured": "2026-12-27T19:09:59Z",
+    "source": "linkedin"
+   },
+   "live": "active",
+   "live_since": "2026-12-27T19:09:59Z"
+  },
+  {
+   "id": "4470305960",
+   "url": "https://www.linkedin.com/jobs/view/4470305960/",
+   "title": "Business Developer - Packaging",
+   "company": "Eurecat - Centro Tecnológico",
+   "location": "Barcelona",
+   "sector": "Tecnología, información e internet",
+   "first": "2026-12-18T12:03:14Z",
+   "last": "2026-12-18T12:03:14Z",
+   "count": 1,
+   "cases": [
+    "e949affeb07a3843"
+   ],
+   "reports": [
+    {
+     "case": "261218-007823",
+     "reported": "2026-12-18T12:03:14Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T12:03:14Z",
+     "sig": "11045b10206ab5c2",
+     "main": "4491197214"
+    }
+   ],
+   "archive": {
+    "captured": "2026-12-27T19:09:59Z",
+    "source": "linkedin"
+   },
+   "live": "active",
+   "live_since": "2026-12-27T19:09:59Z"
+  },
+  {
+   "id": "4473340673",
+   "url": "https://www.linkedin.com/jobs/view/4473340673/",
+   "title": "Técnico/a de Administración de Personal y Nómina",
+   "company": "Eurecat - Centro Tecnológico",
+   "location": "Mataró",
+   "sector": "Fabricación de maquinaria industrial",
+   "first": "2026-12-18T12:03:14Z",
+   "last": "2026-12-18T12:03:14Z",
+   "count": 1,
+   "cases": [
+    "e949affeb07a3843"
+   ],
+   "reports": [
+    {
+     "case": "261218-007823",
+     "reported": "2026-12-18T12:03:14Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T12:03:14Z",
+     "sig": "11045b10206ab5c2",
+     "main": "4491197214"
+    }
+   ],
+   "archive": {
+    "captured": "2026-12-27T18:39:59Z",
+    "source": "linkedin"
+   },
+   "live": "active",
+   "live_since": "2026-12-27T18:39:59Z"
+  },
+  {
+   "id": "4463860827",
+   "url": "https://www.linkedin.com/jobs/view/4463860827/",
+   "title": "Investigador/a avanzado/a en procesos geológicos",
+   "company": "Eurecat - Centro Tecnológico",
+   "location": "Manresa",
+   "sector": "Servicios de investigación",
+   "first": "2026-12-18T12:03:14Z",
+   "last": "2026-12-18T12:03:14Z",
+   "count": 1,
+   "cases": [
+    "e949affeb07a3843"
+   ],
+   "reports": [
+    {
+     "case": "261218-007823",
+     "reported": "2026-12-18T12:03:14Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T12:03:14Z",
+     "sig": "11045b10206ab5c2",
+     "main": "4491197214"
+    }
+   ]
+  },
+  {
+   "id": "4484874713",
+   "url": "https://www.linkedin.com/jobs/view/4484874713/",
+   "title": "Técnico/a en comunicación científica y diseminación de proyectos I+D+i",
+   "company": "Eurecat - Centro Tecnológico",
+   "location": "Barcelona",
+   "sector": "Servicios de publicidad",
+   "first": "2026-12-18T12:03:14Z",
+   "last": "2026-12-18T12:03:14Z",
+   "count": 1,
+   "cases": [
+    "e949affeb07a3843"
+   ],
+   "reports": [
+    {
+     "case": "261218-007823",
+     "reported": "2026-12-18T12:03:14Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T12:03:14Z",
+     "sig": "11045b10206ab5c2",
+     "main": "4491197214"
+    }
+   ],
+   "archive": {
+    "captured": "2026-12-28T20:10:01Z",
+    "source": "linkedin"
+   },
+   "live": "active",
+   "live_since": "2026-12-28T20:10:01Z"
+  },
+  {
+   "id": "4497892106",
+   "url": "https://www.linkedin.com/jobs/view/4497892106/",
+   "title": "Applied Intelligence Group Leader (RE3_T2)",
+   "company": "Barcelona Supercomputing Center",
+   "location": "Barcelona",
+   "sector": "Servicios de investigación",
+   "first": "2026-12-18T11:50:30Z",
+   "last": "2026-12-18T11:50:30Z",
+   "count": 1,
+   "cases": [
+    "37506d9cdebb01b2"
+   ],
+   "reports": [
+    {
+     "case": "261218-007504",
+     "reported": "2026-12-18T11:50:30Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T11:50:30Z",
+     "sig": "271d0fa3db952c14"
+    }
+   ],
+   "live": "closed",
+   "live_since": "2026-12-23T09:39:59Z",
+   "archive": {
+    "captured": "2026-12-27T19:09:59Z",
     "source": "linkedin"
    }
   },
   {
-   "id": "4492042298",
-   "url": "https://www.linkedin.com/jobs/view/4492042298/",
-   "title": "Senior Research Engineer in AI and Computational Methods for the Social Sciences and Humanities (RE3_T1) - AI4S",
+   "id": "4499712873",
+   "url": "https://www.linkedin.com/jobs/view/4499712873/",
+   "title": "Phd Student - Effects Of Non-Co2 Radiative Forcers Upon Climate (R1)",
+   "company": "Barcelona Supercomputing Center",
+   "location": "Barcelona",
+   "sector": "Fabricación de semiconductores",
+   "first": "2026-12-18T11:50:30Z",
+   "last": "2026-12-18T11:50:30Z",
+   "count": 1,
+   "cases": [
+    "37506d9cdebb01b2"
+   ],
+   "reports": [
+    {
+     "case": "261218-007504",
+     "reported": "2026-12-18T11:50:30Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T11:50:30Z",
+     "sig": "271d0fa3db952c14",
+     "main": "4497892106"
+    }
+   ],
+   "archive": {
+    "captured": "2026-12-27T19:09:59Z",
+    "source": "linkedin"
+   },
+   "live": "active",
+   "live_since": "2026-12-27T19:09:59Z"
+  },
+  {
+   "id": "4499711930",
+   "url": "https://www.linkedin.com/jobs/view/4499711930/",
+   "title": "Undergraduate Student For Earth Science (R0)",
+   "company": "Barcelona Supercomputing Center",
+   "location": "Barcelona",
+   "sector": "Fabricación de ordenadores, periféricos y artículos electrónicos",
+   "first": "2026-12-18T11:50:30Z",
+   "last": "2026-12-18T11:50:30Z",
+   "count": 1,
+   "cases": [
+    "37506d9cdebb01b2"
+   ],
+   "reports": [
+    {
+     "case": "261218-007504",
+     "reported": "2026-12-18T11:50:30Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T11:50:30Z",
+     "sig": "271d0fa3db952c14",
+     "main": "4497892106"
+    }
+   ],
+   "archive": {
+    "captured": "2026-12-27T19:10:00Z",
+    "source": "linkedin"
+   },
+   "live": "closed",
+   "live_since": "2026-12-27T19:10:00Z"
+  },
+  {
+   "id": "4500630291",
+   "url": "https://www.linkedin.com/jobs/view/4500630291/",
+   "title": "Research Engineer, High-order spectral element methods on GPUs for hypersonic flows (RE1)",
    "company": "Barcelona Supercomputing Center",
    "location": "Barcelona",
    "sector": "Servicios de investigación",
@@ -17725,12 +19032,47 @@
      "sig": "271d0fa3db952c14",
      "main": "4497892106"
     }
+   ],
+   "archive": {
+    "captured": "2026-12-27T19:10:00Z",
+    "source": "linkedin"
+   },
+   "live": "active",
+   "live_since": "2026-12-27T19:10:00Z"
+  },
+  {
+   "id": "4499394154",
+   "url": "https://www.linkedin.com/jobs/view/4499394154/",
+   "title": "Senior Researcher Engineer - Ai And Data Systems For Public Policy (Re3)",
+   "company": "Barcelona Supercomputing Center",
+   "location": "Barcelona",
+   "sector": "Depósito y almacenamiento",
+   "first": "2026-12-18T11:50:30Z",
+   "last": "2026-12-18T11:50:30Z",
+   "count": 1,
+   "cases": [
+    "37506d9cdebb01b2"
+   ],
+   "reports": [
+    {
+     "case": "261218-007504",
+     "reported": "2026-12-18T11:50:30Z",
+     "status": "recibida",
+     "decision": "",
+     "decided": "",
+     "appeal": "",
+     "appeal_result": "",
+     "messages": 1,
+     "last_message": "2026-12-18T11:50:30Z",
+     "sig": "271d0fa3db952c14",
+     "main": "4497892106"
+    }
    ]
   },
   {
-   "id": "4496561897",
-   "url": "https://www.linkedin.com/jobs/view/4496561897/",
-   "title": "Senior AI Developer Advocate (RE3)",
+   "id": "4498859240",
+   "url": "https://www.linkedin.com/jobs/view/4498859240/",
+   "title": "Research Engineer (RE2)",
    "company": "Barcelona Supercomputing Center",
    "location": "Barcelona",
    "sector": "Servicios de investigación",
@@ -17786,9 +19128,9 @@
    ]
   },
   {
-   "id": "4498859240",
-   "url": "https://www.linkedin.com/jobs/view/4498859240/",
-   "title": "Research Engineer (RE2)",
+   "id": "4496561897",
+   "url": "https://www.linkedin.com/jobs/view/4496561897/",
+   "title": "Senior AI Developer Advocate (RE3)",
    "company": "Barcelona Supercomputing Center",
    "location": "Barcelona",
    "sector": "Servicios de investigación",
@@ -17815,12 +19157,12 @@
    ]
   },
   {
-   "id": "4499394154",
-   "url": "https://www.linkedin.com/jobs/view/4499394154/",
-   "title": "Senior Researcher Engineer - Ai And Data Systems For Public Policy (Re3)",
+   "id": "4492042298",
+   "url": "https://www.linkedin.com/jobs/view/4492042298/",
+   "title": "Senior Research Engineer in AI and Computational Methods for the Social Sciences and Humanities (RE3_T1) - AI4S",
    "company": "Barcelona Supercomputing Center",
    "location": "Barcelona",
-   "sector": "Depósito y almacenamiento",
+   "sector": "Servicios de investigación",
    "first": "2026-12-18T11:50:30Z",
    "last": "2026-12-18T11:50:30Z",
    "count": 1,
@@ -17842,145 +19184,6 @@
      "main": "4497892106"
     }
    ]
-  },
-  {
-   "id": "4500630291",
-   "url": "https://www.linkedin.com/jobs/view/4500630291/",
-   "title": "Research Engineer, High-order spectral element methods on GPUs for hypersonic flows (RE1)",
-   "company": "Barcelona Supercomputing Center",
-   "location": "Barcelona",
-   "sector": "Servicios de investigación",
-   "first": "2026-12-18T11:50:30Z",
-   "last": "2026-12-18T11:50:30Z",
-   "count": 1,
-   "cases": [
-    "37506d9cdebb01b2"
-   ],
-   "reports": [
-    {
-     "case": "261218-007504",
-     "reported": "2026-12-18T11:50:30Z",
-     "status": "recibida",
-     "decision": "",
-     "decided": "",
-     "appeal": "",
-     "appeal_result": "",
-     "messages": 1,
-     "last_message": "2026-12-18T11:50:30Z",
-     "sig": "271d0fa3db952c14",
-     "main": "4497892106"
-    }
-   ],
-   "archive": {
-    "captured": "2026-12-27T19:10:00Z",
-    "source": "linkedin"
-   },
-   "live": "active",
-   "live_since": "2026-12-27T19:10:00Z"
-  },
-  {
-   "id": "4499711930",
-   "url": "https://www.linkedin.com/jobs/view/4499711930/",
-   "title": "Undergraduate Student For Earth Science (R0)",
-   "company": "Barcelona Supercomputing Center",
-   "location": "Barcelona",
-   "sector": "Fabricación de ordenadores, periféricos y artículos electrónicos",
-   "first": "2026-12-18T11:50:30Z",
-   "last": "2026-12-18T11:50:30Z",
-   "count": 1,
-   "cases": [
-    "37506d9cdebb01b2"
-   ],
-   "reports": [
-    {
-     "case": "261218-007504",
-     "reported": "2026-12-18T11:50:30Z",
-     "status": "recibida",
-     "decision": "",
-     "decided": "",
-     "appeal": "",
-     "appeal_result": "",
-     "messages": 1,
-     "last_message": "2026-12-18T11:50:30Z",
-     "sig": "271d0fa3db952c14",
-     "main": "4497892106"
-    }
-   ],
-   "archive": {
-    "captured": "2026-12-27T19:10:00Z",
-    "source": "linkedin"
-   },
-   "live": "closed",
-   "live_since": "2026-12-27T19:10:00Z"
-  },
-  {
-   "id": "4499712873",
-   "url": "https://www.linkedin.com/jobs/view/4499712873/",
-   "title": "Phd Student - Effects Of Non-Co2 Radiative Forcers Upon Climate (R1)",
-   "company": "Barcelona Supercomputing Center",
-   "location": "Barcelona",
-   "sector": "Fabricación de semiconductores",
-   "first": "2026-12-18T11:50:30Z",
-   "last": "2026-12-18T11:50:30Z",
-   "count": 1,
-   "cases": [
-    "37506d9cdebb01b2"
-   ],
-   "reports": [
-    {
-     "case": "261218-007504",
-     "reported": "2026-12-18T11:50:30Z",
-     "status": "recibida",
-     "decision": "",
-     "decided": "",
-     "appeal": "",
-     "appeal_result": "",
-     "messages": 1,
-     "last_message": "2026-12-18T11:50:30Z",
-     "sig": "271d0fa3db952c14",
-     "main": "4497892106"
-    }
-   ],
-   "archive": {
-    "captured": "2026-12-27T19:09:59Z",
-    "source": "linkedin"
-   },
-   "live": "active",
-   "live_since": "2026-12-27T19:09:59Z"
-  },
-  {
-   "id": "4497892106",
-   "url": "https://www.linkedin.com/jobs/view/4497892106/",
-   "title": "Applied Intelligence Group Leader (RE3_T2)",
-   "company": "Barcelona Supercomputing Center",
-   "location": "Barcelona",
-   "sector": "Servicios de investigación",
-   "first": "2026-12-18T11:50:30Z",
-   "last": "2026-12-18T11:50:30Z",
-   "count": 1,
-   "cases": [
-    "37506d9cdebb01b2"
-   ],
-   "reports": [
-    {
-     "case": "261218-007504",
-     "reported": "2026-12-18T11:50:30Z",
-     "status": "recibida",
-     "decision": "",
-     "decided": "",
-     "appeal": "",
-     "appeal_result": "",
-     "messages": 1,
-     "last_message": "2026-12-18T11:50:30Z",
-     "sig": "271d0fa3db952c14"
-    }
-   ],
-   "live": "closed",
-   "live_since": "2026-12-23T09:39:59Z",
-   "archive": {
-    "captured": "2026-12-27T19:09:59Z",
-    "source": "linkedin"
-   }
   },
   {
    "id": "4503479793",

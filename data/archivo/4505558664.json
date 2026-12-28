@@ -1,0 +1,25 @@
+{
+ "id": "4505558664",
+ "url": "https://www.linkedin.com/jobs/view/4505558664/",
+ "source": "denunciante",
+ "captured": "2026-12-28T21:54:37Z",
+ "case": "261228-020328",
+ "title": "Senior DevOps Engineer",
+ "company": "Grupo TECDATA Engineering",
+ "location": "Madrid y alrededores",
+ "salary": "",
+ "criteria": [],
+ "description": "¡En Tecdata Engineering buscamos un/a Senior DevOps Engineer!\n\n¿Tienes experiencia diseñando arquitecturas DevOps, automatizando infraestructuras Cloud y liderando proyectos de migración a la nube? ¡Esta oportunidad puede interesarte!\n\nBuscamos un/a Senior DevOps Engineer con experiencia sólida en Google Cloud Platform (GCP), Terraform, Kubernetes y automatización de procesos CI/CD, para incorporarse a un proyecto tecnológico de alto nivel.\n\n📍 Ubicación: Madrid / Alcobendas.\n\n🏢 Modalidad: Híbrida (2-3 días presenciales).\n\n💰 Salario: Abierto, según experiencia.\n\n🧑 💻 Experiencia: Más de 5 años.\n\n🌍 Inglés: Fluido.\n\n🔹 ¿Qué buscamos?\n\nMás de 5 años de experiencia en DevOps, Platform Engineering o automatización CI/CD.\nExperiencia imprescindible trabajando con Google Cloud Platform (GCP).\nSólidos conocimientos de Terraform, creación de módulos reutilizables y gestión de estados.\nExperiencia con Kubernetes, especialmente GKE, aunque también se valoran EKS y AKS.\nExperiencia diseñando y manteniendo pipelines CI/CD con GitHub Actions, GitLab CI, Azure DevOps o Cloud Build.\nConocimientos de programación y scripting con Python, Bash, Go o similares.\nExperiencia con herramientas GitOps, especialmente ArgoCD y Jenkins.\nExperiencia trabajando con Helm o Kustomize.\nCapacidad para liderar técnicamente proyectos de migración a Cloud y colaborar directamente con equipos técnicos y de negocio.\n\n🔹 Se valorará especialmente\n\nExperiencia con Google Cloud Run y Google Cloud IAM.\nExperiencia administrando Kubernetes en entornos productivos.\nConocimientos de Workload Identity Federation y autenticación sin claves.\nExperiencia con GKE Enterprise y arquitecturas multiclúster.\nCertificaciones CKA o CKS.\nCertificación Google Professional Cloud DevOps Engineer.\n\n🔹 ¿Qué ofrecemos?\n\nIncorporación a un proyecto tecnológico de gran interés.\nEntorno Cloud y DevOps con tecnologías de última generación.\nParticipación en decisiones técnicas y proyectos de transformación Cloud.\nCondiciones económicas negociables según experiencia y conocimientos.\n\n📩 ¿Te interesa o conoces a alguien que pueda encajar?\n\nEnvíanos tu CV por mensaje privado o a nuestro equipo de selección.\n\n¡En Tecdata Engineering seguimos incorporando talento tecnológico!\n\n#TecdataEngineering #DevOps #SeniorDevOps #GoogleCloud #GCP #Terraform #Kubernetes #GKE #ArgoCD #Jenkins #CloudEngineering #PlatformEngineering #CI_CD #ITJobs",
+ "screenshot": {
+  "sha256": "1e2bebd20dd56caeba58e0ef4dc8a84af074fda76b3b81e1561dd0be4d694ee1",
+  "sha256_match": true,
+  "bytes": 198233,
+  "width": 677,
+  "height": 2350,
+  "received": "2026-12-28T21:54:37Z",
+  "captured_client": "2026-12-28T21:54:42.537Z",
+  "text_sha256": "60d40942f1f4b98769154140449e3c9762784a89aa11fdbe3e3747811260377c",
+  "case": "261228-020328",
+  "file": "4505558664.jpg"
+ }
+}

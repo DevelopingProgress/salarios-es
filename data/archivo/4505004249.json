@@ -1,0 +1,25 @@
+{
+ "id": "4505004249",
+ "url": "https://www.linkedin.com/jobs/view/4505004249/",
+ "source": "denunciante",
+ "captured": "2026-12-28T21:53:32Z",
+ "case": "261228-020308",
+ "title": "JR Devops Engineer (con Inglés)",
+ "company": "Aubay Spain",
+ "location": "Barcelona",
+ "salary": "",
+ "criteria": [],
+ "description": "Localidad : Barcelona\n\nProvincia : Barcelona\n\nNº Vacantes (puestos) : 1\n\n Funciones\n\nDescripción de la posición:\n\nBuscamos un/a Junior DevOps Engineer con interés en la automatización de infraestructuras, entornos cloud y procesos de integración y despliegue continuo.\n\nUbicación: Puesto híbrido en Barcelona (cerca Metro Bogatell) (3 días en remoto, 2 días presenciales a la semana)\n\nFunciones\n\n Automatizar infraestructuras mediante Infrastructure as Code (IaC).\n Diseñar y mantener entornos cloud.\n Implementar y mejorar pipelines de CI/CD.\n Dar soporte a los equipos de desarrollo en los procesos de despliegue.\n Participar en iniciativas de mejora continua y observabilidad.\n\n Requisitos\n\nRequisitos imprescindibles:\n\n Nivel de INGLÉS AVANZADO - Proyecto internacional.\n Conocimientos de Terraform para Infrastructure as Code (IaC).\n Conocimientos de AWS Serverless y arquitecturas contenerizadas.\n Conocimientos de Python.\n Conocimientos o experiencia con GitLab y GitLab CI/CD Pipelines.\n\nSe valorará:\n\n Conocimientos de Inteligencia Artificial (Claude, Agents, Context, Models y Plugins).\n Experiencia con Prometheus, Grafana, AlertManager, PagerDuty o Dynatrace.\n Conocimientos de monitorización y observabilidad.\n Conocimientos de Docker y Kubernetes.\n\n(Se valorará positivamente certificado de discapacidad del 33%)\n\n Se ofrece\n\nAUBAY seleccionamos un/a JR Devops Engineer (con Inglés) en Barcelona.\n\nOfrecemos la posibilidad de formar parte de una Compañía en continuo crecimiento, participando en innovadores proyectos que te permitirán completar tu formación y potenciar tus capacidades. Valoramos el compromiso y la dedicación en el trabajo realizado.\n\nEn Aubay somos una multinacional de servicios digitales (DSC) fundada en 1998. Actualmente, con un fuerte crecimiento. Operamos en mercados con un alto valor agregado, tanto en Francia como en otras partes de Europa. En Aubay actualmente tenemos 5 000 personas trabajando.\n\nDesde el asesoramiento hasta todo tipo de proyectos tecnológicos, acompañamos la transformación y modernización de los sistemas de información en todos los sectores, incluidos la industria, I + D, telecomunicaciones e infraestructura, y especialmente los principales bancos y compañías de seguros, que representan más del 80% de nuestra facturación francesa. y el 65% de nuestra facturación europea.\n\nÚnete a nosotros, te esperamos!",
+ "screenshot": {
+  "sha256": "993de53c8de0755c8d1bc59149c1593dc239dcc1f785c5f70510fd8a9aff14bf",
+  "sha256_match": true,
+  "bytes": 185062,
+  "width": 677,
+  "height": 2941,
+  "received": "2026-12-28T21:53:32Z",
+  "captured_client": "2026-12-28T21:53:36.773Z",
+  "text_sha256": "7394d82fef85101668548abf9d717e44635ac6c96ac2658d9337dd34cebb5c76",
+  "case": "261228-020308",
+  "file": "4505004249.jpg"
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "id": "4503965874",
+ "url": "https://www.linkedin.com/jobs/view/4503965874/",
+ "source": "denunciante",
+ "captured": "2026-12-28T21:50:11Z",
+ "case": "261228-020260",
+ "title": "Senior DevOps (100% remoto)",
+ "company": "SEGULA Technologies",
+ "location": "Madrid",
+ "salary": "",
+ "criteria": [],
+ "description": "Some imagine the future. At SEGULA, we build it!\n\nAmplia tu campo de acción con un grupo de ingeniería global en rápido crecimiento. En SEGULA Technologies, tendrás la oportunidad de trabajar en proyectos apasionantes y dar forma al futuro dentro de una empresa para la que la innovación es inseparable de la ingeniería. Nuevas formas de movilidad, vehículos autónomos, la fábrica del futuro, realidad aumentada... estas son las preocupaciones diarias de nuestros 15 000 ingeniosos talentos en más de 30 países.\n\nTanto si eres estudiante, recién graduado o tienes experiencia, ingeniero o gestor de proyectos, en SEGULA encontrarás la oportunidad que dará un nuevo sentido a tu carrera. ¡Da el paso, únete a nosotros!\n\nTrabajamos en un ambiente inclusivo y respetuoso, donde todas las personas son valoradas y tienen igualdad de oportunidades para desarrollar su potencial.\n\nDesde SEGULA Technologies buscamos a un ingeniero Devops senior para participar en proyectos 100% remoto.\n\nResponsabilidades Principales\n\nAutomatización CI/CD: Diseñar, desarrollar y mantener pipelines como código en Jenkins (Jenkinsfile y shared libraries en Groovy), integrando flujos de trabajo en Git (Bitbucket) mediante pull requests.\nContenerización y Orquestación: Construir y optimizar imágenes base y multistage con Docker/Podman, y gestionar su despliegue en clústeres de Kubernetes u OpenShift utilizando Helm.\nAdministración de Sistemas: Administrar entornos Linux (RHEL) y desarrollar scripts en Shell para automatizar tareas operativas y de despliegue.\nCalidad, Seguridad y Artefactos (Plus): Gestionar repositorios de artefactos e imágenes (Nexus, Harbor), integrar controles de calidad y seguridad en el ciclo de vida (SonarQube, firma/escaneo de imágenes, SBOM) y dar soporte a builds multi-lenguaje (Java, C/C++, Python) y monitorización (Prometheus/Grafana).\n\nPerfil\n\nExperiencia y formación: Mínimo 4 años de experiencia como DevOps. Se valora titulación en Ingeniería Técnica o Superior en Informática (preferentemente) o Telecomunicaciones.\n\nIdiomas: Nivel B2 de inglés.\n\nCI/CD y Control de Versiones: Experiencia sólida en Jenkins (pipelines como código con Jenkinsfile y shared libraries en Groovy) y gestión de flujos de ramas y pull requests en Git (Bitbucket o similar).\n\nContenedores y Orquestación: Dominio de Docker y/o Podman (creación de imágenes base y multistage) y despliegue en Kubernetes y/o OpenShift mediante Helm.\n\nSistemas: Administración de servidores Linux (RHEL) y scripting en Shell.\n\n¿QUÉ OFRECEMOS?\n\n Modalidad de trabajo presencial.\n Salario en función de valía y experiencia aportada por el candidato.\n Formación continua.\n Buen ambiente de trabajo: profesional y muy especializado.\n\nSEGULA Technologies is a global engineering group, boosting the competitiveness of all major industrial sectors: automotive, aerospace, energy, rail, naval, life sciences, and telecoms. With a presence in more than 30 countries and 140 locations worldwide, the Group prioritizes close relationships with its clients, driven by the expertise of its 15,000 employees. As a leading engineering player putting innovation at the heart of its strategy, SEGULA Technologies manages large-scale projects, ranging from initial studies to industrialization and production. SEGULA TECHNOLOGIES is dedicated to gender balance and diversity, recognizing and recruiting talent of all backgrounds.",
+ "screenshot": {
+  "sha256": "86117980bed8ee01f7a4856d3c7fdbb1700df05162b9448c7960404de4d68764",
+  "sha256_match": true,
+  "bytes": 221210,
+  "width": 677,
+  "height": 3211,
+  "received": "2026-12-28T21:50:11Z",
+  "captured_client": "2026-12-28T21:50:15.577Z",
+  "text_sha256": "914565ba423f5c8944abfdec50142c6c27cfff689d49765a0d75bf5a9f608adf",
+  "case": "261228-020260",
+  "file": "4503965874.jpg"
+ }
+}
