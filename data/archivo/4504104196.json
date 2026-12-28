@@ -1,0 +1,26 @@
+{
+ "id": "4504104196",
+ "url": "https://www.linkedin.com/jobs/view/4504104196/",
+ "source": "linkedin",
+ "captured": "2026-12-28T22:27:43Z",
+ "case": "",
+ "title": "Senior Security Engineer",
+ "company": "Atarus",
+ "location": "Castilla y León, España",
+ "salary": "",
+ "criteria": [
+  {
+   "k": "Nivel de antigüedad",
+   "v": "Intermedio"
+  },
+  {
+   "k": "Tipo de empleo",
+   "v": "Jornada completa"
+  },
+  {
+   "k": "Sectores",
+   "v": "Dotación y selección de personal"
+  }
+ ],
+ "description": "🔐 Senior Security Engineer – León, Spain (Hybrid)\n\nI'm working with a global fintech company that's putting serious money into product security. They're hiring a Senior Security Engineer to work hands-on with their software and platform teams on security for their web and mobile products. The role is engineering work only. There's no policy, audit or incident response.\n\nMust have proven, commercial experience with:\n\n• 5+ years in application security\n• Python or Go\n• Secure code reviews, including authentication, authorisation and cryptography\n• Threat modelling (STRIDE, PASTA or similar)\n• Security testing tools, both static and dynamic analysis\n• Adding security checks to CI/CD pipelines\n• Web and mobile security (React Native a bonus)\n• OAuth2, OIDC and the OWASP standards\n• Financial services or other high-security environments\n\nNice to have: payments experience, pentesting background, running a security champions programme, AI/LLM security\n\n📍 León, Spain – 4 days in the office, 1 from home\n✈️ Relocation supported\n🏦 Fintech / global financial services\n📩 taylor@atarus.co.uk"
+}
