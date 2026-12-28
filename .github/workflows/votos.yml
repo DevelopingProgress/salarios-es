@@ -25,6 +25,7 @@ jobs:
         with:
           ref: ${{ github.event.repository.default_branch }}
       - uses: actions/github-script@v7
+        id: abrir
         with:
           script: |
             const fs = require('fs');
@@ -47,13 +48,13 @@ jobs:
               if (m && is.user && is.user.login === BOT) have.add(m[1]);
             }
 
-            let created = 0;
+            const nuevos = [];
             const jobs = (data.jobs || []).filter((j) => /^\d{6,20}$/.test(String(j.id)));
             for (const j of jobs) {
               if (have.has(String(j.id))) continue;
-              if (created >= MAX_NEW) { core.info('Límite alcanzado; el resto en la próxima ejecución.'); break; }
+              if (nuevos.length >= MAX_NEW) { core.info('Límite alcanzado; el resto en la próxima ejecución.'); break; }
               const name = (j.title || 'Oferta ' + j.id) + (j.company ? ' — ' + j.company : '');
-              await github.rest.issues.create({
+              const { data: issue } = await github.rest.issues.create({
                 owner, repo, labels: [LABEL],
                 title: 'Votación: ' + name.slice(0, 200),
                 body: [
@@ -67,14 +68,17 @@ jobs:
                   'Si votas 👎, un comentario que diga dónde aparece el salario ayuda a revisarla.',
                 ].join('\n'),
               });
-              created++;
+              nuevos.push(issue.number);
             }
-            core.info(created + ' issues nuevos, ' + have.size + ' ya existían.');
+            core.setOutput('nuevos', JSON.stringify(nuevos));
+            core.info(nuevos.length + ' issues nuevos, ' + have.size + ' ya existían.');
       - name: Probar las reglas de voto
         run: node --test scripts/votar.test.mjs
       - name: Votar las ofertas claras
         uses: actions/github-script@v7
+        env:
+          NUEVOS: ${{ steps.abrir.outputs.nuevos }}
         with:
           script: |
             const { votar } = await import(`${process.env.GITHUB_WORKSPACE}/scripts/votar.mjs`);
-            await votar({ github, context, core });
+            await votar({ github, context, core, nuevos: JSON.parse(process.env.NUEVOS || '[]') });
