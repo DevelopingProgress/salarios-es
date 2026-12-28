@@ -69,7 +69,7 @@
       "version": "2.5.0-es.1",
       "date": "2026-12-27",
       "changes": [
-        "Al denunciar se guarda una captura de la oferta como prueba, sin tu nombre ni las fotos. La imagen no se publica: en la web solo aparece su huella digital (SHA-256)."
+        "Al denunciar se guarda una captura de la oferta como prueba, sin tu nombre ni las fotos. La imagen no se publica: en la web solo aparece su huella digital (SHA-256). Desde la 2.7.0 sí se publica."
       ]
     },
     {
@@ -77,6 +77,57 @@
       "date": "2026-12-27",
       "changes": [
         "Al denunciar se archiva una copia del texto de la oferta, por si la cambian o la borran. Se publica en la web cuando LinkedIn confirma la denuncia."
+      ]
+    },
+    {
+      "version": "2.3.2-es.1",
+      "date": "2026-12-17",
+      "changes": [
+        "El script ya no añade los datos de la oferta (puesto, empresa, ubicación y sector) al mensaje de la denuncia: en los resultados de búsqueda podía tomar los de otra parte de la página."
+      ]
+    },
+    {
+      "version": "2.3.1-es.1",
+      "date": "2026-12-17",
+      "changes": [
+        "Corregido: en los resultados de búsqueda se tomaba la frase buscada como título de la oferta, y a veces faltaba el sector."
+      ]
+    },
+    {
+      "version": "2.3.0-es.1",
+      "date": "2026-12-17",
+      "changes": [
+        "El mensaje de la denuncia incluye el puesto, la empresa, la ubicación y el sector de la oferta (retirado en la 2.3.2)."
+      ]
+    },
+    {
+      "version": "2.2.0-es.1",
+      "date": "2026-12-17",
+      "changes": [
+        "El correo del formulario pasa a ser salarios.es.rangos@gmail.com y queda bloqueado: así la confirmación de LinkedIn llega siempre ahí y la oferta aparece en la lista pública."
+      ]
+    },
+    {
+      "version": "2.1.3-es.3",
+      "date": "2026-12-17",
+      "changes": [
+        "Si un paso falla, el script lo reintenta hasta 5 veces antes de mostrar el error.",
+        "Límite de ritmo para reducir el riesgo de bloqueo de la cuenta: 30 segundos entre denuncias y 10 por hora (cambiado en la 2.8.0)."
+      ]
+    },
+    {
+      "version": "2.1.3-es.2",
+      "date": "2026-12-17",
+      "changes": [
+        "Nuevo mensaje por defecto, que cita el Real Decreto-ley 39/2026, la Ley de Empleo y el Estatuto de los Trabajadores.",
+        "El correo del formulario pasa a ser fijo."
+      ]
+    },
+    {
+      "version": "2.1.3-es.1",
+      "date": "2026-12-17",
+      "changes": [
+        "Primera versión para España, adaptada del script italiano fai-impazzire-hr: el botón «Denunciar (auto)» rellena la denuncia de LinkedIn y se detiene antes de enviarla."
       ]
     }
   ]
