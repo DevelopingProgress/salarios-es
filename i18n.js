@@ -54,6 +54,7 @@
     if (wait) wait.remove();
     document.querySelectorAll('.lang-btn').forEach((b) => {
       b.textContent = en ? 'Español' : 'English';
+      b.dataset.short = en ? 'ES' : 'EN';
       b.lang = en ? 'es' : 'en';
       b.hidden = false;
       b.addEventListener('click', () => {

@@ -289,7 +289,14 @@
   .lang-btn:hover, .lang-btn:focus-visible { background: var(--accent-soft); border-color: var(--accent); }
   .top-actions { display: flex; align-items: center; gap: 8px; }
   .intro-lang { margin: 0 0 14px; }
-  @media (max-width: 599px) { .lang-btn { padding: 5px 10px; } .top-actions { gap: 6px; } }
+  @media (max-width: 599px) {
+    .lang-btn { padding: 5px 10px; }
+    .top-actions { gap: 6px; }
+    .topbar .brand { white-space: nowrap; }
+    /* Junto al nombre solo caben las siglas: EN o ES. */
+    .topbar .lang-btn { font-size: 0; }
+    .topbar .lang-btn::after { content: attr(data-short); font-size: 14px; }
+  }
   .news { position: relative; background: var(--accent-soft); border: 1px solid var(--accent); border-radius: 12px;
     padding: 16px 56px 16px 20px; margin: 0 0 28px; font-size: 15px; }
   .news h2 { margin: 0 0 4px; font-size: 1.05rem; }
