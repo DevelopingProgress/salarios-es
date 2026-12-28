@@ -1,0 +1,25 @@
+{
+ "id": "4504133636",
+ "url": "https://www.linkedin.com/jobs/view/4504133636/",
+ "source": "denunciante",
+ "captured": "2026-12-28T22:13:03Z",
+ "case": "261228-020676",
+ "title": "Murex Technical Consultant (Junior)",
+ "company": "Bounteous",
+ "location": "Madrid",
+ "salary": "",
+ "criteria": [],
+ "description": "Language: Spanish & English (Fluent)\n\nLocation: Madrid, Spain\n\nEmployment: Permanent\n\nDescription:\n\nWe are seeking a Junior Murex Technical Consultant with approximately 2 years of hands-on Murex experience to support technical configuration, development, environment management and system enhancements within the Murex MX.3 platform.\n\nThe successful candidate will have strong technical capabilities in SQL, Murex data models and MXConfig, alongside a foundational understanding of Front Office processes. This is a technically focused position, with greater emphasis on technical configuration, troubleshooting and development migration than functional business expertise.\n\nThe role involves working closely with technical teams and business stakeholders in a Spanish-speaking environment, supporting Murex platform stability, configuration changes and project delivery.\n\nKey Responsibilities:\n\nMurex Technical Configuration: Support the configuration, maintenance and enhancement of technical components within Murex MX.3.\nSQL & Data Analysis: Develop and execute SQL queries to investigate data issues, validate information and troubleshoot technical problems.\nMurex Data Model: Navigate and analyse the Murex data model to understand data structures, relationships and system dependencies.\nMXConfig & Configuration Management: Use MXConfig to package, manage and migrate developments between development, testing and production environments.\nEnvironment Management: Support configuration deployments, environment synchronisation and technical change management activities.\nFront Office Technical Support: Assist with technical issues relating to pre-trade processes, deal capture and associated Front Office workflows.\nTechnical Troubleshooting: Investigate configuration issues, data inconsistencies and system errors, collaborating with senior consultants to implement solutions.\nTesting & Validation: Support system testing, regression testing and technical validation following configuration changes or deployments.\nProject Delivery: Contribute to Murex implementation, migration, upgrade and enhancement activities.\nAutomation & Scripting: Assist with basic scripting and automation activities to improve technical processes and reduce repetitive manual tasks.\nDocumentation & Collaboration: Maintain technical documentation and work closely with development, support and functional teams to ensure effective delivery.\n\nKey Requirements:\n\nApproximately 2 years of hands-on experience with Murex MX.3 in a technical consulting, development or support capacity.\nStrong SQL skills, including querying, analysing and troubleshooting data within the Murex environment.\nSolid understanding of the Murex data model, including navigating database structures and investigating technical dependencies.\nWorking knowledge of MXConfig, particularly packaging, configuration management and migrating developments between environments.\nBasic understanding of Murex Front Office processes, including pre-trade activities, deal capture and trade lifecycle concepts.\nExperience supporting technical configuration, deployment activities and troubleshooting within Murex.\nExposure to Murex implementation, migration, upgrade or testing projects would be advantageous.\nPrevious experience within banking, financial services or capital markets environments would be beneficial.\nBasic knowledge of scripting and automation would be an advantage.\nStrong analytical and problem-solving skills, with an ability to investigate and resolve technical issues.\nFluent Spanish is mandatory, as communication with the project team and stakeholders will primarily be in Spanish.\nWorking proficiency in English for technical documentation and wider team collaboration.",
+ "screenshot": {
+  "sha256": "3c7e81f6535cf0f079348f349b12273f92f68caa40a928f7c5cebfbb9ddfd140",
+  "sha256_match": true,
+  "bytes": 232235,
+  "width": 720,
+  "height": 1768,
+  "received": "2026-12-28T22:13:03Z",
+  "captured_client": "2026-12-28T22:13:06.923Z",
+  "text_sha256": "6866c94b4616ac666e0303a93c8ec91b678742b53c907da127b927467891e1ba",
+  "case": "261228-020676",
+  "file": "4504133636.jpg"
+ }
+}
