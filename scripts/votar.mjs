@@ -76,8 +76,11 @@ export function juzgar(a) {
   return { voto: '+1', motivo: 'Ningún importe en el texto' };
 }
 
-/** Vota en los issues sin ningún 👍/👎 y etiqueta los dudosos. */
-export async function votar({ github, context, core }) {
+/**
+ * Vota en los issues sin ningún 👍/👎 y etiqueta los dudosos. «nuevos» son los números de los
+ * issues recién abiertos: la lista de GitHub tarda un poco en incluirlos.
+ */
+export async function votar({ github, context, core, nuevos = [] }) {
   const { owner, repo } = context.repo;
   try {
     await github.rest.issues.createLabel({ owner, repo, name: REVIEW, color: 'fbca04',
@@ -86,6 +89,10 @@ export async function votar({ github, context, core }) {
 
   const issues = await github.paginate(github.rest.issues.listForRepo,
     { owner, repo, labels: 'votos', state: 'all', per_page: 100 });
+  for (const n of nuevos) {
+    if (issues.some((is) => is.number === n)) continue;
+    issues.push((await github.rest.issues.get({ owner, repo, issue_number: n })).data);
+  }
   // La ubicación puede completarse en la lista después de guardar la copia.
   const places = Object.fromEntries(JSON.parse(readFileSync('data/denunciadas.json', 'utf8')).jobs.map((j) => [j.id, j.location]));
   const rows = [];
