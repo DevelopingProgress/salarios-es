@@ -243,23 +243,36 @@ function liveCheck_(id) {
   }
 }
 
+// El mapa va repartido en 10 propiedades (por la última cifra del id): en una sola, con el límite
+// de 9 KB, no caben más de unas 450 ofertas y se olvidaban las comprobaciones más antiguas.
+// Cada entrada: id:hora[:marcas]. Marcas: g = 404 por confirmar; n = la última vez que se leyó en
+// LinkedIn no mostraba el salario.
 function readLiveMap_(props) {
   const m = {};
-  String(props.getProperty(LIVE_PROP) || '').split(',').forEach((e) => {
+  const add = (s) => String(s || '').split(',').forEach((e) => {
     const p = e.split(':');
-    if (p[0] && p[1]) m[p[0]] = { h: Number(p[1]) || 0, g: p[2] === 'g' };
+    const f = p[2] || '';
+    if (p[0] && p[1]) m[p[0]] = { h: Number(p[1]) || 0, g: f.indexOf('g') !== -1, n: f.indexOf('n') !== -1 };
   });
+  add(props.getProperty(LIVE_PROP)); // formato anterior, en una sola propiedad
+  for (let d = 0; d < 10; d++) add(props.getProperty(LIVE_PROP + '_' + d));
   return m;
 }
 
 function writeLiveMap_(props, m) {
-  let ids = Object.keys(m).sort((a, b) => m[b].h - m[a].h);
-  let s;
-  do { // límite de 9 KB por propiedad: si no cabe, se olvidan las más antiguas (se comprobarán antes)
-    s = ids.map((id) => id + ':' + m[id].h + (m[id].g ? ':g' : '')).join(',');
-    ids = ids.slice(0, Math.floor(ids.length * 0.9));
-  } while (s.length > 8500);
-  props.setProperty(LIVE_PROP, s);
+  for (let d = 0; d < 10; d++) {
+    let ids = Object.keys(m).filter((id) => id.slice(-1) === String(d)).sort((a, b) => m[b].h - m[a].h);
+    let s;
+    do { // si algún día no cabe, se olvidan las más antiguas (se comprobarán antes)
+      s = ids.map((id) => {
+        const f = (m[id].g ? 'g' : '') + (m[id].n ? 'n' : '');
+        return id + ':' + m[id].h + (f ? ':' + f : '');
+      }).join(',');
+      ids = ids.slice(0, Math.floor(ids.length * 0.9));
+    } while (s.length > 8500);
+    props.setProperty(LIVE_PROP + '_' + d, s);
+  }
+  props.deleteProperty(LIVE_PROP);
 }
 
 /** Comprueba unas pocas ofertas; devuelve cuántas han cambiado de estado. */
@@ -286,16 +299,27 @@ function checkLive_(jobs, props, arch) {
       const res = liveCheck_(j.id);
       const st = res.st;
       // Primera vez que se lee la oferta y nadie ha enviado su copia: se archiva la de LinkedIn.
-      if (res.html && !j.archive && arch) {
+      let noPay = Boolean(map[j.id] && map[j.id].n);
+      if (res.html && arch) {
         const a = archiveFromHtml_(j, res.html);
-        if (a) { putArchive_(arch, j, a); }
+        if (a) {
+          if (!j.archive) putArchive_(arch, j, a);
+          else {
+            try {
+              checkPayAdded_(arch, j, a, st, noPay);
+            } catch (e) { // sin la copia anterior no se puede comparar: se reintenta en la próxima comprobación
+              console.warn('Salario añadido ' + j.id + ': ' + e.message);
+            }
+          }
+          noPay = !a.salary;
+        }
       }
       if (st === null) { // no se ha podido comprobar: se reintenta en unas horas, sin bloquear a las demás
-        map[j.id] = { h: nowH - LIVE_EVERY_H + 3, g: Boolean(map[j.id] && map[j.id].g) };
+        map[j.id] = { h: nowH - LIVE_EVERY_H + 3, g: Boolean(map[j.id] && map[j.id].g), n: noPay };
         return;
       }
       const pendingGone = st === 'gone' && j.live !== 'gone' && !(map[j.id] && map[j.id].g);
-      map[j.id] = { h: nowH, g: pendingGone };
+      map[j.id] = { h: nowH, g: pendingGone, n: noPay };
       if (pendingGone) return; // un 404 aislado no basta: se vuelve a comprobar en una hora
       if (j.live !== st) {
         j.live = st;
@@ -305,6 +329,90 @@ function checkLive_(jobs, props, arch) {
     });
   writeLiveMap_(props, map);
   return changed;
+}
+
+// ------------------- ¿ha añadido la empresa el salario? --------------------
+
+// Al leer cada oferta (sin peticiones de más) se compara con su copia archivada. Si la copia no
+// indicaba el salario y la oferta ahora sí, se marca j.pay_added = { at, where, text } y la
+// versión nueva se guarda aparte, en data/archivo/<id>-con-salario.json. La copia de la denuncia
+// no se toca: es la prueba de cómo estaba la oferta. Ante la duda no se marca nada.
+// Reglas parecidas a las de scripts/votar.mjs, que no se puede importar aquí. Aquí se admiten
+// también sueldos por mes u hora y cifras sin moneda, porque además tienen que ser nuevas.
+const PAY_CUR = '(?:€|\\$|£|\\b(?:eur|euros?|usd|gbp|chf)\\b)';
+const PAY_NUM = '\\d{1,3}(?:[.,\\s]\\d{3})+(?:[.,]\\d{1,2})?|\\d+(?:[.,]\\d+)?';
+const PAY_AMOUNT = '(?:' + PAY_CUR + '\\s?(?:' + PAY_NUM + ')(?:\\s?k\\b)?|(?:' + PAY_NUM + ')\\s?(?:k\\s?)?' + PAY_CUR + '|\\b\\d{2,3}(?:[.,]\\d)?\\s?k\\b)';
+const PAY_WORD = '(?:salari\\w*|sueldo|sou\\b|retribuci\\w*|retributiv\\w*|remunera\\w*|salary|compensation|\\bpay\\b|\\bsba\\b|\\bwages?\\b)';
+const PAY_PLAIN = '\\b\\d{2,3}[.,]?\\d{3}\\b(?![.,]?\\d)';
+const RE_PAY_FIELD = new RegExp(PAY_AMOUNT + '\\s?/\\s?(?:año|mes|hora|yr|year|month|mo|hr|hour)', 'i');
+const RE_PAY_TEXT = new RegExp(
+  PAY_WORD + '[^\\n]{0,60}?(' + PAY_AMOUNT + '|' + PAY_PLAIN + ')|(' + PAY_AMOUNT + '|' + PAY_PLAIN + ')[^\\n]{0,15}\\b(?:brut[oa]s?|gross|b/a)', 'gi');
+const RE_NOT_PAY = /formaci|training|learning|budget|presupuesto|b[oó]nus|referral|recomend|comida|meal|gimnasio|gym|transport|ticket|cheque|seguro|insurance|equipment|home office|flexible|stipend|ayuda|mill[oó]n|million|billion/i;
+const RE_PAY_ABROAD = /\b(?:franc\w+|german\w*|alemania|poland|polonia|portugal|ital\w+|netherlands|ireland|irlanda|uk|united kingdom|reino unido|united states|usa?|estados unidos|canada|m[eé]xico|india|romania)\b/i;
+const RE_TEXT_CUT = /(?:…|\.\.\.)\s*(?:ver )?(?:m[aá]s|more)\s*$/i;
+
+const oneLine_ = (s) => String(s || '').replace(/\s+/g, ' ').trim();
+
+/** Cifra de un importe: «30.000,00 €» → 30000, «50k» → 50000. */
+function payValue_(amount) {
+  const m = amount.match(new RegExp(PAY_NUM));
+  if (!m) return 0;
+  const n = Number(m[0].replace(/[.,]\d{1,2}$/, '').replace(/[.,\s]/g, ''));
+  return /\d\s?k\b/i.test(amount) ? n * 1000 : n;
+}
+
+/** Todas las cifras de un texto, para saber si un importe ya estaba en la copia. */
+function numbersIn_(text) {
+  const out = {};
+  (String(text || '').match(new RegExp('(?:' + PAY_NUM + ')(?:\\s?k\\b)?', 'gi')) || []).forEach((x) => { out[payValue_(x)] = true; });
+  return out;
+}
+
+/** Primer sueldo del texto cuya cifra no estaba en la copia anterior, o ''. */
+function newPayInText_(now, before) {
+  const text = String(now || '').replace(/\u00a0/g, ' ');
+  const known = numbersIn_(String(before || '').replace(/\u00a0/g, ' '));
+  const re = new RegExp(RE_PAY_TEXT.source, 'gi');
+  let m;
+  while ((m = re.exec(text))) {
+    const n = payValue_(m[1] || m[2]);
+    const end = m.index + m[0].length;
+    const hourly = /^\s?(?:brut[oa]s?\s?)?(?:\/|por|la|per|an)\s?(?:h\b|hora|hour)/i.test(text.slice(end, end + 25));
+    const ok = hourly ? n >= 7 && n <= 200 : n >= 900 && n <= 400000;
+    const around = text.slice(Math.max(0, m.index - 150), end + 150);
+    if (ok && !known[n] && !RE_NOT_PAY.test(text.slice(m.index, end + 20)) && !RE_PAY_ABROAD.test(around)) {
+      // Con unas palabras de contexto delante: «entre 55.000 y 63.000 euros brutos».
+      const line = text.lastIndexOf('\n', m.index) + 1;
+      let from = Math.max(line, m.index - 40);
+      if (from > line) from = text.indexOf(' ', from) + 1 || m.index;
+      return cut_(oneLine_((from > line ? '…' : '') + text.slice(Math.min(from, m.index)).split('\n')[0]), 160);
+    }
+  }
+  return '';
+}
+
+/**
+ * «a» es la oferta tal como está ahora en LinkedIn. noPay: la última lectura de LinkedIn no
+ * mostraba el campo de salario. Hace falta si la copia es de quien denunció: puede no llevar el
+ * campo aunque LinkedIn lo mostrara, y eso no es un cambio de la empresa.
+ */
+function checkPayAdded_(arch, j, a, st, noPay) {
+  if (j.pay_added) return;
+  // En las ofertas cerradas solo cuenta el texto: junto a ellas LinkedIn enseña otras ofertas.
+  const field = st === 'active' && RE_PAY_FIELD.test(a.salary) && (noPay || j.archive.source === 'linkedin');
+  if (!field && !newPayInText_(a.description, '')) return; // lo normal: no hace falta leer la copia
+  const path = ARCHIVE_DIR + j.id + '.json';
+  const raw = typeof arch.files[path] === 'string' ? arch.files[path] : readFile_(path, arch.branch);
+  if (!raw) return;
+  const old = JSON.parse(raw);
+  // La copia ya indicaba un salario (en el campo o en el texto): no es una corrección.
+  if (RE_PAY_FIELD.test(old.salary || '') || newPayInText_(old.description, '')) return;
+  const inText = RE_TEXT_CUT.test(old.description || '') ? '' : newPayInText_(a.description, old.description);
+  if (!field && !inText) return;
+  const amounts = oneLine_(a.salary).match(new RegExp(PAY_AMOUNT + '.*', 'i'));
+  j.pay_added = { at: a.captured, where: field ? 'campo' : 'texto', text: field ? cut_(amounts[0], 160) : inText };
+  arch.files[ARCHIVE_DIR + j.id + '-con-salario.json'] = JSON.stringify(a, null, 1) + '\n';
+  arch.pay = (arch.pay || 0) + 1;
 }
 
 // ------------------------------ archivo ------------------------------------
@@ -1070,7 +1178,7 @@ function importLinkedInMail() {
     // ¿Siguen publicadas en LinkedIn?
     // Copias enviadas por el userscript cuya denuncia ya está confirmada (antes de checkLive_,
     // que archiva la versión de LinkedIn solo si no hay otra).
-    const arch = { files: files, n: 0 };
+    const arch = { files: files, n: 0, pay: 0, branch: branch };
     try {
       publishPendingArchives_(jobs, arch, branch);
     } catch (err) {
@@ -1089,7 +1197,7 @@ function importLinkedInMail() {
       console.warn('Comprobación de ofertas publicadas: ' + err.message);
     }
 
-    if (newReports || enriched || updatedCases || liveChanged || arch.n) {
+    if (newReports || enriched || updatedCases || liveChanged || arch.n || arch.pay) {
       const out = Object.keys(jobs).map((k) => jobs[k]).sort((a, b) => (a.last < b.last ? 1 : -1));
       files[DATA_PATH] = JSON.stringify({ updated: isoZ_(new Date()), total: out.length, jobs: out }, null, 1) + '\n';
       const parts = [];
@@ -1098,6 +1206,7 @@ function importLinkedInMail() {
       if (enriched) parts.push('job details for ' + enriched + ' job(s)');
       if (liveChanged) parts.push('LinkedIn availability for ' + liveChanged + ' job(s)');
       if (arch.n) parts.push('archive ' + arch.n + ' job ad(s)');
+      if (arch.pay) parts.push('pay added to ' + arch.pay + ' job ad(s) after the report');
       const msg = parts.join('; ');
       commitFiles_(branch, files, msg.charAt(0).toUpperCase() + msg.slice(1));
     }
@@ -1108,7 +1217,7 @@ function importLinkedInMail() {
     }
     console.log(Object.keys(found).length + ' casos leídos, ' + newReports + ' denuncias nuevas, ' +
       newJobs.length + ' ofertas nuevas, ' + updatedCases + ' casos actualizados, ' + enriched + ' ofertas completadas, ' +
-      liveChanged + ' cambios de publicación, ' + arch.n + ' ofertas archivadas.');
+      liveChanged + ' cambios de publicación, ' + arch.n + ' ofertas archivadas, ' + arch.pay + ' con el salario añadido después.');
   } finally {
     lock.releaseLock();
   }

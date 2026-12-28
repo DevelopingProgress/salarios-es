@@ -87,6 +87,23 @@ After pasting the new `Code.gs`: **Deploy → Manage deployments → Edit → Ne
 web app accepts the copies at the same URL. No new permissions are needed. Old reports get a copy
 from LinkedIn over the next day, for ads that are still online.
 
+### Salario añadido después de la denuncia
+
+Each time the script reads an ad to see whether it is still live, it compares it with the archived
+copy (no extra requests to LinkedIn). If the copy had no pay and the ad now states one, in LinkedIn's
+salary field or in the description, the job gets `pay_added: { at, where, text }` in
+`data/denunciadas.json` and the new version is saved as `data/archivo/<job id>-con-salario.json`.
+The copy made for the report is never changed, and the votes still judge that copy: the report was
+right when it was made. The lists show a badge and a filter; `archivo.html` shows both versions.
+
+It stays silent when in doubt: amounts already present in the copy, bonuses, training budgets, pay
+for other countries, and the salary field of closed ads don't count. If the copy came from the
+userscript, a salary field only counts when an earlier reading of LinkedIn's page had none. Ads
+without an archived copy can't be compared. `at` is when it was detected, not when the company made
+the edit. Rules: `newPayInText_` and `checkPayAdded_`, tested in `scripts/salario-anadido.test.mjs`.
+
+To turn it on, paste the new `Code.gs` and save. No new permissions or deployment are needed.
+
 ### Capturas de pantalla (userscript 2.5.0+)
 
 With each copy the userscript also sends a JPEG of the job ad panel (header and full

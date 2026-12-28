@@ -1,0 +1,13 @@
+# Pruebas de las reglas de voto y de la detección del salario añadido después de la denuncia.
+name: Pruebas
+on:
+  pull_request:
+    paths: ['apps-script/Code.gs', 'scripts/**', '.github/workflows/pruebas.yml']
+permissions:
+  contents: read
+jobs:
+  probar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node --test scripts/*.test.mjs
