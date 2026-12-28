@@ -1,0 +1,25 @@
+{
+ "id": "4505572061",
+ "url": "https://www.linkedin.com/jobs/view/4505572061/",
+ "source": "denunciante",
+ "captured": "2026-12-28T21:15:22Z",
+ "case": "261228-019614",
+ "title": "Ingeniero/a MLOps / Infraestructura de IA (NVIDIA)",
+ "company": "Treelogic",
+ "location": "España",
+ "salary": "",
+ "criteria": [],
+ "description": "¿Quiénes somos y qué buscamos?\n\nTreelogic es una empresa tecnológica asturiana especializada en inteligencia artificial, ciencia de datos e I+D, con proyectos para sector público, salud e industria y buscamos un/a Ingeniero/a MLOps / Infraestructura de IA (NVIDIA), con residencia preferentemente en Asturias, para llevar a producción modelos de IA sobre infraestructura GPU.\n\nTu misión será que los modelos de IA lleguen a producción y se mantengan en ella de forma estable, observable y eficiente. Construirás y operarás la plataforma sobre la que se entrenan y sirven los modelos, sobre Kubernetes y GPU, y automatizarás su ciclo de vida de principio a fin, para que los equipos de IA puedan centrarse en crear valor.\n\n¿Qué conocimientos y experiencia buscamos?\n\n3 años o más en MLOps, DevOps o ingeniería de plataformas.\nKubernetes, Docker, Helm y Terraform en entornos productivos.\nCI/CD y monitorización (Prometheus, Grafana).\nMLflow o herramientas equivalentes de gestión del ciclo de vida de modelos.\nCertificación NVIDIA NCA-AIIO (AI Infrastructure and Operations).\n\n¿Qué valoramos especialmente?\n\nExperiencia práctica con NVIDIA Triton, NIM, GPU Operator o despliegue en Jetson.\nCertificación NVIDIA NCP-AIO o NCP-AII.\nLLMOps: servir y evaluar LLM en producción.\nKubeflow o Argo.\nPlataformas de desarrollo para científicos de datos (JupyterHub, VS Code Server).\nDespliegues on-premise.\n\nFunciones principales\n\nConstruir y operar plataformas de IA sobre Kubernetes con GPU.\nDesplegar y servir modelos con NVIDIA Triton, NIM y GPU Operator.\nAutomatizar el ciclo de vida de modelos: CI/CD, MLflow, registro de modelos y monitorización.\nAsegurar la observabilidad, el rendimiento y el coste de la inferencia.\n\n¿Qué ofrecemos?\n\nContrato indefinido a tiempo completo.\nModalidad de trabajo a tu elección: a distancia o híbrida en nuestras oficinas de Asturias/Madrid.\nHorario flexible.\nContacto directo con tecnologías emergentes y retos técnicos diversos.\nEntorno de aprendizaje continuo y oportunidades de crecimiento profesional.\nAutonomía para proponer ideas, experimentar y contribuir a la evolución de las soluciones.\nEquipo técnico altamente cualificado, multidisciplinar y cercano.\nUna cultura de trabajo basada en la colaboración, la confianza y el intercambio de conocimiento.",
+ "screenshot": {
+  "sha256": "19cf24cc904a7755b9102a69a72aeea8cdc290932d770e2d613063b113128707",
+  "sha256_match": true,
+  "bytes": 167981,
+  "width": 677,
+  "height": 1959,
+  "received": "2026-12-28T21:15:22Z",
+  "captured_client": "2026-12-28T21:15:26.772Z",
+  "text_sha256": "731e4d7348097016b6b53d917e85b54eb793b400b7b524a35ca05bc5c68c9a1f",
+  "case": "261228-019614",
+  "file": "4505572061.jpg"
+ }
+}
