@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         LinkedIn – Denunciar oferta sin salario (España)
 // @namespace    linkedin-denunciar-oferta-es
-// @version      2.8.3-es.1
+// @version      2.8.4-es.1
 // @description  Botón en la fila "Solicitar / Guardar" de la oferta: abre "Denunciar empleo", elige "Contenido ilegal" y rellena el formulario para España. Se detiene ANTES de enviar.
 // @author       raizer88 (original); adaptación para España
 // @match        *://*.linkedin.com/*
@@ -69,6 +69,9 @@
  * vivo. Se un passaggio si ferma, guarda il messaggio nel pannello/toast.
  *
  * Cronologia:
+ *  v2.8.4-es — captura en la página de la oferta (/jobs/view/): vuelve a
+ *           incluir la cabecera (título, empresa, botones) aunque debajo haya
+ *           «Ofertas similares» con enlaces a otras ofertas.
  *  v2.8.3-es — captura sin personas: quita los bloques «Personas con las que
  *           puedes contactar», «Conoce al equipo de contratación», los
  *           contactos de tu red y cualquier enlace a un perfil, y todos los
@@ -1190,9 +1193,18 @@
     if (!desc) return null;
     const id = currentJobId();
     const title = findJobTitleEl();
+    // Enlaces a otras ofertas por debajo de la descripción («Ofertas similares»,
+    // «Otros también vieron»…) no frenan la subida: en la copia se borra todo lo
+    // que va detrás de la descripción. Sí la frenan los de antes (la lista de
+    // resultados), porque esa quedaría dentro de la imagen.
+    const otherIdBefore = (el) => jobLinks(el).some((a) => {
+      const m = (a.getAttribute('href') || '').match(/\/jobs\/view\/(?:[^/?]*?-)?(\d{6,20})/);
+      return m && m[1] !== id && Boolean(desc.compareDocumentPosition(a) & Node.DOCUMENT_POSITION_PRECEDING);
+    });
     const tooBig = (el) => el === document.body || el === document.documentElement ||
       el.querySelector('#global-nav, header.global-nav, header nav') ||
-      new Set(jobLinks(el).map((a) => ((a.getAttribute('href') || '').match(/\/jobs\/view\/(?:[^/?]*?-)?(\d{6,20})/) || [])[1]).filter(Boolean)).size > 1;
+      (id ? otherIdBefore(el) :
+        new Set(jobLinks(el).map((a) => ((a.getAttribute('href') || '').match(/\/jobs\/view\/(?:[^/?]*?-)?(\d{6,20})/) || [])[1]).filter(Boolean)).size > 1);
     const hasHeader = (el) => (id && jobLinks(el, id).some((a) => !desc.contains(a))) ||
       (title && title !== desc && !desc.contains(title) && el.contains(title)) ||
       Boolean(findSaveButton(el) || (findApplyEl() && el.contains(findApplyEl())));
