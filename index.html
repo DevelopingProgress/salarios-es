@@ -297,6 +297,11 @@
     .topbar .lang-btn { font-size: 0; }
     .topbar .lang-btn::after { content: attr(data-short); font-size: 14px; }
   }
+  @media (max-width: 359px) {
+    .topbar { gap: 6px; }
+    .topbar .brand { font-size: .9rem; gap: 6px; }
+    .topbar button { padding: 5px 7px; }
+  }
   .news { position: relative; background: var(--accent-soft); border: 1px solid var(--accent); border-radius: 12px;
     padding: 16px 56px 16px 20px; margin: 0 0 28px; font-size: 15px; }
   .news h2 { margin: 0 0 4px; font-size: 1.05rem; }
