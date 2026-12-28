@@ -86,6 +86,8 @@ export async function votar({ github, context, core }) {
 
   const issues = await github.paginate(github.rest.issues.listForRepo,
     { owner, repo, labels: 'votos', state: 'all', per_page: 100 });
+  // La ubicación puede completarse en la lista después de guardar la copia.
+  const places = Object.fromEntries(JSON.parse(readFileSync('data/denunciadas.json', 'utf8')).jobs.map((j) => [j.id, j.location]));
   const rows = [];
   let votes = 0;
   for (const is of issues) {
@@ -99,8 +101,10 @@ export async function votar({ github, context, core }) {
     }
     const file = `data/archivo/${m[1]}.json`;
     let r;
-    if (existsSync(file)) r = juzgar(JSON.parse(readFileSync(file, 'utf8')));
-    else if (Date.now() - Date.parse(is.created_at) < ARCHIVE_WAIT_MS) continue;
+    if (existsSync(file)) {
+      const a = JSON.parse(readFileSync(file, 'utf8'));
+      r = juzgar({ ...a, location: places[m[1]] || a.location });
+    } else if (Date.now() - Date.parse(is.created_at) < ARCHIVE_WAIT_MS) continue;
     else r = { voto: null, motivo: 'No hay copia del texto' };
 
     if (r.voto) {
