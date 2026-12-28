@@ -291,8 +291,16 @@
   .news-x { position: absolute; top: 10px; right: 10px; width: 36px; height: 36px; border-radius: 999px;
     border: 1px solid var(--border); background: var(--card); color: var(--text); cursor: pointer; }
   #actualizar { scroll-margin-top: 76px; }
-  .versions h3 { margin: 16px 0 4px; font-size: 1rem; }
+  #historial { scroll-margin-top: 240px; } /* al abrir el enlace directo se ve la página desde arriba */
+  [data-view="historial"] .news { display: none; }
+  .news .btn { margin: 0 12px 4px 0; }
+  .news a { white-space: nowrap; display: inline-block; }
+  .versions h2 { margin: 28px 0 10px; font-size: 1.1rem; }
+  .versions .card { margin: 0 0 10px; padding: 14px 20px; }
+  .versions h3 { margin: 0 0 4px; font-size: 1rem; }
   .versions ul { margin: 0; padding-left: 20px; }
+  .versions li { margin: 4px 0; }
+  .badge.latest { color: var(--accent); background: var(--accent-soft); }
   /* Mientras se cargan las ofertas: siluetas grises en cifras, resumen y filas. */
   .sk { display: block; height: 12px; border-radius: 6px; background: var(--border); animation: sk 1.4s ease-in-out infinite; }
   .sk + .sk { margin-top: 8px; }
@@ -326,7 +334,7 @@
     <h2 id="news-h"></h2>
     <p>Si usas el script de Tampermonkey, actualízalo.</p>
     <details id="news-more"><summary>Qué ha cambiado</summary><ul id="news-list"></ul></details>
-    <a class="btn primary" href="#actualizar">Cómo actualizar</a>
+    <a class="btn primary" href="#actualizar">Cómo actualizar</a><a href="#historial">Todos los cambios</a>
   </aside>
   <section id="denunciadas" role="tabpanel" aria-labelledby="t-denunciadas">
   <h1>Ofertas denunciadas por no indicar el salario</h1>
@@ -500,10 +508,7 @@
       <p>Las pestañas que ya tenías abiertas siguen con la versión anterior hasta que las recargas. Si Tampermonkey te pide permiso para conectar con <code>script.google.com</code> (archivo de ofertas) o <code>developingprogress.github.io</code> (avisos de versión), acéptalo.</p>
     </li>
   </ol>
-  <details class="versions" id="versions" hidden>
-    <summary>Historial de versiones</summary>
-    <div id="versions-list"></div>
-  </details>
+  <p>Lo que ha cambiado en cada versión: <a href="#historial">historial de cambios del script</a>.</p>
 
   <h2>El mensaje que se envía</h2>
   <blockquote>Esta oferta está dirigida a España y no muestra el rango salarial ni la retribución inicial. Desde el 19 de noviembre de 2026, el Real Decreto-ley 39/2026 (que modifica el art. 5.g de la Ley 3/2023, de Empleo y el art. 28 del Estatuto de los Trabajadores) exige transparencia salarial previa al empleo en España. Solicito su revisión por posible contenido ilegal en España.</blockquote>
@@ -539,6 +544,13 @@
   </section>
 
 
+
+  <section id="historial" aria-labelledby="historial-h" hidden>
+    <h1 id="historial-h">Historial de cambios del script</h1>
+    <p class="lead">Todas las versiones del script de Tampermonkey, de la más nueva a la más antigua. Tu versión aparece en el panel de Tampermonkey.</p>
+    <p><a class="btn primary" href="#actualizar">Actualizar el script</a> <a class="btn" href="https://github.com/DevelopingProgress/salarios-es/commits/HEAD/linkedin-denunciar-oferta-es.user.js" target="_blank" rel="noopener">Ver los cambios del código en GitHub</a></p>
+    <div class="versions" id="versions-list"><p class="muted">Cargando…</p></div>
+  </section>
 
   <section class="install" id="app" role="tabpanel" aria-labelledby="t-app" hidden>
     <h1>Añadir la app a la pantalla de inicio</h1>
@@ -654,7 +666,7 @@
     </div>
   </dialog>
 
-  <footer>Adaptación española de <a href="https://github.com/raizer88/fai-impazzire-hr">fai-impazzire-hr</a> (licencia MIT).</footer>
+  <footer>Adaptación española de <a href="https://github.com/raizer88/fai-impazzire-hr">fai-impazzire-hr</a> (licencia MIT). <a href="#historial">Historial de cambios del script</a>.</footer>
 </main>
 <script>
   // Botones «Copiar» (instalar y actualizar): solo funcionan cuando la página se sirve por http(s) junto al script.
@@ -1177,14 +1189,18 @@
   const TABS = ['denunciadas', 'manual', 'instrucciones', 'app'];
   function showTab() {
     const h = location.hash.slice(1);
-    const id = h === 'actualizar' ? 'instrucciones' : TABS.includes(h) ? h : 'denunciadas';
+    // #actualizar y #historial pertenecen a la pestaña de Tampermonkey; el historial se muestra en su lugar.
+    const history = h === 'historial';
+    const id = h === 'actualizar' || history ? 'instrucciones' : TABS.includes(h) ? h : 'denunciadas';
+    document.body.dataset.view = history ? 'historial' : id;
+    $('historial').hidden = !history;
     TABS.forEach((t) => {
-      document.getElementById(t).hidden = t !== id;
+      document.getElementById(t).hidden = t !== id || history;
       document.getElementById('t-' + t).setAttribute('aria-selected', String(t === id));
     });
     if (id === 'denunciadas') loadList();
     if (h === 'actualizar') $('actualizar').scrollIntoView();
-    else if (TABS.includes(h)) window.scrollTo(0, 0);
+    else if (history || TABS.includes(h)) window.scrollTo(0, 0);
   }
   window.addEventListener('hashchange', showTab);
 
@@ -1267,8 +1283,8 @@
     $('about-btn').addEventListener('click', () => { open(); dlg.scrollTop = 0; });
     let seen = false;
     try { seen = localStorage.getItem(KEY) === '1'; } catch (e) { seen = true; }
-    // Quien llega desde el aviso del script va directo a las instrucciones para actualizar.
-    if (!seen && location.hash !== '#actualizar') open();
+    // Quien llega a actualizar el script o a ver sus cambios va directo a esa sección.
+    if (!seen && !['#actualizar', '#historial'].includes(location.hash)) open();
   })();
 
   // Versión nueva del script: novedades.json alimenta este aviso, el historial y el aviso dentro de LinkedIn.
@@ -1276,17 +1292,22 @@
   (function () {
     const KEY = 'novedades-vista-v1';
     const MAX = 4; // versiones como máximo en el aviso; el resto, en el historial
-    const short = (v) => v.replace(/-es\.\d+$/, '');
+    const short = (v) => v.replace(/-es\.1$/, '');
     const items = (v) => v.changes.map((c) => el('li', c));
     fetch('novedades.json', { cache: 'no-cache' }).then((r) => r.json()).then(({ versions }) => {
       const latest = versions[0].version;
       $('latest-version').textContent = latest;
-      $('versions-list').replaceChildren(...versions.flatMap((v) => {
+      const day = new Intl.DateTimeFormat('es-ES', { dateStyle: 'long' });
+      $('versions-list').replaceChildren(...versions.flatMap((v, n) => {
+        const card = el('div', null, 'card');
+        const h3 = el('h3', 'Versión ' + short(v.version));
+        if (!n) h3.append(el('span', 'última', 'badge latest'));
         const ul = el('ul');
         ul.append(...items(v));
-        return [el('h3', short(v.version) + ' · ' + fmt.format(new Date(v.date + 'T12:00:00'))), ul];
+        card.append(h3, ul);
+        const newDay = !n || versions[n - 1].date !== v.date;
+        return newDay ? [el('h2', day.format(new Date(v.date + 'T12:00:00'))), card] : [card];
       }));
-      $('versions').hidden = false;
 
       let seen = null;
       try { seen = localStorage.getItem(KEY); } catch (e) {}
@@ -1303,7 +1324,9 @@
       });
       // El aviso aparece encima y desplaza la página: se vuelve a colocar la sección.
       if (location.hash === '#actualizar') $('actualizar').scrollIntoView();
-    }).catch(() => {});
+    }).catch(() => {
+      if (!$('versions-list').querySelector('.card')) $('versions-list').textContent = 'No se ha podido cargar el historial. Inténtalo más tarde.';
+    });
   })();
 
   // «¡Me uno!»: se cuenta una vez por navegador (identificador aleatorio, sin datos personales).

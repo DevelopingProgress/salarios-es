@@ -39,7 +39,7 @@ Cuando hay una versión nueva, el script (desde la 2.6.0) lo avisa en las págin
 ### Publicar una versión nueva
 
 1. Sube `@version` en [`linkedin-denunciar-oferta-es.user.js`](linkedin-denunciar-oferta-es.user.js).
-2. Añade la versión al principio de [`novedades.json`](novedades.json), con los cambios explicados para quien usa el script. De ahí salen los dos avisos.
+2. Añade la versión al principio de [`novedades.json`](novedades.json), con los cambios explicados para quien usa el script. De ahí salen los dos avisos y el [historial de cambios](https://developingprogress.github.io/salarios-es/#historial).
 
 [`scripts/check-novedades.mjs`](scripts/check-novedades.mjs) lo comprueba en cada pull request: falla si el script cambia sin versión nueva o si la versión no tiene novedades.
 
@@ -87,7 +87,7 @@ pastes the message below, fills the email field with **salarios.es.rangos@gmail.
 ## Update
 
 From 2.6.0 on, the script shows a notice on LinkedIn job pages when a new version is out, with the changes and a link to the
-[update guide](https://developingprogress.github.io/salarios-es/#actualizar) (in Spanish); the site shows the same notice. It never updates itself.
+[update guide](https://developingprogress.github.io/salarios-es/#actualizar) (in Spanish); the site shows the same notice and the full [version history](https://developingprogress.github.io/salarios-es/#historial). It never updates itself.
 To release a version, bump `@version` and add an entry at the top of [`novedades.json`](novedades.json); a pull request check enforces both.
 
 ## Caveat
