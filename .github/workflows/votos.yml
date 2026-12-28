@@ -1,10 +1,12 @@
 # Abre un issue de votación por cada oferta de data/denunciadas.json que aún no lo tenga.
 # Los votos son reacciones 👍 / 👎 en el issue (hace falta cuenta de GitHub);
 # index.html lee los recuentos directamente de la API de GitHub.
+# Después, scripts/votar.mjs vota las ofertas sin votos cuya copia en data/archivo no deja dudas
+# y etiqueta el resto con «revisar» para que las vote una persona.
 name: Issues de votación
 on:
   push:
-    paths: ['data/denunciadas.json']
+    paths: ['data/denunciadas.json', 'data/archivo/*.json', 'scripts/votar*.mjs', '.github/workflows/votos.yml']
   schedule:
     - cron: '17 * * * *'
   workflow_dispatch:
@@ -67,3 +69,11 @@ jobs:
               created++;
             }
             core.info(created + ' issues nuevos, ' + have.size + ' ya existían.');
+      - name: Probar las reglas de voto
+        run: node --test scripts/votar.test.mjs
+      - name: Votar las ofertas claras
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const { votar } = await import(`${process.env.GITHUB_WORKSPACE}/scripts/votar.mjs`);
+            await votar({ github, context, core });

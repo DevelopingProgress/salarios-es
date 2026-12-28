@@ -105,3 +105,11 @@ Each reported job gets a GitHub issue labelled `votos`, opened by
 "Ofertas denunciadas" tab reads the counts straight from the GitHub API, counts only issues
 opened by `github-actions[bot]`, and hides jobs with at least 3 👎 and more 👎 than 👍 as
 "en duda" (a checkbox shows them again). No votes are stored in Google Apps Script.
+
+The same workflow then runs [`scripts/votar.mjs`](scripts/votar.mjs), which votes as
+`github-actions[bot]` on jobs nobody has voted on yet, using fixed rules on the archived text in
+`data/archivo/`: 👍 when it has no trace of an amount, 👎 when it clearly states the pay. Anything
+else gets no vote and the label
+[`revisar`](https://github.com/developingprogress/salarios-es/issues?q=label%3Arevisar), which is
+removed once someone votes. Jobs without an archived copy wait 24 hours before getting the label.
+The reason for each decision is in the run summary.
