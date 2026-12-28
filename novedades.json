@@ -1,6 +1,13 @@
 {
   "versions": [
     {
+      "version": "2.8.3-es.1",
+      "date": "2026-12-28",
+      "changes": [
+        "La captura de la oferta ya no muestra a ninguna persona: ni reclutadores, ni quien publicó la oferta, ni tus contactos, ni sus fotos."
+      ]
+    },
+    {
       "version": "2.8.2-es.1",
       "date": "2026-12-28",
       "changes": [

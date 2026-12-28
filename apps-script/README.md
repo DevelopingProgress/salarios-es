@@ -112,3 +112,13 @@ allow Google Drive (if `appsscript.json` lists `oauthScopes`, add
 `https://www.googleapis.com/auth/drive` first). Then **Deploy → Manage deployments → Edit → New
 version**. Without the Drive permission the text copy still works; the screenshot is skipped and
 the reason is stored in the sheet as `shot_err`.
+
+### Sin personas en las capturas publicadas
+
+Only captures made with userscript **2.8.3 or later** are published (`SHOT_PUBLIC_MIN` in
+`Code.gs`, read from the Drive file's metadata). From that version the capture removes, outside the
+ad description, the "People you can reach out to" / "Meet the hiring team" blocks, the reporter's
+network, any block with a profile link (`/in/…`) or a connection degree (`· 2nd`), and every icon or
+photo. Older captures stay in the private Drive folder: the 90 that had been published were removed
+from the site (`screenshot.withdrawn: true` in their JSON, SHA-256 kept). They are still in the git
+history of this repository.

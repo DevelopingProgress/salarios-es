@@ -450,8 +450,24 @@ function saveShot_(id, shot, got) {
  * Publica el JPEG original (byte a byte, mismo SHA-256) junto a la copia: data/archivo/<id>.jpg.
  * Solo capturas de denuncias confirmadas por LinkedIn. Devuelve true si lo ha añadido al commit.
  */
+// Solo se publican capturas hechas con un userscript que ya quita a las personas (nombres y
+// fotos de reclutadores, contactos…). Las anteriores se quedan en el Drive privado.
+const SHOT_PUBLIC_MIN = '2.8.3';
+function verGte_(v, min) {
+  const a = (String(v || '').match(/\d+/g) || []).map(Number);
+  const b = min.split('.').map(Number);
+  for (let i = 0; i < b.length; i++) {
+    if ((a[i] || 0) !== b[i]) return (a[i] || 0) > b[i];
+  }
+  return true;
+}
+function shotScript_(file) {
+  try { return JSON.parse(file.getDescription() || '{}').script || ''; } catch (e) { return ''; }
+}
+
 function attachShotFile_(arch, j, a, file) {
   if (!file || !a.screenshot) return false;
+  if (!verGte_(shotScript_(file), SHOT_PUBLIC_MIN)) return false;
   const bytes = file.getBlob().getBytes();
   const sha = hex_(Utilities.computeDigest(Utilities.DigestAlgorithm.SHA_256, bytes));
   if (sha !== a.screenshot.sha256) { console.warn('Captura ' + j.id + ': el SHA-256 no coincide, no se publica'); return false; }
