@@ -122,3 +122,7 @@ network, any block with a profile link (`/in/…`) or a connection degree (`· 2
 photo. Older captures stay in the private Drive folder: the 90 that had been published were removed
 from the site (`screenshot.withdrawn: true` in their JSON, SHA-256 kept). They are still in the git
 history of this repository.
+
+### Capturas antiguas editadas
+
+Las 90 capturas hechas antes de la versión 2.8.3 se publicaron de nuevo el 2026-12-28. En 33 se taparon a mano (con OCR y revisión) los bloques con personas, o en una de ellas los datos técnicos del navegador, y se publican como `data/archivo/<id>-editada.jpg`; su JSON lleva `screenshot.edited` con el SHA-256 de la versión editada, mientras que `screenshot.sha256` sigue siendo el del original, que se queda en privado en Drive. Las otras 57 no mostraban a nadie y se publican tal cual.

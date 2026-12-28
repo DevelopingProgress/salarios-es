@@ -75,11 +75,11 @@
   <p class="job" id="job"></p>
   <div class="card" id="facts" hidden><dl id="dl"></dl><p class="src" id="src"></p></div>
   <h2 id="shot-h" hidden>Captura de pantalla al denunciar</h2>
-  <div class="card" id="shot-card" hidden><div id="shot"></div><p class="src">Archivo original tal como se guardó: su SHA-256 tiene que coincidir con el de arriba (por ejemplo, <code>sha256sum</code> en Linux o <code>shasum -a 256</code> en Mac).</p></div>
+  <div class="card" id="shot-card" hidden><div id="shot"></div><p class="src" id="shot-src">Archivo original tal como se guardó: su SHA-256 tiene que coincidir con el de arriba (por ejemplo, <code>sha256sum</code> en Linux o <code>shasum -a 256</code> en Mac).</p></div>
   <h2 id="desc-h" hidden>Descripción de la oferta</h2>
   <div class="card" id="desc-card" hidden><p class="desc" id="desc"></p></div>
   <p class="muted" id="status" aria-live="polite">Cargando…</p>
-  <p class="note">Copia del texto de la oferta guardada al denunciarla, para que siga disponible aunque la empresa o LinkedIn la borren. No incluye nada de quien la denunció. El enlace a LinkedIn puede dejar de funcionar; esta copia no. Si hay captura de pantalla, se puede descargar el archivo original; su huella SHA-256 permite comprobar que es exactamente la imagen que se guardó ese día. En la captura no aparece ninguna persona: se quitan quien denunció, los reclutadores, quien publicó la oferta, los contactos y todas las fotos.</p>
+  <p class="note">Copia del texto de la oferta guardada al denunciarla, para que siga disponible aunque la empresa o LinkedIn la borren. No incluye nada de quien la denunció. El enlace a LinkedIn puede dejar de funcionar; esta copia no. Si hay captura de pantalla, se puede descargar el archivo; su huella SHA-256 permite comprobar que es exactamente la imagen que se guardó ese día. Algunas capturas antiguas se publican editadas, con las personas tapadas; su original se conserva en privado. En la captura no aparece ninguna persona: se quitan quien denunció, los reclutadores, quien publicó la oferta, los contactos y todas las fotos.</p>
 </main>
 <script>
   if (new URLSearchParams(location.search).get('from') === 'linkedin') document.getElementById('back').href = 'linkedin.html';
@@ -122,11 +122,13 @@
           const code = el('code', sc.sha256);
           code.style.overflowWrap = 'anywhere';
           const size = sc.width ? ' (' + sc.width + ' × ' + sc.height + ' px' + (sc.bytes ? ', ' + Math.round(sc.bytes / 1024) + ' KB' : '') + ')' : '';
-          if (sc.file && /^\d{6,20}\.jpg$/.test(sc.file)) {
+          const ed = sc.edited && sc.edited.sha256 ? sc.edited : null;
+          if (sc.file && /^\d{6,20}(-editada)?\.jpg$/.test(sc.file)) {
             const url = 'data/archivo/' + sc.file;
-            const dl = el('a', 'Descargar el original' + size);
+            const esize = ed ? ' (' + ed.width + ' × ' + ed.height + ' px, ' + Math.round(ed.bytes / 1024) + ' KB)' : size;
+            const dl = el('a', (ed ? 'Descargar la versión editada' : 'Descargar el original') + esize);
             dl.href = url;
-            dl.download = 'captura-oferta-' + id + (a.case ? '-caso-' + a.case : '') + '.jpg';
+            dl.download = 'captura-oferta-' + id + (a.case ? '-caso-' + a.case : '') + (ed ? '-editada' : '') + '.jpg';
             add('Captura de pantalla', dl);
             const img = el('img');
             img.src = url;
@@ -138,11 +140,20 @@
             link.rel = 'noopener';
             link.append(img);
             $('shot').replaceChildren(link);
+            if (ed) {
+              const hid = (ed.hidden || []).join(' y ') || 'datos personales';
+              $('shot-src').textContent = 'Versión editada el ' + ed.date + ': se han tapado ' + hid + '. El original, sin editar, se conserva en privado y se entrega a un juzgado o a la Inspección de Trabajo si lo piden. El SHA-256 de la versión editada tiene que coincidir con el de arriba; el del original permite comprobar después que es la imagen guardada ese día.';
+            }
             $('shot-h').hidden = $('shot-card').hidden = false;
           } else {
             add('Captura de pantalla', 'Recibida el ' + fdt(sc.received) + size + '. Se conserva en privado: se hizo con una versión del script que no ocultaba a las personas (reclutadores, contactos), así que la imagen no se publica. Se entrega a un juzgado o a la Inspección de Trabajo si la piden.');
           }
-          add('SHA-256 de la captura', code);
+          if (ed) {
+            const ecode = el('code', ed.sha256);
+            ecode.style.overflowWrap = 'anywhere';
+            add('SHA-256 de la versión editada', ecode);
+            add('SHA-256 del original (privado)', code);
+          } else add('SHA-256 de la captura', code);
         }
         $('src').textContent = a.source === 'denunciante'
           ? 'Copiada del navegador de quien denunció, en el momento de rellenar la denuncia.'
