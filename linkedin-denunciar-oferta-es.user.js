@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         LinkedIn – Denunciar oferta sin salario (España)
 // @namespace    linkedin-denunciar-oferta-es
-// @version      2.8.0-es.1
+// @version      2.8.1-es.1
 // @description  Botón en la fila "Solicitar / Guardar" de la oferta: abre "Denunciar empleo", elige "Contenido ilegal" y rellena el formulario para España. Se detiene ANTES de enviar.
 // @author       raizer88 (original); adaptación para España
 // @match        *://*.linkedin.com/*
@@ -69,6 +69,9 @@
  * vivo. Se un passaggio si ferma, guarda il messaggio nel pannello/toast.
  *
  * Cronologia:
+ *  v2.8.1-es — se ve que el script trabaja: botón gris con "Denunciando…" y
+ *           círculo girando hasta que termina (también si LinkedIn redibuja la
+ *           fila) y aviso fijo con el paso actual, pintado antes de la captura.
  *  v2.7.0-es — la captura ya no es privada: cuando LinkedIn confirma la
  *           denuncia se publica el archivo original en la web (antes, solo
  *           su SHA-256). Por eso la franja al pie ya no muestra navegador,
@@ -291,6 +294,35 @@
     btn.replaceChildren(...nodes);
   }
 
+  // Círculo que gira. Solo anima "transform": el navegador lo mueve fuera del
+  // hilo principal y no se para mientras html2canvas dibuja la captura.
+  function spinner() {
+    const s = h('span',
+      'display:inline-block;box-sizing:border-box;flex-shrink:0;width:14px;height:14px;' +
+      'border:2px solid rgba(255,255,255,.4);border-top-color:#fff;border-radius:50%;' +
+      'will-change:transform;animation:tm-li-denuncia-spin .8s linear infinite;');
+    s.setAttribute('aria-hidden', 'true');
+    return s;
+  }
+
+  // Aspecto del botón según "running". También se usa al crearlo: LinkedIn puede
+  // redibujar la fila a mitad de la denuncia y el botón nuevo no debe parecer activo.
+  function syncBtnState(btn) {
+    btn.disabled = running;
+    btn.style.background = btn.style.borderColor = running ? '#5e5e5e' : '#0a66c2';
+    setBtnLabel(btn, running ? 'Denunciando…' : 'Denunciar (auto)', !running);
+    if (running) btn.prepend(spinner());
+  }
+
+  // Espera a que el navegador pinte lo último que ha cambiado. En una pestaña
+  // oculta no hay requestAnimationFrame: se sigue a los 300 ms.
+  function nextPaint() {
+    return new Promise((resolve) => {
+      setTimeout(resolve, 300);
+      requestAnimationFrame(() => requestAnimationFrame(() => setTimeout(resolve, 0)));
+    });
+  }
+
   // ------------------------------ stato / messaggi --------------------------
   const TOAST_STYLE =
     'display:none;position:fixed;left:50%;transform:translateX(-50%);bottom:20px;' +
@@ -315,13 +347,23 @@
       toast.setAttribute('aria-live', 'polite');
       document.body.appendChild(toast);
     }
+    // Denuncia en curso: el aviso lleva el círculo y no se oculta solo.
+    const busy = running && !kind;
     toast.textContent = msg;
+    if (busy) {
+      const sp = spinner();
+      sp.style.marginRight = '10px';
+      sp.style.verticalAlign = '-2px';
+      toast.prepend(sp);
+    }
     toast.dataset.kind = kind || 'info';
     toast.style.background =
       kind === 'err' ? '#b00020' : kind === 'ok' ? '#1b5e20' : 'rgba(25,25,25,.94)';
     toast.hidden = false;
     toast.style.display = 'block';
     if (toastTimer) clearTimeout(toastTimer);
+    toastTimer = null;
+    if (busy) return;
     toastTimer = setTimeout(() => {
       toast.hidden = true;
       toast.style.display = 'none';
@@ -336,7 +378,8 @@
     if (styleEl && styleEl.isConnected) return;
     const css = `
       .tm-li-segnala-btn:hover:not(:disabled){background:#004182 !important;border-color:#004182 !important}
-      .tm-li-segnala-btn:disabled{opacity:.6 !important;cursor:wait !important}
+      .tm-li-segnala-btn:disabled{opacity:1 !important;cursor:wait !important}
+      @keyframes tm-li-denuncia-spin{to{transform:rotate(360deg)}}
       #${FAB_ID}:hover{background:#eef4fb !important}
       #${PANEL_ID} button:hover{filter:brightness(.96)}
     `;
@@ -661,7 +704,7 @@
       'padding:6px 14px;border-radius:999px;border:1px solid #0a66c2;background:#0a66c2;' +
       'color:#fff;font-family:inherit;font-size:13px;font-weight:600;cursor:pointer;' +
       'vertical-align:middle;white-space:nowrap;';
-    setBtnLabel(btn, 'Denunciar (auto)', true);
+    syncBtnState(btn);
     btn.title =
       'Abre la denuncia "Contenido ilegal", la rellena y se detiene antes de enviar';
     btn.setAttribute('aria-label', 'Denunciar oferta de empleo (automático, se detiene antes de enviar)');
@@ -1351,10 +1394,7 @@
     buildPanel();
     running = true;
     const btn = document.getElementById(BTN_ID);
-    if (btn) {
-      btn.disabled = true;
-      setBtnLabel(btn, 'Denunciando…', false);
-    }
+    if (btn) syncBtnState(btn);
     let lastErr = null;
     try {
       const wait = rateLimitWait();
@@ -1367,13 +1407,15 @@
       let shotErr = '';
       try {
         setStatus('Guardo una copia de la oferta para el archivo…');
+        await nextPaint();
         snapshot = await captureJob();
       } catch (e) {
         console.warn('[DenunciaLinkedInES] copia de la oferta:', e);
       }
       if (snapshot) {
         try {
-          setStatus('Hago la captura de pantalla de la oferta (como prueba)…');
+          setStatus('Hago la captura de pantalla de la oferta (como prueba). Puede tardar unos segundos y la página no responderá mientras tanto…');
+          await nextPaint(); // html2canvas bloquea la página: antes tiene que verse el aviso
           const s = await captureScreenshot(snapshot);
           if (s.image) snapshot.shot = s; else shotErr = s.err || 'error';
         } catch (e) {
@@ -1422,10 +1464,7 @@
     } finally {
       running = false;
       const b = document.getElementById(BTN_ID);
-      if (b) {
-        b.disabled = false;
-        setBtnLabel(b, 'Denunciar (auto)', true);
-      }
+      if (b) syncBtnState(b);
     }
   }
 

@@ -1,6 +1,13 @@
 {
   "versions": [
     {
+      "version": "2.8.1-es.1",
+      "date": "2026-12-28",
+      "changes": [
+        "Al pulsar «Denunciar (auto)» se ve que el script está trabajando: el botón se vuelve gris con «Denunciando…» y un círculo que gira, y un aviso fijo dice en qué paso está, también durante la captura de pantalla."
+      ]
+    },
+    {
       "version": "2.8.0-es.1",
       "date": "2026-12-27",
       "changes": [
