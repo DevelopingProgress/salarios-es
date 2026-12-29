@@ -1,0 +1,26 @@
+{
+ "id": "4503070112",
+ "url": "https://www.linkedin.com/jobs/view/4503070112/",
+ "source": "linkedin",
+ "captured": "2026-12-29T18:40:04Z",
+ "case": "",
+ "title": "Microsoft Power Platform - Consultor Técnico",
+ "company": "Worldgrid",
+ "location": "Madrid",
+ "salary": "",
+ "criteria": [
+  {
+   "k": "Nivel de antigüedad",
+   "v": "Intermedio"
+  },
+  {
+   "k": "Tipo de empleo",
+   "v": "Jornada completa"
+  },
+  {
+   "k": "Sectores",
+   "v": "Servicios y consultoría de TI"
+  }
+ ],
+ "description": "Idiomas: Español obligatorio y conocimiento de inglés técnico.\n\nResponsabilidades:\n\n• Entregar desarrollos de calidad (personalización, desarrollo e integración) con estándares de calidad definidos.\n• Revisar el diseño funcional y técnico de los requisitos de negocio dados para la solución y crear documentos técnicos detallados y planes de prueba unitarios.\n• Trabajar en estrecha colaboración con el departamento funcional y los desarrolladores para comprender los requisitos.\n• Informar periódicamente de los progresos al jefe/responsable de proyecto y ayudarles en la elaboración de informes.\n• Check in/check out de código en Azure DevOps y actualización de elementos de trabajo.\n• Colaborar en la elaboración de los documentos del plan de pruebas.\n• Resolver problemas funcionales encontrados durante los ciclos de pruebas.\n• Impartir sesiones de formación al cliente.\n\nObligatorios\n\n• Mínimo 3 años de experiencia en desarrollo de soluciones de Microsoft Power Platform (Copilot Studio, Power Automate, Power Apps, Dataverse).\n• Experiencia en desarrollo en automatizaciones de procesos con Power Automate Cloud y Desktop (RPA).\n• Gestión de VM para procesos automáticos desatendidos.\n• Capacidad para realizar toma de requisitos con cliente/negocio y traducirlos en especificaciones técnicas.\n• Experiencia en mantenimiento, soporte y resolución de incidencias sobre soluciones implantadas.\n• Conocimientos básicos de arquitectura de soluciones sobre Power Platform (integraciones, seguridad, buenas prácticas).\n\nOpcionales\n\n• Certificaciones Microsoft relacionadas (PL-900, PL-400, AB-410, AB-100) muy valorables.\n• Conocimientos de Dataverse: modelado de datos, seguridad y relaciones entre entidades.\n• Familiaridad con el ciclo de vida de aplicaciones (ALM): gestión de entornos (DEV/TEST/PRO) y despliegue de soluciones entre entornos.\n• Valorable experiencia en integración con servicios Azure (Key Vault, Entra ID, Logic Apps, ...).\n• Capacidad de apoyo en la elaboración de ofertas técnicas y estimaciones de esfuerzo."
+}
