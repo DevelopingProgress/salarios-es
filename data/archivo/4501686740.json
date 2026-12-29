@@ -1,0 +1,26 @@
+{
+ "id": "4501686740",
+ "url": "https://www.linkedin.com/jobs/view/4501686740/",
+ "source": "linkedin",
+ "captured": "2026-12-29T04:09:59Z",
+ "case": "",
+ "title": "Cloud Engineer AWS",
+ "company": "ToBeIT",
+ "location": "Pozuelo de Alarcón",
+ "salary": "",
+ "criteria": [
+  {
+   "k": "Nivel de antigüedad",
+   "v": "Algo de responsabilidad"
+  },
+  {
+   "k": "Tipo de empleo",
+   "v": "Jornada completa"
+  },
+  {
+   "k": "Sectores",
+   "v": "Desarrollo de software"
+  }
+ ],
+ "description": "Hola!\nDesde ToBeIT buscamos un/a Cloud Engineer (AWS) para unirse al equipo tecnológico de una importante empresa del sector aeronáutico.\n\nSkills\n\n• AWS (EC2, VPC, IAM, S3, EBS, EFS, RDS, Aurora, Route 53, CloudFront, ELB/ALB/NLB, Auto Scaling, Lambda, SNS, SQS, API Gateway, CloudWatch, CloudTrail, Systems Manager, KMS, Secrets Manager)\n• Contenedores: Docker, Kubernetes, Amazon EKS, Amazon ECS\n• Infraestructura como Código (IaC): Terraform, AWS CloudFormation\n• Automatización y scripting: Bash, Python\n• Sistemas operativos: Linux (Red Hat, Ubuntu, Amazon Linux)\n• CI/CD: Jenkins, GitLab CI/CD, GitHub Actions, AWS CodePipeline, CodeBuild\n• Observabilidad y monitorización: CloudWatch, Grafana, Prometheus, ELK Stack (Elasticsearch, Logstash, Kibana), OpenTelemetry\n• Networking: TCP/IP, DNS, VPN, VPC Peering, Transit Gateway, Security Groups, NACLs, Load Balancers\n\nCaracterísticas\n\n• 100% Remoto\n•\nProyecto estable y con enfoque en innovación cloud.\n\nSi te motiva un entorno tecnológico, colaborativo y orientado a la mejora continua, ¡queremos conocerte!"
+}

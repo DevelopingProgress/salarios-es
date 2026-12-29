@@ -1,0 +1,26 @@
+{
+ "id": "4503477610",
+ "url": "https://www.linkedin.com/jobs/view/4503477610/",
+ "source": "linkedin",
+ "captured": "2026-12-29T04:10:00Z",
+ "case": "",
+ "title": "Senior MLOps Engineer, Inference Optimisation – LLM Training / vLLM / TensorRT-LLM / NVIDIA NeMo / Kubernetes",
+ "company": "European Tech Recruit",
+ "location": "Zaragoza",
+ "salary": "",
+ "criteria": [
+  {
+   "k": "Nivel de antigüedad",
+   "v": "Intermedio"
+  },
+  {
+   "k": "Tipo de empleo",
+   "v": "Jornada completa"
+  },
+  {
+   "k": "Sectores",
+   "v": "Dotación y selección de personal"
+  }
+ ],
+ "description": "Senior MLOps Engineer, Inference Optimisation – LLM Training / vLLM / TensorRT-LLM / NVIDIA NeMo / Kubernetes\n\nWe are currently partnered with a fast-growing European AI organisation whose model compression technology makes large AI models faster and cheaper to run without losing quality. This senior opportunity sits within the Training and Inference Optimisation team. You will set the team's technical vision and architect the infrastructure behind next-generation AI models, ensuring they are production-hardened, cost-efficient and performant at scale.\nKey responsibilities\n\n• Design and maintain scalable distributed training pipelines using NVIDIA NeMo, Nemotron and Megatron-Bridge, optimising GPU utilisation, checkpointing strategies and automated fault tolerance for long-running jobs.\n• Lead the deployment of LLMs using vLLM, TensorRT-LLM or SGLang.\n• Tune inference techniques such as PagedAttention, continuous batching and advanced quantisation (AWQ/FP8) to maximise throughput and minimise time per output token.\n• Manage and scale ML workloads across cloud providers and on-premises clusters using SLURM, Flyte, Ray or SkyPilot, ensuring cost-effective execution.\n• Standardise model tracking, versioning and promotion workflows using MLflow or similar tools, ensuring reproducible training runs and a clear path from research to production.\n• Perform deep profiling and bottleneck analysis across the full stack, from CUDA kernels and NCCL collective communications to Python-level orchestration.\n\nKey requirements\n\n• 3+ years in MLOps, DevOps or software engineering, including at least 2 years dedicated to LLM infrastructure.\n• Expert-level proficiency with PyTorch and the NVIDIA stack, including CUDA, NCCL and Triton.\n• Hands-on experience with NVIDIA NeMo or Megatron-Bridge for distributed training, plus at least two of vLLM, TensorRT-LLM and SGLang for serving.\n• Proven experience with SLURM, Flyte, Ray or SkyPilot for cluster management, and MLflow or similar for experiment and model management.\n• Deep expertise in Kubernetes and Kubernetes operators such as KubeRay, MPI Operator or Run:ai.\n• Mastery of Python and a working understanding of C++ or Rust for performance-critical components.\n• Familiarity with high-performance networking (InfiniBand/RoCE) and NVIDIA H200 and B200 (Blackwell) architectures.\n• Desirable experience in one or more of the following:\n• Active contributions to open-source projects such as vLLM, SGLang, SkyPilot or NeMo.\n• Model compression, including sparsity, distillation or quantisation.\n• Writing or optimising custom Triton kernels.\n• ML observability stacks such as Prometheus, Grafana and Jaeger.\n\nKeywords\nSenior MLOps Engineer / MLOps Engineer / ML Infrastructure Engineer / Inference Engineer / LLM Infrastructure / Inference Optimisation / Distributed Training / Model Serving / NVIDIA NeMo / Megatron / vLLM / TensorRT-LLM / SGLang / PagedAttention / Continuous Batching / Quantisation / AWQ / FP8 / PyTorch / CUDA / NCCL / Triton / SLURM / Flyte / Ray / SkyPilot / MLflow / Kubernetes / KubeRay / Python / C++ / Rust / InfiniBand / RoCE / GPU Optimisation / Model Compression\n\nBy applying to this role, you understand that we may collect your personal data and process it in line with our privacy policy.\nhttps://eu-recruit.com/wp-content/uploads/2025/01/European-Tech-Recruit-Privacy-Notice-2025.pdf"
+}

@@ -1,0 +1,26 @@
+{
+ "id": "4502022310",
+ "url": "https://www.linkedin.com/jobs/view/4502022310/",
+ "source": "linkedin",
+ "captured": "2026-12-29T04:09:59Z",
+ "case": "",
+ "title": "CLOUD ENGINEER (AWS / TERRAFORM) - REMOTO (H/M/X)",
+ "company": "Experis España",
+ "location": "España",
+ "salary": "",
+ "criteria": [
+  {
+   "k": "Nivel de antigüedad",
+   "v": "Algo de responsabilidad"
+  },
+  {
+   "k": "Tipo de empleo",
+   "v": "Jornada completa"
+  },
+  {
+   "k": "Sectores",
+   "v": "Servicios y consultoría de TI"
+  }
+ ],
+ "description": "¿Quiénes somos?\n\nExperis, somos una compañía especializada en servicios profesionales y gestión de proyectos IT asociados a nuestras 3 prácticas: Business Transformation, Cloud & Infrastructure y Enterprise Applications.\nEn la actualidad combinamos nuestras soluciones tecnológicas con las habilidades más demandadas del mercado. Además, proporcionamos formación especializada asociada a las líneas de servicio antes mencionadas.\nContamos con una plantilla de más de 1.800 profesionales especializados en IT en España y presencia internacional en 54 países.\n\n¿Qué buscamos?\n\nEn Experis buscamos un/a Cloud Engineer (AWS / Terraform) (H/M/X) para incorporarse a un equipo técnico y encargarse del diseño, la automatización, la seguridad y la operación de infraestructuras en la nube. Modalidad remota.\n\nPerfil que necesitamos\n\n• Experiencia con AWS (EC2, S3, VPC, IAM, CloudFormation, entre otros servicios).\n• Experiencia en infraestructura como código (IaC) con Terraform.\n• Experiencia en redes y seguridad cloud: VPCs, subredes, balanceadores, gateways, VPNs, firewalls, políticas IAM, cifrado y certificados SSL/TLS.\n• Conocimiento de buenas prácticas de seguridad en la nube, auditorías y cumplimiento normativo (ISO 27001, SOC2, GDPR).\n• Experiencia en automatización y CI/CD con pipelines (GitHub Actions, Azure DevOps o similares), despliegues automatizados y testing de infraestructura.\n• Experiencia en observabilidad, monitorización y logging (Dynatrace, CloudWatch, stack ELK/EFK), backup, recuperación ante desastres (DR), alta disponibilidad (HA) y optimización de costes cloud.\n• Administración de sistemas Linux y Windows Server.\n• Conocimientos de bases de datos gestionadas (RDS, Azure SQL, Cosmos DB o similares) y almacenamiento distribuido.\n• Pensamiento analítico, resolución de problemas, documentación técnica clara, aprendizaje continuo y buena comunicación con equipos técnicos y no técnicos.\n\nSe valorará\n\n• Experiencia con Microsoft Azure (Virtual Machines, VNets, Azure Resource Manager).\n• Experiencia con CloudFormation (AWS) o ARM Templates (Azure).\n• Conocimientos de scripting en Python, Bash o PowerShell.\n• Certificaciones oficiales: AWS Certified Solutions Architect / SysOps Administrator / DevOps Engineer, Microsoft Certified: Azure Administrator o HashiCorp Certified: Terraform Associate.\n\n¿Qué harás en tu día a día?\n\n• Diseñar, desplegar y mantener infraestructuras en AWS mediante Terraform.\n• Configurar y asegurar redes cloud, políticas IAM, cifrado y cumplimiento normativo.\n• Automatizar despliegues, pruebas de infraestructura y pipelines de CI/CD.\n• Monitorizar plataformas y logs, gestionar backups, alta disponibilidad, recuperación ante desastres y optimización de costes.\n• Administrar sistemas Linux y Windows Server, bases de datos gestionadas y almacenamiento distribuido.\n• Colaborar con equipos de desarrollo, DevOps y seguridad, manteniendo documentación técnica clara.\n\nBeneficios de Experis\n\n• 23 días de vacaciones\n• Descuentos exclusivos en Fnac, teatro, cine, Booking y más\n• Retribución flexible: ticket restaurante, seguro médico, guardería… todo deducible de IRPF\n• Programa “Tráete a un amigo” con bonificación si recomiendas un candidato que se incorpore\n• Te proporcionamos todo el equipo necesario para trabajar\n• Formación continua: plataforma online y certificaciones oficiales\n• Entorno dinámico con oportunidades de aprendizaje\n• Cultura de empresa inclusiva, con foco en el bienestar y en el desarrollo profesional"
+}

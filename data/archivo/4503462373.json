@@ -1,0 +1,26 @@
+{
+ "id": "4503462373",
+ "url": "https://www.linkedin.com/jobs/view/4503462373/",
+ "source": "linkedin",
+ "captured": "2026-12-29T04:10:01Z",
+ "case": "",
+ "title": "MLOps Engineer - LLM Inference Optimisation",
+ "company": "European Tech Recruit",
+ "location": "Zaragoza",
+ "salary": "",
+ "criteria": [
+  {
+   "k": "Nivel de antigüedad",
+   "v": "Intermedio"
+  },
+  {
+   "k": "Tipo de empleo",
+   "v": "Jornada completa"
+  },
+  {
+   "k": "Sectores",
+   "v": "Dotación y selección de personal"
+  }
+ ],
+ "description": "MLOps Engineer - LLM Inference Optimisation\nZaragoza, Spain · Hybrid · Full-time · Permanent\n\nA fast-growing European deep-tech unicorn is hiring an MLOps Engineer to join its Training and Inference Optimisation team in Zaragoza. The company compresses large AI models so they run faster and cheaper without losing quality, and this team builds the infrastructure that trains, serves and scales them. You will work where systems engineering meets machine learning: tuning production LLM serving for throughput, latency and cost, and running distributed training across GPU clusters. The role is open at mid and senior level, from a hands-on engineer with strong execution to someone who owns systems end to end and makes the architecture decisions.\n\nWhat you'll do\n\n• Deploy and tune production LLM serving with vLLM, TensorRT-LLM or SGLang, using techniques such as continuous batching, PagedAttention and quantisation (AWQ/FP8) to raise throughput and cut latency and cost\n• Build and maintain distributed training and fine-tuning pipelines across multi-GPU clusters, including checkpointing, GPU utilisation and fault tolerance for long-running jobs\n• Run and scale GPU workloads on Kubernetes and Slurm, alongside tools such as Ray or SkyPilot, across cloud and on-prem clusters\n• Profile and remove bottlenecks across the full stack, from CUDA kernels and NCCL communication to Python-level orchestration\n• Standardise model tracking and versioning with MLflow or similar, giving a clear, reproducible path from research to production\n• Monitor and reduce GPU spend through smart scaling policies and dense resource packing\n• At senior level: help set the team's technical roadmap, lead code reviews and mentor other engineers\n\nWhat you'll bring\n\n• 3+ years in MLOps, ML infrastructure or software engineering, including hands-on work on LLM infrastructure\n• Inference optimisation experience is essential: production LLM serving with at least one of vLLM, TensorRT-LLM or SGLang, with real tuning work on throughput, latency or cost\n• Experience training or fine-tuning models across more than one GPU, in any framework\n• Experience running GPU workloads on Kubernetes or Slurm\n• Strong Python and PyTorch, with a good working knowledge of the NVIDIA stack (CUDA, NCCL)\n• Highly valued: NVIDIA NeMo/Megatron; Ray or SkyPilot; writing or optimising Triton kernels; C++ or Rust; InfiniBand/RoCE networking; H100/H200/B200 hardware; model compression (quantisation, sparsity or distillation); open-source contributions to projects such as vLLM, SGLang or NeMo. Spanish is a plus but not required.\n\nWhy apply?\n\n• Work on one of the central problems in AI today: making large models faster and cheaper to run in production\n• Hands-on with the latest serving and training stacks and the newest NVIDIA hardware, at real scale\n• Join a well-funded European deep-tech unicorn of around 320 people, recognised among the world's most promising AI companies\n• Open at mid or senior level: real ownership from day one, with a path to setting technical direction\n• Hybrid working in Zaragoza, within an international team spanning Europe, the Americas and the Middle East\n\nIf this role is of interest please apply directly on LinkedIn or send a copy of your CV to jg@eu-recruit.com.\n\nBy applying to this role you understand that we may collect your personal data and store and process it on our systems. For more information please see our Privacy Notice (https://eu-recruit.com/about-us/privacy-notice/)"
+}

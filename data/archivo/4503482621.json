@@ -1,0 +1,26 @@
+{
+ "id": "4503482621",
+ "url": "https://www.linkedin.com/jobs/view/4503482621/",
+ "source": "linkedin",
+ "captured": "2026-12-29T04:10:01Z",
+ "case": "",
+ "title": "IT Application DevOps Engineer - Linux & Automation",
+ "company": "BME | Bolsas y Mercados Españoles",
+ "location": "Las Rozas de Madrid",
+ "salary": "",
+ "criteria": [
+  {
+   "k": "Nivel de antigüedad",
+   "v": "Intermedio"
+  },
+  {
+   "k": "Tipo de empleo",
+   "v": "Jornada completa"
+  },
+  {
+   "k": "Sectores",
+   "v": "Banca, Mercados de capitales y Servicios y consultoría de TI"
+  }
+ ],
+ "description": "Do you want to work in an agile environment where passion, trust, innovation and operational robustness are key principles?\nAre you passionate about Linux systems, automation and ensuring the reliability of business-critical applications? If so, we have an exciting opportunity for you!\nWe are looking for an Application DevOps Engineer with strong Linux administration and Ansible automation expertise to join the team responsible for the BME trading platform. You will work closely with application development and infrastructure teams, combining deep Linux technical knowledge with DevOps practices to improve application reliability, monitoring, deployment automation and operational efficiency in a demanding financial markets environment. If this sounds interesting to you, don't hesitate and apply now in English. \n \n \n \nWhat You Will Do\n\n• operate, maintain and continuously improve the reliability, availability and performance of the SMART trading platform running on Linux environments.\n• troubleshoot complex Linux system and application issues, including performance, processes, memory, networking and operating system configurations.\n• design, develop and maintain automation solutions using Ansible, including playbooks, roles and configuration management.\n• automate application deployments, system configurations and operational procedures to reduce manual activities and improve efficiency.\n• implement and enhance monitoring, alerting and observability solutions using tools such as Grafana, Prometheus and ELK.\n• support incident investigation, root cause analysis and problem resolution, ensuring the stability of business-critical trading applications.\n• collaborate closely with development and infrastructure teams to improve application operability, deployment processes and system performance.\n• contribute to continuous improvement initiatives, promoting automation, standardization and operational best practices.\n \n \n \n \nWhat You Bring\n\n• strong Linux administration expertise, preferably Red Hat Enterprise Linux (RHEL), including advanced troubleshooting, performance analysis, networking and system configuration.\n• advanced hands-on experience with Ansible, including the development of playbooks, roles, configuration management and operational automation.\n• strong scripting skills, particularly Bash, with experience automating system administration and application operational tasks.\n• proven experience operating and troubleshooting complex, business-critical applications in production Linux environments.\n• good understanding of Linux system internals, including processes, memory management, filesystems, system services and TCP/IP networking.\n• experience with monitoring and observability tools such as Grafana, Prometheus, ELK or equivalent solutions.\n• familiarity with Git, CI/CD pipelines and automated application deployment processes.\n• strong analytical and problem-solving skills, with a proactive mindset and the ability to collaborate effectively across development and infrastructure teams."
+}

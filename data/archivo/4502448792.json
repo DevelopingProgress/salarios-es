@@ -1,0 +1,26 @@
+{
+ "id": "4502448792",
+ "url": "https://www.linkedin.com/jobs/view/4502448792/",
+ "source": "linkedin",
+ "captured": "2026-12-29T04:10:00Z",
+ "case": "",
+ "title": "Ingeniero/A Observabilidad, Monitorizacion E Infraestructuras It",
+ "company": "Ibertech IT Services",
+ "location": "Madrid",
+ "salary": "",
+ "criteria": [
+  {
+   "k": "Nivel de antigüedad",
+   "v": "No corresponde"
+  },
+  {
+   "k": "Tipo de empleo",
+   "v": "Jornada completa"
+  },
+  {
+   "k": "Sectores",
+   "v": "Traducción y localización"
+  }
+ ],
+ "description": "Desde Ibertech, buscamos\n\nIngeniero/a Observabilidad, Monitorizacion e Infraestructuras IT\n\npara uno de nuestros clientes referentes.\n\n•  Ubicación:\n\nMadrid preferentemente o Barcelona\n\n•  Modalidad de trabajo:\n\nhíbrida\n\n(2/3 jornadas presenciales)\n\nRequisitos\n\n•  Experiencia en el diseño e implementación de\n\narquitecturas de observabilidad\n\nescalables en entornos híbridos (on-premise y cloud).\n\n•  Conocimientos sólidos en herramientas como\n\nPrometheus, Grafana, Elastic Stack (ELK), SCOM y Azure Monitor.\n\n•  Experiencia en automatización mediante\n\nscripting (Python, PowerShell)\n\ny en el uso de Infraestructura como\n\nCódigo (Terraform).\n\n•  Manejo de control de versiones con\n\nGitHub\n\n, implementación de workflows\n\nCI/CD\n\ne integración en entornos\n\nDevOps.\n\n•  Conocimientos en plataformas\n\ncloud (Azure, AWS, GCP)\n\n, entornos de contenedores\n\n(Docker, Kubernetes)\n\ny sistemas operativos\n\nLinux y Windows.\n\n•  Capacidad para definir y gestionar sistemas de alerting, incluyendo la correlación de eventos y la reducción de ruido operativo.\n\nFunciones\n\n•  Diseñar, implantar y evolucionar plataformas de monitorización en entornos híbridos, asegurando su alineación con el negocio.\n•  Analizar y correlacionar métricas, logs y trazas para garantizar la disponibilidad, el rendimiento y la resiliencia.\n•  Detectar incidencias de forma proactiva, optimizando continuamente el rendimiento de los sistemas.\n•  Automatizar procesos e integrar la observabilidad en pipelines DevOps para mejorar la eficiencia operativa.\n•  Gestionar alertas e incidencias de extremo a extremo, colaborando con equipos técnicos y promoviendo la mejora continua, la documentación y la optimización de procesos.\n\nSi te encaja, envía tu CV junto a expectativas salariales a\n\n•  ¡Te esperamos!"
+}
