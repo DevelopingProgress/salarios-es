@@ -1,0 +1,26 @@
+{
+ "id": "4501692390",
+ "url": "https://www.linkedin.com/jobs/view/4501692390/",
+ "source": "linkedin",
+ "captured": "2026-12-29T04:39:59Z",
+ "case": "",
+ "title": "Senior Middleware & DevOps Data Integration Administrator | 100% remote Spain",
+ "company": "Decskill España",
+ "location": "España",
+ "salary": "",
+ "criteria": [
+  {
+   "k": "Nivel de antigüedad",
+   "v": "Algo de responsabilidad"
+  },
+  {
+   "k": "Tipo de empleo",
+   "v": "Jornada completa"
+  },
+  {
+   "k": "Sectores",
+   "v": "Servicios y consultoría de TI"
+  }
+ ],
+ "description": "Decskill was founded in 2014 as an IT Consulting Company and their main mission is to delivery value through the knowledge. We enable companies to meet the chalenges of digital world by providing our clients with business models that ensure technological capacity, flexibility and agility. We are more than 600 consultants with offices in Lisbon, Porto and Madrid🌎.\n\nDECSKILL operates in 3 main areas:\n\n🚀 DECSKILL TALENT, through which we provide our clients with an extension to their IT teams;\n🚀 DECSKILL BOOST, through which we provide our client with software development models to increase capacity and optimize Time-to-Market, where we create and manage teams that deliver according to their needs, at the desired speed;\n🚀 DECSKILL CONNECT through which we provide our client with consulting services, as well as the implementation and management of information technology infrastructures.\n\nOur practice results in the creation of value for our customers, either by delivering qualified and value-added services, or through highly qualified and motivated professionals, as well as technology solutions that allow us to operate and transform the business of our customers.\n\n👉We are looking for a Senior Data Integration professional to design, develop and support enterprise data integration solutions. You will work on highly critical production platforms serving multiple countries.\n\n✅ Responsabilities:\n\n• Maintain Continuous Flows, CDC and critical integration processes\n• Analyze performance issues, data flow failures and complex incidents\n• Design and review batch, real-time and event-driven integrations\n• Develop reusable integration solutions and patterns\n• Coordinate releases, deployments and production changes\n• Automate validations, configurations and operational tasks\n• Contribute to CI/CD, observability and platform modernization\n\n✅ Requirements:\n\n• More than 6 years of experience\n• Strong knowledge of change data capture (CDC) and event-driven architectures\n• Experience in batch integration and data architecture\n• Experience in CI/CD, automation, DevOps and critical production environments\n• Spoken and written English and Spanish\n• Higher Vocational Training (FPII), Technical Engineering or Engineering degree\n\nTech stack\n\n• Ab Initio: GDE, EME, Co>Operating System, Continuous Flows\n• Streaming: Apache Kafka, Confluent Platform, Kafka Connect, Kinesis\n• AWS and data: S3, EMR, Glue, Athena, Lake Formation, Amazon OpenSearch\n• Processing and orchestration: Apache Spark, Airflow\n• Scripting and DevOps: Python, Linux, Shell, Git, Jenkins, GitHub Actions\n\n🌎 Location: Spain\n\nReady to change how the world travels? Join our Decskill Team for this project 💙\n\nDecskill is committed to equality and non-discrimination with all our talents. We recruit and promote talent, based on diversity and inclusion, regardless of age, gender, ethnicity, race, nationality or any other form of discrimination incompatible with the dignity of the human being."
+}

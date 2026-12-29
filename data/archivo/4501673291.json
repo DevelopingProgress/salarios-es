@@ -1,0 +1,26 @@
+{
+ "id": "4501673291",
+ "url": "https://www.linkedin.com/jobs/view/4501673291/",
+ "source": "linkedin",
+ "captured": "2026-12-29T04:39:59Z",
+ "case": "",
+ "title": "Senior Observability Engineer (ELK & Kafka)",
+ "company": "Fervimax Group",
+ "location": "España",
+ "salary": "",
+ "criteria": [
+  {
+   "k": "Nivel de antigüedad",
+   "v": "Algo de responsabilidad"
+  },
+  {
+   "k": "Tipo de empleo",
+   "v": "Jornada completa"
+  },
+  {
+   "k": "Sectores",
+   "v": "Consultoría y servicios a empresas"
+  }
+ ],
+ "description": "🚀 ¡Buscamos Senior Observability Engineer (ELK & Kafka)! 📊\n¿Tienes experiencia en plataformas de observabilidad, gestión de logs y procesamiento de datos en tiempo real? ¿Te gustaría trabajar con tecnologías como Elasticsearch y Apache Kafka?\nEn Fervimax buscamos incorporar un/a Senior Observability Engineer para participar en la administración, mantenimiento y evolución de plataformas de observabilidad y análisis de datos.\n\n🏠 Modalidad: 100 % remoto desde España.\n🌍 Idiomas: Nivel alto de inglés (imprescindible).\n\n¿Qué harás?\n✅ Administrar, mantener y optimizar plataformas de observabilidad basadas en el stack ELK.\n✅ Gestionar procesos de ingesta, procesamiento e indexación de logs y eventos.\n✅ Configurar y mantener dashboards y visualizaciones mediante Kibana.\n✅ Administrar plataformas de streaming de datos basadas en Apache Kafka y/o Confluent Kafka.\n✅ Diagnosticar y resolver incidencias complejas, garantizando el rendimiento y disponibilidad de las plataformas.\n\n¿Qué buscamos?\n✔ Experiencia consolidada en plataformas de observabilidad y monitorización.\n✔ Experiencia con Elasticsearch, Logstash y Kibana (ELK Stack).\n✔ Experiencia con Apache Kafka y/o Confluent Kafka.\n✔ Conocimientos de gestión, procesamiento y análisis de logs y eventos.\n✔ Capacidad de diagnóstico, optimización y resolución de incidencias técnicas.\n✔ Nivel alto de inglés, tanto oral como escrito (imprescindible).\nSe valorará especialmente:\n⭐ Experiencia en plataformas distribuidas y entornos de alta disponibilidad.\n⭐ Conocimientos de optimización del rendimiento de Elasticsearch y Kafka.\n⭐ Experiencia en plataformas corporativas con grandes volúmenes de datos.\n\n¿Qué ofrecemos?\n✨ Participación en un proyecto tecnológico especializado en observabilidad y análisis de datos.\n✨ Colaboración con equipos técnicos internacionales.\n✨ Modalidad de trabajo 100 % remoto desde España.\n✨ Salario de hasta 40.000 € brutos anuales.\n\n📩 ¿Te interesa?\nEnvíanos tu CV y forma parte de un proyecto donde podrás aportar tu experiencia en observabilidad, ELK y Kafka y seguir creciendo profesionalmente.🚀"
+}
