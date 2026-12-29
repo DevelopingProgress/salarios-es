@@ -1,0 +1,26 @@
+{
+ "id": "4503468753",
+ "url": "https://www.linkedin.com/jobs/view/4503468753/",
+ "source": "linkedin",
+ "captured": "2026-12-29T05:39:59Z",
+ "case": "",
+ "title": "STACKIT Platform Services - Observability Suite - Software Engineer (m/f/d)",
+ "company": "Schwarz Digits",
+ "location": "Barcelona",
+ "salary": "",
+ "criteria": [
+  {
+   "k": "Nivel de antigüedad",
+   "v": "No corresponde"
+  },
+  {
+   "k": "Tipo de empleo",
+   "v": "Jornada completa"
+  },
+  {
+   "k": "Sectores",
+   "v": "Servicios y consultoría de TI"
+  }
+ ],
+ "description": "Schwarz Digits creates the technological foundation for digital sovereignty in Europe. As the IT and digital division of the Schwarz Group, we develop and manage the IT infrastructures for the retail divisions Lidl and Kaufland, as well as Schwarz Production and PreZero. At the same time, we operate as an independent provider in the external market to support companies across Europe in their digital transformation. We bundle our core services in the areas of Cloud, Cyber Security, Data & AI, Communication, and Workspace.\n\nJoin us and contribute to digital sovereignty in Europe. With us, you will work at the intersection of agility and security: You will benefit from fast decision-making processes, enjoy genuine creative freedom in your projects, and be able to build upon the stable foundation of the Schwarz Group.\n\nYour Tasks\n\n• You design and develop components of the Observability Suite as sovereign cloud services, focusing on the integration of the Grafana LGTM stack (Loki, Grafana, Tempo, Mimir).\n• You extend our system architecture by identifying and implementing relevant open-source projects (e.g., OpenTelemetry, Prometheus) to capture logs, metrics, and traces.\n• You develop Kubernetes operators to automate the life cycle of cloud services\n• You develop and maintain REST APIs that allow our customers to programmatically access and control their monitoring and alerting lifecycles.\n• You take ownership in an agile \"You Build It - You Run It\" environment, acting as a bridge between development and SRE.\n• You conduct complex root cause analyses using logs, tracing and metrics - eat your own dogfood - identifying bottlenecks & issues and implementing sustainable fixes.\n\nYour Profile\n\n• You have deep enthusiasm for Software Engineering, Cloud-Native Observability and SRE\n• You actively own the entire software development lifecycle, go and k8s being your bread and butter - k8s operators preferably also a part of your arsenal\n• You are experienced with - or eager to master - the Grafana ecosystem\n• You understand the observability needs in today's cloud environment services and know how to instrument them effectively.\n• You enjoy discovering new technologies (e.g. OpenTelemetry) and are excited about sharing your knowledge with the community and the team.\n• You don't just look at dashboards; you understand the underlying data structures and how to optimize them for high-cardinality environments.\n\nWe look forward to receiving your application.\n\nSophie Barbara Noelle Nuffer\n\n•  Reference no. 48364 Stiftsbergstraße 1\n•  74172 Neckarsulm, Germany"
+}

@@ -1,0 +1,26 @@
+{
+ "id": "4503461249",
+ "url": "https://www.linkedin.com/jobs/view/4503461249/",
+ "source": "linkedin",
+ "captured": "2026-12-29T05:39:59Z",
+ "case": "",
+ "title": "AI operations Support Engineer",
+ "company": "PRIMUS Global Solutions (PRIMUS UK & Europe)",
+ "location": "Barcelona",
+ "salary": "",
+ "criteria": [
+  {
+   "k": "Nivel de antigüedad",
+   "v": "Intermedio"
+  },
+  {
+   "k": "Tipo de empleo",
+   "v": "Contrato por obra"
+  },
+  {
+   "k": "Sectores",
+   "v": "Servicios y consultoría de TI"
+  }
+ ],
+ "description": "We're looking for an AI Operations Support Engineer who can code, troubleshoot, and contribute to this automation-first vision while supporting ML/Data Science platforms running at scale.\n\n• Perform L2 investigation and resolution for incidents across cloud-hosted enterprise AI platforms (Azure, AWS) that were not resolved by existing bots or automated systems\n• Write and maintain Python-based automation scripts, runbooks, and self-healing utilities to reduce repetitive support tasks\n• Leverage vibe coding techniques (AI-assisted development using tools like GitHub Copilot, Cursor, or similar) to rapidly prototype solutions, debug issues, and accelerate delivery\n• Support and troubleshoot containerised workloads running on Kubernetes, including Kubeflow pipelines, ArgoCD deployments, pod health, and log analysis via Kibana\n• Build and maintain observability stacks using Grafana and Prometheus for platform monitoring and alerting\n• Support Infrastructure as Code (IaC) for ML/Data Science platforms at scale\n• Collaborate with L1 operators and senior engineers during incident response, contributing to root-cause analysis and post-mortems\n• Participate in shift-based support rotations, ensuring SLA adherence and timely resolution of platform issues\n• Contribute to knowledge base articles (KBAs) and internal documentation to enable self-service and reduce repeat tickets\n• Work within ServiceNow for ticket management, escalation workflows, and support metrics tracking\n• Participate in Agile ceremonies (sprint planning, standups, retrospectives) and deliver work in sprint cycles\n\nDESIRABLE SKILLS\n\n• Exposure to Agentic AI bot development — building conversational agents, integrating with LLMs, or developing bot frameworks (e.g., LangChain, Semantic Kernel, Teams Bot Framework)\n• Experience with cloud platforms (Azure preferred, AWS a plus)\n• Experience with CI/CD pipelines and GitOps workflows\n• Basic understanding of ITSM processes (Incident, Change, Problem management)\n• Familiarity with ServiceNow dashboards and reporting\n\nWHAT YOU'LL GET\n\n• Hands-on experience operating enterprise AI platforms at scale\n• Opportunity to build intelligent automation and Agentic bots that directly eliminate toil\n• Mentorship from senior SREs and AI Operations Engineers\n• A clear growth path from support engineering into SRE / platform engineering / AI automation roles\n• Exposure to cutting-edge AI/ML platforms and cloud-native technologies"
+}

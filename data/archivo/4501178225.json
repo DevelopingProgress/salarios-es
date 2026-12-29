@@ -1,0 +1,26 @@
+{
+ "id": "4501178225",
+ "url": "https://www.linkedin.com/jobs/view/4501178225/",
+ "source": "linkedin",
+ "captured": "2026-12-29T05:40:00Z",
+ "case": "",
+ "title": "Technical Lead - Advanced Analytics & MLOps (m/f/d)",
+ "company": "ZF Group",
+ "location": "Barcelona",
+ "salary": "",
+ "criteria": [
+  {
+   "k": "Nivel de antigüedad",
+   "v": "No corresponde"
+  },
+  {
+   "k": "Tipo de empleo",
+   "v": "Jornada completa"
+  },
+  {
+   "k": "Sectores",
+   "v": "Fabricación de vehículos de motor"
+  }
+ ],
+ "description": "Job description:\n\n-   At ZF, we are not just building analytics; we are redefining how they are built. We are looking for a Technical Lead to drive the engineering standards for our Global Advanced Analytics function. \nIn this role, you will be the technical anchor for our agile Squads, working side-by-side with Data Scientists and Business Product Owners to architect scalable solutions. You will not only oversee what we build but revolutionize how we build it. You will champion an AI-first development culture, leveraging state-of-the-art Generative AI tools (e.g., Gemini, Copilot) to accelerate coding, automate testing, and push our \"ways of working\" to market-leading standards. \nYou will lead a core technical team of 2–4 engineers (with plans to grow) while acting as the primary solution architect within our cross-functional squads. \n \nWhat you could expect as Technical Lead for Advanced Analytics & MLOps:\n\n• Act as the Technical Lead within cross-functional Squads. You will partner with Product Owners, our AI lead and Business Translators to turn business needs into robust technical designs.\n• Define the architecture, approach, and data flow for new solutions before a single line of code is written, ensuring feasibility and scalability.\n• \"Own\" the production pipeline. You are responsible for ensuring that the experimental models built by the squads are successfully refactored, hardened, and deployed into production.\n• Champion the use of Generative AI tools to supercharge the team's velocity. You will establish workflows where AI is used for code generation, unit test creation, documentation, and refactoring.\n• Enforce a \"Clean Code\" culture using Python. You will set the standards for Object-Oriented Programming (OOP), modular design, and library management.\n• Constantly evaluate new libraries, AI assistants, and DevTools to ensure our tech stack remains on the bleeding edge of the industry.\n• Directly lead, mentor, and grow a team of 2-4 Data Engineers/DevOps specialists.\n• Oversee the design and maintenance of CI/CD pipelines, git workflows, and automated testing frameworks. \n \nWhat we expect from you as an Internal Advanced Analytics Business Consultant: \n\n• 10+ years of experience in Data Engineering, Software Engineering, Data Science or MLOps.\n• You don't just know about AI; you use it daily to write better code faster. You are excited to teach a team how to leverage AI for 10x productivity.\n• This is a role for a \"Fixer\" and a \"Builder.\" You will have a tangible impact on how ZF operates globally.\n• Exposure to the highest levels of business and technology strategy.\n• Expert proficiency in Python (OOP, library building, package management) and data science, writing fast efficient and effective code.\n• Deep hands-on experience with Databricks and Azure architecture.\n• Strong background in MLops, CI/CD, containerization, and agile software delivery.\n• Experience leading or mentoring technical talent. You know how to conduct a code review that inspires rather than criticizes.\n• Fluency in English, Spanish a plus. \n \nWhy you should choose ZF in Barcelona: \n\n• You will sit at the right hand of the Head of Advanced Analytics, shaping the department's reputation and trajectory.\n• A mandate to use the latest Generative AI tools to modernize how software is built.\n• A leadership role with a clear path to expand your team and influence.\n• You will be the architect behind the solutions that drive ZF’s data transformation."
+}

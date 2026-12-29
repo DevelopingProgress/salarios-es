@@ -1,0 +1,26 @@
+{
+ "id": "4503236410",
+ "url": "https://www.linkedin.com/jobs/view/4503236410/",
+ "source": "linkedin",
+ "captured": "2026-12-29T05:40:00Z",
+ "case": "",
+ "title": "AI Engineer Mid-Senior",
+ "company": "Realnaut",
+ "location": "Madrid",
+ "salary": "",
+ "criteria": [
+  {
+   "k": "Nivel de antigüedad",
+   "v": "Algo de responsabilidad"
+  },
+  {
+   "k": "Tipo de empleo",
+   "v": "Jornada completa"
+  },
+  {
+   "k": "Sectores",
+   "v": "Tecnología, información e internet"
+  }
+ ],
+ "description": "Estamos montando un equipo de IA y buscamos un/a AI Engineer Mid-Senior que se sume a él 🚀\n\nAquí no vas a programar a ciegas. Esto va de vender y de mover la aguja: cada servicio que despliegues en Google Cloud y cada flujo con modelos de IA que construyas servirá para automatizar operaciones y mejorar la experiencia de miles de usuarios.\n\n• Ubicación: Hibrido en Madrid.\n• Idiomas: Español nativo o bilingüe. El inglés técnico es un plus.\n\nQué harás\n\n• Desarrollar sobre Google Cloud: construirás y desplegarás servicios en GCP desde la consola, el CLI y la infraestructura como código.\n• Llevar la IA a producción: integrarás modelos de IA generativa (Gemini / Vertex AI) en casos de uso reales del negocio.\n• Conectar sistemas: crearás APIs y backends en Python que unan la IA con las aplicaciones del cliente.\n• Cuidar el código: crearás y mantendrás repositorios en GitHub, con ramas, pull requests, revisiones de código y pipelines de CI/CD.\n• Hacer equipo: trabajarás con el Team Lead para proponer soluciones, estimar y entregar rápido y con calidad.\n\nQué buscamos\nLo imprescindible:\n\n• 3–5 años desarrollando software, con experiencia práctica en Google Cloud Platform.\n• Experiencia con entornos de IA: Gemini / Vertex AI en GCP o Azure OpenAI.\n• Git y GitHub en tu día a día: haber creado y gestionado repositorios, no solo haberlos usado.\n• Buen nivel de Python y desarrollo de APIs REST.\n• Ganas de proponer, cuestionar y aprender rápido en un equipo que se está formando.\nHerramientas:\n\n• Cloud: GCP (Cloud Run | Cloud Functions | GKE | IAM | BigQuery)\n• IA: Vertex AI | Gemini | Azure OpenAI\n• Desarrollo: Python | FastAPI | APIs REST\n• DevOps: Git | GitHub | GitHub Actions | Docker | Kubernetes\nPuntos extra:\n\n• RAG, agentes de IA o frameworks como LangChain / LangGraph.\n• Infraestructura como código (Terraform).\n• Certificación de Google Cloud.\n• Experiencia en turismo, retail, e-commerce...\n• Disponibilidad para incorporarte ASAP.\n\nQué te ofrecemos\n\n• Vacaciones: 23 días laborables al año.\n• Cultura Cloud Native & Agile: adoptamos la IA rápido, experimentamos y evitamos la burocracia innecesaria.\n• Learning Path: acceso a Coursera y A Cloud Guru, y certificaciones oficiales pagadas (AWS, Scrum, PMP, ITIL, ISTQB).\n• Comunidad Realnaut: canales de innovación, data y ocio, y eventos de team building (Realnautenimiento).\n\nTe esperamos! 📩"
+}

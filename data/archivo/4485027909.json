@@ -1,0 +1,26 @@
+{
+ "id": "4485027909",
+ "url": "https://www.linkedin.com/jobs/view/4485027909/",
+ "source": "linkedin",
+ "captured": "2026-12-29T05:39:59Z",
+ "case": "",
+ "title": "Senior Platform engineer (m/f/d) (SRE | Automation | Infrastructure | Operations)",
+ "company": "SOFICO",
+ "location": "Madrid",
+ "salary": "",
+ "criteria": [
+  {
+   "k": "Nivel de antigüedad",
+   "v": "Intermedio"
+  },
+  {
+   "k": "Tipo de empleo",
+   "v": "Jornada completa"
+  },
+  {
+   "k": "Sectores",
+   "v": "Desarrollo de software y Servicios y consultoría de TI"
+  }
+ ],
+ "description": "About The Job & Sofico Platform Engineering\n\nAt Sofico, we power the automotive finance, leasing, and fleet mobility industry with mission-critical software solutions running for top-tier enterprise clients worldwide.\n\nOur Platform Engineering organization ensures our environments remain robust, performant, and operational 24/7. Because running an enterprise platform spans both advanced forward-looking engineering and day-to-day operational execution, we are hiring Platform Engineers across specialized tracks.\n\nFrom our Ghent office, you'll join one of our specialized Platform Engineering tracks, owning and evolving the technologies and processes that keep SOFICO's platforms robust, performant, and operational 24/7.\n\nWhether you're passionate about deep infrastructure, GitOps-driven automation, production reliability, or hands-on platform operations, you'll play a key role in delivering a secure and dependable foundation for our products and customers.\n\nWhat You'll Do\n\nWe have dedicated teams tailored to different strengths, expertise and career interests.\n\n•  Site Reliability Engineering (SRE)\n• What you’ll do: Focus on platform resilience, system health, and high availability. You define and monitor SLOs/SLAs, lead incident triage and root cause analyses (RCA), and build end-to-end observability across our platforms\n• Key Technologies: Prometheus, Grafana, Loki, FluentBit, Zabbix, OpsGenie, Linux, Bash/Python/Go\n•  Platform Automation Team (PAT)\n• What you’ll do: Drive engineering speed and reliability through self-service internal developer tooling and Infrastructure as Code (IaC). You build CI/CD delivery pipelines, manage GitOps configurations, and automate container workloads\n• Key Technologies: Kubernetes (K8s), Helm, Flux / ArgoCD, Terraform, Ansible, Atlantis, Docker / Podman, GitHub Actions, HashiCorp Vault\n•  Platform Infrastructure Team (PIT)\n• What you’ll do: Scale and manage our hybrid cloud, on-prem virtual environments, core network topology, and enterprise databases. You ensure optimal capacity, manage perimeter security, and oversee OS lifecycles\n• Key Technologies: Azure, Oracle Cloud Infrastructure (OCI), VMware, Nutanix, Oracle DB, MSSQL, PostgreSQL, GoldenGate, Cloudflare (WAF/Tunnels), IPSEC VPNs, Foreman, Veeam\n•  Platform Operations\n• What you’ll do: Ensure stable day-to-day platform operations without the overhead of engineering new automation or tools. You execute standard operating procedures (SOPs), process routine service desk tickets, handle manual patch/deployment tasks, and perform scheduled environment maintenance\n• Key Technologies: Jira Service Management, Linux & Windows Server CLI, basic SQL execution (Oracle / MSSQL), standard runbooks & SOPs, Zabbix/OpsGenie alert monitoring\n\nWhat You Bring\n\n• Expertise or experience in one of these above mentioned tracks\n• Reliability & Ownership: Dedication to delivering on commitments and keeping services running smoothly\n• Collaboration: Strong team orientation, eager to pair and support colleagues\n• Communication: Clear written and spoken English; able to communicate technical status clearly in tickets and meetings\n\nWhether you're an expert in one of these areas or bring experience across several tracks, we'd be excited to hear from you and we would love to explore how you can contribute to our team.\n\nReady to build the secure and deterministic capabilities behind the next generation of mobility software? Join SOFICO and let's shape what's next together!"
+}

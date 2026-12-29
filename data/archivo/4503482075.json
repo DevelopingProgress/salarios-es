@@ -1,0 +1,26 @@
+{
+ "id": "4503482075",
+ "url": "https://www.linkedin.com/jobs/view/4503482075/",
+ "source": "linkedin",
+ "captured": "2026-12-29T05:39:59Z",
+ "case": "",
+ "title": "STACKIT Platform Services - Site Reliability Engineer (m/f/d)",
+ "company": "Schwarz Digits",
+ "location": "Barcelona",
+ "salary": "",
+ "criteria": [
+  {
+   "k": "Nivel de antigüedad",
+   "v": "No corresponde"
+  },
+  {
+   "k": "Tipo de empleo",
+   "v": "Jornada completa"
+  },
+  {
+   "k": "Sectores",
+   "v": "Servicios y consultoría de TI"
+  }
+ ],
+ "description": "Schwarz Digits creates the technological foundation for digital sovereignty in Europe. As the IT and digital division of the Schwarz Group, we develop and manage the IT infrastructures for the retail divisions Lidl and Kaufland, as well as Schwarz Production and PreZero. At the same time, we operate as an independent provider in the external market to support companies across Europe in their digital transformation. We bundle our core services in the areas of Cloud, Cyber Security, Data & AI, Communication, and Workspace.\n\nJoin us and contribute to digital sovereignty in Europe. With us, you will work at the intersection of agility and security: You will benefit from fast decision-making processes, enjoy genuine creative freedom in your projects, and be able to build upon the stable foundation of the Schwarz Group.\n\nYour Tasks\n\n• You design and operate the one or the other sovereign cloud services with focus on pure excellence.\n• You ensure the reliability, performance, and fault tolerance of the messaging infrastructure by implementing robust disaster recovery and failover strategies and tune operating system configurations for low-latency delivery.\n• You are on the forefront of setting standards which allow our Service Level Objectives (SLOs) to be continuously met, ensuring system stability.\n• You define best practices for application developers and build a self-service platform that makes it easy for internal teams to independently configure their integrations.\n• You conduct regular Chaos Engineering tests and incident response simulations to detect vulnerabilities early and guarantee resilient production services.\n• You lead structured post-mortems and root cause analyses for production incidents and implement sustainable corrective measures.\n\nYour Profile\n\n• You have a strong passion for Site Reliability Engineering, distributed systems, cloud-native architectures, and full automation.\n• You bring solid experience with Go, Kubernetes, Infrastructure as Code, and automating production environments.\n• You are familiar with SRE concepts such as Error Budgets, SLAs/SLOs/SLIs, and Chaos Engineering methods.\n• You understand the operational requirements of complex platform services (i.e. PubSub, KMS, Secrets Manager, DNS, MailOut) and know how to make them highly available and reliable.\n• You enjoy exploring new technologies (e.g., OpenTelemetry) and enthusiastically share your knowledge with the community and team.\n• You look beyond dashboards to understand the underlying data structures and how to optimize them for high-cardinality environments.\n\nWe look forward to receiving your application.\n\nSophie Barbara Noelle Nuffer\n\n•  Reference no. 48363 Stiftsbergstraße 1\n•  74172 Neckarsulm, Germany"
+}
