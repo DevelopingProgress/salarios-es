@@ -1,0 +1,26 @@
+{
+ "id": "4503962953",
+ "url": "https://www.linkedin.com/jobs/view/4503962953/",
+ "source": "linkedin",
+ "captured": "2026-12-29T14:39:59Z",
+ "case": "",
+ "title": "Azure Infrastructure Specialist Senior",
+ "company": "Tecnicas Reunidas",
+ "location": "Madrid",
+ "salary": "",
+ "criteria": [
+  {
+   "k": "Nivel de antigüedad",
+   "v": "Intermedio"
+  },
+  {
+   "k": "Tipo de empleo",
+   "v": "Jornada completa"
+  },
+  {
+   "k": "Sectores",
+   "v": "Petróleo y gas y Servicios y consultoría de TI"
+  }
+ ],
+ "description": "Funciones:\n\n• Diseñar, implantar y evolucionar arquitecturas cloud sobre Microsoft Azure, garantizando los principios de seguridad, escalabilidad, resiliencia y alta disponibilidad.\n• Liderar proyectos de migración y modernización desde entornos on-premises hacia Azure, coordinando todas las fases del ciclo de vida del proyecto.\n• Definir, desarrollar y mantener infraestructuras mediante Infraestructura como Código (IaC), asegurando despliegues consistentes y repetibles.\n• Automatizar la provisión y operación de servicios mediante Terraform, Azure DevOps y otras herramientas de automatización.\n• Diseñar y administrar soluciones de identidad, acceso, networking y conectividad híbrida entre entornos cloud y on-premises.\n• Implementar y gestionar servicios de observabilidad, monitorización y análisis de rendimiento de la plataforma.\n• Definir estándares, procedimientos y buenas prácticas de gobierno y operación de la plataforma Azure.\nIdentificar oportunidades de optimización de costes y eficiencia operativa aplicando principios FinOps.\n• Colaborar con equipos de Arquitectura, Infraestructura, Desarrollo, Ciberseguridad y proveedores tecnológicos para garantizar la correcta evolución de los servicios cloud.\n• Participar en iniciativas de innovación tecnológica relacionadas con Inteligencia Artificial, automatización avanzada y servicios cloud de nueva generación.\n• Actuar como referente técnico y asesor en la toma de decisiones relacionadas con la estrategia cloud corporativa.\n• Proporcionar soporte de alto nivel para la resolución de incidencias complejas y problemas de rendimiento o disponibilidad.\n\nRequisitos:\n\n• Titulación técnica.\n• Experiencia de al menos 5 años de experiencia en entornos Microsoft Azure.\n• Experiencia demostrable en diseño e implantación de arquitecturas cloud empresariales.\n• Participación en proyectos de migración, transformación y modernización tecnológica.\n• Experiencia en automatización de infraestructuras y despliegues mediante Terraform y Azure DevOps.\n• Experiencia en entornos empresariales de gran tamaño y alta criticidad.\nCertificaciones recomendadas:\n\n• Microsoft Certified: Azure Administrator Associate (AZ-104).\n• Microsoft Certified: Azure Solutions Architect Expert (AZ-305).\n• Microsoft Certified: DevOps Engineer Expert (AZ-400).\nOtras certificaciones relacionadas con Azure, Kubernetes, Seguridad Cloud o Inteligencia Artificial.\n\n• Participación en proyectos internacionales de primer nivel dentro del sector, donde confluyen equipos multidisciplinares, con un entorno dinámico de trabajo que fomenta el crecimiento personal y la formación profesional continua.\n \n\n• En Técnicas Reunidas además apostamos por las medidas de conciliación, por ello, trabajamos bajo un modelo híbrido (dos días de teletrabajo por semana), con flexibilidad horaria (de entrada y de salida) y jornada intensiva en verano.\n \n\n• Ofrecemos adaptación específica del puesto de trabajo para personas con Certificado de Discapacidad del 33% o superior."
+}
