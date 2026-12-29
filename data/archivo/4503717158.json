@@ -1,0 +1,26 @@
+{
+ "id": "4503717158",
+ "url": "https://www.linkedin.com/jobs/view/4503717158/",
+ "source": "linkedin",
+ "captured": "2026-12-29T03:40:06Z",
+ "case": "",
+ "title": "IT Application DevOps Engineer - Windows & Automation",
+ "company": "BME | Bolsas y Mercados Españoles",
+ "location": "Las Rozas de Madrid",
+ "salary": "",
+ "criteria": [
+  {
+   "k": "Nivel de antigüedad",
+   "v": "Intermedio"
+  },
+  {
+   "k": "Tipo de empleo",
+   "v": "Jornada completa"
+  },
+  {
+   "k": "Sectores",
+   "v": "Banca, Mercados de capitales y Servicios y consultoría de TI"
+  }
+ ],
+ "description": "Do you want to work in an agile environment where passion, trust, innovation and operational robustness are key principles?\nAre you interested in improving the reliability, automation and operational efficiency of business-critical applications running on Microsoft technologies? If so, we have an exciting opportunity for you!\nWe are looking for an Application DevOps Engineer with strong knowledge of Windows application environments, particularly .NET and Microsoft SQL Server, to join our Application Operations organization. You will work closely with application development and infrastructure teams, focusing on application monitoring, deployment automation, troubleshooting and continuous improvement of operational processes to ensure the stability and reliability of our financial markets applications. If this sounds interesting to you, don't hesitate and apply now in English.\n \n \n \nWhat You Will Do\n\n• operate, maintain and continuously improve the reliability, availability and performance of business-critical applications running on Windows Server environments.\n• implement and maintain automated application deployment and release processes using Ansible and PowerShell, improving consistency, efficiency and reliability.\n• develop and enhance application monitoring, alerting and observability solutions, focusing on Windows services, .NET applications and SQL Server components.\n• troubleshoot complex application issues involving Windows Server, IIS, .NET components, SQL Server connectivity and application dependencies.\n• implement and enhance monitoring, alerting and observability solutions using tools such as Grafana, Prometheus and ELK.\n• collaborate with development and infrastructure teams to improve application operability, deployment processes and system performance.\n• contribute to continuous improvement initiatives, promoting automation, standardization and operational best practices.\n \n \n \n \nWhat You Bring\n\n• strong knowledge of Windows Server environments, including application services, system configuration, performance monitoring and troubleshooting.\n• solid understanding of .NET application architectures, including .NET Framework, modern .NET environments, application configuration and runtime dependencies.\n• good knowledge of Microsoft SQL Server, including database connectivity, performance monitoring, troubleshooting and application integration.\n• strong PowerShell and Ansible scripting skills, with hands-on experience automating application deployments, configurations and operational tasks.\n• experience with IIS, Windows Services and troubleshooting applications running on Microsoft technologies.\n• experience with application monitoring and observability tools such as Grafana, ELK, Prometheus or equivalent solutions.\n• familiarity with Git, CI/CD pipelines and automated application deployment processes.\n• strong analytical and problem-solving skills, with a proactive mindset and the ability to collaborate effectively across development and infrastructure teams."
+}
