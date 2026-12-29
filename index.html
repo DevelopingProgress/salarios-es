@@ -350,7 +350,7 @@
   </div>
   <nav class="tabs" role="tablist">
     <a href="#denunciadas" role="tab" id="t-denunciadas" aria-controls="denunciadas" aria-selected="true"><span class="tab-ico" aria-hidden="true">📋</span><span class="tab-l">Ofertas denunciadas</span><span class="tab-s">Ofertas</span></a>
-    <a href="#manual" role="tab" id="t-manual" aria-controls="manual" aria-selected="false"><span class="tab-ico" aria-hidden="true">✍️</span><span class="tab-l">Denunciar a mano</span><span class="tab-s">A mano</span></a>
+    <a href="#manual" role="tab" id="t-manual" aria-controls="manual" aria-selected="false"><span class="tab-ico" aria-hidden="true">✍️</span><span class="tab-l">Denunciar manualmente</span><span class="tab-s">Manual</span></a>
     <a href="#instrucciones" role="tab" id="t-instrucciones" aria-controls="instrucciones" aria-selected="false"><span class="tab-ico" aria-hidden="true">⚡</span><span class="tab-l">Denunciar con Tampermonkey</span><span class="tab-s">Automático</span></a>
     <a href="#app" role="tab" id="t-app" aria-controls="app" aria-selected="false"><span class="tab-ico" aria-hidden="true">📲</span><span class="tab-l">Instalar la app</span><span class="tab-s">App</span></a>
   </nav>
@@ -363,7 +363,7 @@
   </aside>
   <section id="denunciadas" role="tabpanel" aria-labelledby="t-denunciadas">
   <h1>Ofertas denunciadas por no indicar el salario</h1>
-  <p class="lead">Ofertas de LinkedIn dirigidas a España denunciadas <a href="#manual">a mano</a> o <a href="#instrucciones">con Tampermonkey</a> por no mostrar la retribución inicial, como exige el Real Decreto-ley 39/2026. Solo aparecen las denuncias cuya recepción ha confirmado LinkedIn por correo.</p>
+  <p class="lead">Ofertas de LinkedIn dirigidas a España denunciadas <a href="#manual">manualmente</a> o <a href="#instrucciones">con Tampermonkey</a> por no mostrar la retribución inicial, como exige el Real Decreto-ley 39/2026. Solo aparecen las denuncias cuya recepción ha confirmado LinkedIn por correo.</p>
 
   <div class="tiles tiles-4">
     <div class="tile"><span class="tv" id="s-jobs">–</span><span class="tl">ofertas</span></div>
@@ -416,7 +416,7 @@
   </section>
 
   <section id="manual" role="tabpanel" aria-labelledby="t-manual" hidden>
-  <h1>Denunciar a mano</h1>
+  <h1>Denunciar manualmente</h1>
   <p class="lead">Sirve en el navegador y en la app de LinkedIn del móvil, sin instalar nada. Lo importante es poner el correo <code>salarios.es.rangos@gmail.com</code>: así la confirmación de LinkedIn llega allí y la oferta aparece en la <a href="#denunciadas">lista</a>.</p>
 
   <div class="card">
@@ -450,7 +450,7 @@
 
   <section id="instrucciones" role="tabpanel" aria-labelledby="t-instrucciones" hidden>
   <h1>Denunciar con Tampermonkey (automático)</h1>
-  <p class="lead">Desde el 19 de noviembre de 2026 las ofertas de empleo en España deben indicar la retribución inicial. Este script de Tampermonkey rellena por ti el formulario de denuncia de LinkedIn en el ordenador. Tú solo revisas y pulsas «Enviar». En el móvil, o sin instalar nada, usa la <a href="#manual">denuncia a mano</a>.</p>
+  <p class="lead">Desde el 19 de noviembre de 2026 las ofertas de empleo en España deben indicar la retribución inicial. Este script de Tampermonkey rellena por ti el formulario de denuncia de LinkedIn en el ordenador. Tú solo revisas y pulsas «Enviar». En el móvil, o sin instalar nada, usa la <a href="#manual">denuncia manual</a>.</p>
 
   <div class="card">
     <strong>Con un clic en ⚑ Denunciar (auto), el script:</strong>
@@ -551,7 +551,7 @@
   </details>
   <details>
     <summary>El formulario se queda a medias</summary>
-    <p>LinkedIn cambia sus textos a veces. El aviso del script indica en qué paso se ha parado; el formulario queda abierto para que lo termines a mano.</p>
+    <p>LinkedIn cambia sus textos a veces. El aviso del script indica en qué paso se ha parado; el formulario queda abierto para que lo termines manualmente.</p>
   </details>
   <details>
     <summary>Sale «Intento 2/5 fallido…»</summary>
@@ -658,7 +658,7 @@
       <h3>4. Cómo funciona esta campaña</h3>
       <ol>
         <li>Encuentras en LinkedIn una oferta dirigida a España sin salario.</li>
-        <li>La denuncias con el formulario de contenido ilícito de LinkedIn, <a href="#manual" data-close>a mano</a> o <a href="#instrucciones" data-close>con el script de Tampermonkey</a>, poniendo el correo <code>salarios.es.rangos@gmail.com</code>.</li>
+        <li>La denuncias con el formulario de contenido ilícito de LinkedIn, <a href="#manual" data-close>manualmente</a> o <a href="#instrucciones" data-close>con el script de Tampermonkey</a>, poniendo el correo <code>salarios.es.rangos@gmail.com</code>.</li>
         <li>LinkedIn confirma la denuncia en ese correo. A partir de ahí, la oferta aparece sola en la <a href="#denunciadas" data-close>lista pública</a>, con el número de caso, las fechas y la decisión de LinkedIn.</li>
         <li>Con 👍/👎 la comunidad corrige errores: las ofertas que sí indican el salario se ocultan.</li>
       </ol>
@@ -713,7 +713,7 @@
         await navigator.clipboard.writeText(await res.text());
         status.textContent = done;
       } catch (e) {
-        status.textContent = t('No se pudo copiar. Abre el archivo y cópialo a mano.', 'Could not copy. Open the file and copy it by hand.');
+        status.textContent = t('No se pudo copiar. Abre el archivo y cópialo manualmente.', 'Could not copy. Open the file and copy it manually.');
       }
     });
   });
@@ -1301,7 +1301,7 @@
   // El resumen se abre solo en pantallas anchas; en el móvil queda plegado.
   if (window.matchMedia('(min-width: 720px)').matches) $('ranks-wrap').open = true;
 
-  // Botones «Copiar» de la denuncia a mano.
+  // Botones «Copiar» de la denuncia manual.
   if (navigator.clipboard && window.isSecureContext) {
     document.querySelectorAll('button.copy').forEach((b) => {
       b.hidden = false;
@@ -1311,7 +1311,7 @@
           await navigator.clipboard.writeText(document.getElementById(b.dataset.copy).textContent.trim());
           st.textContent = t('Copiado.', 'Copied.');
         } catch (e) {
-          st.textContent = t('No se pudo copiar: selecciónalo y cópialo a mano.', 'Could not copy: select it and copy it by hand.');
+          st.textContent = t('No se pudo copiar: selecciónalo y cópialo manualmente.', 'Could not copy: select it and copy it manually.');
         }
       });
     });

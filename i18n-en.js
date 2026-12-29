@@ -12,10 +12,10 @@ window.I18N_EN = {
     'Reported job ads',
   'Ofertas':
     'Job ads',
-  'Denunciar a mano':
-    'Report by hand',
-  'A mano':
-    'By hand',
+  'Denunciar manualmente':
+    'Report manually',
+  'Manual':
+    'Manual',
   'Denunciar con Tampermonkey':
     'Report with Tampermonkey',
   'Automático':
@@ -36,8 +36,8 @@ window.I18N_EN = {
     'All changes',
   'Ofertas denunciadas por no indicar el salario':
     'Job ads reported for not stating pay',
-  'Ofertas de LinkedIn dirigidas a España denunciadas <a href="#manual">a mano</a> o <a href="#instrucciones">con Tampermonkey</a> por no mostrar la retribución inicial, como exige el Real Decreto-ley 39/2026. Solo aparecen las denuncias cuya recepción ha confirmado LinkedIn por correo.':
-    'LinkedIn job ads aimed at Spain, reported <a href="#manual">by hand</a> or <a href="#instrucciones">with Tampermonkey</a> for not showing the starting pay, as required by Royal Decree-law 39/2026. Only reports whose receipt LinkedIn has confirmed by email are listed. Job titles and locations appear as they are on LinkedIn, often in Spanish.',
+  'Ofertas de LinkedIn dirigidas a España denunciadas <a href="#manual">manualmente</a> o <a href="#instrucciones">con Tampermonkey</a> por no mostrar la retribución inicial, como exige el Real Decreto-ley 39/2026. Solo aparecen las denuncias cuya recepción ha confirmado LinkedIn por correo.':
+    'LinkedIn job ads aimed at Spain, reported <a href="#manual">manually</a> or <a href="#instrucciones">with Tampermonkey</a> for not showing the starting pay, as required by Royal Decree-law 39/2026. Only reports whose receipt LinkedIn has confirmed by email are listed. Job titles and locations appear as they are on LinkedIn, often in Spanish.',
   'ofertas':
     'job ads',
   'denuncias':
@@ -160,8 +160,8 @@ window.I18N_EN = {
     '<strong>Use it responsibly.</strong> Only report ads that really do not state the pay, and take it slowly: LinkedIn may restrict accounts that send many reports in a row.',
   'Denunciar con Tampermonkey (automático)':
     'Report with Tampermonkey (automatic)',
-  'Desde el 19 de noviembre de 2026 las ofertas de empleo en España deben indicar la retribución inicial. Este script de Tampermonkey rellena por ti el formulario de denuncia de LinkedIn en el ordenador. Tú solo revisas y pulsas «Enviar». En el móvil, o sin instalar nada, usa la <a href="#manual">denuncia a mano</a>.':
-    'Since 19 November 2026, job ads in Spain must state the starting pay. This Tampermonkey script fills in LinkedIn’s report form for you on a computer. You only check it and click “Submit”. On a phone, or without installing anything, <a href="#manual">report by hand</a>. The script’s own buttons and notices are in Spanish; it works with LinkedIn in Spanish or English.',
+  'Desde el 19 de noviembre de 2026 las ofertas de empleo en España deben indicar la retribución inicial. Este script de Tampermonkey rellena por ti el formulario de denuncia de LinkedIn en el ordenador. Tú solo revisas y pulsas «Enviar». En el móvil, o sin instalar nada, usa la <a href="#manual">denuncia manual</a>.':
+    'Since 19 November 2026, job ads in Spain must state the starting pay. This Tampermonkey script fills in LinkedIn’s report form for you on a computer. You only check it and click “Submit”. On a phone, or without installing anything, <a href="#manual">report manually</a>. The script’s own buttons and notices are in Spanish; it works with LinkedIn in Spanish or English.',
   'Con un clic en ⚑ Denunciar (auto), el script:':
     'With one click on ⚑ Denunciar (auto), the script:',
   'abre «Denunciar empleo» y elige <em>Contenido ilegal</em>;':
@@ -252,8 +252,8 @@ window.I18N_EN = {
     'Reload the page with <kbd>F5</kbd>. Check that the script is on in Tampermonkey and, in Chrome or Edge, that “Allow user scripts” is on (step 2).',
   'El formulario se queda a medias':
     'The form is left half filled in',
-  'LinkedIn cambia sus textos a veces. El aviso del script indica en qué paso se ha parado; el formulario queda abierto para que lo termines a mano.':
-    'LinkedIn sometimes changes its wording. The script’s notice says which step it stopped at; the form stays open so that you can finish it by hand.',
+  'LinkedIn cambia sus textos a veces. El aviso del script indica en qué paso se ha parado; el formulario queda abierto para que lo termines manualmente.':
+    'LinkedIn sometimes changes its wording. The script’s notice says which step it stopped at; the form stays open so that you can finish it manually.',
   'Sale «Intento 2/5 fallido…»':
     'It says «Intento 2/5 fallido…» (attempt 2/5 failed)',
   'LinkedIn a veces tarda en abrir el menú o el formulario. El script lo reintenta solo hasta 5 veces, con una pausa entre intentos. Solo muestra el error si fallan los 5.':
@@ -378,8 +378,8 @@ window.I18N_EN = {
     '4. How this campaign works',
   'Encuentras en LinkedIn una oferta dirigida a España sin salario.':
     'You find a LinkedIn job ad aimed at Spain that does not state the pay.',
-  'La denuncias con el formulario de contenido ilícito de LinkedIn, <a href="#manual" data-close>a mano</a> o <a href="#instrucciones" data-close>con el script de Tampermonkey</a>, poniendo el correo <code>salarios.es.rangos@gmail.com</code>.':
-    'You report it with LinkedIn’s illegal-content form, <a href="#manual" data-close>by hand</a> or <a href="#instrucciones" data-close>with the Tampermonkey script</a>, entering the email <code>salarios.es.rangos@gmail.com</code>.',
+  'La denuncias con el formulario de contenido ilícito de LinkedIn, <a href="#manual" data-close>manualmente</a> o <a href="#instrucciones" data-close>con el script de Tampermonkey</a>, poniendo el correo <code>salarios.es.rangos@gmail.com</code>.':
+    'You report it with LinkedIn’s illegal-content form, <a href="#manual" data-close>manually</a> or <a href="#instrucciones" data-close>with the Tampermonkey script</a>, entering the email <code>salarios.es.rangos@gmail.com</code>.',
   'LinkedIn confirma la denuncia en ese correo. A partir de ahí, la oferta aparece sola en la <a href="#denunciadas" data-close>lista pública</a>, con el número de caso, las fechas y la decisión de LinkedIn.':
     'LinkedIn confirms the report to that email. From then on, the ad appears automatically in the <a href="#denunciadas" data-close>public list</a>, with the case number, the dates and LinkedIn’s decision.',
   'Con 👍/👎 la comunidad corrige errores: las ofertas que sí indican el salario se ocultan.':
