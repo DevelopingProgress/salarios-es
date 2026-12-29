@@ -1,0 +1,26 @@
+{
+ "id": "4503468168",
+ "url": "https://www.linkedin.com/jobs/view/4503468168/",
+ "source": "linkedin",
+ "captured": "2026-12-29T05:10:00Z",
+ "case": "",
+ "title": "Junior IT Site Reliability Engineer",
+ "company": "Semidynamics",
+ "location": "Barcelona",
+ "salary": "",
+ "criteria": [
+  {
+   "k": "Nivel de antigüedad",
+   "v": "Sin experiencia"
+  },
+  {
+   "k": "Tipo de empleo",
+   "v": "Jornada completa"
+  },
+  {
+   "k": "Sectores",
+   "v": "Semiconductores"
+  }
+ ],
+ "description": "We are seeking a skilled junior IT/SRE to join our team and help us continue to drive innovation in the semiconductor industry. As junior IT/SRE, you will be responsible for the day-to-day operations of our systems and software infrastructure. You will work closely with our development and engineering teams to ensure the smooth deployment and operation of our products. We offer a competitive salary and benefits package, a flexible work environment, and the opportunity to work with a talented and experienced team. If you are passionate about technology and innovation, and have a desire to make a positive impact in the world, we encourage you to apply.\n\nKey Responsibilities:\n\n• Provide internal support\n• Monitor infrastructure and resolve issues\n• Manage and develop infrastructure\n• Maintain and develop internal tooling\n• Automate software delivery and deployment processes using GitLab CI\n\nRequirements\nWe are looking for strong experience in:\n\n• Linux system administration (RHEL)\n• Windows system administration\n• Strong problem-solving and analytical skills\n\nDesired Skills\n\n• Experience with one or more of the following is a plus:\n• Identity management\n• Networking knowledge\n• Git\n• Ansible (Configuration as Code)\n• GitLab CI\n• Docker ecosystem\n• Bash, Python\n• Monitoring solution setup (Prometheus/Grafana)\n• SLURM\n• Rust\n• Distributed storage - Ceph\n• Podman\n• Backup solutions\n• ZFS\n• VPN setup (Tailscale/Headscale)\n• Mikrotik\n• Other scripting/programming languages\n• EDA tools\n• Identity provider configuration, SAML, OIDC, SCIM\n\nWhy Semidynamics\n\n• Work at one of Europe's most promising deep-tech semiconductor scale-ups\n• Accelerated development path, with room to grow into confidential computing, memory isolation and software security\n• 4 days per week in the Barcelona office (city center), 1 day working from home\n• 1 week of work from anywhere in the world\n• Competitive package\n• A collaborative, technical, growth-oriented environment that values direct ownership and clear thinking"
+}

@@ -1,0 +1,26 @@
+{
+ "id": "4503702831",
+ "url": "https://www.linkedin.com/jobs/view/4503702831/",
+ "source": "linkedin",
+ "captured": "2026-12-29T05:09:59Z",
+ "case": "",
+ "title": "DevOps Engineer",
+ "company": "BME | Bolsas y Mercados Españoles",
+ "location": "Las Rozas de Madrid",
+ "salary": "",
+ "criteria": [
+  {
+   "k": "Nivel de antigüedad",
+   "v": "Intermedio"
+  },
+  {
+   "k": "Tipo de empleo",
+   "v": "Media jornada"
+  },
+  {
+   "k": "Sectores",
+   "v": "Mercados de capitales"
+  }
+ ],
+ "description": "BME is part of the SIX Group, headquartered in Zurich, Switzerland, and forms a critical part of the Spanish financial infrastructure. Are you enthusiastic about exciting projects in the financial industry and would like to work in a self-organized environment where collaboration, trust, and innovation are paramount? We are looking for a DevOps Engineer to play a key role in our transformation from traditional IT Operations towards a DevOps operating model. You will help evolve our operational practices through automation, observability, continuous improvement and close collaboration with application and engineering teams in a Multicultural environment.\n \nWhat You Will Do\n• Drive the transformation of IT Operations towards an automated and collaborative DevOps operating model.\n• Design and implement automation to reduce manual activities and improve the reliability of operational processes.\n• Build and improve CI/CD practices, deployment workflows, monitoring and observability for production services.\n• Provide1st and 2nd level support, including monitoring, triage, software deployment, and related operational activities.\n• Collaborate with application and engineering teams, sharing ownership of reliability, incidents and service improvements.\n• Participate in rotating shifts and the team’s rotating On-Call service to ensure operational coverage.\nWhat You Bring\n• Bachelor’s Degree or Higher Education Certificate in Information Technology or a similar field.\n• Experience in DevOps or IT Operations, supporting business-critical production environments and services.\n• Strong Linux knowledge and experience with container platforms such as Red Hat OpenShift and Kubernetes.\n• Experience with automation and CI/CD technologies such as Ansible and related deployment toolsets.\n• Experience driving DevOps transformation initiatives, promoting automation, collaboration and continuous improvement.\n• Hands-on experience with Control-M, including job monitoring, scheduling, troubleshooting, and operational support.\n• Fluent English and Spanish, both written and spoken, with the ability to communicate effectively in a professional environment in both languages."
+}

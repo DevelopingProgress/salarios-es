@@ -1,0 +1,26 @@
+{
+ "id": "4503481222",
+ "url": "https://www.linkedin.com/jobs/view/4503481222/",
+ "source": "linkedin",
+ "captured": "2026-12-29T05:10:00Z",
+ "case": "",
+ "title": "Cloud Engineer - Permanent",
+ "company": "Collective.work",
+ "location": "Barcelona",
+ "salary": "",
+ "criteria": [
+  {
+   "k": "Nivel de antigüedad",
+   "v": "No corresponde"
+  },
+  {
+   "k": "Tipo de empleo",
+   "v": "Jornada completa"
+  },
+  {
+   "k": "Sectores",
+   "v": "Desarrollo de software"
+  }
+ ],
+ "description": "Contexto\n\nCollective tiene como objetivo convertirse en el mejor agente de IA para el sourcing y la selección de talento, diseñado para ayudar a los recruiters a encontrar a los profesionales adecuados de forma más rápida y eficiente. Para los profesionales, la plataforma les permite dar visibilidad a su perfil y estar disponibles para nuevas oportunidades, sin comisiones. Para los recruiters, Collective ofrece Collective Recruiter, una suscripción que proporciona acceso a un conjunto de herramientas basadas en inteligencia artificial (sourcing, publicación de ofertas y matching automático), utilizadas por empresas de servicios IT (ESN), agencias, plataformas y empresas de staffing para identificar y contratar a los mejores perfiles.\n\nNuestra ambición es convertirnos en la principal alternativa a LinkedIn Recruiter para los profesionales de selección. Con más de 30.000 recruiters activos, cientos de millones de perfiles indexados y un fuerte crecimiento en Francia y Europa, buscamos reforzar nuestras capacidades de infraestructura cloud.\n\nFundada en 2021 por Jean y Paul, Collective nació dentro del estudio Hexa (anteriormente eFounders). Ese mismo año, la empresa levantó 10 millones de euros para acelerar su crecimiento y construir el futuro del recruiting.\n\nCifras Clave\n\n• Más de 30.000 recruiters profesionales activos\n• Más de 70.000 búsquedas realizadas cada semana\n• Más de 10.000 ofertas de empleo publicadas cada semana\n• 800 millones de perfiles profesionales indexados en todo el mundo\n\nMisiones\n\n• Diseñar, desplegar y mantener la infraestructura cloud que da soporte a la plataforma.\n• Automatizar el aprovisionamiento de entornos mediante infraestructura como código.\n• Administrar clústeres de contenedores y optimizar su escalabilidad.\n• Garantizar la disponibilidad y el rendimiento de los servicios en producción.\n• Configurar redes, permisos y políticas de seguridad en la nube.\n• Implantar sistemas de monitorización, alertas y gestión de logs.\n• Controlar y optimizar los costes de la infraestructura.\n• Definir y probar los planes de copia de seguridad y recuperación ante desastres.\n• Colaborar con los equipos de desarrollo para mejorar los despliegues y los pipelines de CI/CD.\n• Documentar la arquitectura y los procedimientos operativos.\n\nHerramientas y entorno\n\n• Cloud: AWS, Google Cloud o Azure.\n• Infraestructura como código: Terraform o equivalente.\n• Contenedores: Docker y Kubernetes.\n• CI/CD: GitHub Actions, GitLab CI o similar.\n• Monitorización: Datadog, Grafana, Prometheus.\n• Scripting: Python, Bash.\n\nCondiciones de trabajo\n\n• Puesto: Cloud Engineer.\n• Enfoque: despliegue, automatización y fiabilidad de la infraestructura cloud.\n• Ubicación: Barcelona, España.\n• Entorno: equipo técnico ágil, con una plataforma de IA que gestiona grandes volúmenes de datos."
+}

@@ -1,0 +1,26 @@
+{
+ "id": "4503741252",
+ "url": "https://www.linkedin.com/jobs/view/4503741252/",
+ "source": "linkedin",
+ "captured": "2026-12-29T05:10:00Z",
+ "case": "",
+ "title": "MLOps Engineer | Machine Learning & Stratio",
+ "company": "Infortec Consultores",
+ "location": "Madrid",
+ "salary": "",
+ "criteria": [
+  {
+   "k": "Nivel de antigüedad",
+   "v": "Intermedio"
+  },
+  {
+   "k": "Tipo de empleo",
+   "v": "Jornada completa"
+  },
+  {
+   "k": "Sectores",
+   "v": "Telecomunicaciones"
+  }
+ ],
+ "description": "En Infortec Consultores buscamos un/a MLOps Engineer para participar en proyectos de Machine Learning e ingeniería de datos, trabajando en la industrialización, despliegue y operación de modelos en entornos productivos.\n\nBuscamos un perfil con experiencia en Python, plataformas cloud y herramientas MLOps, especialmente con la plataforma Stratio.\n\nFunciones principales\n\n• Desarrollar soluciones en Python aplicadas a Machine Learning e ingeniería de datos.\n• Desplegar, operar y mantener modelos de Machine Learning en entornos productivos.\n• Diseñar y gestionar pipelines de datos y procesos de automatización.\n• Implementar procesos CI/CD aplicados a modelos de Machine Learning.\n• Gestionar la monitorización de modelos, incluyendo retraining y detección de drift.\n• Administrar y optimizar componentes de la plataforma Stratio.\n• Trabajar con entornos cloud y herramientas de contenedorización y orquestación.\n• Participar en la mejora y automatización de procesos de industrialización de modelos.\n\nRequisitos imprescindibles\n\n• Titulación universitaria en Ingeniería Informática, Telecomunicaciones, Matemáticas u otras titulaciones STEM relacionadas.\n• Al menos 3 años de experiencia en desarrollo o despliegue de soluciones de Machine Learning, ingeniería de datos o MLOps.\n• Experiencia desarrollando con Python aplicado a Machine Learning o ingeniería de datos.\n• Conocimientos de despliegue y operación de modelos ML en producción.\n• Experiencia con Docker y Kubernetes.\n• Conocimientos de pipelines de datos y CI/CD.\n• Experiencia con Git y MLflow u otras herramientas de seguimiento de experimentos.\n• Conocimientos de AWS, Azure o GCP y servicios asociados a Machine Learning.\n• Experiencia en monitorización y mantenimiento de modelos en producción.\n• Al menos 2 años de experiencia en monitorización de modelos, retraining y gestión de drift.\n• Al menos 3 años de experiencia con Stratio, incluyendo configuración, administración y optimización de sus componentes principales.\n\n¿Qué ofrecemos?\n\n• Incorporación a Infortec Consultores.\n• Contrato indefinido.\n• 23 días laborables de vacaciones.\n\nInfortec Benefits\n\n• Seguro de salud.\n• Seguro dental.\n• Tickets restaurante.\n• Cheque guardería.\n• Plan de formación continua.\n\nSi buscas un nuevo reto profesional en el ámbito de Machine Learning y MLOps, ¡queremos conocerte!\n\nInscríbete y envíanos tu CV actualizado.\n\nRequisitos mínimos\n\nTitulación universitaria en Ingeniería Informática, Telecomunicaciones, Matemáticas u otras titulaciones STEM relacionadas.\n\nAl menos 3 años de experiencia en desarrollo o despliegue de soluciones de Machine Learning, ingeniería de datos o MLOps.\n\nExperiencia desarrollando con Python aplicado a Machine Learning o ingeniería de datos."
+}

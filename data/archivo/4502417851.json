@@ -1,0 +1,26 @@
+{
+ "id": "4502417851",
+ "url": "https://www.linkedin.com/jobs/view/4502417851/",
+ "source": "linkedin",
+ "captured": "2026-12-29T05:10:00Z",
+ "case": "",
+ "title": "GERENTE INGENIERO MLOPS (MAD/BCN)",
+ "company": "CaixaBank",
+ "location": "Madrid",
+ "salary": "",
+ "criteria": [
+  {
+   "k": "Nivel de antigüedad",
+   "v": "No corresponde"
+  },
+  {
+   "k": "Tipo de empleo",
+   "v": "Jornada completa"
+  },
+  {
+   "k": "Sectores",
+   "v": "Banca"
+  }
+ ],
+ "description": "Descripción del puesto:\n\n¿Qué proyectos desarrollamos? El equipo de Data & Advanced Analytics desarrolla, mantiene y evoluciona capacidades compartidas para que los equipos de analítica avanzada construyan y ejecuten soluciones de datos e inteligencia artificial de forma automatizada, reutilizable, trazable y gobernada.\nLa posición combina el desarrollo y mantenimiento del framework de modelización con la calidad, el registro y la monitorización de modelos, incorporando agentes y herramientas de IA para automatizar tareas y mejorar la productividad del área.\nSu misión será asegurar la robustez de las capacidades actuales e impulsar su evolución en Google Cloud, colaborando con los equipos de modelos, tecnología, arquitectura y gobierno. Buscamos un perfil técnico, práctico y colaborativo, orientado a desarrollar herramientas para otros equipos.\nLas responsabilidades que asumirás son:\n\n• Framework MLOps: desarrollar y mantener librerías y componentes reutilizables para preparación de datos, entrenamiento, validación y scoring; resolver bugs, gestionar dependencias y participar en pruebas y releases.\n• Calidad y seguimiento de modelos: incorporar métricas, controles de estabilidad, explicabilidad y detección de degradaciones; evolucionar el registro de modelos, los metadatos y la trazabilidad de ejecuciones.\n• Cloud e industrialización: automatizar procesos y pipelines en Google Cloud, con BigQuery, Airflow/Composer y Vertex AI; acompañar la migración de datos y modelos y resolver incidencias de ejecución e integración.\n• Agentes y automatización con IA: desarrollar e integrar asistentes y flujos que reduzcan tareas manuales, apoyen el desarrollo, las pruebas y la documentación, y faciliten el acceso al conocimiento técnico, con revisión humana y controles de calidad.\n• Soporte y mejora continua: atender consultas e incidencias de las herramientas del área, identificar problemas recurrentes y convertirlos en mejoras y automatizaciones reutilizables.\n• Formación y acompañamiento: elaborar documentación y ejemplos, compartir buenas prácticas y facilitar la adopción del framework y de nuevas capacidades de IA por otros equipos.\nRequisitos mínimos\nFormación y conocimientos:\n\n• Titulación universitaria en ingeniería, matemáticas, estadística, ciencia de datos o disciplinas afines. Conocimiento del ciclo de vida de modelos de Machine Learning.\n• Dominio de Python y SQL. Experiencia en desarrollo de librerías, código modular, pruebas automatizadas, depuración y documentación técnica.\n• Experiencia con Git y buenas prácticas de desarrollo colaborativo, revisión de código, gestión de dependencias y CI/CD.\n• Conocimientos de Google Cloud, especialmente BigQuery y Vertex AI; orquestación con Airflow/Composer y registro de experimentos y modelos con MLflow o herramientas equivalentes.\nActitudes / Habilidades:\n\n• Capacidad de análisis y resolución de problemas. Autonomía, iniciativa y criterio para convertir necesidades en soluciones mantenibles. Trabajo en equipo, comunicación con perfiles técnicos y funcionales y disposición para compartir conocimiento.\nExperiencia:\n\n• Al menos 4 años en desarrollo de soluciones de datos, ingeniería de Machine Learning o MLOps, con participación directa en construcción y mantenimiento de herramientas, automatización de procesos o ejecución de modelos. Se valorará experiencia en entornos corporativos y colaboración transversal.\nCompetencias clave\n\n• Python y SQL: avanzado.\n• Ingeniería de software, testing y Git: sólido.\n• MLOps, calidad y monitorización de modelos: sólido.\n• Google Cloud y Airflow/Composer: experiencia práctica.\n• IA generativa y agentes: conocimientos aplicados valorables.\n• Documentación técnica, formación y soporte a usuarios: capacidad práctica.\n¿Qué ofrecemos?\n\n• Formar parte del Banco más innovador en Europa Occidental, según los premios The Innovators de la revista estadounidense Global Finance.\n• Programa de onboarding y acompañamiento personalizado para tu desarrollo profesional.  \n• Itinerario formativo individual con acceso a nuestra plataforma online, que ofrece un extenso catálogo de recursos de autoaprendizaje para fomentar tu crecimiento continuo.\n• Dispondrás de un seguro de salud completo totalmente gratuito para ti. Además, quedarás adherido al Plan de Pensiones, al que CaixaBank realizará aportaciones pensando ya en tu futuro.\n• Retribución flexible aplicada a transporte, formación, idiomas, guardería, entre otros.\n• Medidas de flexibilidad (trabajo en remoto, flexibilidad entrada)\n• Contamos con la certificación Top Employer, que nos reconoce como una de las mejores empresas para trabajar."
+}

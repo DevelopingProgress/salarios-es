@@ -1,0 +1,26 @@
+{
+ "id": "4502447714",
+ "url": "https://www.linkedin.com/jobs/view/4502447714/",
+ "source": "linkedin",
+ "captured": "2026-12-29T05:10:00Z",
+ "case": "",
+ "title": "Observability Engineer Datadog",
+ "company": "Babel",
+ "location": "Madrid",
+ "salary": "",
+ "criteria": [
+  {
+   "k": "Nivel de antigüedad",
+   "v": "No corresponde"
+  },
+  {
+   "k": "Tipo de empleo",
+   "v": "Jornada completa"
+  },
+  {
+   "k": "Sectores",
+   "v": "Servicios y consultoría de TI"
+  }
+ ],
+ "description": "We are One Team. We make it happen. We are Unstoppable.\n\nBABEL es una consultora tecnológica multinacional especializada en aplicar sus servicios y conocimiento tecnológico en los procesos de aceleración digital de sus clientes, grandes empresas y organismos públicos.\n\n¿Cuál es nuestro plan estratégico?\n\n¡Miramos hacia el futuro! Nuestro plan estratégico Hiperespacio 2029 promete ser un viaje emocionante, lleno de oportunidades para crecer y desarrollarse profesionalmente. Alcanzar 1000 millones de facturación, un reto que estamos seguros de que con la colaboración y el talento de nuestra gente, será otra historia de éxito que escribiremos juntos y juntas.\n\n¿Qué buscamos?\n\nBuscamos un/a Observability Engineer con experiencia práctica en Datadog y AWS, para participar en proyectos de instrumentación de aplicaciones, monitorización avanzada y definición de indicadores de servicio.\n\nEl rol combina capacidad técnica y orientación a negocio, conectando la observabilidad de las aplicaciones con métricas que permitan entender su rendimiento e impacto funcional.\n\n🚀 Qué harás\n\n• Instrumentar aplicaciones para la recogida de métricas técnicas y funcionales mediante Datadog APM.\n• Implementar soluciones de trazado distribuido, métricas personalizadas y logging estructurado.\n• Definir indicadores y objetivos de nivel de servicio (SLI y SLO).\n• Diseñar dashboards de monitorización y seguimiento de KPIs.\n• Colaborar directamente con áreas de negocio para identificar necesidades y definir indicadores funcionales.\n\n🎯 Tu perfil\n\n• Experiencia práctica con Datadog APM, custom metrics y distributed tracing.\n• Experiencia instrumentando aplicaciones en Python mediante el SDK de Datadog.\n• Conocimientos de logging estructurado y generación de métricas a partir de logs con Amazon CloudWatch o Datadog.\n• Experiencia trabajando en entornos AWS.\n• Capacidad para definir SLIs, SLOs y KPIs funcionales.\n• Habilidades de comunicación e interlocución con equipos técnicos y de negocio.\n\n⭐ Valorable\n\n• Instrumentación de aplicaciones en TypeScript o Java.\n• Conocimientos de OpenTelemetry.\n• Experiencia en procesos ETL y SQL.\n• Conocimientos de gestión y control del tráfico entre servicios.\n• Experiencia con Power BI.\n• Experiencia en toma de requisitos con negocio para la definición de SLOs.\n\nSi te apasiona la observabilidad y disfrutas conectando el rendimiento tecnológico con el impacto en negocio, ¡queremos conocerte! 🚀\n\n#babel\n\n¿Qué ofrecemos?\n\nBabel, the great way to achieve the success.\n\n¿Quieres formar parte de un equipo en expansión, comprometido e innovador que hace historia cada día? En Babel te acompañamos en tu camino hacia el éxito. Creemos en el talento de las personas y lo queremos potenciar ofreciéndote un gran entorno de trabajo basado en la colaboración y la solidaridad.\n\nTrabajar en Babel es mucho más que trabajar en una empresa, es unirse a un equipo de personas con una misión compartida y a un modelo de compañía centrado en valores.\n\nY lo hacemos promoviendo la diversidad, la equidad y la inclusión, garantizando la igualdad de oportunidades a todas las personas candidatas, en un entorno libre de cualquier tipo de discriminación.\n\nAdemás,\n\n• Apostamos por la flexibilidad laboral-personal. (Sistema de vacaciones por puntos, teletrabajo y flexibilidad).\n• Invertimos en la formación de nuestros Babelievers.\n• Invertimos en tu salud física y emocional. (Seguro Médico Privado/ Seguro de vida, entrenador personal y programa de wellbeing).\n• Invertimos también en tu tiempo libre (Actividades en la naturaleza, campeonatos deportivos, suscripción a plataforma streaming (por Ej. Netflix)\n• Participamos del crecimiento de la compañía y reconocemos la participación de cada persona (Bono de Beneficios).\n• Ponemos foco en trabajar con últimas tecnologías y proyectos innovadores, pero sobre todo, acompañamos a la transformación digital y acercamos la tecnología a la sociedad.\n\n¿Aceptas el desafío? ¡Te esperamos!\n\nEn cumplimiento de la normativa vigente en materia de protección de datos te informamos que el responsable de tus datos personales es GRUPO BABEL (consultar empresas en la política de privacidad), y los utilizará para gestionar tus procesos de selección, tanto actuales como futuros y el resto de finalidades descritas en la web. Este tratamiento está basado en el consentimiento del candidato. Los datos personales recabados no serán en ningún caso cedidos a terceros salvo por obligaciones legales expresas. Puedes ejercer los derechos que te asisten sobre protección de datos en la dirección data.protection@babelgroup.com. Toda la información sobre política de privacidad en nuestra web."
+}

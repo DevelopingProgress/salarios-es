@@ -1,0 +1,26 @@
+{
+ "id": "4495284675",
+ "url": "https://www.linkedin.com/jobs/view/4495284675/",
+ "source": "linkedin",
+ "captured": "2026-12-29T05:09:59Z",
+ "case": "",
+ "title": "OpenShift Platform Engineer",
+ "company": "Boehringer Ingelheim",
+ "location": "Barcelona",
+ "salary": "",
+ "criteria": [
+  {
+   "k": "Nivel de antigüedad",
+   "v": "No corresponde"
+  },
+  {
+   "k": "Tipo de empleo",
+   "v": "Jornada completa"
+  },
+  {
+   "k": "Sectores",
+   "v": "Fabricación de productos farmacéuticos"
+  }
+ ],
+ "description": "Shape the future of Boehringer Ingelheim’s Digital Products. As a technical expert within our global IT organization, you will build, operate, and continuously evolve a modern Kubernetes/OpenShift container platform, while helping shape the use of AI-assisted engineering in platform development and operations.\nWorking in a global, diverse product team, you will collaborate across IT and Business to deliver secure, scalable, reliable, and highly automated platform solutions.\nTasks and responsibilities\n\n• Manage and continuously improve OpenShift clusters across multi-cluster Kubernetes environments, ensuring availability, performance, security, and compliance\n• Develop platform automation, GitOps pipelines, CI/CD, and Infrastructure-as-Code using Python, Go, Shell, Git, and GitHub\n• Apply AI-assisted engineering, including GitHub Copilot, to coding, code review, troubleshooting, documentation, and operational activities\n• Contribute to the platform architecture, technical strategy, and roadmap, including evaluating and introducing new Kubernetes/OpenShift technologies\n• Drive platform security, monitoring, troubleshooting, root-cause analysis, and continuous improvement\n• Collaborate with Engineers, Architects, Developers, Security teams, and Project Managers to enable the development and deployment of business applications\n• Provide technical guidance, share best practices, and mentor the Developer and Engineer community\n\nRequirements\n\n• Degree in IT or a related field, or equivalent professional experience\n• 5+ years of relevant hands-on experience in software, platform, or infrastructure engineering, including coding and automation with Python, Go, or Shell\n• Proven experience with Kubernetes/OpenShift and Linux/UNIX systems in production environments\n• Strong knowledge of Git/GitHub, CI/CD, GitOps, Infrastructure-as-Code, and automation practices\n• Good understanding of container and platform security, including RBAC, SCCs, network policies, and vulnerability management\n• Working knowledge of public cloud platforms such as AWS and Azure\n• Experience with, or strong interest in, AI coding assistants such as GitHub Copilot, including critically reviewing AI-generated code for quality and security\n• Strong communication, collaboration, and customer-oriented skills, with a continuous learning mindset\n• Strong command of English, both written and spoken\n\nPlease note: The job title used in this advertisement may differ from the official contractual title.\n#IamBoehringerIngelheim because…\nWe are continuously working to design the best experience for you. Here are some examples of how we will take care of you:\n\n• Flexible working conditions\n• Life and accident insurance\n• Health insurance at a competitive price\n• Investment in your learning and development\n• Gym membership discounts\n\nIf you have read this far, what are you waiting for to apply? We want to know more about you!"
+}

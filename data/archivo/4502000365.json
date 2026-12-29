@@ -1,0 +1,26 @@
+{
+ "id": "4502000365",
+ "url": "https://www.linkedin.com/jobs/view/4502000365/",
+ "source": "linkedin",
+ "captured": "2026-12-29T05:10:00Z",
+ "case": "",
+ "title": "Machine Learning Engineer",
+ "company": "RemoteStar",
+ "location": "España",
+ "salary": "",
+ "criteria": [
+  {
+   "k": "Nivel de antigüedad",
+   "v": "No corresponde"
+  },
+  {
+   "k": "Tipo de empleo",
+   "v": "Jornada completa"
+  },
+  {
+   "k": "Sectores",
+   "v": "Dotación y selección de personal"
+  }
+ ],
+ "description": "Title: MLOps Engineer (Mid/Senior)\nLocation: Zaragoza\nWork Mode: Hybrid, 3 days a week\n\nAs a MLOps Engineer (Mid/Senior)\n\nYou will steer the technical vision of our Training and Inference Optimization team. In this high-impact role, you will architect the infrastructure that powers our next-generation AI models. You will bridge the gap between systems programming and machine learning, optimizing large-scale LLM training via NVIDIA NeMoand building ultra-high-throughput serving systems using vLLM, TensorRT-LLM, and SGLang.\n\nThe work covers:\n\n• Distributed LLM training infrastructure (NVIDIA NeMo/Megatron or equivalent)\n• High-throughput LLM serving (vLLM, TensorRT-LLM, SGLang), including batching, quantization, and TPOT optimization\n• GPU workload orchestration (Slurm, Kubernetes, Ray, SkyPilot) and cost efficiency\n• Experiment and model lifecycle management (MLflow or similar)\n\nWho we are looking for\n\nMust-have:\n\n• Production LLM serving with at least one of vLLM, TensorRT-LLM or SGLang, with real tuning work (throughput, latency, cost)\n• Training or fine-tuning across more than one GPU, any framework\n• GPU workloads run on Kubernetes or Slurm\n\nRequired Qualifications\n\n• Experience: 3+ years in MLOps, DevOps, or Software Engineering, with a minimum of 2 years dedicated to LLM infrastructure.\n• Deep Learning Ecosystem: Expert-level proficiency with PyTorch and the NVIDIA stack (CUDA, NCCL, Triton).\n• Specialized Tooling: Hands-on experience with NVIDIA NeMo (or Megatron-Bridge) for distributed training and at least two of the following for serving: vLLM, TensorRT-LLM, or SGLang.\n• Orchestration & Lifecycle: Proven experience with SLURM/Flyte/Ray/SkyPilot for cluster management and MLflow (or similar tool) for experiment and model management.\n• Infrastructure: Deep expertise in Kubernetes and K8s operators (e.g., KubeRay, MPI Operator, or Run:ai).\n• Systems Programming: Mastery of Python and a functional understanding of C++ or Rust for performance-critical components.\n• Next-Gen Hardware: Familiarity with high-performance networking (InfiniBand/RoCE) and NVIDIA H200/B200 (Blackwell) architectures."
+}
