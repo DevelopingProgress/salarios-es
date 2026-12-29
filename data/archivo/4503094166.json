@@ -1,0 +1,26 @@
+{
+ "id": "4503094166",
+ "url": "https://www.linkedin.com/jobs/view/4503094166/",
+ "source": "linkedin",
+ "captured": "2026-12-29T06:10:02Z",
+ "case": "",
+ "title": "Senior Azure DevOps Engineer",
+ "company": "hiberus",
+ "location": "Comunidad Valenciana / Comunitat Valenciana, España",
+ "salary": "",
+ "criteria": [
+  {
+   "k": "Nivel de antigüedad",
+   "v": "Algo de responsabilidad"
+  },
+  {
+   "k": "Tipo de empleo",
+   "v": "Jornada completa"
+  },
+  {
+   "k": "Sectores",
+   "v": "Servicios y consultoría de TI"
+  }
+ ],
+ "description": "¡Hola! 🙋\n\n¿Todavía no conoces HIBERUS? Somos una empresa de #tecnología construida con un ingrediente diferencial, la HIPERESPECIALIZACIÓN.\n\nFormar parte de hiberus significa crecimiento, pasión por la tecnología, interés por la innovación, ambiente laboral flexible y colaborativo, compañerismo, aprendizaje, formación continua, motivación y superación ante nuevos retos...y esto es solo el principio.\n\nSomos más de 4.700 profesionales y no paramos de crecer!\nActualmente contamos con 36 hubs de desarrollo en España, Europa, Latinoamérica, Estados Unidos y África. ¡Estamos redefiniendo el mapa tecnológico mundial!\nTrabajamos muy duro para transformar nuestra vida a través de la tecnología y queremos contar contigo para seguir creciendo. Si lo tuyo es el mundo IT, te gusta estar al día en las últimas tecnologías y quieres asumir un nuevo reto profesional, ¡sigue leyendo, te estamos buscando!\n\n🔎 ¿Qué estamos buscando?\nBuscamos un/a Senior Azure DevOps Engineer, con sólida experiencia en arquitecturas cloud sobre Microsoft Azure, automatización de infraestructuras y despliegues sobre Kubernetes, para integrarse en un equipo ágil y especializado.\nParticiparás en un proyecto estratégico de transformación tecnológica de larga duración, trabajando en el desarrollo y evolución de una arquitectura SaaS distribuida y multitenant sobre Azure.\nBuscamos una persona con autonomía técnica, visión de arquitectura y experiencia en entornos cloud complejos, con ganas de aportar y seguir evolucionando de la mano de los mejores profesionales, pero sobre todo... ¡en hiberus buscamos buena gente!\n\n💻 Habilidades y requisitos\n\n• Microsoft Azure: experiencia avanzada en servicios PaaS, redes, seguridad y arquitectura de soluciones cloud.\n• Azure DevOps: experiencia en diseño, configuración y mantenimiento de pipelines YAML, integración continua y despliegue continuo (CI/CD).\n• Infraestructura como Código (IaC): experiencia sólida con Terraform y/o Azure Bicep.\n• Azure Kubernetes Service (AKS): experiencia avanzada en gestión, configuración y despliegue de aplicaciones sobre Kubernetes.\n• AKS multirregión: experiencia en arquitecturas Kubernetes distribuidas entre diferentes regiones, con mecanismos que permitan abstraer el clúster y la región de despliegue.\n• GitOps: experiencia con herramientas como Argo CD, Flux, Azure Kubernetes Fleet Manager o soluciones equivalentes.\n• Arquitecturas SaaS multitenant: experiencia trabajando con plataformas distribuidas, escalables y seguras sobre Azure.\n• Helm: experiencia en empaquetado, configuración y despliegue de aplicaciones sobre Kubernetes.\n• Azure Key Vault: gestión de secretos, credenciales y certificados en entornos cloud.\n• MongoDB Atlas: experiencia trabajando con bases de datos gestionadas en entornos cloud.\n\n🌟Valoraremos positivamente:\n\n• Experiencia en AWS, especialmente con Amazon EKS.\n• Conocimientos de arquitecturas multicloud.\n• Experiencia en proyectos de transformación y modernización tecnológica.\n• Capacidad para diseñar soluciones escalables, automatizadas y seguras.\n\n🙌 ¿Qué te ofrecemos?\n\n• Contrato indefinido en una compañía puramente tecnológica, que forma parte de un gran grupo, solvente y en crecimiento.\n• Salario fijo competitivo + bonificación.\n• Ambiente familiar, cercano, ¡como una gran familia!\n• Conciliación con nuestra vida personal y laboral mediante horario flexible, desconexión digital, jornada intensiva viernes y verano.\n• Cultura “techie”, nos gusta estar en contacto con la tecnología, herramientas y últimas novedades.\n• ¡Formación! Siempre que quieras, disfrutarás de un amplio catálogo de cursos formativos, adaptados a tu perfil profesional, inquietudes y novedades del sector. Para ello, pondremos a tu disposición todo el potencial de nuestra Hiberus University y los acuerdos con los principales fabricantes.\n• ¡Benefíciate! Programa de retribución flexible a medida: seguro médico, tarjeta de transporte público, cheques guardería, tarjeta restaurante, etc.\n\nEn hiberus estamos viviendo un crecimiento explosivo y queremos que formes parte de nuestro equipo.\n\nSuena bien, ¿verdad? Si quieres saber más, ¡inscríbete y te contamos!\n\nSi quieres saber más, busca nuestros hashtags #somoshiberus #lascosasocurrenaquí y conoce todo lo que hacemos."
+}

@@ -1,0 +1,26 @@
+{
+ "id": "4501163664",
+ "url": "https://www.linkedin.com/jobs/view/4501163664/",
+ "source": "linkedin",
+ "captured": "2026-12-29T06:10:00Z",
+ "case": "",
+ "title": "Cloud & Data Platform Engineer (AWS/Azure) / REMOTO / (H/X/M)",
+ "company": "Experis España",
+ "location": "España",
+ "salary": "",
+ "criteria": [
+  {
+   "k": "Nivel de antigüedad",
+   "v": "Intermedio"
+  },
+  {
+   "k": "Tipo de empleo",
+   "v": "Jornada completa"
+  },
+  {
+   "k": "Sectores",
+   "v": "Servicios y consultoría de TI"
+  }
+ ],
+ "description": "En Experis, compañía especializada en servicios profesionales y gestión de talento tecnológico, buscamos un/a Senior Cloud & Data Platform Engineer con experiencia en entornos multi-cloud (AWS y Azure), automatización de infraestructuras y plataformas de datos, para participar en proyectos tecnológicos de alto impacto.\n\nSi te apasiona el mundo Cloud, DevOps, Data y AI/ML, ¡queremos conocerte!\n\nFunciones\n\n• Diseñar, implementar y mantener soluciones cloud-native en entornos multi-cloud AWS y Azure.\n• Automatizar el despliegue, la configuración y la gestión de infraestructuras mediante Terraform.\n• Desarrollar y mantener pipelines CI/CD, integrando herramientas de calidad y seguridad.\n• Gestionar entornos contenerizados con Docker, Kubernetes y Helm.\n• Desarrollar scripts y herramientas de automatización con Python.\n• Implementar y mantener plataformas de datos, pipelines ETL/ELT y arquitecturas de procesamiento de datos.\n• Trabajar con tecnologías de streaming y mensajería como Apache Kafka.\n• Dar soporte a cargas de trabajo AI/ML en entornos productivos.\n• Colaborar con equipos de Data Engineering, Data Science, Product Owners y plataformas.\n• Participar en decisiones de arquitectura, ejercer liderazgo técnico y realizar mentoring a otros profesionales.\n• Garantizar la seguridad, monitorización, disponibilidad y rendimiento de las plataformas cloud.\n\nModalidad de trabajo: 100% REMOTO.\n\nRequisitos:\n\n• Más de 4 años de experiencia demostrable implementando soluciones cloud-native en entornos AWS y Azure.\n• Experiencia en despliegue, automatización y gestión del ciclo de vida de sistemas productivos.\n• Experiencia en liderazgo técnico, mentoring y colaboración con equipos multidisciplinares.\n• Experiencia integrando o dando soporte a cargas de trabajo AI/ML en producción.\n• Infrastructure as Code (IaC): experiencia sólida con Terraform.\n• CI/CD: experiencia con GitHub Actions, Azure DevOps o Jenkins, integrando herramientas como SonarQube, Fortify o equivalentes.\n• Contenedores y orquestación: experiencia con Docker, Kubernetes y Helm avanzado.\n• Programación: dominio de Python para automatización, scripting y desarrollo de herramientas, incluyendo testing con Pytest o similares.\n• Gobierno Cloud: conocimientos de Azure Policy, AWS Organizations o herramientas equivalentes.\n• Ingeniería de datos: conocimientos sólidos de SQL, ETL/ELT, pipelines de datos y APIs REST.\n• Streaming: experiencia sólida con Apache Kafka.\n• Bases de datos: experiencia con PostgreSQL, MongoDB y Elasticsearch.\n• Plataformas de datos: experiencia con Databricks y tecnologías de virtualización y consulta de datos como Starburst.\n• Orquestación de workflows: conocimientos de Apache Airflow, Control-M o equivalentes.\n• AWS: experiencia con servicios como EC2, S3, EKS, Lambda, API Gateway, RDS, IAM, VPC, ELB o CloudWatch.\n• Azure: experiencia con servicios como AKS, Azure DevOps, Data Factory, Key Vault o Azure Monitor.\n• Inglés: mínimo B2.\n• Español: mínimo B2.\n\n¿Por qué confiar en Experis?\n\nEn Experis conectamos el mejor talento tecnológico con proyectos innovadores y oportunidades de desarrollo profesional.\nFormarás parte de un entorno donde podrás seguir creciendo profesionalmente, colaborar con equipos especializados y trabajar con tecnologías punteras en Cloud, Data, DevOps e Inteligencia Artificial.\n\n¡Si buscas un nuevo reto profesional y cumples con los requisitos, queremos conocerte! Inscríbete y da el siguiente paso en tu carrera con Experis."
+}
