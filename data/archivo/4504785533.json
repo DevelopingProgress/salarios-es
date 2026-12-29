@@ -1,0 +1,26 @@
+{
+ "id": "4504785533",
+ "url": "https://www.linkedin.com/jobs/view/4504785533/",
+ "source": "linkedin",
+ "captured": "2026-12-29T16:40:00Z",
+ "case": "",
+ "title": "Lead Data Engineer",
+ "company": "Coniq",
+ "location": "Barcelona",
+ "salary": "",
+ "criteria": [
+  {
+   "k": "Nivel de antigüedad",
+   "v": "Intermedio"
+  },
+  {
+   "k": "Tipo de empleo",
+   "v": "Jornada completa"
+  },
+  {
+   "k": "Sectores",
+   "v": "Tecnología, información e internet"
+  }
+ ],
+ "description": "Coniq is a dynamic, high growth UK-based SaaS company that provides total customer engagement and loyalty services to many of the world’s leading property developers, shopping centers and retailers. Coniq powers well over £1 billion of sales annually for its clients, with more than 20 million consumers shopping at 1,800 brands in 24 countries worldwide, and has offices in Europe, the US and the Middle East.\n\nWe are looking for a Lead Data Engineer to join our brilliant team in Barcelona. We have a robust data infrastructure and we need someone to help us develop our industry-leading product offerings and capabilities to the next level. If you’re looking for a position which will offer variety, complexity, responsibility and challenges, this could be the role for you and we’d love to start a conversation!\nThis role will be based in Barcelona where we have a hybrid working policy in place between home and office.\n\nThis is a hands-on role for a senior data engineer who enjoys designing data architecture and leading people. You will shape our data platform, raise engineering standards, help the team grow and work closely with stakeholders across the business. We are looking for someone who likes to challenge the status quo and takes the initiative to improve how we do things.\n\nResponsibilities:\n\n• Own the data architecture\n• Design, build and run reliable, scalable pipelines\n• Set engineering standards: testing, CI/CD, code review, data quality and governance.\n• Lead, line manage and mentor the team, growing its engineering skills.\n• Work with stakeholders across the business to agree priorities and deliver.\n• Promote effective and responsible use of AI tooling in the team.\nKey Skills:\n\n• 5+ years of experience in data engineering\n• Experience leading engineers or a data team, including mentoring\n• Data architecture design and data modelling\n• Strong SQL, including performance tuning on large datasets\n• Hands-on experience with Redshift and dbt, and with Airflow (ideally MWAA)\n• Solid AWS knowledge, focused on data services\n• Experience with MySQL and PostgreSQL\n• Sound software engineering principles: testing, CI/CD, version control, code review. These matter more to us than expertise in any one programming language\n• Working knowledge of Python or a similar language\n• Experience using AI development tools such as Claude Code, with the judgement to review their output\n• Clear communicator who can manage stakeholders across the business\n• Proactive mindset: challenges the status quo, spots problems early and proposes and drives improvements without waiting to be asked.\nNice to have:\n\n• Machine learning on AWS\n• Airbyte or a similar ingestion tool\n• Formal line management experience\n• Metabase or Tableau\n• DataOps\n• Experience as software developer\nOur Stack:\n\n• Cloud & databases: AWS, Redshift, MySQL (RDS), PostgreSQL (Aurora)\n• Pipelines: Airbyte, dbt, MWAA\n• Analytics/BI: Metabase\n• Scripting: Python\nBenefits\nOur employees in Spain enjoy a competitive and comprehensive benefits package, including:\n\n• Company stock options\n• Private Medical Insurance\n• 25 days of annual leave (increases with tenure) plus statutory holidays\n• A day off to celebrate your birthday\n• A day off for your wellbeing\n• Salary sacrifice scheme through Cobee\n• Access to Wellhub (Gympass)\n• Attend the office two days per week, with the remainder working remotely\n• 4 calendar weeks ‘Work From Anywhere’ allowance\n• Shorter working hours on Fridays\n• Paid leave for volunteering with approved charities\n• Regular team building activities\n• Training & development allowance\n• New employee referral scheme\n\nThis is a unique opportunity to join a VC-funded high growth SaaS business where we all share a passion to work together to build a great product and a great company. We are proud of our company culture and invest a great deal in building an inclusive workplace. Together we come from over 20 nationalities and as a tech business, we are very proud of our 50/50 gender split."
+}
