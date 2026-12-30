@@ -1,0 +1,25 @@
+{
+ "id": "4506510493",
+ "url": "https://www.linkedin.com/jobs/view/4506510493/",
+ "source": "denunciante",
+ "captured": "2026-12-30T19:11:17Z",
+ "case": "261230-017080",
+ "title": "Ingeniero IAC Automatización de Despliegues e Infraestructura en Defensa.",
+ "company": "",
+ "location": "",
+ "salary": "",
+ "criteria": [],
+ "description": "Ingeniero/a de Automatización de Despliegues e Infraestructura\n\n📍 Madrid (Alcobendas) | Modalidad híbrida\n\nBuscamos incorporar un/a Ingeniero/a de Automatización de Despliegues e Infraestructura para participar en proyectos tecnológicos del sector Defensa.\n\nLa persona seleccionada se encargará de automatizar y optimizar el aprovisionamiento, configuración y despliegue de infraestructuras tecnológicas, trabajando con herramientas de automatización y tecnologías de virtualización y contenedores.\n\n¿Cuáles serán tus funciones?\n\nDesarrollar y mantener automatizaciones para el aprovisionamiento y configuración de sistemas, redes, servicios y aplicaciones.\nAutomatizar procesos de instalación, configuración, despliegue y actualización de infraestructuras.\nParticipar en la administración de entornos virtualizados y plataformas contenerizadas.\nColaborar en la gestión de infraestructuras on-premise y entornos Edge.\nConfigurar redes, segmentación, cortafuegos y conectividad segura.\nMejorar la reproducibilidad y eficiencia de los procesos de despliegue.\n\n¿Qué buscamos en ti?\n\nExperiencia en automatización de infraestructuras y despliegues.\nConocimientos de Infrastructure as Code (IaC) y Environment as Code.\nExperiencia con herramientas como Terraform y Ansible.\nConocimientos de sistemas Linux.\nExperiencia con tecnologías de virtualización y contenedores.\nConocimientos de Docker y Kubernetes.\nExperiencia en entornos on-premise, híbridos o Edge.\n\nSe valorará especialmente la experiencia en proyectos del sector Defensa, entornos críticos y automatización de infraestructuras con requisitos de seguridad y conectividad limitada.\n\n¿Qué ofrecemos?\n\n📝 Contrato indefinido.\n🏡 Flexibilidad horaria.\n📍 Centro de trabajo en Madrid (Zona Alcobendas), modalidad híbrida con asistencia de 2 días por semana.\n🏖️ 22 días de vacaciones + 24 y 31 de diciembre inhábiles + aproximadamente 50 horas anuales de libre disposición.\n💳 Retribución flexible (restaurante, transporte, guardería y seguro médico).\n💪 Programa de bienestar: gimnasios, fisioterapia en oficina, telemedicina y revisiones médicas.\n🛡️ Seguro de vida y asistencia legal.\n📚 Formación continua (Udemy, Open University) y apoyo para certificaciones y formación técnica universitaria.\n\n¿Te interesa el reto?\n\nSi tienes experiencia en automatización de infraestructuras y quieres participar en proyectos tecnológicos de gran alcance, ¡queremos conocerte!\n\nInscríbete y estaremos encantados de valorar tu candidatura.",
+ "screenshot": {
+  "sha256": "d4c4b36d2980276159160b998027961e4cc6c9be5c8c8ffddd6170662d2325ee",
+  "sha256_match": true,
+  "bytes": 185374,
+  "width": 677,
+  "height": 2212,
+  "received": "2026-12-30T19:11:17Z",
+  "captured_client": "2026-12-30T19:11:08.077Z",
+  "text_sha256": "50387cff1ba990429b606ed4d5aeb9f9074596e7f79ca7cea658e6cf1f94e96f",
+  "case": "261230-017080",
+  "file": "4506510493.jpg"
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "id": "4505377663",
+ "url": "https://www.linkedin.com/jobs/view/4505377663/",
+ "source": "denunciante",
+ "captured": "2026-12-30T19:11:48Z",
+ "case": "261230-017098",
+ "title": "Cloud Developer con Golang",
+ "company": "Confidencial",
+ "location": "Madrid",
+ "salary": "",
+ "criteria": [],
+ "description": "Compañía internacional de servicios tecnológicos busca un perfil técnico de redes y seguridad, para trabajar dentro del equipo de IT corporativo de Iberia - Latam.\n\nBuscamos incorporar un/a Cloud Developer con Golang\n\nDescripción del empleo\n\nDesarrollo, mantenimiento y soporte de una plataforma global de APIs que permite la exposición de APIs para el tratamiento de ficheros de grandes volúmenes en distintas geografías. Las responsabilidades incluyen:\n\nDesarrollo en GoLang para la automatización y tratamiento de ficheros contra la plataforma de APIs de la compañía.\nDesarrollo, mantenimiento y soporte en los diferentes entornos del proyecto: producción, certificación, pruebas y desarrollo.\nDesarrollo del pipeline de despliegue de infraestructura (Infraestructura como código, despliegue en AWS EKS y EC2).\nDefinición de la integración de la seguridad.\nEvolución de la documentación.\nDefinición de las políticas globales necesarias para la integración con los sistemas internos.\nRealización de ajustes necesarios para superar el hacking ético de la plataforma.\nFinalización y prueba de la automatización del pipeline de despliegue y promoción de la infraestructura entre entornos.\nCompletar la automatización del pipeline de despliegue y promoción de las políticas entre entornos.\nColaboración en la homologación del policy manager para que esté alineado con los equipos plataformados.\nEstablecimiento del equipo, procedimientos y herramientas para la integración del portal y del proyecto piloto en la plataforma.\nRealización de tests de rendimiento y ajustes necesarios.\nDefinición de usuarios y roles necesarios para los proyectos.\n\nRequisitos\n\nGolang\nCloud AWS: ECS, Lambda, Transfer Family, Batch, IAM, S3, KMS\nLinux Bash y Shell Script: Experiencia mediante WSL\nInfraestructura como Código (IaC): Terraform\nDevOps\nJenkins\nGit y Bitbucket\nOtros:\nmTLS (Certificados)\nEnvoy Proxy\nRatelimit\n\nOfrecemos\n\nRetribución salarial acorde con la experiencia aportada.\nPlan de carrera.\nPlan de formación.\nRetribución flexible.\n24 días de vacaciones al año.",
+ "screenshot": {
+  "sha256": "8fa3497c05bc56e87ff15b854e8f0a7469f42abca744440822f5cba7936ce858",
+  "sha256_match": true,
+  "bytes": 154676,
+  "width": 677,
+  "height": 1965,
+  "received": "2026-12-30T19:11:48Z",
+  "captured_client": "2026-12-30T19:11:38.560Z",
+  "text_sha256": "f296e2486b261794176bcc306edbfa413741e204ff02c86d51a18ad571d4263e",
+  "case": "261230-017098",
+  "file": "4505377663.jpg"
+ }
+}
