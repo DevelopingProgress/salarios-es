@@ -1,0 +1,25 @@
+{
+ "id": "4505388461",
+ "url": "https://www.linkedin.com/jobs/view/4505388461/",
+ "source": "denunciante",
+ "captured": "2026-12-30T21:14:14Z",
+ "case": "261230-022675",
+ "title": "Técnico/a de Redes Cloud",
+ "company": "",
+ "location": "",
+ "salary": "",
+ "criteria": [],
+ "description": "¿Te atreves con el reto de dejar huella en una compañía líder global con más de 180.000 profesionales en 36 países? En Prosegur buscamos personas imparables que quieran liderar el propósito de hacer del mundo un lugar más seguro.\n\nBuscamos incorporar un/a Técnico/a de Redes Cloud para sumarse a nuestro equipo de infraestructura cloud. Tu misión principal será diseñar, implementar, mantener y optimizar la conectividad y seguridad de red en nuestros entornos cloud, garantizando la alta disponibilidad, el rendimiento y la seguridad de nuestras aplicaciones. El foco principal de la posición estará en Microsoft Azure, aunque valoraremos muy positivamente experiencia o conocimientos en Google Cloud Platform (GCP) para colaborar en un entorno multi-cloud.\n\n¿Cuáles serán tus funciones?\n\nAdministrar y gobernar los recursos de red en entornos cloud.\nGestionar la demanda de nuevos recursos y los cambios sobre configuraciones existentes.\nMonitorizar, diagnosticar y resolver incidencias de red, garantizando el rendimiento y la seguridad de los entornos cloud.\nSupervisar y ejecutar proyectos internos relacionados con infraestructuras y comunicaciones cloud.\nMantener actualizado el inventario de direccionamiento de red mediante herramientas IPAM.\nDiseñar y optimizar arquitecturas de conectividad híbrida y multi-cloud.\n\nRequisitos\n\n¿Qué buscamos?\n\nIngeniería Técnica o formación equivalente en entornos tecnológicos.\nExperiencia mínima de 5 años en administración y gestión de redes cloud.\nConocimientos sólidos de protocolos de red: TCP/IP, DNS, DHCP, BGP, NAT, RFC1918 y balanceadores de carga.\nExperiencia en servicios de red de Microsoft Azure: VNET, NSG, NAT Gateway, Bastion, Firewall, vWAN, ExpressRoute y Hybrid Gateways.\nConocimientos en servicios de red de GCP: VPC, NCC, Load Balancing, NGFW, Interconnect y VPN Site-to-Site.\nExperiencia trabajando con herramientas de automatización e Infraestructura como Código (IaC): Terraform, ARM, PowerShell o CloudShell.\nManejo de Azure DevOps y/o GitHub.\nExperiencia con herramientas de diseño y documentación técnica como Visio, Draw.io o Scalidraw, así como Jira y Confluence.\nNivel de inglés mínimo B2.\n\nValoraremos Especialmente\n\nCertificaciones Microsoft Azure (AZ-900, AZ-700).\nCertificaciones Google Cloud (Cloud Engineer o Cloud Network Engineer).\nCertificaciones Cisco (CCENT o CCNA).\nCapacidad de comunicación, orientación al cliente y experiencia en gestión de proyectos.\n\n¿Por qué Prosegur? Porque PROMOVEMOS lo más te importa:\n\nNuestro compromiso contigo se basa en tres ejes que definen nuestra cultura:\n\n💛️ Promovemos tu bienestar: disfruta de un modelo de trabajo híbrido, flexibilidad horaria, jornada intensiva en los meses de verano y días extras en puentes y otras fechas señaladas. Además, te enamorarás de nuestro Programa Global de Bienestar con ponencias trimestrales de expertos, servicio de psicología subvencionado, actividades deportivas (pádel, taekwondo, carrera digital, fútbol) y mucho más. También podrás unirte a las acciones sociales y culturales promovidas a través de la Fundación Prosegur.\n\n🚀 Promovemos tu desarrollo: contarás con un plan de carrera personalizado, la posibilidad de participar en el programa de oportunidades nacionales e internacionales y el acceso a nuestra Universidad Corporativa para que tu crecimiento no se detenga.\n\n🏆 Promovemos tu reconocimiento: revisamos tu salario anualmente y podrás beneficiarte de retribución flexible (REFLEX) con la que además de servicios de guardería, transporte, seguro médico y tarjeta restaurante, podrás incluir formación en idiomas y titulaciones (ese curso o MBA que tienes en mente). Además, accede a descuentos exclusivos y si traes nuevos clientes o candidatos para nuestras vacantes podrás acceder a incentivos adicionales con nuestros programas TSP+ y ProAmigo.\n\nEn Prosegur lideramos el mercado impulsando la innovación tecnológica a través de nuestras cuatro grandes líneas de negocio: Security, Cash, Alarmas y AVOS Tech. Detrás de este ecosistema internacional nos mueven tres valores fundamentales: nos importan las personas, pensamos en positivo y somos imparables. Si compartes nuestra pasión por avanzar, colaborar y aportar soluciones constructivas ante los nuevos desafíos, has encontrado tu lugar.\n\n¿Te sientes identificado? Únete a un equipo donde promovemos que cada profesional deje su propia marca.",
+ "screenshot": {
+  "sha256": "29d5452305373a3ef9d77703fdb9a892152cc6afe59bd80f7995c0e8354444da",
+  "sha256_match": true,
+  "bytes": 266158,
+  "width": 677,
+  "height": 3034,
+  "received": "2026-12-30T21:14:14Z",
+  "captured_client": "2026-12-30T21:14:04.516Z",
+  "text_sha256": "6f6f2d90c61fa8dedafcd0ee7b067ac66332fb4fed95561713a56cb9cdd3b111",
+  "case": "261230-022675",
+  "file": "4505388461.jpg"
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "id": "4506513439",
+ "url": "https://www.linkedin.com/jobs/view/4506513439/",
+ "source": "linkedin",
+ "captured": "2026-12-30T21:40:23Z",
+ "case": "",
+ "title": "MLOps / LLMOps Engineer, Kubernetes & MLflow – Relocation to Brussels",
+ "company": "BE Consultancy Group",
+ "location": "Madrid",
+ "salary": "",
+ "criteria": [
+  {
+   "k": "Nivel de antigüedad",
+   "v": "Intermedio"
+  },
+  {
+   "k": "Tipo de empleo",
+   "v": "Contrato por obra"
+  },
+  {
+   "k": "Sectores",
+   "v": "Consultoría de externalización y deslocalización, Servicios y consultoría de TI y Dotación y selección de personal"
+  }
+ ],
+ "description": "We are looking for an MLOps / LLMOps Engineer for an international organization in Brussels, Belgium, with strong expertise in Machine Learning Operations, LLM infrastructure, Kubernetes and MLflow.\nYou will manage and optimize MLOps and Large Language Model (LLM) infrastructure across on-premises and/or cloud environments, supporting scalable ML deployment, model monitoring, automation and production reliability.\n\nCandidates need to be based in Europe within 2 hours of Brussels. Consultants will need to go 5 days per month on-site. European candidates are welcome to apply, but need to relocate to Brussels or within 2 hours of Brussels.\n\nEU candidates are welcome to apply. Applicants must have the right to work in Belgium, as a work permit is not provided.\n\nTasks and Responsibilities\n\n• Manage and maintain MLOps and LLMOps infrastructure across on-premises and/or cloud environments;\n• Support the deployment, orchestration and operation of ML and LLM workloads using Kubernetes, Docker or Podman;\n• Develop and maintain ML pipelines and workflows using MLflow, TensorFlow Extended (TFX), Airflow or equivalent technologies;\n• Automate infrastructure provisioning and configuration using Terraform or AWS CloudFormation;\n• Implement monitoring, logging and observability using tools such as Prometheus, Grafana, ELK Stack and OpenTelemetry;\n• Support model testing, validation and performance monitoring in production environments;\n• Work with data pipelines, messaging systems, NoSQL databases and large-scale data environments;\n• Apply security practices, support Agile delivery and maintain clear technical documentation.\n\nProfile\n\n• Bachelor's or Master's degree;\n• 6+ years of IT experience, including 3+ years of MLOps experience;\n• Hands-on experience managing on-premises and/or cloud-based MLOps or LLM infrastructure;\n• Strong knowledge of Kubernetes, Docker or Podman, including container orchestration environments such as EKS or PKS;\n• Experience with MLflow, TensorFlow Extended (TFX) or equivalent MLOps tools, and Apache Airflow;\n• Experience with AWS or European cloud providers;\n• Proficiency in Python, Unix and Bash scripting;\n• Experience with Infrastructure as Code (IaC) using Terraform or CloudFormation;\n• Knowledge of messaging technologies such as Kafka, Redis or RabbitMQ, NoSQL databases and query languages including SQL, Hive or Pig;\n• Experience with large-scale data analytics, data lakes, production model validation, monitoring tools, Agile methodologies and technical documentation.\n• Knowledge of data encryption and ML security practices would be an advantage.\n• Fluent English is required.\n\nKey Technologies & Skills\nMLOps, LLMOps, Machine Learning Operations, Kubernetes, Docker, MLflow, TensorFlow Extended, Apache Airflow, Python, AWS, Terraform, Infrastructure as Code, Prometheus, Grafana, Model Monitoring"
+}

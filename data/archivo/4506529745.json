@@ -1,0 +1,25 @@
+{
+ "id": "4506529745",
+ "url": "https://www.linkedin.com/jobs/view/4506529745/",
+ "source": "denunciante",
+ "captured": "2026-12-30T21:11:57Z",
+ "case": "261230-022544",
+ "title": "Arquitecto IA",
+ "company": "",
+ "location": "",
+ "salary": "",
+ "criteria": [],
+ "description": "Estamos en busca de Arquitecto IA\n\nImprescindible\n\n● Experiencia orientativa de 8 o más años en arquitectura de software, datos o cloud, de los cuales al menos 2 diseñando soluciones con IA generativa llevadas a producción.\n\n● Dominio de al menos una plataforma de IA cloud (Azure AI Foundry / Azure OpenAI, Google Vertex AI o AWS Bedrock) y criterio para comparar alternativas, incluidos modelos abiertos.\n\n● Conocimiento práctico de patrones de IA generativa: RAG (búsqueda híbrida, reranking, permisos sobre documentos), agentes y uso de herramientas, orquestación (LangGraph o equivalente) e integración mediante APIs, eventos y MCP.\n\n● Experiencia en evaluación y operación de soluciones de IA: métricas de calidad y grounding, LLM-as-a-judge, observabilidad (Langfuse, LangSmith, OpenTelemetry), CI/CD y control de costes.\n\n● Seguridad de aplicaciones de IA: OWASP Top 10 for LLM, guardrails, gestión de identidades y secretos, privacidad y protección del dato.\n\n● Conocimiento del AI Act, el RGPD y marcos de gobierno (ISO/IEC 42001, NIST AI RMF) y capacidad para convertirlos en controles técnicos verificables.\n\n● Experiencia definiendo y documentando arquitecturas (C4, ADR) y presentándolas a perfiles técnicos y de negocio.\n\n● Español fluido e inglés profesional.\n\nSe valorará\n\n● Experiencia en preventa en consultora o empresa de servicios: assessments, estimaciones, respuesta a RFP y defensa de soluciones.\n\n● Protocolos de agentes (MCP, A2A), gateways multimodelo (LiteLLM o similares) y despliegue soberano de modelos (vLLM, Ollama, Hugging Face).\n\n● Herramientas de gobierno y seguridad de IA (Microsoft Purview, Azure AI Content Safety, watsonx.governance, Credo AI o similares).\n\n● Datos para IA y MLOps: plataformas de datos (Databricks, BigQuery, Fabric), catálogo y linaje, MLflow.\n\n● Certificaciones: Azure Solutions Architect / Azure AI Engineer, Google Professional Cloud Architect / ML Engineer, AWS ML / GenAI, TOGAF, ISO/IEC 42001 Lead Implementer.\n\n● Experiencia en sectores regulados (banca, seguros, salud, sector público) o en grandes organizaciones con múltiples sistemas y proveedores.",
+ "screenshot": {
+  "sha256": "1aea053179af90929025f807f923227a7577590aa30575e9f63d890b97de7b6a",
+  "sha256_match": true,
+  "bytes": 162784,
+  "width": 677,
+  "height": 2085,
+  "received": "2026-12-30T21:11:57Z",
+  "captured_client": "2026-12-30T21:11:45.996Z",
+  "text_sha256": "2aa88a4a3f6e6d76ca9302ee735870121ce505c95e3b5cc85696991e20bf0bcb",
+  "case": "261230-022544",
+  "file": "4506529745.jpg"
+ }
+}
