@@ -1,0 +1,25 @@
+{
+ "id": "4505395067",
+ "url": "https://www.linkedin.com/jobs/view/4505395067/",
+ "source": "denunciante",
+ "captured": "2026-12-30T21:03:34Z",
+ "case": "261230-022054",
+ "title": "Data Integration Platform Engineer Expert (Madrid/Hybrid)",
+ "company": "",
+ "location": "",
+ "salary": "",
+ "criteria": [],
+ "description": "Descripción del puesto / Funciones\n\nWe are looking for a Data Integration Platform Engineer Expert specialized in managing, operating, and evolving MuleSoft platforms, with a strong focus on automation, self-healing, capacity management, performance, and operational excellence (oriented toward platform operations rather than pure API development).\n\nTasks:\n\nDesign, develop, and maintain automation scripts (Python, PowerShell, Shell, or platform-native tooling) to reduce manual operational effort.\nBuild and maintain self-healing and auto-remediation mechanisms for common operational failures.\nOwn platform capacity management, monitoring, growth forecasting, and capacity planning, delivering regular reports.\nDrive continuous service improvement, support major incidents, and lead service restoration efforts.\nProduce technical documentation, automation runbooks, knowledge articles, and smooth handovers to support teams.\nCoordinate across internal and external providers in a multicultural, cross-functional setting.\n\nRequisitos mínimos\n\n5 to 7 years of experience in MuleSoft platform management and operations (not pure API development).\nExpertise in MuleSoft Omni Gateway / Flex Gateway.\nHands-on expertise in Terraform, GitHub, OpenShift, and ArgoCD.\nAPI security standards and implementation (OAuth, OpenID).\nFoundational knowledge of AWS and Azure.\nITIL processes.\nBachelor's degree in Computer Science or an equivalent relevant field.\nEnglish at C1 level (international working environment).\nAvailability for occasional out-of-hours delivery and short-term travel or temporary relocation.\n\nRequisitos valorables\n\nXML, XSD, WSDL, WS-*, Java, JSON.\nNetwork fundamentals (VIPs, firewalls, load balancers), certificate lifecycle management, and Linux.\nSOAPUI, Postman (user level), and Silva.\n\nIdiomas\n\nEnglish is a must\n\nUbicación\n\nMadrid\n\n¿Quiénes somos?\n\nPasiona Consulting es una consultora tecnológica, partner de Microsoft, dedicada al diseño, desarrollo e implementación de aplicaciones de software a medida para clientes de múltiples sectores.",
+ "screenshot": {
+  "sha256": "09e7f0608969240b94bd0b0d1b021d43ace7f5f27317b7d168924b9baa3d9b8a",
+  "sha256_match": true,
+  "bytes": 149022,
+  "width": 677,
+  "height": 2203,
+  "received": "2026-12-30T21:03:34Z",
+  "captured_client": "2026-12-30T21:03:25.126Z",
+  "text_sha256": "3851298d1d87c92e926705fc490a3f1d6133062ffe5a18d8d15ce096410832dc",
+  "case": "261230-022054",
+  "file": "4505395067.jpg"
+ }
+}

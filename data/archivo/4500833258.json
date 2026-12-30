@@ -1,0 +1,25 @@
+{
+ "id": "4500833258",
+ "url": "https://www.linkedin.com/jobs/view/4500833258/",
+ "source": "denunciante",
+ "captured": "2026-12-30T21:04:31Z",
+ "case": "261230-022102",
+ "title": "Administrador/a de Sistemas Linux",
+ "company": "",
+ "location": "",
+ "salary": "",
+ "criteria": [],
+ "description": "El Centro Tecnológico del Notariado, fundado en 2002 por el Consejo General del Notariado (CGN), es la entidad encargada de liderar la transformación digital de la corporación notarial. Como socio tecnológico del CGN, desarrolla los sistemas, soluciones y aplicaciones telemáticas, que permiten al Notariado estar a la vanguardia tecnológica y posicionarse como un referente a nivel nacional e internacional.\n\nLa calidad y seguridad de las innovaciones desarrolladas por el Centro Tecnológico contribuyen a la excelencia en la función pública que presta el notariado a ciudadanos y empresas, así como facilita la colaboración del Notariado con la Administración Pública, el sector financiero y otros organismos.\n\nDeseamos incorporar un Administrador/a de sistemas Linux, donde la persona que se incorpore, se encargará de diversos proyectos de la compañía en los cuales se podrá aplicar nuevas tecnologías y soluciones.\n\nRequisitos mínimos:\n\n-Administración de Sistemas Linux (Red Hat, Ubuntu).\n\n-Administración servidores de Aplicaciones J2EE en Clúster.\n\n-Administración Openshift/Docker.\n\n-Administración Storage.\n\n-Administración de Virtualización con VMWare ESXi/ESX.\n\n-Administración Herramientas de Backup.\n\n-Automatización con Ansible o Puppet.\n\n-Experiencia en AWS.\n\n-Experiencia Scripting en BASH y/o Python.\n\n-Monitorización con Nagios.\n\n-Conocimientos en Elasticsearch.\n\n¿Qué te ofrecemos?\n\n-Estabilidad empresarial (somos cliente final).\n\n-Contrato indefinido.\n\n-Modelo híbrido (50% presencial).\n\n-Horario de entrada flexible (8:30 a 10:00).\n\n-Jornada intensiva todos los viernes del año y verano.\n\n-Desarrollo de carrera profesional y plan de formación continua.\n\n-Ticket restaurant.\n\n-Seguro de Vida corporativo financiado al 100% por la empresa.\n\n-Parking gratuito.\n\n-Retribución flexible (ticket transporte, ticket guardería, otros...).\n\n-Condiciones competitivas en seguro médico, internet, telefonía, wellness.\n\nUbicación: Parque Empresarial de las Mercedes.",
+ "screenshot": {
+  "sha256": "61c56b70e3b2c923ecdc6ddbdc9b90135e57b82863104aef559dc4a18b15a345",
+  "sha256_match": true,
+  "bytes": 143937,
+  "width": 677,
+  "height": 2131,
+  "received": "2026-12-30T21:04:31Z",
+  "captured_client": "2026-12-30T21:04:19.784Z",
+  "text_sha256": "3f67e25a300987347bfeef7de95a5bb93135a4bf7d0cc75ffec3c72e5ac53535",
+  "case": "261230-022102",
+  "file": "4500833258.jpg"
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "id": "4499066195",
+ "url": "https://www.linkedin.com/jobs/view/4499066195/",
+ "source": "denunciante",
+ "captured": "2026-12-30T20:58:23Z",
+ "case": "261230-021743",
+ "title": "Senior Software Engineer - Applied AI",
+ "company": "workfully",
+ "location": "Barcelona",
+ "salary": "",
+ "criteria": [],
+ "description": "Workfully is building the autonomous recruiter: a recruiting system combining custom AI agents, Talent Engineers and specialist recruiters to deliver end-to-end hiring outcomes. The Senior Software Engineer — Applied AI will build the engineering foundations for AI-powered features and agents in real customer workflows, with ownership from architecture and implementation through production deployment, monitoring and continuous improvement.\n\nThe role is based in Barcelona and works four days per week from Workfully’s Barceloneta office, with flexibility to work remotely for the remaining day.\n\nResponsibilities\n\nDesign, build and ship AI-powered features and agents for customers and internal teams; integrate LLMs, APIs, external tools and business workflows, including tool execution, context and state management.\nMake pragmatic choices about when an agent is appropriate versus a simpler deterministic workflow.\nTake AI features from prototype to production; monitor reliability and behaviour; investigate failures and bottlenecks; improve latency, quality and operating costs; and build suitable testing, evaluation and observability.\nDevelop agent orchestration and infrastructure, including state, memory, workflow execution, failure handling, retries and recovery, using maintainable and scalable architectures.\nImprove systems using production traces, user feedback and real-world outcomes; evaluate models and approaches, and validate quality, reliability, latency and cost before deployment.\nContribute across the product stack, including APIs, data models, interfaces, databases, security and data isolation; collaborate with product, engineering and system users.\n\nRequirements — Must Have\n\nStrong software engineering fundamentals and experience building and operating production full-stack features, from APIs and data models to user interfaces.\nStrong TypeScript experience; experience designing and working with PostgreSQL databases and schemas; understanding of backend architecture, APIs and data modelling.\nUnderstanding of application security and data isolation, including Row-Level Security (RLS).\nHands-on experience personally building and shipping an AI-powered feature, application or agent to real users, integrating AI models into products or workflows, and owning the system after launch.\nAbility to explain personal technical decisions, what failed, what changed, and how improvements were measured; understanding of production AI challenges and trade-offs among quality, reliability, latency and cost.\nPragmatic technical judgment in selecting models, tools and architectures, including knowing when not to use an agent.\nEnd-to-end ownership in a small, fast-moving environment: can turn an unclear problem into a practical solution, work directly with product users and stakeholders, independently design, build, ship and iterate, and adapt to ambiguity and changing priorities.\nCuriosity and continuous learning: experiments with emerging models, frameworks and approaches, tests them against real tasks, understands limitations and trade-offs, and shares learning.\n\nNice to have\n\nNext.js; agent orchestration frameworks such as LangGraph, LangChain or similar; tool execution, function calling and agent memory.\nAgent evaluation frameworks or simulation-based evaluations; reinforcement learning, RLHF or RLAIF; synthetic environments, simulated workflows or reward functions.\nUsing production traces, user feedback or real-world outcomes to improve AI behaviour; LLM observability and evaluation tools such as LangSmith, Langfuse, Arize Phoenix or Braintrust.\n\nPractical experience is valued over familiarity with every named framework or tool.",
+ "screenshot": {
+  "sha256": "ff1631e3497159a63bef50857fb6f1ac1cfff7346d80580ba84cf7f6dd30357b",
+  "sha256_match": true,
+  "bytes": 228936,
+  "width": 677,
+  "height": 2274,
+  "received": "2026-12-30T20:58:23Z",
+  "captured_client": "2026-12-30T20:58:11.735Z",
+  "text_sha256": "656224680dd6c423ef850b6efdbbcba012fb8a9c267bd80b974e2dd24f7b9adb",
+  "case": "261230-021743",
+  "file": "4499066195.jpg"
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "id": "4493021530",
+ "url": "https://www.linkedin.com/jobs/view/4493021530/",
+ "source": "denunciante",
+ "captured": "2026-12-30T21:02:28Z",
+ "case": "261230-021996",
+ "title": "Bazel Build Systems Engineer (m/f/x).  - International projects",
+ "company": "",
+ "location": "",
+ "salary": "",
+ "criteria": [],
+ "description": "Are you looking for the next challenge in your career?\n\nAre you looking for the next challenge in your career?\n\nWould you like to be part of an excitinghighly qualified team of professionals in an international environment?\n\nWe are currently looking for a Bazel Build Systems Engineer (m/f/x).\n\nJoin an international divisionand work alongside some of the most talentedengineers and technicians from all over the world.\n\nYour benefits:\n\nCompetitive Salary.\nLong-term secure contract.\nInternational projects with top technologies.\nRemote work with a flexible schedule.\nBecome a part of a highly-qualified team of professionals.\nTravel abroad with your project.\n Specialized training and continuous professional development.\nSocial benefits and flexible compensation plan\n\nResponsibilities:\n\nMigrate existing build systems to Bazel and support legacy system transitions.\nEstablish hermetic and remote builds ensuring reproducibility and reliability.\nDesign, implement, and maintain full hermeticity for C++, Ruby, Perl, and Shell environments.\nAdapt C++ code of third‑party dependencies and migrate them to BzlMod.\nContribute to the Bazel Central Registry (BCR) for libraries not yet available there.\nUse Bazel Queries to identify bottlenecks and propose structure improvements (physical/filesystem and logical).\nApply new Bazel features such as cc_shared_library and symbolic macros.\nOptimize build performance, scalability, and reliability across complex environments.\nCollaborate with development teams across multiple platforms and environments.\nContribute to best practices and standards for build and dependency management.\n\nRequirements:\n\nStrong interest and enthusiasm for build systems, monorepositories, reproducibility, and hermeticity.\nExperience with Bazel.\nExperience working within the Linux ecosystem, automation, and DevOps workflows.\nBackground as a Platform Engineer or Build Engineer (not focused on software development or C++ application development).\nExperience identifying and resolving build performance bottlenecks.\nAbility to collaborate with multidisciplinary teams and work in large-scale codebases.\n\nAll positions require a high level of English (at least B2) — please send your detailed CV in English",
+ "screenshot": {
+  "sha256": "4e0b0d8195c7982048b8109a51780f727925c888244b795c3c5679f84599024b",
+  "sha256_match": true,
+  "bytes": 172324,
+  "width": 677,
+  "height": 3328,
+  "received": "2026-12-30T21:02:28Z",
+  "captured_client": "2026-12-30T21:02:18.358Z",
+  "text_sha256": "62a20624c54ee0937827240c9676c59dd7e992ab34ecbee3fe2a5d7aab8d6e89",
+  "case": "261230-021996",
+  "file": "4493021530.jpg"
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "id": "4505385401",
+ "url": "https://www.linkedin.com/jobs/view/4505385401/",
+ "source": "denunciante",
+ "captured": "2026-12-30T20:57:07Z",
+ "case": "261230-021681",
+ "title": "IT Operations Engineer – Vulnerability Remediation (Barcelona/ Hybrid)",
+ "company": "Pasiona",
+ "location": "Barcelona",
+ "salary": "",
+ "criteria": [],
+ "description": "Descripción del puesto / Funciones\n\nWe are looking for an IT Operations Engineer – Vulnerability Remediation to join an enterprise infrastructure team in Barcelona. You will drive the triage, prioritization, coordination, and automation of vulnerability remediation across servers, virtualization, networks, and endpoints—working closely with global stakeholders across EMEA and AMER.\n\nTasks:\n\nPerform technical triage and risk-based prioritization of infrastructure vulnerabilities (CVEs) based on severity, exploitability, and business criticality.\nCoordinate and execute remediation plans, including patching, upgrades, configuration changes, and system hardening.\nBuild automation scripts and workflows (e.g., PowerShell, Bash) to streamline remediation and validation.\nAuthor clear remediation runbooks, technical documentation, and audit evidence aligned with security frameworks.\nTrack compliance status and deliver regular progress reports and executive/operational dashboards.\nCollaborate with global IT, engineering, and security teams to maintain infrastructure resilience.\n\nRequisitos mínimos\n\nSolid hands-on experience with Windows Server, Linux, and VMware virtualization (ESXi, vSphere).\nPractical background in vulnerability management, CVE analysis, patching, and configuration/endpoint tooling (e.g., SCCM, ManageEngine ECP).\nWorking knowledge of core network infrastructure (firewalls, routing, DNS, Active Directory, Citrix).\nScripting and automation skills in PowerShell, Bash, or equivalent tools.\nFamiliarity with security frameworks and compliance/audit processes (e.g., ISO 27001, NIST, CIS Controls, PCI DSS, DORA).\nStrong analytical skills, structured documentation habits, and fluent English for cross-regional collaboration.\nBased in Barcelona or open to working from Barcelona.\n\nRequisitos valorables\n\nExperience with PowerBI for vulnerability reporting and SLA tracking.\nFamiliarity with middleware (.NET, IIS, Tomcat), enterprise storage, or telecom platforms (e.g., Avaya, Genesys).\nPrior exposure to threat intelligence feeds or automated compliance initiatives.\nExperience coordinating multi-project remediation efforts in fast-paced, multicultural environments.\n\nIdiomas\n\nEnglish is a must\n\nUbicación\n\nBarcelona\n\n¿Quiénes somos?\n\nPasiona Consulting es una consultora tecnológica, partner de Microsoft, dedicada al diseño, desarrollo e implementación de aplicaciones de software a medida para clientes de múltiples sectores.",
+ "screenshot": {
+  "sha256": "64267c45de6524a0cedfe2b5b7a4ff4353be7db65ec124b04ac24ab6a96f79fa",
+  "sha256_match": true,
+  "bytes": 178886,
+  "width": 677,
+  "height": 2287,
+  "received": "2026-12-30T20:57:07Z",
+  "captured_client": "2026-12-30T20:56:56.448Z",
+  "text_sha256": "4c6ac62a1b852180b1d3e865a977a5053ee6108cd91338b39e5ae121b8cd77b5",
+  "case": "261230-021681",
+  "file": "4505385401.jpg"
+ }
+}
