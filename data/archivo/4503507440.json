@@ -1,0 +1,25 @@
+{
+ "id": "4503507440",
+ "url": "https://www.linkedin.com/jobs/view/4503507440/",
+ "source": "denunciante",
+ "captured": "2026-12-30T19:09:28Z",
+ "case": "261230-017029",
+ "title": "Senior Backend Developer & Solution Architect | Python, DevOps & AI",
+ "company": "",
+ "location": "",
+ "salary": "",
+ "criteria": [],
+ "description": "En KRIMDA Consulting buscamos un/a Senior Backend Developer & Solution Architect con amplia experiencia en desarrollo backend, arquitectura de soluciones y DevOps.\n\nParticiparás en el diseño y desarrollo de plataformas corporativas de Inteligencia Artificial, liderando la implementación de frameworks MLOps, LLMOps y AgentOps en entornos cloud y on-premise.\n\n📍 Ubicación: España\n\n🏠 Modalidad: 100% remoto desde cualquier punto de España.\n\n🎯 ¿Cuáles serán tus responsabilidades?\n\n🔹 Diseñar y desarrollar servicios backend y componentes core para plataformas de IA.\n🔹 Construir pipelines CI/CD/CT para automatizar el despliegue de código, modelos y agentes.\n🔹 Liderar el diseño de arquitecturas escalables en entornos cloud y on-premise, en colaboración con el equipo de arquitectos técnicos.\n🔹 Desarrollar APIs REST e integraciones con sistemas empresariales.\n🔹 Investigar nuevas tecnologías de IA generativa y proponer mejoras arquitectónicas.\n\n✅ Requisitos imprescindibles\n\n✔️ 10+ años de experiencia en desarrollo backend.\n✔️ 5+ años como arquitecto/a de soluciones.\n✔️ Dominio avanzado de Python y experiencia con Java o C/C++.\n✔️ Experiencia en arquitecturas cloud y on-premise, contenedores y orquestación.\n✔️ Experiencia sólida en DevOps, CI/CD e infraestructura como código (IaC).\n✔️ Experiencia en integraciones complejas y desarrollo de APIs REST.\n✔️ Autonomía, capacidad de investigación y orientación a la innovación.\n\n⭐ Se valorará positivamente\n\n🔸 Conocimiento del ciclo de vida de modelos de Machine Learning e IA generativa.\n🔸 Experiencia con frameworks MLOps, LLMOps o AgentOps.\n🔸 Conocimientos de observabilidad, evaluación y trazabilidad de modelos.\n🔸 Experiencia con herramientas como Airflow o Kubeflow.\n\n🚀 ¿Te interesa el reto?\n\nSi tienes una sólida trayectoria en Backend, Arquitectura y DevOps y quieres participar en proyectos innovadores relacionados con Inteligencia Artificial, ¡queremos conocerte!\n\n📩 Inscríbete y hablemos.",
+ "screenshot": {
+  "sha256": "e240f8df471256028f8e437088794028efdcb8195a20502e1ff189617940f805",
+  "sha256_match": true,
+  "bytes": 151139,
+  "width": 677,
+  "height": 2177,
+  "received": "2026-12-30T19:09:28Z",
+  "captured_client": "2026-12-30T19:09:19.030Z",
+  "text_sha256": "eeaf7655234ca84d5b34aceb76dff877e1eaa7e4bb5da293a7369d14edb167bb",
+  "case": "261230-017029",
+  "file": "4503507440.jpg"
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "id": "4505392369",
+ "url": "https://www.linkedin.com/jobs/view/4505392369/",
+ "source": "denunciante",
+ "captured": "2026-12-30T19:08:05Z",
+ "case": "261230-016992",
+ "title": "AI Engineer",
+ "company": "wecity",
+ "location": "Madrid",
+ "salary": "",
+ "criteria": [],
+ "description": "¡Somos wecity! Un ecosistema tecnológico que conecta a promotores e inversores para democratizar el acceso a oportunidades de inversión inmobiliaria, startups y energías renovables.\n\nCreemos que la tecnología está para resolver problemas y generar valor.\n\nQueremos integrar la inteligencia artificial en toda la compañía, creando productos, automatizaciones y sistemas inteligentes que transformen nuestra forma de trabajar y de ofrecer nuestros servicios.\n\nY queremos hacerlo bien: con buena ingeniería, seguridad, soberanía tecnológica y responsabilidad.\n\n¿Qué buscamos?\n\nBuscamos un/a AI Engineer que pueda diseñar, desarrollar y llevar a producción soluciones de inteligencia artificial de principio a fin.\n\nNo buscamos simplemente a alguien que sepa usar herramientas de IA. Queremos una persona que entienda cómo funcionan, cómo integrarlas en sistemas reales y cómo garantizar su calidad, seguridad y fiabilidad.\n\nBuscamos un perfil con mentalidad de ingeniería, visión transversal y orientación al negocio, capaz de moverse entre software, modelos, datos, infraestructura y arquitectura.\n\nAlguien que sepa cuándo tiene sentido utilizar IA, cuándo no y cómo elegir la solución más sencilla que realmente aporte valor.\n\n¿Qué harás?\n\nDiseñar y desarrollar productos, servicios y automatizaciones basados en IA.\nConstruir agentes inteligentes, workflows y sistemas RAG conectados con nuestros datos y aplicaciones.\nEvaluar, integrar y desplegar modelos de lenguaje, tanto comerciales como open source, privados o autoalojados.\nDiseñar arquitecturas seguras y escalables, desde la infraestructura hasta las APIs y aplicaciones.\nImplementar evaluaciones, testing, observabilidad y monitorización de sistemas de IA en producción.\nGarantizar la protección de datos, la trazabilidad, el control de accesos y el uso responsable de los modelos.\nColaborar con diferentes equipos para identificar oportunidades reales de automatización y mejora.\nHacerte responsable de las soluciones de principio a fin: entender el problema, ponerlas en producción, mantenerlas y hacerlas evolucionar.\n\n¿Qué valoramos en ti?\n\nImprescindible\n\nExperiencia sólida en ingeniería de software, APIs, arquitectura y sistemas backend.\nExperiencia práctica construyendo soluciones con LLMs, agentes de IA, RAG y herramientas de integración.\nConocimientos de infraestructura, cloud, contenedores, despliegue y operación de servicios.\nCriterio para seleccionar, evaluar y optimizar modelos según su calidad, coste, latencia, privacidad y las necesidades reales.\nFundamentos sólidos de seguridad, protección de datos y buenas prácticas de ingeniería: evaluación de agentes, guardrails, protección frente a prompt injection y control de permisos.\nConocimiento de los principios de privacy by design, security by design y cumplimiento normativo: GDPR/RGPD, EU AI Act y gobierno de la inteligencia artificial.\nCapacidad analítica, autonomía, pensamiento crítico y visión transversal.\nImprescindible residir en España.\n\n¿Qué te ofrecemos?\n\nUn reto tecnológico de verdad. Participarás en la construcción de nuestras capacidades de IA, desde la arquitectura y la infraestructura hasta productos y automatizaciones en producción.\nImpacto real en todo el negocio. Trabajarás con diferentes áreas para transformar procesos, mejorar la toma de decisiones y crear nuevas capacidades que aporten valor de verdad.\nAutonomía y ownership. Tendrás espacio para investigar, proponer, experimentar y tomar decisiones, haciéndote responsable de las soluciones de principio a fin.\nIngeniería, calidad y seguridad. Formarás parte de una cultura que apuesta por la innovación sin dejar de lado la robustez, el cumplimiento normativo, la privacidad y la sostenibilidad.\nSoberanía y visión a largo plazo. Podrás contribuir a construir una estrategia tecnológica de IA que combine modelos privados, infraestructura bajo control y servicios externos cuando realmente tenga sentido.\n\n¿Te interesa el reto?\n\nSi te apasiona la inteligencia artificial, disfrutas construyendo sistemas completos y tienes claro que el verdadero desafío no es hacer una demo, sino convertir la IA en una solución segura, fiable y útil en producción, nos encantará conocerte.\n\nEn wecity buscamos personas con iniciativa, criterio técnico, visión de negocio y sentido de la responsabilidad.",
+ "screenshot": {
+  "sha256": "8af6f657d4aaa7c39d60ae7cce65caaed04c4d421460be936ca767f8090bc9f6",
+  "sha256_match": true,
+  "bytes": 253179,
+  "width": 677,
+  "height": 2875,
+  "received": "2026-12-30T19:08:05Z",
+  "captured_client": "2026-12-30T19:07:54.732Z",
+  "text_sha256": "73749786ad6ef7688656a9945fc53ccef98dd68b91ecaefe6f4346987493ecd5",
+  "case": "261230-016992",
+  "file": "4505392369.jpg"
+ }
+}

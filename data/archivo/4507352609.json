@@ -1,0 +1,25 @@
+{
+ "id": "4507352609",
+ "url": "https://www.linkedin.com/jobs/view/4507352609/",
+ "source": "denunciante",
+ "captured": "2026-12-30T18:41:10Z",
+ "case": "261230-016102",
+ "title": "Senior DevOps Engineer",
+ "company": "LHH",
+ "location": "Málaga",
+ "salary": "",
+ "criteria": [],
+ "description": "¿Tienes experiencia en infraestructuras cloud, automatización y administración de plataformas críticas? ¿Te apasiona mejorar la disponibilidad, seguridad y rendimiento de los sistemas?\n\nBuscamos incorporar un/a Senior DevOps Engineer / Site Reliability Engineer (SRE) para participar en un proyecto de integración de plataformas tecnológicas.\n\n¿Cuáles serán tus funciones?\n\nAdministrar, mantener y optimizar infraestructuras cloud en AWS.\nAutomatizar el aprovisionamiento y despliegue de infraestructura mediante Terraform.\nGestionar entornos Linux y arquitecturas basadas en contenedores.\nTrabajar con Docker y Kubernetes para garantizar la disponibilidad y escalabilidad de las plataformas.\nImplementar mejoras relacionadas con la seguridad, estabilidad y rendimiento de los sistemas.\nGestionar vulnerabilidades, actualizaciones de seguridad y herramientas de protección.\nDesarrollar scripts y automatizaciones para optimizar procesos operativos.\nParticipar en la resolución de incidencias y análisis de problemas de infraestructura.\nColaborar con equipos técnicos internacionales.\nParticipar en el sistema de guardias del proyecto.\n\n¿Qué buscamos?\n\nRequisitos imprescindibles:\n\nMás de 6 años de experiencia profesional en entornos de infraestructura, sistemas o plataformas tecnológicas.\nExperiencia sólida en infraestructura cloud AWS.\nConocimientos avanzados de Terraform e Infrastructure as Code (IaC).\nExperiencia en administración de sistemas Linux.\nExperiencia con Docker y Kubernetes.\nConocimientos de seguridad de infraestructura y gestión de vulnerabilidades.\nExperiencia en automatización mediante Python, Go o TypeScript.\nInglés B2 alto, con capacidad para mantener conversaciones técnicas.\nDisponibilidad para trabajar presencialmente en Málaga entre 2 y 3 días por semana.\nDisponibilidad para realizar guardias.\n\nSe valorará especialmente:\n\nExperiencia previa como Site Reliability Engineer.\nConocimientos de MySQL, PostgreSQL, Amazon RDS o Aurora.\nExperiencia con herramientas IDS/IPS.\nParticipación en programas de cumplimiento normativo y seguridad.\nExperiencia en proyectos de integración de plataformas.\n\n¿Qué ofrecemos?\n\nParticipación en un proyecto tecnológico de integración de plataformas.\nUbicación: Málaga.\nModalidad híbrida: 2-3 días presenciales por semana.\nRetribución: aproximadamente 60.000 € brutos anuales.\nHorario habitual de lunes a jueves dentro de la franja de 8:00 a 18:00 y viernes de 8:00 a 14:30.\nHorario de verano de lunes a jueves de 8:00 a 15:00 y viernes de 8:00 a 14:30.\nParticipación en un entorno técnico especializado en cloud, automatización y fiabilidad de sistemas.\n\n¿Te interesa?\n\nSi buscas un nuevo reto como DevOps/SRE y quieres seguir desarrollándote en entornos cloud complejos, ¡nos gustaría conocerte!\n\nInscríbete y descubre más detalles del proyecto.",
+ "screenshot": {
+  "sha256": "2fdf57157f3ce842792fc7c51b13589978d712b9a493a3ad389f274ac14233a4",
+  "sha256_match": true,
+  "bytes": 190465,
+  "width": 677,
+  "height": 2488,
+  "received": "2026-12-30T18:41:10Z",
+  "captured_client": "2026-12-30T18:40:40.917Z",
+  "text_sha256": "531d6473d34725d82bafd87fc7182d12e50b213ae2519361244782d5b29505e7",
+  "case": "261230-016102",
+  "file": "4507352609.jpg"
+ }
+}

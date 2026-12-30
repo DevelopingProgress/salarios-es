@@ -1,0 +1,25 @@
+{
+ "id": "4507362869",
+ "url": "https://www.linkedin.com/jobs/view/4507362869/",
+ "source": "denunciante",
+ "captured": "2026-12-30T19:08:47Z",
+ "case": "261230-017009",
+ "title": "Senior DevOps Engineer (Bitbucket Data Center)",
+ "company": "",
+ "location": "",
+ "salary": "",
+ "criteria": [],
+ "description": "¿Qué estamos buscando?\n\nActualmente tenemos un puesto vacante para un/a Senior DevOps Engineer especializado/a en Bitbucket que quiera unirse a GFT. Buscamos una persona entusiasta y dinámica con interés en seguir desarrollándose profesionalmente en un entorno multicultural, motivador y desafiante.\n\nTus principales responsabilidades serán:\n\nAdministrar y optimizar entornos de Bitbucket Data Center, garantizando su correcto funcionamiento y disponibilidad.\nPlanificar y ejecutar migraciones de repositorios, configuraciones y permisos, asegurando la continuidad de los servicios.\nDesarrollar soluciones de automatización mediante Python, Bash y APIs REST, optimizando los procesos de administración y migración.\nDefinir y aplicar buenas prácticas de gestión del código fuente (SCM), estrategias de branching y procesos de integración continua (CI/CD).\nColaborar estrechamente con los equipos de desarrollo, proporcionando soporte técnico y acompañamiento durante los procesos de migración.\n\nRequisitos deseados:\n\nAl menos 6 años de experiencia como DevOps.\nExperiencia sólida en administración y migración de Bitbucket Data Center, incluyendo gestión de usuarios, grupos, roles y permisos.\nConocimientos avanzados de Git, SCM y estrategias de branching, especialmente GitFlow.\nExperiencia en automatización de procesos y migraciones mediante Python, Bash y APIs REST.\nConocimientos de AWS, EKS, Kubernetes y Linux.\nExperiencia en CI/CD y Jenkins.\n\nCompetencias personales:\n\nCapacidad de trabajo en equipo y colaboración con diferentes áreas técnicas.\nBuenas habilidades de comunicación.\nProactividad y orientación a la mejora continua.\nAutonomía y responsabilidad en la gestión de tareas.\n\nQué ofrecemos:\n\nConciliación y Flexibilidad: Posibilidad de trabajar desde casa híbrido/remoto, jornadas flexibles y viernes intensivos.\nFormación y Desarrollo: Plan personalizado, programas formativos.\nBeneficios Sociales: Seguro vida, apoyo teletrabajo.\nBeneficios Flexibles \"a la carta\": Bolsa corporativa para comida, transporte, seguro médico, guardería y formación, ajustada a tus necesidades y combinada con retribución flexible\nPaquete de Reubicación (si aplica): Apoyo económico, asesoramiento, patrocinio visas.\nPrograma de Recomendaciones.\nPrograma de Bienestar: Nutrición, Física, Mental. Descuentos con Wellhub. Servicio de apoyo psicológico gratuito.\nVida en GFT: Oficinas inteligentes, eventos, premios de valores, charlas inspiradoras.\nCultura corporativa internacional.\n\nEn GFT consideramos que la diversidad es uno de nuestros pilares fundamentales y promovemos un entorno de trabajo inclusivo basado en la cooperación y el respeto mutuo. Ofrecemos igualdad de oportunidades a todas las personas sin tener en cuenta su raza, origen cultural, sexo, edad, orientación sexual, identidad de género, discapacidad o creencias religiosas.\n\nGFT dispone y ha registrado un Plan de Igualdad que recoge las medidas a adoptar con el objetivo de alcanzar en la empresa la igualdad de trato y de oportunidades entre mujeres y hombres y a eliminar, si es que la hay, la discriminación por razón de sexo.\n\n¡Únete a nuestro equipo global!",
+ "screenshot": {
+  "sha256": "d033378f35b8252b8e3a7c7c5a778202c34ba01843c9ed9c804208ec3aa4afb9",
+  "sha256_match": true,
+  "bytes": 204098,
+  "width": 677,
+  "height": 2129,
+  "received": "2026-12-30T19:08:47Z",
+  "captured_client": "2026-12-30T19:08:37.730Z",
+  "text_sha256": "74d9c67a97a8d1513e7950cd2ba70a3dfe26b5dadc8f45ee8f8e1ef45412806a",
+  "case": "261230-017009",
+  "file": "4507362869.jpg"
+ }
+}
