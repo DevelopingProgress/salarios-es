@@ -1,0 +1,25 @@
+{
+ "id": "4483750756",
+ "url": "https://www.linkedin.com/jobs/view/4483750756/",
+ "source": "denunciante",
+ "captured": "2026-12-30T17:50:44Z",
+ "case": "261230-014346",
+ "title": "Senior DevOps",
+ "company": "CGI",
+ "location": "Barcelona",
+ "salary": "",
+ "criteria": [],
+ "description": "Da el siguiente paso en tu carrera y únete a CGI en España\n\nBuscamos un DevOps para incorporarse a nuestro equipo en una empresa internacional del sector de los seguros.\n\nRequisitos:\n\nConocimiento profundo de la infraestructura y los servicios de AWS, incluidos, entre otros, Fargate, Lambda, S3, WAF, KMS, Transit Gateway, IAM, AWS Config, etc.\nAmplios conocimientos sobre los principios y el diseño de Terraform (Infraestructura como Código, IaC).\nExperiencia práctica con GitLab y GitLab-CI.\nExperiencia demostrada en la escritura de código de alta calidad en Python.\nExperiencia con arquitecturas en contenedores y sin servidor.\nExperiencia con soluciones SIEM, preferiblemente Splunk.\nExperiencia práctica con los siguientes conceptos: Shift-left & DevSecOps approach, SBOM, SAST, AWS Security & Compliance services (AWS Config, Inspector, Network, Filewall..etc.).\nExperiencia con las mejores prácticas de registro, monitorización y alertas basadas en la nube de AWS y herramientas estándar del sector como Splunk, CloudWatch logs, Prometheus, Grafana, Alert Manager and PagerDuty.\n\nEnglish fluent, French desirable.\n\n¿Por qué elegir CGI en España?\n\nAdemás de trabajar con tecnologías de vanguardia y equipos multidisciplinares, te ofrecemos:\n\nEstabilidad y proyección\n\nContrato indefinido bajo el XIX Convenio colectivo estatal de empresas de consultoría, tecnologías de la información y estudios de mercado y de la opinión pública.\nPaquete retributivo competitivo (ticket restaurante, tarjeta de transporte, seguro de vida y accidentes, etc.)\nParticipación desde el primer día en el Plan de Compra de Acciones global.\nPlan de carrera flexible y adaptado a tus expectativas.\n\nCrecimiento permanente\n\nFormación continua, acceso a certificaciones oficiales y comunidades internas de conocimiento.\nOportunidades de trabajar con expertos globales y aplicar buenas prácticas internacionales localmente.\n\nConciliación real y beneficios\n\nTrabajo híbrido o remoto según proyecto, y horarios flexibles.\nJornada continua los viernes, meses de verano con jornada reducida y días extra no laborables.\nProgramas de salud y bienestar a nivel local y global\n\nImpacto social y sostenibilidad\n\nCGI impulsa iniciativas globales y locales para generar impacto en las comunidades en las vivimos y trabajamos, desde proyectos medioambientales hasta educación digital. Formar parte de CGI significa trabajar con propósito y ayudar a construir un futuro más justo y sostenible.\n\nTrabajar en CGI en España no es un empleo más: es formar parte de una red global donde:\n\nContribuyes en proyectos reales que transforman sectores y mejoran procesos globales, marcando la diferencia a escala local y global\nAprendes continuamente gracias a una cultura que impulsa el crecimiento profesional.\nTu voz importa, tanto local como globalmente, porque nuestras soluciones se crean con talento diverso y colaborativo.\nPodrás ser tú, innovar y crecer gracias a nuestra cultura basada en la colaboración, el respeto y los resultados\n\nÚnete a CGI en España y transforma tu carrera.",
+ "screenshot": {
+  "sha256": "96ac0645b86d8c5bdb3ba81411604e4bf97d00861f262183962c2135129429bd",
+  "sha256_match": true,
+  "bytes": 202293,
+  "width": 677,
+  "height": 3169,
+  "received": "2026-12-30T17:50:44Z",
+  "captured_client": "2026-12-30T17:50:20.458Z",
+  "text_sha256": "fd786100371a10aeeea71412138429dca090e0a4fc63c40baab15f139217e3c9",
+  "case": "261230-014346",
+  "file": "4483750756.jpg"
+ }
+}
