@@ -1,0 +1,24 @@
+{
+ "case": "261231-019853",
+ "job": {
+  "id": "4507391127",
+  "url": "https://www.linkedin.com/jobs/view/4507391127/",
+  "title": "",
+  "company": ""
+ },
+ "reported": "2026-12-31T23:27:39Z",
+ "status": "recibida",
+ "decision": "",
+ "decided": "",
+ "appeal": "",
+ "appeal_result": "",
+ "messages": [
+  {
+   "date": "2026-12-31T23:27:39Z",
+   "from": "linkedin",
+   "auto": true,
+   "subject": "Report Illegal Content [Case: 261231-019853]",
+   "text": "LinkedIn\n\n[enlace]\n\nSubject: Report Illegal Content[261231-019853]\n\nDiscussion Thread\n---------------------------------------------------------------\n\nAuto-Response 12/31/2026 17:27 CST\nThank you for contacting LinkedIn. We’ve received your report. If you’d like to share any files (e.g., PDF documents) in support of your report, you can do that by replying to this email.\n\nLinkedIn Regulatory Escalations\n\nMember 12/31/2026 17:27 CST\nURL of the content: https://www.linkedin.com/jobs/view/4507391127/\nWhere is this illegal?: Spain\nSelect the category of illegal content: Other\nAre there other details you think we should know?: Solicito la revisión de esta oferta de empleo dirigida a España por posible incumplimiento normativo. La publicación no muestra el rango salarial ni la retribución inicial del puesto. Desde el 19 de noviembre de 2026, el Real Decreto-ley 39/2026, que modifica el art. 5.g de la Ley 3/2023, de Empleo. Y exige transparencia salarial previa al empleo.\n\n​El artículo citado establece literalmente:\n​«g) El principio de transparencia retributiva previa al empleo. En base a dicho principio las ofertas de empleo deberán incluir la retribución inicial del puesto, basada en criterios objetivos y neutros con respecto al género, y el convenio colectivo que resulte de aplicación. (...)»\n\n​Por lo tanto, solicito su revisión por posible contenido ilegal en España y que se compruebe si la oferta cumple con la totalidad del artículo 5.\nBy checking this box, I confirm that my allegations are accurate and complete*: Yes\n\n© 2017 LinkedIn Corporation, 1000 West Maude Avenue, Sunnyvale, CA 94085.\nLinkedIn and the LinkedIn logo are registered trademarks of LinkedIn.\n\n[---002:001482:11940---]"
+  }
+ ]
+}
