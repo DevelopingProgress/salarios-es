@@ -64,6 +64,8 @@
   // Zonas de LinkedIn que no son un municipio: solo se sabe la provincia.
   const AREAS = { 'Vallés Oriental': 'Barcelona', 'Vallés Occidental': 'Barcelona', 'Bajo Llobregat': 'Barcelona', 'Comarca de Avilés': 'Asturias' };
 
+  window.ITSS_PROVINCES = Object.keys(PROVINCES); // en el orden del formulario, que es el de los códigos del INE
+
   const key = (s) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/['’]/g, '’').toLowerCase().trim();
   const TOWNS = {};
   Object.entries(PROVINCES).forEach(([p, list]) => list.split('|').forEach((m) => { TOWNS[key(m)] = p; }));

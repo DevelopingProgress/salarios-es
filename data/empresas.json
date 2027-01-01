@@ -1,0 +1,580 @@
+{
+ "companies": {
+  "ABB": {
+   "legal": "Asea Brown Boveri S.A.",
+   "address": "Vía de Dublín 7",
+   "cp": "28042",
+   "town": "Madrid",
+   "province": "Madrid",
+   "source": "https://infonif.economia3.com/ficha-empresa/asea-brown-boveri-sa",
+   "found": "2027-01-01"
+  },
+  "Ahorramas S.A": {
+   "legal": "Ahorramas S.A.",
+   "address": "Ctra. Arganda del Rey a Velilla de San Antonio, km 5",
+   "cp": "28891",
+   "town": "Velilla de San Antonio",
+   "province": "Madrid",
+   "source": "https://www.ahorramas.com/aviso-legal.html",
+   "found": "2027-01-01"
+  },
+  "Airbus Defence and Space": {
+   "legal": "Airbus Defence and Space S.A.",
+   "address": "Calle Aviocar 2",
+   "cp": "28906",
+   "town": "Getafe",
+   "province": "Madrid",
+   "source": "https://infonif.economia3.com/ficha-empresa/airbus-defence-and-space-sa",
+   "found": "2027-01-01"
+  },
+  "Airbus Helicopters": {
+   "legal": "Airbus Helicopters España S.A.",
+   "address": "Carretera de las Peñas, km 5,300",
+   "cp": "02006",
+   "town": "Albacete",
+   "province": "Albacete",
+   "source": "https://infonif.economia3.com/ficha-empresa/airbus-helicopters-espana-sa",
+   "found": "2027-01-01"
+  },
+  "AITANA": {
+   "legal": "Aitana Management S.L.",
+   "address": "Av. Jacinto Benavente 3",
+   "cp": "46005",
+   "town": "Valencia",
+   "province": "València/ Valencia",
+   "source": "https://infonif.economia3.com/ficha-empresa/aitana-management-sl",
+   "found": "2027-01-01"
+  },
+  "ALTEN": {
+   "legal": "Alten Soluciones, Productos, Auditoría e Ingeniería S.A.",
+   "address": "Vía de los Poblados 3",
+   "cp": "28033",
+   "town": "Madrid",
+   "province": "Madrid",
+   "source": "https://infonif.economia3.com/ficha-empresa/alten-soluciones-productos-auditoria-e-ingenieria-sa",
+   "found": "2027-01-01"
+  },
+  "Amazon": {
+   "legal": "Amazon Spain Services S.L.",
+   "address": "Calle Ramírez de Prado 5",
+   "cp": "28045",
+   "town": "Madrid",
+   "province": "Madrid",
+   "source": "https://infonif.economia3.com/ficha-empresa/amazon-spain-services-sl",
+   "found": "2027-01-01"
+  },
+  "Apple": {
+   "legal": "Apple Marketing Iberia S.A.",
+   "address": "Carrera de San Jerónimo 1",
+   "cp": "28014",
+   "town": "Madrid",
+   "province": "Madrid",
+   "source": "https://infonif.economia3.com/ficha-empresa/apple-marketing-iberia-sa",
+   "found": "2027-01-01"
+  },
+  "AstraZeneca": {
+   "legal": "AstraZeneca Farmacéutica Spain S.A.",
+   "address": "Calle Puerto de Somport 21-23",
+   "cp": "28050",
+   "town": "Madrid",
+   "province": "Madrid",
+   "source": "https://infonif.economia3.com/ficha-empresa/astrazeneca-farmaceutica-spain-sa",
+   "found": "2027-01-01"
+  },
+  "ATREVIA": {
+   "legal": "Atrevia Corporación S.L.U.",
+   "address": "Travessera de les Corts 55, 1.ª planta",
+   "cp": "08028",
+   "town": "Barcelona",
+   "province": "Barcelona",
+   "source": "https://www.atrevia.com/aviso-legal/",
+   "found": "2027-01-01"
+  },
+  "Aubay Spain": {
+   "legal": "Aubay Spain S.A.",
+   "address": "Calle Doctor Zamenhof 36 duplicado",
+   "cp": "28027",
+   "town": "Madrid",
+   "province": "Madrid",
+   "source": "https://infonif.economia3.com/ficha-empresa/aubay-spain-sa",
+   "found": "2027-01-01"
+  },
+  "Axpo Group": {
+   "legal": "Axpo Iberia S.L.",
+   "address": "Paseo de la Castellana 95, planta 20",
+   "cp": "28046",
+   "town": "Madrid",
+   "province": "Madrid",
+   "source": "https://infonif.economia3.com/ficha-empresa/axpo-iberia-sl",
+   "found": "2027-01-01"
+  },
+  "Axpo Iberia": {
+   "legal": "Axpo Iberia S.L.",
+   "address": "Paseo de la Castellana 95, planta 20",
+   "cp": "28046",
+   "town": "Madrid",
+   "province": "Madrid",
+   "source": "https://infonif.economia3.com/ficha-empresa/axpo-iberia-sl",
+   "found": "2027-01-01"
+  },
+  "BME | Bolsas y Mercados Españoles": {
+   "legal": "Bolsas y Mercados Españoles S.A.",
+   "address": "Plaza de la Lealtad 1",
+   "cp": "28014",
+   "town": "Madrid",
+   "province": "Madrid",
+   "source": "https://infonif.economia3.com/ficha-empresa/bolsas-y-mercados-espanoles-sociedad-holding-de-mercados-y-sistemas-financieros-sa",
+   "found": "2027-01-01"
+  },
+  "Boehringer Ingelheim": {
+   "legal": "Boehringer Ingelheim España S.A.",
+   "address": "Calle Prat de la Riba 50",
+   "cp": "08174",
+   "town": "Sant Cugat del Vallès",
+   "province": "Barcelona",
+   "source": "https://infonif.economia3.com/ficha-empresa/boehringer-ingelheim-espana-sa",
+   "found": "2027-01-01"
+  },
+  "Capitole": {
+   "legal": "Capitole Consulting S.L.",
+   "address": "Calle Balmes 89",
+   "cp": "08008",
+   "town": "Barcelona",
+   "province": "Barcelona",
+   "source": "https://infonif.economia3.com/ficha-empresa/capitole-consulting-sl",
+   "found": "2027-01-01"
+  },
+  "Centro Tecnológico del Notariado": {
+   "legal": "Agencia Notarial de Certificación S.L.",
+   "address": "Calle Campezo 1, edificio 6, planta 2",
+   "cp": "28022",
+   "town": "Madrid",
+   "province": "Madrid",
+   "source": "https://infonif.economia3.com/ficha-empresa/agencia-notarial-de-certificacion-sl",
+   "found": "2027-01-01"
+  },
+  "Cognodata": {
+   "legal": "Cognodata Consulting S.L.",
+   "address": "Paseo de la Castellana 135, planta 15",
+   "cp": "28046",
+   "town": "Madrid",
+   "province": "Madrid",
+   "source": "https://infonif.economia3.com/ficha-empresa/cognodata-consulting-sl",
+   "found": "2027-01-01"
+  },
+  "Costa Brava Mediterranean Foods": {
+   "legal": "Costa Brava Mediterranean Foods S.L.",
+   "address": "Lugar Bosc de Tosca 86",
+   "cp": "17178",
+   "town": "Les Preses",
+   "province": "Girona",
+   "source": "https://infonif.economia3.com/ficha-empresa/costa-brava-mediterranean-foods-sl",
+   "found": "2027-01-01"
+  },
+  "Deloitte": {
+   "legal": "Deloitte Consulting S.L.",
+   "address": "Plaza Pablo Ruiz Picasso 1",
+   "cp": "28020",
+   "town": "Madrid",
+   "province": "Madrid",
+   "source": "https://infonif.economia3.com/ficha-empresa/deloitte-consulting-sl",
+   "found": "2027-01-01"
+  },
+  "DXC Technology": {
+   "legal": "DXC Technology Servicios España S.L.",
+   "address": "Calle José Echegaray 8",
+   "cp": "28232",
+   "town": "Las Rozas de Madrid",
+   "province": "Madrid",
+   "source": "https://infonif.economia3.com/ficha-empresa/dxc-technology-servicios-espana-sl",
+   "found": "2027-01-01"
+  },
+  "eDreams ODIGEO": {
+   "legal": "Vacaciones eDreams S.L.",
+   "address": "Calle Manzanares 4, planta 1",
+   "cp": "28005",
+   "town": "Madrid",
+   "province": "Madrid",
+   "source": "https://infonif.economia3.com/ficha-empresa/vacaciones-edreams-sl",
+   "found": "2027-01-01"
+  },
+  "Eurocaja Rural": {
+   "legal": "Eurocaja Rural S.C.C.",
+   "address": "Calle Méjico 2",
+   "cp": "45004",
+   "town": "Toledo",
+   "province": "Toledo",
+   "source": "https://infonif.economia3.com/ficha-empresa/eurocaja-rural-sociedad-cooperativa-de-credito",
+   "found": "2027-01-01"
+  },
+  "Experis España": {
+   "legal": "Experis ManpowerGroup S.L.",
+   "address": "Calle Isabel de Colbrand 22, 2.ª, edificio B",
+   "cp": "28050",
+   "town": "Madrid",
+   "province": "Madrid",
+   "source": "https://infonif.economia3.com/ficha-empresa/experis-manpowergroup-sl",
+   "found": "2027-01-01"
+  },
+  "EY": {
+   "legal": "Ernst & Young S.L.",
+   "address": "Calle Raimundo Fernández Villaverde 65",
+   "cp": "28003",
+   "town": "Madrid",
+   "province": "Madrid",
+   "source": "https://infonif.economia3.com/ficha-empresa/ernst-young-sl",
+   "found": "2027-01-01"
+  },
+  "GFT Technologies España": {
+   "legal": "GFT IT Consulting S.L.",
+   "address": "Av. Alcalde Barnils 71",
+   "cp": "08174",
+   "town": "Sant Cugat del Vallès",
+   "province": "Barcelona",
+   "source": "https://infonif.economia3.com/ficha-empresa/gft-it-consulting-sl",
+   "found": "2027-01-01"
+  },
+  "Glovo": {
+   "legal": "Glovoapp23 S.A.",
+   "address": "Calle Pujades 94",
+   "cp": "08005",
+   "town": "Barcelona",
+   "province": "Barcelona",
+   "source": "https://infonif.economia3.com/ficha-empresa/glovoapp23-sa",
+   "found": "2027-01-01"
+  },
+  "Grupo TECDATA Engineering": {
+   "legal": "Tecdata Engineering S.L.",
+   "address": "Calle Julián Camarillo 4, portal 37, bajo",
+   "cp": "28037",
+   "town": "Madrid",
+   "province": "Madrid",
+   "source": "https://infonif.economia3.com/ficha-empresa/tecdata-engineering-sl",
+   "found": "2027-01-01"
+  },
+  "hiberus": {
+   "legal": "Hiberus Tecnologías Diferenciales S.L.",
+   "address": "Paseo Isabel la Católica 6",
+   "cp": "50009",
+   "town": "Zaragoza",
+   "province": "Zaragoza",
+   "source": "https://infonif.economia3.com/ficha-empresa/hiberus-tecnologias-diferenciales-sl",
+   "found": "2027-01-01"
+  },
+  "Hudl": {
+   "legal": "Hudl Spain S.L.",
+   "address": "Travessera de Gràcia 11, planta 5",
+   "cp": "08021",
+   "town": "Barcelona",
+   "province": "Barcelona",
+   "source": "https://infonif.economia3.com/ficha-empresa/hudl-spain-sl",
+   "found": "2027-01-01"
+  },
+  "ICON plc": {
+   "legal": "Icon Clinical Research España S.L.",
+   "address": "Calle Josep Pla 2",
+   "cp": "08019",
+   "town": "Barcelona",
+   "province": "Barcelona",
+   "source": "https://infonif.economia3.com/ficha-empresa/icon-clinical-research-espana-sl",
+   "found": "2027-01-01"
+  },
+  "IONOS Group": {
+   "legal": "Ionos Cloud S.L.",
+   "address": "Calle Madre de Dios 21",
+   "cp": "26004",
+   "town": "Logroño",
+   "province": "La Rioja",
+   "source": "https://infonif.economia3.com/ficha-empresa/ionos-cloud-sl",
+   "found": "2027-01-01"
+  },
+  "IQVIA": {
+   "legal": "IQVIA Information S.A.",
+   "address": "Calle Juan Esplandiú 11, planta 6",
+   "cp": "28007",
+   "town": "Madrid",
+   "province": "Madrid",
+   "source": "https://infonif.economia3.com/ficha-empresa/iqvia-information-sa",
+   "found": "2027-01-01"
+  },
+  "IZERTIS": {
+   "legal": "Izertis S.A.",
+   "address": "Av. Jardín Botánico 1345, Parque Científico Tecnológico",
+   "cp": "33203",
+   "town": "Gijón",
+   "province": "Asturias",
+   "source": "https://www.izertis.com/es/aviso-legal",
+   "found": "2027-01-01"
+  },
+  "KPMG España": {
+   "legal": "KPMG Asesores S.L.",
+   "address": "Paseo de la Castellana 259 C",
+   "cp": "28046",
+   "town": "Madrid",
+   "province": "Madrid",
+   "source": "https://infonif.economia3.com/ficha-empresa/kpmg-asesores-sl",
+   "found": "2027-01-01"
+  },
+  "KRIMDA": {
+   "legal": "Krimda S.L.",
+   "address": "Calle Serrano 93",
+   "cp": "28001",
+   "town": "Madrid",
+   "province": "Madrid",
+   "source": "https://infonif.economia3.com/ficha-empresa/krimda-sl",
+   "found": "2027-01-01"
+  },
+  "Lãberit": {
+   "legal": "Lãberit Sistemas S.L.",
+   "address": "Av. Cataluña 9, entresuelo",
+   "cp": "46020",
+   "town": "Valencia",
+   "province": "València/ Valencia",
+   "source": "https://infonif.economia3.com/ficha-empresa/laberit-sistemas-sl",
+   "found": "2027-01-01"
+  },
+  "Marfeel": {
+   "legal": "Marfeel Solutions S.L.",
+   "address": "Av. Josep Tarradellas 20, planta 6",
+   "cp": "08029",
+   "town": "Barcelona",
+   "province": "Barcelona",
+   "source": "https://infonif.economia3.com/ficha-empresa/marfeel-solutions-sl",
+   "found": "2027-01-01"
+  },
+  "Mercedes-Benz Group Services Madrid": {
+   "legal": "Mercedes-Benz Group Services Madrid S.A.",
+   "address": "Calle Isla Graciosa 3, 3.ª planta",
+   "cp": "28703",
+   "town": "San Sebastián de los Reyes",
+   "province": "Madrid",
+   "source": "https://infonif.economia3.com/ficha-empresa/mercedes-benz-group-services-madrid-sa",
+   "found": "2027-01-01"
+  },
+  "Minsait": {
+   "legal": "Indra Sistemas S.A.",
+   "address": "Av. de Bruselas 33-35",
+   "cp": "28108",
+   "town": "Alcobendas",
+   "province": "Madrid",
+   "source": "https://infonif.economia3.com/ficha-empresa/indra-sistemas-sa",
+   "found": "2027-01-01"
+  },
+  "Multiverse Computing": {
+   "legal": "Multiverse Computing S.L.",
+   "address": "Paseo Miramón 170, 2.ª planta, izquierda A",
+   "cp": "20014",
+   "town": "Donostia-San Sebastián",
+   "province": "Gipuzkoa",
+   "source": "https://infonif.economia3.com/ficha-empresa/multiverse-computing-sl",
+   "found": "2027-01-01"
+  },
+  "New Relic": {
+   "legal": "New Relic Spain S.L.",
+   "address": "Avinguda Diagonal 211, Torre Glòries",
+   "cp": "08018",
+   "town": "Barcelona",
+   "province": "Barcelona",
+   "source": "https://infonif.economia3.com/ficha-empresa/new-relic-spain-sl",
+   "found": "2027-01-01"
+  },
+  "Pasiona": {
+   "legal": "Pasiona Consulting S.L.",
+   "address": "Calle Sepúlveda 176, planta 10",
+   "cp": "08011",
+   "town": "Barcelona",
+   "province": "Barcelona",
+   "source": "https://infonif.economia3.com/ficha-empresa/pasiona-consulting-sl",
+   "found": "2027-01-01"
+  },
+  "PepsiCo": {
+   "legal": "PepsiCo Foods A.I.E.",
+   "address": "Calle Marie Curie 7, edificio E8, planta 1",
+   "cp": "01510",
+   "town": "Vitoria-Gasteiz",
+   "province": "Araba/ Álava",
+   "source": "https://infonif.economia3.com/ficha-empresa/pepsico-foods-aie",
+   "found": "2027-01-01"
+  },
+  "Prosegur": {
+   "legal": "Prosegur Compañía de Seguridad S.A.",
+   "address": "Calle Herberto Gut 12",
+   "cp": "28007",
+   "town": "Madrid",
+   "province": "Madrid",
+   "source": "https://infonif.economia3.com/ficha-empresa/prosegur-compania-de-seguridad-sa",
+   "found": "2027-01-01"
+  },
+  "Roche": {
+   "legal": "Roche Farma S.A.",
+   "address": "Calle Ribera del Loira 50",
+   "cp": "28042",
+   "town": "Madrid",
+   "province": "Madrid",
+   "source": "https://infonif.economia3.com/ficha-empresa/roche-farma-sa",
+   "found": "2027-01-01"
+  },
+  "Santander": {
+   "legal": "Banco Santander S.A.",
+   "address": "Paseo de Pereda 9-12",
+   "cp": "39004",
+   "town": "Santander",
+   "province": "Cantabria",
+   "source": "https://infonif.economia3.com/ficha-empresa/banco-santander-sa",
+   "found": "2027-01-01"
+  },
+  "SAP": {
+   "legal": "SAP España S.A.",
+   "address": "Plaza Pablo Ruiz Picasso 11",
+   "cp": "28020",
+   "town": "Madrid",
+   "province": "Madrid",
+   "source": "https://infonif.economia3.com/ficha-empresa/sap-espana-sistemas-aplicaciones-y-productos-en-la-informatica-sa",
+   "found": "2027-01-01"
+  },
+  "Scalian": {
+   "legal": "Scalian Consulting Spain S.L.",
+   "address": "Av. General Perón 36, piso 2",
+   "cp": "",
+   "town": "Madrid",
+   "province": "Madrid",
+   "source": "https://www.scalian-spain.es/aviso-legal/",
+   "found": "2027-01-01"
+  },
+  "Scalian Spain": {
+   "legal": "Scalian Consulting Spain S.L.",
+   "address": "Av. General Perón 36, piso 2",
+   "cp": "",
+   "town": "Madrid",
+   "province": "Madrid",
+   "source": "https://www.scalian-spain.es/aviso-legal/",
+   "found": "2027-01-01"
+  },
+  "Schneider Electric": {
+   "legal": "Schneider Electric España S.A.",
+   "address": "Calle Bac de Roda 52, edificio A",
+   "cp": "08019",
+   "town": "Barcelona",
+   "province": "Barcelona",
+   "source": "https://infonif.economia3.com/ficha-empresa/schneider-electric-espana-sa",
+   "found": "2027-01-01"
+  },
+  "SDG Group España": {
+   "legal": "SDG Consulting España S.A.",
+   "address": "Calle Poeta Maragall 1, planta 2",
+   "cp": "28020",
+   "town": "Madrid",
+   "province": "Madrid",
+   "source": "https://infonif.economia3.com/ficha-empresa/sdg-consulting-espana-sa",
+   "found": "2027-01-01"
+  },
+  "SEGULA Technologies": {
+   "legal": "Segula Tecnologías España S.A.",
+   "address": "Av. Bruselas 8, 1.º, oficinas 16 a 20",
+   "cp": "01003",
+   "town": "Vitoria-Gasteiz",
+   "province": "Araba/ Álava",
+   "source": "https://infonif.economia3.com/ficha-empresa/segula-tecnologias-espana-sa",
+   "found": "2027-01-01"
+  },
+  "SEIDOR": {
+   "legal": "Seidor Consulting S.L.",
+   "address": "Calle Eix Onze de Setembre 41-43",
+   "cp": "08500",
+   "town": "Vic",
+   "province": "Barcelona",
+   "source": "https://infonif.economia3.com/ficha-empresa/seidor-consulting-sl",
+   "found": "2027-01-01"
+  },
+  "SII Group Spain": {
+   "legal": "SII Concatel S.L.",
+   "address": "Av. del Carrilet, edificio D, Ciutat de la Justícia",
+   "cp": "08902",
+   "town": "Hospitalet de Llobregat",
+   "province": "Barcelona",
+   "source": "https://infonif.economia3.com/ficha-empresa/sii-concatel-sl",
+   "found": "2027-01-01"
+  },
+  "Talgo": {
+   "legal": "Patentes Talgo S.L.U.",
+   "address": "Calle Río Bayas 5",
+   "cp": "01213",
+   "town": "Rivabellosa",
+   "province": "Araba/ Álava",
+   "source": "https://www.talgo.com/aviso-legal",
+   "found": "2027-01-01"
+  },
+  "Tecnicas Reunidas": {
+   "legal": "Técnicas Reunidas S.A.",
+   "address": "Av. de Burgos 89, Adequa, edificio 6",
+   "cp": "28050",
+   "town": "Madrid",
+   "province": "Madrid",
+   "source": "https://www.tecnicasreunidas.es/es/aviso-legal/",
+   "found": "2027-01-01"
+  },
+  "THEKER Robotics": {
+   "legal": "Theker Robotics S.L.",
+   "address": "Calle Pere IV 78, planta 1",
+   "cp": "08005",
+   "town": "Barcelona",
+   "province": "Barcelona",
+   "source": "https://infonif.economia3.com/ficha-empresa/theker-robotics-sl",
+   "found": "2027-01-01"
+  },
+  "TK Elevator": {
+   "legal": "TK Elevadores España S.L.",
+   "address": "Calle Condado de Treviño",
+   "cp": "28033",
+   "town": "Madrid",
+   "province": "Madrid",
+   "source": "https://infonif.economia3.com/ficha-empresa/tk-elevadores-espana-sl",
+   "found": "2027-01-01"
+  },
+  "UST": {
+   "legal": "UST Global España S.A.",
+   "address": "Calle Santa Leonor 65",
+   "cp": "28037",
+   "town": "Madrid",
+   "province": "Madrid",
+   "source": "https://infonif.economia3.com/ficha-empresa/ust-global-espana-sa",
+   "found": "2027-01-01"
+  },
+  "Vanderlande": {
+   "legal": "Vanderlande Industries España S.A.",
+   "address": "Plaza de la Pau s/n, edificio 6, planta baja",
+   "cp": "08940",
+   "town": "Cornellà de Llobregat",
+   "province": "Barcelona",
+   "source": "https://infonif.economia3.com/ficha-empresa/vanderlande-industries-espana-sa",
+   "found": "2027-01-01"
+  },
+  "Veolia": {
+   "legal": "Veolia Spain S.L.",
+   "address": "Calle Serrano Galvache 56, Parque Norte",
+   "cp": "28033",
+   "town": "Madrid",
+   "province": "Madrid",
+   "source": "https://www.veolia.es/aviso-legal",
+   "found": "2027-01-01"
+  },
+  "Veolia | España": {
+   "legal": "Veolia Spain S.L.",
+   "address": "Calle Serrano Galvache 56, Parque Norte",
+   "cp": "28033",
+   "town": "Madrid",
+   "province": "Madrid",
+   "source": "https://www.veolia.es/aviso-legal",
+   "found": "2027-01-01"
+  },
+  "Verisure": {
+   "legal": "Securitas Direct España S.A.",
+   "address": "Calle Génova 15",
+   "cp": "28010",
+   "town": "Madrid",
+   "province": "Madrid",
+   "source": "https://infonif.economia3.com/ficha-empresa/securitas-direct-espana-sa",
+   "found": "2027-01-01"
+  }
+ }
+}

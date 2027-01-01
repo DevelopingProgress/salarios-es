@@ -46,3 +46,14 @@ test('la descripción cabe en 800 caracteres en todas las ofertas, con los enlac
     assert.ok(itssField(j.company).length <= 60);
   }
 });
+
+test('direcciones de empresas: completas, con fuente y con el código postal de su provincia', () => {
+  const { companies } = JSON.parse(read('data/empresas.json'));
+  for (const [name, c] of Object.entries(companies)) {
+    for (const f of ['legal', 'address', 'town', 'province']) assert.ok(c[f] && c[f].length <= 60, name + ': ' + f);
+    assert.match(c.source, /^https:\/\//, name);
+    const code = window.ITSS_PROVINCES.indexOf(c.province) + 1;
+    assert.ok(code > 0, name + ': ' + c.province);
+    if (c.cp) assert.match(c.cp, new RegExp('^' + String(code).padStart(2, '0') + '\\d{3}$'), name);
+  }
+});
