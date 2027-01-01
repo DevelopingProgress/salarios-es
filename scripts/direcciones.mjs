@@ -13,7 +13,7 @@ new Function('window', read('itss.js'))(win);
 
 const UA = 'salarios-es (+https://github.com/developingprogress/salarios-es)';
 const RETRY_DAYS = 30;
-const PARALLEL = 5;
+const PARALLEL = 10;
 const MAX_BYTES = 2_000_000;
 const PATHS = ['/aviso-legal', '/es/aviso-legal', '/aviso-legal/', '/es/aviso-legal/'];
 const ANON = /confidencial|primer orden/i;
@@ -22,7 +22,7 @@ const NOT_OWN = /(^|\.)(linkedin|lnkd|google|goo|bit|youtube|facebook|instagram|
 
 const plain = (s) => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 const GENERIC = new Set(['grupo', 'group', 'the', 'spain', 'espana', 'iberia', 'and', 'for', 'centro', 'instituto', 'banco', 'seguros', 'solutions',
-  'technologies', 'technology', 'consulting', 'services', 'global', 'digital', 'sociedad', 'empresa', 'talent', 'soluciones', 'servicios']);
+  'technologies', 'technology', 'consulting', 'services', 'global', 'digital', 'sociedad', 'empresa', 'talent', 'soluciones', 'servicios', 'iberica', 'europe', 'international', 'holding']);
 const words = (name) => plain(name).split(/[^a-z0-9]+/).filter((w) => w.length > 2 && !GENERIC.has(w));
 
 /** HTML -> texto en una línea. */
@@ -36,12 +36,16 @@ export function toText(html) {
     .replace(/\s+/g, ' ').trim();
 }
 
-const STREET = /(?:^|[\s,:(])((?:calle|carrer|c\/|c\.\/|avda\.?|av\.|avenida|avinguda|paseo|passeig|pg\.|p\.º|pº|plaza|plaça|pza\.?|pl\.|ronda|v[ií]a|gran v[ií]a|carretera|ctra\.?|camino|cam[ií]|traves[ií]a|traves+era|rambla|glorieta|pol[ií]gono|pol\.|parque|parc|edificio|barrio)[\s.][^|]*)$/i;
+const street_ = (types) => new RegExp('^(?:' + types + ')[\\s.][^|]*$', 'i');
+const STREETS = [
+  street_('calle|carrer|c\\/|c\\.\\/|avda\\.?|av\\.|avenida|avinguda|paseo|passeig|pg\\.|p\\.º|pº|plaza|plaça|pza\\.?|pl\\.|ronda|gran v[ií]a|v[ií]a|carretera|ctra\\.?|camino|cam[ií]|traves[ií]a|traves+era|rambla|glorieta'),
+  street_('pol[ií]gono|pol\\.|parque|parc|edificio|barrio'), // solo si no hay una vía
+];
 const FORM = /(?:S\.?\s?L\.?\s?U\.?|S\.?\s?A\.?\s?U\.?|S\.?\s?L\.?\s?P\.?|S\.?\s?L\.?|S\.?\s?A\.?|S\.?\s?Coop\.?|Sociedad Limitada|Sociedad An[oó]nima)(?![\p{L}\d])/u;
 const LEGAL = new RegExp('((?:[\\p{Lu}\\d][\\p{L}\\d&.\'’+-]*)(?:[ ,]+(?:[\\p{Lu}\\d&][\\p{L}\\d&.\'’+-]*|de|del|la|las|los|y|e|i|en|para)){0,9}?),? ' + FORM.source, 'gu');
 
 /** Razón social y domicilio de un aviso legal, o null si algo no está claro. */
-export function parseLegal(text, company) {
+export function parseLegal(text, company, places = []) {
   const want = words(company);
   if (!want.length) return null;
   const names = [...text.matchAll(LEGAL)].filter((m) => {
@@ -60,10 +64,13 @@ export function parseLegal(text, company) {
     if (!/domicili|sede|direcci[oó]n|adre[cç]a|address|registered office/i.test(wide)) continue;
     // Se toma la última vía que aparece antes del código postal.
     let street = '';
-    for (let i = before.length - 1; i >= 0 && !street; i--) {
-      if (i && !/[\s,:(]/.test(before[i - 1])) continue;
-      const s = before.slice(i).match(STREET);
-      if (s && /\d|s\/n/i.test(s[1])) street = s[1];
+    let at = 0;
+    for (const type of STREETS) {
+      for (let i = before.length - 1; i >= 0 && !street; i--) {
+        if (i && !/[\s,:(]/.test(before[i - 1])) continue;
+        const s = before.slice(i);
+        if (type.test(s) && /\d|s\/n/i.test(s)) { street = s; at = i; }
+      }
     }
     if (!street) continue;
     const province = win.ITSS_PROVINCES[Number(m[1].slice(0, 2)) - 1];
@@ -76,11 +83,19 @@ export function parseLegal(text, company) {
       const parts = street.split(/,\s*/);
       const last = parts[parts.length - 1];
       if (parts.length > 1 && win.itssPlace(last).province === province) { town = last; street = parts.slice(0, -1).join(', '); }
+      else if (win.itssPlace((before.slice(0, at).match(/([\p{L} '’-]+),\s*$/u) || [])[1]?.replace(/^.*\ben\s+/, '')).province === province) town = before.slice(0, at).match(/([\p{L} '’-]+),\s*$/u)[1].replace(/^.*\ben\s+/, '').trim(); // «en Madrid, Paseo…, 28046»
       else if (!town || /^(?:España|Spain|Espanya|CIF|NIF|Tel)/i.test(town)) continue;
     }
     if (street.length < 6 || street.length > 60 || town.length > 60) continue;
+    if (street.split('(').length !== street.split(')').length) continue;
     const near = names.sort((a, b) => Math.abs(a.index - m.index) - Math.abs(b.index - m.index))[0];
-    const legal = near[0].trim();
+    // Se quita lo que se haya colado antes del nombre («Identidad Ejemplo S.L.»), salvo «Banco», «Grupo»…
+    const parts = near[0].trim().split(' ');
+    while (parts.length > 2 && !words(parts[0]).some((w) => w.startsWith(want[0]) || want[0].startsWith(w)) && !GENERIC.has(plain(parts[0]).replace(/[^a-z]/g, ''))) parts.shift();
+    const legal = parts.join(' ');
+    // Si la razón social tiene más palabras, puede ser otra empresa que se llama parecido: tiene que estar donde la oferta.
+    if (words(legal.replace(FORM, '')).some((w) => !want.some((x) => x.startsWith(w) || w.startsWith(x))) &&
+      !places.some((p) => win.itssPlace(p).province === province)) continue;
     if (legal.length > 60) continue;
     return { legal, address: street, cp: m[1], town, province };
   }
@@ -136,7 +151,7 @@ async function robots(origin) {
   };
 }
 
-async function search(company, descriptions, log) {
+async function search(company, descriptions, places, log) {
   const seen = new Set();
   for (const host of candidates(company, descriptions)) {
     let home;
@@ -158,9 +173,9 @@ async function search(company, descriptions, log) {
       seen.add(url);
       let page;
       try { page = await get(url); } catch (e) { continue; }
-      const found = page && page.url.startsWith('https://') && parseLegal(toText(page.body), company);
+      const found = page && page.url.startsWith('https://') && parseLegal(toText(page.body), company, places);
       if (found) return { ...found, source: page.url };
-      if (page) { const tx = toText(page.body); log.push(page.url + ': sin datos claros (' + tx.length + ')'); if (process.env.DEPURAR) { const i = tx.search(/domicili|sede social|registered/i); log.push('«' + tx.slice(Math.max(0, i - 200), i + 260) + '»'); } }
+      if (page) log.push(page.url + ': sin datos claros');
       else log.push(url + ': no es una página');
     }
   }
@@ -191,7 +206,7 @@ async function main() {
       });
       let hit = null;
       const log = [];
-      try { hit = await search(name, descriptions, log); } catch (e) { console.warn(name + ': ' + e.message); }
+      try { hit = await search(name, descriptions, jobs.filter((j) => j.company === name).map((j) => j.location), log); } catch (e) { console.warn(name + ': ' + e.message); }
       if (hit) { data.companies[name] = { ...hit, found: today }; delete data.tried[name]; n++; }
       else data.tried[name] = today;
       console.log((hit ? '✓ ' : '– ') + name + (hit ? ' → ' + JSON.stringify(hit) : log.map((l) => '\n    ' + l).join('')));

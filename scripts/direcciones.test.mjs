@@ -24,6 +24,21 @@ test('avisos legales reales', () => {
   assert.equal(parseLegal('ACME SL domicilio Calle Castrobarto 10, 28042 Madrid DATOS DE INSCRIPCIÓN EN EL REGISTRO', 'Acme').town, 'Madrid');
 });
 
+test('el nombre y la calle, sin texto de más', () => {
+  const r = parseLegal('Identidad Nuclio Talent, S.L. Domicilio: Av. Diagonal 612 (Edificio la Illa), 08029 Barcelona', 'Nuclio Talent');
+  assert.equal(r.legal, 'Nuclio Talent, S.L.');
+  assert.equal(r.address, 'Av. Diagonal 612 (Edificio la Illa)');
+  assert.deepEqual(parseLegal('Ejemplo, S.L.U. con domicilio en Madrid, Paseo de la Castellana nº 8, Planta 2ª, 28046, inscrita en', 'Ejemplo'),
+    { legal: 'Ejemplo, S.L.U.', address: 'Paseo de la Castellana nº 8, Planta 2ª', cp: '28046', town: 'Madrid', province: 'Madrid' });
+});
+
+test('razón social con más palabras: solo si está donde la oferta', () => {
+  const t = 'Entrust Consultores S.L. Domicilio: Calle Isabel Colbrand 6, 28050 Madrid';
+  assert.equal(parseLegal(t, 'Entrust', ['Barcelona']), null);
+  assert.equal(parseLegal(t, 'Entrust', ['Madrid']).legal, 'Entrust Consultores S.L.');
+  assert.equal(parseLegal('ACME IBERICA SL Domicilio: Calle Mayor 6, 28050 Madrid', 'Acme', ['Barcelona']).cp, '28050');
+});
+
 test('en caso de duda, nada', () => {
   assert.equal(parseLegal('Banco Santander S.A. domicilio Av. Cantabria s/n, 28660 Boadilla', 'Santander Consumer Finance Global Services'), null, 'otra del grupo');
   const t = 'Otra Cosa S.L., con domicilio social en Calle Mayor 1, 28013 Madrid';
