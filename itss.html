@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Avisar a la Inspección de Trabajo · Salario Claro</title>
+<meta name="robots" content="noindex">
+<script src="i18n.js"></script>
+<script src="sectores.js"></script>
+<script src="itss.js"></script>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#0a66c2">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Salario Claro">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<style>
+  :root {
+    --bg: #f7f6f3; --card: #fff; --text: #1d1d1b; --muted: #5c5b57;
+    --accent: #0a66c2; --accent-soft: #e8f1fb; --border: #e3e1dc; --warn: #8a5a00; --warn-soft: #fff6e0;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #161615; --card: #1f1f1d; --text: #ecebe7; --muted: #a8a6a0;
+      --accent: #5aa6f0; --accent-soft: #1c2a38; --border: #33322f; --warn: #f0c060; --warn-soft: #2d2616;
+    }
+  }
+  * { box-sizing: border-box; }
+  [hidden] { display: none !important; }
+  html { scrollbar-gutter: stable; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+    font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 1040px; margin: 0 auto; padding: 32px 28px 80px; }
+  a { color: var(--accent); }
+  .lang-btn { font: inherit; font-size: 14px; font-weight: 600; color: var(--accent); background: none; border: 1px solid var(--border);
+    border-radius: 999px; padding: 6px 12px; cursor: pointer; white-space: nowrap; }
+  .lang-btn:hover, .lang-btn:focus-visible { background: var(--accent-soft); border-color: var(--accent); }
+  .topbar { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 20px; }
+  .back { display: inline-block; font-weight: 600; text-decoration: none; }
+  h1 { font-size: 1.8rem; line-height: 1.2; margin: 0 0 8px; }
+  .job { color: var(--muted); margin: 0 0 20px; overflow-wrap: anywhere; }
+  .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 16px 20px; }
+  h2 { font-size: 1.2rem; margin: 32px 0 12px; }
+  .btn { display: inline-block; font: inherit; font-size: 15px; font-weight: 600; padding: 8px 14px; border-radius: 999px; text-decoration: none;
+    border: 1px solid var(--accent); color: var(--accent); background: none; cursor: pointer; white-space: nowrap; }
+  .btn.primary { background: #0a66c2; border-color: #0a66c2; color: #fff; }
+  .btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .fields { padding: 0 20px; }
+  .f { display: grid; grid-template-columns: minmax(0, 220px) minmax(0, 1fr) auto; gap: 4px 16px; align-items: center; padding: 14px 0; border-bottom: 1px solid var(--border); }
+  .f:last-child { border-bottom: none; }
+  .f-k { color: var(--muted); font-size: 15px; }
+  .f-v { font-weight: 600; overflow-wrap: anywhere; }
+  .f-v.todo { color: var(--warn); }
+  .f-h { grid-column: 2 / -1; font-size: 14px; color: var(--muted); margin: 0; }
+  textarea { display: block; width: 100%; min-height: 270px; font: inherit; font-size: 15px; padding: 12px 14px; border: 1px solid var(--border); border-radius: 10px;
+    background: var(--card); color: var(--text); resize: vertical; }
+  .text-foot { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 10px; }
+  .note { background: var(--warn-soft); border-radius: 10px; padding: 12px 16px; margin: 20px 0 0; font-size: 15px; }
+  .warning { margin: 0 0 20px; font-weight: 600; }
+  .muted { color: var(--muted); }
+  .toast { min-height: 1.6em; margin: 12px 0 0; font-weight: 600; color: var(--accent); }
+  @media (max-width: 599px) {
+    body { font-size: 16px; }
+    main { padding: 20px 14px 56px; }
+    h1 { font-size: 1.45rem; }
+    .fields { padding: 0 14px; }
+    .f { grid-template-columns: minmax(0, 1fr) auto; }
+    .f-k, .f-h { grid-column: 1 / -1; }
+    textarea { font-size: 16px; min-height: 380px; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <div class="topbar">
+    <a class="back" href="index.html#denunciadas">← Ofertas denunciadas</a>
+    <button type="button" class="lang-btn" lang="en" hidden>English</button>
+  </div>
+  <h1>Avisar a la Inspección de Trabajo</h1>
+  <p class="job" id="job"></p>
+  <p class="muted" id="status" aria-live="polite">Cargando…</p>
+  <div id="body" hidden>
+    <p class="note warning" id="pay-warning" hidden>La empresa añadió el salario después de la denuncia. El texto de abajo ya lo dice.</p>
+    <p class="note warning" id="vote-warning" hidden>Esta oferta está en duda: hay más votos 👎 que 👍. Comprueba en la copia archivada que de verdad no indica el salario.</p>
+    <p>El <a href="https://oeitss.mites.gob.es/buzonitss/" target="_blank" rel="noopener">Buzón de la Inspección</a> es anónimo: el formulario no pide tus datos. Ábrelo, copia aquí cada dato y pégalo allí. Nada se envía desde esta página.</p>
+    <p><a class="btn primary" href="https://oeitss.mites.gob.es/buzonitss/" target="_blank" rel="noopener">Abrir el formulario de la Inspección ↗</a></p>
+    <h2>1. Empresa y lugar de trabajo</h2>
+    <div class="card fields" id="fields"></div>
+    <h2>2. Irregularidad</h2>
+    <p>Marca solo <strong>«Otros (Detallar en la descripción de los hechos)»</strong>. El formulario no tiene una casilla para las ofertas sin salario.</p>
+    <h2><label for="text">3. Descripción de los hechos</label></h2>
+    <textarea id="text" lang="es" maxlength="800" spellcheck="false"></textarea>
+    <div class="text-foot"><span class="muted" id="count"></span><button type="button" class="btn" id="copy-text">Copiar la descripción</button></div>
+    <p class="toast" id="toast" role="status"></p>
+    <p class="note"><strong>Antes de enviarlo:</strong> comprueba que la oferta de verdad no indica el salario y que los datos de la empresa son correctos. La ubicación y el sector salen de LinkedIn y pueden no coincidir con el centro de trabajo. Como el buzón es anónimo, no recibirás respuesta. Si quieres ser parte del procedimiento, hay que <a href="https://www.mites.gob.es/itss/web/en/Atencion_al_Ciudadano/COMO_DENUNCIAR_NEW.html" target="_blank" rel="noopener">presentar una denuncia</a> con tus datos.</p>
+  </div>
+</main>
+<script>if (window.translatePage) translatePage();</script>
+<script>
+  const t = window.t || ((es) => es);
+  const $ = (id) => document.getElementById(id);
+  const el = (tag, text, cls) => { const e = document.createElement(tag); if (text != null) e.textContent = text; if (cls) e.className = cls; return e; };
+  const ext = (text, href) => { const a = el('a', text); a.href = href; a.target = '_blank'; a.rel = 'noopener nofollow'; return a; };
+
+  async function copy(text, btn) {
+    let ok = true;
+    try { await navigator.clipboard.writeText(text); } catch (e) { ok = false; }
+    $('toast').textContent = ok ? '' : t('No se pudo copiar: selecciónalo y cópialo manualmente.', 'Could not copy: select it and copy it manually.');
+    if (!ok) return;
+    btn.dataset.label = btn.dataset.label || btn.textContent;
+    btn.textContent = t('Copiado ✓', 'Copied ✓');
+    clearTimeout(btn.timer);
+    btn.timer = setTimeout(() => { btn.textContent = btn.dataset.label; }, 2000);
+  }
+
+  // label: nombre del campo en el formulario, siempre en español; opts.pick: se elige en una lista, no se pega.
+  function field(label, value, opts) {
+    const o = opts || {};
+    const row = el('div', null, 'f');
+    const k = el('span', label, 'f-k');
+    k.lang = 'es';
+    const v = el('span', value || o.todo, 'f-v' + (value ? '' : ' todo'));
+    if (value) v.lang = 'es';
+    row.append(k, v);
+    if (value && !o.pick) {
+      const b = el('button', t('Copiar', 'Copy'), 'btn');
+      b.type = 'button';
+      b.setAttribute('aria-label', t('Copiar: ', 'Copy: ') + label);
+      b.addEventListener('click', () => copy(value, b));
+      row.append(b);
+    } else if (value) row.append(el('span', t('elígelo en la lista', 'pick it from the list'), 'muted'));
+    if (o.hint) { const h = el('p', null, 'f-h'); h.append(...[].concat(o.hint)); row.append(h); }
+    $('fields').append(row);
+  }
+
+  function show(j, votes) {
+    document.title = (j.title || t('Oferta ', 'Job ad ') + j.id) + t(' · Avisar a la Inspección · Salario Claro', ' · Tell the Inspectorate · Salario Claro');
+    $('job').append(ext(j.title || t('Oferta ', 'Job ad ') + j.id, 'https://www.linkedin.com/jobs/view/' + j.id + '/'), j.company ? ' · ' + j.company : '');
+    if (j.archive) { const a = el('a', t('Copia archivada', 'Archived copy')); a.href = 'archivo.html?id=' + j.id; $('job').append(' · ', a); }
+
+    const p = itssPlace(j.location);
+    const where = j.location ? t('LinkedIn solo indica «' + j.location + '». ', 'LinkedIn only says “' + j.location + '”. ') : '';
+    const hq = t('Usa la sede de la empresa en España.', 'Use the company’s head office in Spain.');
+    const approx = p.approx ? t('Aproximado: LinkedIn indica «' + j.location + '».', 'Approximate: LinkedIn says “' + j.location + '”.') : '';
+    const fill = t('Rellénalo tú', 'Fill this in yourself');
+    field('Nombre o Razón Social *', itssField(j.company), { todo: fill,
+      hint: t('Es el nombre en LinkedIn. Si conoces la razón social (S.L. o S.A.), ponla aquí y este nombre en «Nombre Comercial».', 'This is the name on LinkedIn. If you know the registered name (S.L. or S.A.), put it here and use this one under “Nombre Comercial”.') });
+    field('Provincia *', p.province, { pick: true, todo: t('Elígela tú', 'Choose it yourself'), hint: p.province ? approx : where + hq });
+    field('Municipio *', itssField(p.town), { todo: fill, hint: p.town ? approx : where + hq });
+    const search = j.company ? [' ', ext(t('Buscar el domicilio social', 'Search for the registered address'), 'https://www.google.com/search?q=' + encodeURIComponent('"' + j.company + '" aviso legal domicilio social España'))] : [];
+    field('Dirección *', '', { todo: fill,
+      hint: [t('LinkedIn no la da. Suele estar en el «Aviso legal» de la web de la empresa.', 'LinkedIn does not give it. It is usually in the “Aviso legal” page of the company’s website.'), ...search] });
+    field('Actividad Económica *', itssActivity(j.sector), { pick: true, todo: t('Elígela tú', 'Choose it yourself'), hint: j.sector ? t('Según el sector en LinkedIn: ' + j.sector + '.', 'Based on the industry on LinkedIn: ' + sectorEn(j.sector) + '.') : '' });
+    field('Horario *', 'Día completo', { pick: true, hint: t('La oferta está publicada todo el día.', 'The ad is online all day.') });
+
+    const text = $('text');
+    const count = () => { $('count').textContent = text.value.length + ' / ' + ITSS_MAX_TEXT + t(' caracteres', ' characters'); };
+    text.value = itssText(j);
+    text.addEventListener('input', count);
+    count();
+    $('copy-text').addEventListener('click', () => copy(text.value, $('copy-text')));
+    $('pay-warning').hidden = !j.pay_added;
+    const v = votes[j.id];
+    $('vote-warning').hidden = !(v && v.down > v.up);
+    $('status').textContent = '';
+    $('status').hidden = true;
+    $('body').hidden = false;
+  }
+
+  const id = new URLSearchParams(location.search).get('id') || '';
+  if (!/^\d{6,20}$/.test(id)) {
+    $('status').textContent = t('Falta el número de la oferta o no es válido.', 'The job ad number is missing or not valid.');
+  } else {
+    Promise.all([
+      fetch('data/denunciadas.json', { cache: 'no-cache' }).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }),
+      fetch('data/votos.json', { cache: 'no-cache' }).then((r) => r.json()).catch(() => ({})),
+    ]).then(([list, votes]) => {
+      const j = (list.jobs || []).find((x) => String(x.id) === id);
+      if (j) show(j, votes);
+      else $('status').textContent = t('Esta oferta no está en la lista de denunciadas.', 'This ad is not in the list of reported ads.');
+    }).catch(() => {
+      $('status').textContent = t('No se ha podido cargar la oferta. Inténtalo más tarde.', 'The ad could not be loaded. Try again later.');
+    });
+  }
+</script>
+<script>
+  if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
+    window.addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
+  }
+</script>
+</body>
+</html>

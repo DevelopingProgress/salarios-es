@@ -2,7 +2,7 @@
 name: Pruebas
 on:
   pull_request:
-    paths: ['apps-script/Code.gs', 'scripts/**', '*.html', 'i18n*.js', 'sectores.js', '.github/workflows/pruebas.yml']
+    paths: ['apps-script/Code.gs', 'scripts/**', '*.html', 'i18n*.js', 'sectores.js', 'itss.js', '.github/workflows/pruebas.yml']
 permissions:
   contents: read
 jobs:

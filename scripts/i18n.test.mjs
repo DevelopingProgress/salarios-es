@@ -6,7 +6,7 @@ import { readFileSync } from 'node:fs';
 
 const root = new URL('../', import.meta.url);
 const read = (f) => readFileSync(new URL(f, root), 'utf8');
-const PAGES = ['index.html', 'caso.html', 'archivo.html'];
+const PAGES = ['index.html', 'caso.html', 'archivo.html', 'itss.html'];
 const VOID = new Set(['img', 'br', 'input', 'source', 'meta', 'link', 'hr']);
 const norm = (s) => s.replace(/\s+/g, ' ').replace(/=""/g, '').trim();
 

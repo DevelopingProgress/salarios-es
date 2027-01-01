@@ -448,4 +448,30 @@ window.I18N_EN = {
     'Full description in this version',
   'Copia del texto de la oferta guardada al denunciarla, para que siga disponible aunque la empresa o LinkedIn la borren. No incluye nada de quien la denunció. El enlace a LinkedIn puede dejar de funcionar; esta copia no. Si hay captura de pantalla, se puede descargar el archivo; su huella SHA-256 permite comprobar que es exactamente la imagen que se guardó ese día. Algunas capturas antiguas se publican editadas, con las personas tapadas; su original se conserva en privado. En la captura no aparece ninguna persona: se quitan quien denunció, los reclutadores, quien publicó la oferta, los contactos y todas las fotos.':
     'Copy of the ad’s text saved when it was reported, in its original language, so that it stays available even if the company or LinkedIn deletes it. It includes nothing about the person who reported it. The LinkedIn link may stop working; this copy will not. If there is a screenshot, the file can be downloaded; its SHA-256 fingerprint makes it possible to check that it is exactly the image saved that day. Some older screenshots are published in an edited version, with people covered; the originals are kept private. No person appears in the screenshot: the reporter, recruiters, whoever posted the ad, contacts and all photos are removed.',
+  'Avisar a la Inspección de Trabajo · Salario Claro':
+    'Tell the Labour Inspectorate · Salario Claro',
+  'Avisar a la Inspección de Trabajo':
+    'Tell the Labour Inspectorate',
+  'La empresa añadió el salario después de la denuncia. El texto de abajo ya lo dice.':
+    'The company added the pay after the report. The text below already says so.',
+  'Esta oferta está en duda: hay más votos 👎 que 👍. Comprueba en la copia archivada que de verdad no indica el salario.':
+    'This ad is disputed: it has more 👎 than 👍 votes. Check in the archived copy that it really does not state the pay.',
+  'El <a href="https://oeitss.mites.gob.es/buzonitss/" target="_blank" rel="noopener">Buzón de la Inspección</a> es anónimo: el formulario no pide tus datos. Ábrelo, copia aquí cada dato y pégalo allí. Nada se envía desde esta página.':
+    'The <a href="https://oeitss.mites.gob.es/buzonitss/" target="_blank" rel="noopener">Inspectorate’s mailbox</a> is anonymous: the form does not ask for your details. Open it, copy each item here and paste it there. Nothing is sent from this page. The form is in Spanish, so the field names and the text below are too.',
+  'Abrir el formulario de la Inspección ↗':
+    'Open the Inspectorate’s form ↗',
+  '1. Empresa y lugar de trabajo':
+    '1. Company and workplace',
+  '2. Irregularidad':
+    '2. Irregularity',
+  'Marca solo <strong>«Otros (Detallar en la descripción de los hechos)»</strong>. El formulario no tiene una casilla para las ofertas sin salario.':
+    'Tick only <strong>“Otros (Detallar en la descripción de los hechos)”</strong> (other, explained in the description). The form has no box for job ads without pay.',
+  '3. Descripción de los hechos':
+    '3. Description of the facts',
+  'Copiar la descripción':
+    'Copy the description',
+  '<strong>Antes de enviarlo:</strong> comprueba que la oferta de verdad no indica el salario y que los datos de la empresa son correctos. La ubicación y el sector salen de LinkedIn y pueden no coincidir con el centro de trabajo. Como el buzón es anónimo, no recibirás respuesta. Si quieres ser parte del procedimiento, hay que <a href="https://www.mites.gob.es/itss/web/en/Atencion_al_Ciudadano/COMO_DENUNCIAR_NEW.html" target="_blank" rel="noopener">presentar una denuncia</a> con tus datos.':
+    '<strong>Before you send it:</strong> check that the ad really does not state the pay and that the company details are correct. The location and industry come from LinkedIn and may not match the actual workplace. As the mailbox is anonymous, you will not get a reply. To be a party to the procedure you have to <a href="https://www.mites.gob.es/itss/web/en/Atencion_al_Ciudadano/COMO_DENUNCIAR_NEW.html" target="_blank" rel="noopener">file a complaint</a> with your details.',
+  '<strong>Inspección de Trabajo:</strong> «Avisar a la Inspección» prepara los datos de la oferta para copiarlos en su buzón anónimo. LinkedIn puede retirar la oferta; sancionar a la empresa solo puede hacerlo la Inspección.':
+    '<strong>Labour Inspectorate:</strong> “Tell the Inspectorate” prepares the ad’s details for you to copy into its anonymous mailbox. LinkedIn can remove the ad; only the Inspectorate can fine the company.',
 };
