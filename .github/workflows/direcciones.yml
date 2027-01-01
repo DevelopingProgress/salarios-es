@@ -1,0 +1,55 @@
+# Busca la razón social y el domicilio de las empresas de ofertas nuevas (scripts/direcciones.mjs) y los guarda en
+# data/empresas.json, de donde los lee itss.html. Las empresas que no se encuentran se vuelven a buscar a los 30 días.
+# En un pull request solo prueba la búsqueda con algunas empresas, sin guardar nada.
+name: Direcciones de empresas
+on:
+  push:
+    paths: ['data/denunciadas.json', 'scripts/direcciones.mjs', '.github/workflows/direcciones.yml']
+  pull_request:
+    paths: ['scripts/direcciones.mjs', '.github/workflows/direcciones.yml']
+  schedule:
+    - cron: '41 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: direcciones-${{ github.event_name == 'pull_request' && github.ref || 'guardar' }}
+  cancel-in-progress: false
+jobs:
+  probar:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: node scripts/direcciones.mjs 20
+  buscar:
+    if: github.event_name != 'pull_request' && (github.event_name != 'push' || github.ref_name == github.event.repository.default_branch)
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write # para guardar data/empresas.json
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          persist-credentials: false
+      - run: node scripts/direcciones.mjs 25 --guardar
+      - name: Guardar las direcciones
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('fs');
+            const { execSync } = require('child_process');
+            const path = 'data/empresas.json';
+            if (!execSync('git status --porcelain ' + path).toString().trim()) { core.info('Sin empresas nuevas.'); return; }
+            const { owner, repo } = context.repo;
+            const branch = context.payload.repository.default_branch;
+            const sha = execSync('git rev-parse HEAD:' + path).toString().trim();
+            try {
+              await github.rest.repos.createOrUpdateFileContents({ owner, repo, branch, path, sha,
+                message: 'Update company addresses', content: fs.readFileSync(path).toString('base64') });
+            } catch (e) {
+              if (e.status !== 409) throw e; // 409 = el archivo ha cambiado a la vez: se repite en la próxima ejecución
+              core.warning('data/empresas.json ha cambiado mientras se buscaba.');
+            }

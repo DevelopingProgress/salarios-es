@@ -120,6 +120,10 @@
   a.vb:hover, a.vb:focus-visible { border-color: var(--accent); background: var(--accent-soft); }
   tr.disputed td { opacity: .6; }
   .arch { font-size: 13px; font-weight: 600; white-space: nowrap; }
+  .insp { margin-top: 8px; }
+  a.insp-btn { display: inline-block; font-size: 14px; font-weight: 600; line-height: 1.4; padding: 4px 12px; border-radius: 999px; text-decoration: none;
+    white-space: nowrap; border: 1px solid var(--accent); color: var(--accent); }
+  a.insp-btn:hover, a.insp-btn:focus-visible { background: var(--accent-soft); }
   .badge { display: inline-block; font-size: 12px; font-weight: 700; color: var(--warn); background: var(--warn-soft);
     border-radius: 999px; padding: 0 8px; margin-left: 6px; }
   .badge.off { color: var(--muted); background: var(--border); margin: 4px 0 0; }
@@ -184,6 +188,7 @@
     td.num::before { content: attr(data-label) ": "; font-weight: 600; }
     td.votes { grid-column: 2; grid-row: auto; margin-top: 6px; align-self: center; }
     a.vb { padding: 6px 12px; font-size: 15px; }
+    a.insp-btn { padding: 8px 16px; font-size: 15px; }
   }
   @media (min-width: 900px) { td.date, th.date { white-space: nowrap; } }
 
@@ -1003,10 +1008,12 @@
         ar.title = t('Copia de la oferta guardada al denunciarla', 'Copy of the ad saved when it was reported');
         td.append(' ', ar);
       }
-      const insp = el('a', t('Avisar a la Inspección', 'Tell the Inspectorate'), 'arch');
+      const insp = el('a', t('Avisar a la Inspección', 'Tell the Inspectorate'), 'insp-btn');
       insp.href = 'itss.html?id=' + encodeURIComponent(j.id);
       insp.title = t('Datos listos para copiar en el buzón anónimo de la Inspección de Trabajo', 'Details ready to copy into the Labour Inspectorate’s anonymous mailbox');
-      td.append(' ', insp);
+      const inspRow = el('div', null, 'insp');
+      inspRow.append(insp);
+      td.append(inspRow);
       const d = new Date(j.last);
       tr.append(
         td,

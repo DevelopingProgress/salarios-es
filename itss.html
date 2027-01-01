@@ -87,6 +87,7 @@
     <p>El <a href="https://oeitss.mites.gob.es/buzonitss/" target="_blank" rel="noopener">Buzón de la Inspección</a> es anónimo: el formulario no pide tus datos. Ábrelo, copia aquí cada dato y pégalo allí. Nada se envía desde esta página.</p>
     <p><a class="btn primary" href="https://oeitss.mites.gob.es/buzonitss/" target="_blank" rel="noopener">Abrir el formulario de la Inspección ↗</a></p>
     <h2>1. Empresa y lugar de trabajo</h2>
+    <p class="note warning" id="addr-warning" hidden>⚠️ Datos sin verificar: la razón social y la dirección se han buscado automáticamente (<a id="addr-source" target="_blank" rel="noopener nofollow">fuente</a>) y pueden estar anticuadas o ser de otra empresa del grupo. Compruébalas antes de enviar el formulario.</p>
     <div class="card fields" id="fields"></div>
     <h2>2. Irregularidad</h2>
     <p>Marca solo <strong>«Otros (Detallar en la descripción de los hechos)»</strong>. El formulario no tiene una casilla para las ofertas sin salario.</p>
@@ -135,7 +136,7 @@
     $('fields').append(row);
   }
 
-  function show(j, votes) {
+  function show(j, votes, found) {
     document.title = (j.title || t('Oferta ', 'Job ad ') + j.id) + t(' · Avisar a la Inspección · Salario Claro', ' · Tell the Inspectorate · Salario Claro');
     $('job').append(ext(j.title || t('Oferta ', 'Job ad ') + j.id, 'https://www.linkedin.com/jobs/view/' + j.id + '/'), j.company ? ' · ' + j.company : '');
     if (j.archive) { const a = el('a', t('Copia archivada', 'Archived copy')); a.href = 'archivo.html?id=' + j.id; $('job').append(' · ', a); }
@@ -145,13 +146,27 @@
     const hq = t('Usa la sede de la empresa en España.', 'Use the company’s head office in Spain.');
     const approx = p.approx ? t('Aproximado: LinkedIn indica «' + j.location + '».', 'Approximate: LinkedIn says “' + j.location + '”.') : '';
     const fill = t('Rellénalo tú', 'Fill this in yourself');
-    field('Nombre o Razón Social *', itssField(j.company), { todo: fill,
-      hint: t('Es el nombre en LinkedIn. Si conoces la razón social (S.L. o S.A.), ponla aquí y este nombre en «Nombre Comercial».', 'This is the name on LinkedIn. If you know the registered name (S.L. or S.A.), put it here and use this one under “Nombre Comercial”.') });
-    field('Provincia *', p.province, { pick: true, todo: t('Elígela tú', 'Choose it yourself'), hint: p.province ? approx : where + hq });
-    field('Municipio *', itssField(p.town), { todo: fill, hint: p.town ? approx : where + hq });
-    const search = j.company ? [' ', ext(t('Buscar el domicilio social', 'Search for the registered address'), 'https://www.google.com/search?q=' + encodeURIComponent('"' + j.company + '" aviso legal domicilio social España'))] : [];
-    field('Dirección *', '', { todo: fill,
-      hint: [t('LinkedIn no la da. Suele estar en el «Aviso legal» de la web de la empresa.', 'LinkedIn does not give it. It is usually in the “Aviso legal” page of the company’s website.'), ...search] });
+    const verify = t('Sin verificar.', 'Not verified.');
+    if (found) {
+      // Domicilio social de data/empresas.json: los cuatro datos van juntos, no se mezclan con la ubicación de la oferta.
+      const loc = j.location ? t(' LinkedIn sitúa la oferta en «' + j.location + '»: si conoces la dirección de ese centro, usa esa.', ' LinkedIn places the ad in “' + j.location + '”: if you know the address of that workplace, use it instead.') : '';
+      $('addr-source').href = found.source;
+      $('addr-warning').hidden = false;
+      field('Nombre o Razón Social *', itssField(found.legal), { hint: verify });
+      field('Nombre Comercial', itssField(j.company), { hint: t('El nombre en LinkedIn.', 'The name on LinkedIn.') });
+      field('Provincia *', found.province, { pick: true });
+      field('Municipio *', itssField(found.town));
+      field('Dirección *', itssField(found.address), { hint: verify + t(' Es el domicilio social.', ' This is the registered address.') + loc });
+      if (found.cp) field('Código Postal', found.cp);
+    } else {
+      field('Nombre o Razón Social *', itssField(j.company), { todo: fill,
+        hint: t('Es el nombre en LinkedIn. Si conoces la razón social (S.L. o S.A.), ponla aquí y este nombre en «Nombre Comercial».', 'This is the name on LinkedIn. If you know the registered name (S.L. or S.A.), put it here and use this one under “Nombre Comercial”.') });
+      field('Provincia *', p.province, { pick: true, todo: t('Elígela tú', 'Choose it yourself'), hint: p.province ? approx : where + hq });
+      field('Municipio *', itssField(p.town), { todo: fill, hint: p.town ? approx : where + hq });
+      const search = j.company ? [' ', ext(t('Buscar el domicilio social', 'Search for the registered address'), 'https://www.google.com/search?q=' + encodeURIComponent('"' + j.company + '" aviso legal domicilio social España'))] : [];
+      field('Dirección *', '', { todo: fill,
+        hint: [t('LinkedIn no la da. Suele estar en el «Aviso legal» de la web de la empresa.', 'LinkedIn does not give it. It is usually in the “Aviso legal” page of the company’s website.'), ...search] });
+    }
     field('Actividad Económica *', itssActivity(j.sector), { pick: true, todo: t('Elígela tú', 'Choose it yourself'), hint: j.sector ? t('Según el sector en LinkedIn: ' + j.sector + '.', 'Based on the industry on LinkedIn: ' + sectorEn(j.sector) + '.') : '' });
     field('Horario *', 'Día completo', { pick: true, hint: t('La oferta está publicada todo el día.', 'The ad is online all day.') });
 
@@ -176,9 +191,10 @@
     Promise.all([
       fetch('data/denunciadas.json', { cache: 'no-cache' }).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }),
       fetch('data/votos.json', { cache: 'no-cache' }).then((r) => r.json()).catch(() => ({})),
-    ]).then(([list, votes]) => {
+      fetch('data/empresas.json', { cache: 'no-cache' }).then((r) => r.json()).then((d) => d.companies).catch(() => ({})),
+    ]).then(([list, votes, companies]) => {
       const j = (list.jobs || []).find((x) => String(x.id) === id);
-      if (j) show(j, votes);
+      if (j) show(j, votes, Object.hasOwn(companies, j.company) ? companies[j.company] : null);
       else $('status').textContent = t('Esta oferta no está en la lista de denunciadas.', 'This ad is not in the list of reported ads.');
     }).catch(() => {
       $('status').textContent = t('No se ha podido cargar la oferta. Inténtalo más tarde.', 'The ad could not be loaded. Try again later.');
