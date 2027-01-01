@@ -32,6 +32,11 @@ test('el nombre y la calle, sin texto de más', () => {
     { legal: 'Ejemplo, S.L.U.', address: 'Paseo de la Castellana nº 8, Planta 2ª', cp: '28046', town: 'Madrid', province: 'Madrid' });
 });
 
+test('nombres cortos y otras empresas del grupo', () => {
+  assert.equal(parseLegal('OK MOBILITY GROUP, S.L.U. Domicilio: Vía Asima, 36-A, 07009 Palma de Mallorca', 'OK Mobility', ['Palma']).legal, 'OK MOBILITY GROUP, S.L.U.');
+  assert.equal(parseLegal('OCA INSPECCIÓN TÉCNICA DE VEHÍCULOS S.A.U. Domicilio: Calle Mayor 1, 08173 Sant Cugat del Vallès', 'OCA GLOBAL', ['Barcelona']), null);
+});
+
 test('razón social con más palabras: solo si está donde la oferta', () => {
   const t = 'Entrust Consultores S.L. Domicilio: Calle Isabel Colbrand 6, 28050 Madrid';
   assert.equal(parseLegal(t, 'Entrust', ['Barcelona']), null);

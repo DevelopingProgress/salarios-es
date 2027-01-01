@@ -91,13 +91,14 @@ export function parseLegal(text, company, places = []) {
     const near = names.sort((a, b) => Math.abs(a.index - m.index) - Math.abs(b.index - m.index))[0];
     // Se quita lo que se haya colado antes del nombre («Identidad Ejemplo S.L.»), salvo «Banco», «Grupo»…
     const parts = near[0].trim().split(' ');
-    while (parts.length > 2 && !words(parts[0]).some((w) => w.startsWith(want[0]) || want[0].startsWith(w)) && !GENERIC.has(plain(parts[0]).replace(/[^a-z]/g, ''))) parts.shift();
+    const named = plain(company).split(/[^a-z0-9]+/);
+    while (parts.length > 2 && !named.includes(plain(parts[0]).replace(/[^a-z0-9]/g, '')) && !words(parts[0]).some((w) => w.startsWith(want[0]) || want[0].startsWith(w)) && !GENERIC.has(plain(parts[0]).replace(/[^a-z]/g, ''))) parts.shift();
     const legal = parts.join(' ');
     // Si la razón social tiene más palabras, puede ser otra empresa que se llama parecido: tiene que estar donde la oferta.
-    if (words(legal.replace(FORM, '')).some((w) => !want.some((x) => x.startsWith(w) || w.startsWith(x))) &&
-      !places.some((p) => win.itssPlace(p).province === province)) continue;
+    const extra = words(legal.replace(FORM, '')).filter((w) => !want.some((x) => x.startsWith(w) || w.startsWith(x)));
+    if (extra.length > 2 || (extra.length && !places.some((p) => win.itssPlace(p).province === province))) continue;
     if (legal.length > 60) continue;
-    return { legal, address: street, cp: m[1], town, province };
+    return { legal, address: street, cp: m[1], town: town.replace(/\s*\(.*$/, ''), province };
   }
   return null;
 }
