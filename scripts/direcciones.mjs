@@ -133,11 +133,11 @@ async function robots(origin) {
   };
 }
 
-async function search(company, descriptions) {
+async function search(company, descriptions, log) {
   for (const host of candidates(company, descriptions)) {
     let home;
-    try { home = await get('https://' + host + '/'); } catch (e) { continue; }
-    if (!home) continue;
+    try { home = await get('https://' + host + '/'); } catch (e) { /* no existe o no responde */ }
+    if (!home) { log.push(host + ': sin respuesta'); continue; }
     const origin = new URL(home.url).origin;
     const allowed = await robots(origin);
     const urls = [];
@@ -146,11 +146,13 @@ async function search(company, descriptions) {
       try { urls.push(new URL(m[1].replace(/&amp;/g, '&'), home.url).href); } catch (e) { /* enlace roto */ }
     }
     for (const url of new Set([...urls.slice(0, 3), ...(urls.length ? [] : PATHS.map((p) => origin + p))])) {
-      if (!url.startsWith('https://') || !allowed(url)) continue;
+      if (!url.startsWith('https://') || !allowed(url)) { log.push(url + ': robots.txt no lo permite'); continue; }
       let page;
       try { page = await get(url); } catch (e) { continue; }
       const found = page && page.url.startsWith('https://') && parseLegal(toText(page.body), company);
       if (found) return { ...found, source: page.url };
+      if (page) { const tx = toText(page.body); log.push(page.url + ': sin datos claros (' + tx.length + ')'); if (process.env.DEPURAR) { const i = tx.search(/domicili|sede social|registered/i); log.push('«' + tx.slice(Math.max(0, i - 200), i + 260) + '»'); } }
+      else log.push(url + ': no es una página');
     }
   }
   return null;
@@ -179,10 +181,11 @@ async function main() {
         try { return JSON.parse(read('data/archivo/' + j.id + '.json')).description; } catch (e) { return ''; }
       });
       let hit = null;
-      try { hit = await search(name, descriptions); } catch (e) { console.warn(name + ': ' + e.message); }
+      const log = [];
+      try { hit = await search(name, descriptions, log); } catch (e) { console.warn(name + ': ' + e.message); }
       if (hit) { data.companies[name] = { ...hit, found: today }; delete data.tried[name]; n++; }
       else data.tried[name] = today;
-      console.log((hit ? '✓ ' : '– ') + name + (hit ? ' → ' + JSON.stringify(hit) : ''));
+      console.log((hit ? '✓ ' : '– ') + name + (hit ? ' → ' + JSON.stringify(hit) : log.map((l) => '\n    ' + l).join('')));
     }
   }));
   console.log(n + ' de ' + total + ' empresas encontradas.');
