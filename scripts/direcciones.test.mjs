@@ -18,7 +18,14 @@ test('otras formas de escribirlo', () => {
   assert.equal(r.province, 'Gipuzkoa');
 });
 
+test('avisos legales reales', () => {
+  const k = parseLegal('titularidad de K-LAGAN ESPAÑA, S.L. (en adelante, K-LAGAN), con CIF B64705486, domicilio en TRAVESERA DE GRACIA, 73 – 79 7ª PLANTA 08006 BARCELONA (BARCELONA) e inscrita', 'K-LAGAN');
+  assert.deepEqual(k, { legal: 'K-LAGAN ESPAÑA, S.L.', address: 'TRAVESERA DE GRACIA, 73 – 79 7ª PLANTA', cp: '08006', town: 'BARCELONA', province: 'Barcelona' });
+  assert.equal(parseLegal('ACME SL domicilio Calle Castrobarto 10, 28042 Madrid DATOS DE INSCRIPCIÓN EN EL REGISTRO', 'Acme').town, 'Madrid');
+});
+
 test('en caso de duda, nada', () => {
+  assert.equal(parseLegal('Banco Santander S.A. domicilio Av. Cantabria s/n, 28660 Boadilla', 'Santander Consumer Finance Global Services'), null, 'otra del grupo');
   const t = 'Otra Cosa S.L., con domicilio social en Calle Mayor 1, 28013 Madrid';
   assert.equal(parseLegal(t, 'Ejemplo'), null, 'otra empresa');
   assert.equal(parseLegal('Ejemplo S.L. con domicilio en 1 Main Street, London', 'Ejemplo'), null, 'fuera de España');

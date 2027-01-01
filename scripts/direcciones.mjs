@@ -36,7 +36,7 @@ export function toText(html) {
     .replace(/\s+/g, ' ').trim();
 }
 
-const STREET = /(?:^|[\s,:(])((?:calle|carrer|c\/|c\.\/|avda\.?|av\.|avenida|avinguda|paseo|passeig|pg\.|p\.º|pº|plaza|plaça|pza\.?|pl\.|ronda|v[ií]a|gran v[ií]a|carretera|ctra\.?|camino|cam[ií]|traves[ií]a|travessera|rambla|glorieta|pol[ií]gono|pol\.|parque|parc|edificio|barrio)[\s.][^|]*)$/i;
+const STREET = /(?:^|[\s,:(])((?:calle|carrer|c\/|c\.\/|avda\.?|av\.|avenida|avinguda|paseo|passeig|pg\.|p\.º|pº|plaza|plaça|pza\.?|pl\.|ronda|v[ií]a|gran v[ií]a|carretera|ctra\.?|camino|cam[ií]|traves[ií]a|traves+era|rambla|glorieta|pol[ií]gono|pol\.|parque|parc|edificio|barrio)[\s.][^|]*)$/i;
 const FORM = /(?:S\.?\s?L\.?\s?U\.?|S\.?\s?A\.?\s?U\.?|S\.?\s?L\.?\s?P\.?|S\.?\s?L\.?|S\.?\s?A\.?|S\.?\s?Coop\.?|Sociedad Limitada|Sociedad An[oó]nima)(?![\p{L}\d])/u;
 const LEGAL = new RegExp('((?:[\\p{Lu}\\d][\\p{L}\\d&.\'’+-]*)(?:[ ,]+(?:[\\p{Lu}\\d&][\\p{L}\\d&.\'’+-]*|de|del|la|las|los|y|e|i|en|para)){0,9}?),? ' + FORM.source, 'gu');
 
@@ -46,7 +46,9 @@ export function parseLegal(text, company) {
   if (!want.length) return null;
   const names = [...text.matchAll(LEGAL)].filter((m) => {
     const got = words(m[1]);
-    return got.includes(want[0]) || got.join('').includes(want.join(''));
+    if (got.join('').includes(want.join(''))) return true;
+    // Con nombres largos («Santander Consumer Finance…») no basta la primera palabra: sería otra empresa del grupo.
+    return got.includes(want[0]) && (want.length < 3 || want.filter((w) => got.includes(w)).length > 1);
   });
   if (!names.length) return null;
 
@@ -68,7 +70,7 @@ export function parseLegal(text, company) {
     street = street.replace(/[\s,.;:(–-]*(?:C\.?\s?P\.?|c[oó]digo postal)?[\s,.;:(–-]*$/i, '').replace(/\s+/g, ' ').trim();
     const after = text.slice(m.index + 5).replace(/^[\s,.;:()–-]+/, '');
     let town = (after.match(/^((?:[\p{Lu}][\p{L}'’·-]*|de|del|la|las|los|el|i|y)(?: (?:[\p{Lu}][\p{L}'’·-]*|de|del|la|las|los|el|i|y)){0,5})/u) || [''])[0]
-      .replace(/ (?:España|Spain|Espanya|CIF|NIF|Tel|Teléfono|Inscrita|Con|Provincia|Correo|Email|E-mail)\b.*$/i, '').replace(/(?: (?:de|del|la|las|los|el|i|y))+$/, '');
+      .replace(/ (?:España|Spain|Espanya|CIF|NIF|Tel|Teléfono|Inscrita|Con|Provincia|Correo|Email|E-mail|Datos|Registro)(?![\p{L}]).*$/iu, '').replace(/(?: (?:de|del|la|las|los|el|i|y))+$/, '');
     if (win.itssPlace(town).province !== province) {
       // «…, Madrid, 28001»: el municipio va antes. Si no se reconoce en ninguno de los dos sitios, hace falta al menos un nombre.
       const parts = street.split(/,\s*/);
@@ -97,8 +99,9 @@ export function candidates(company, descriptions) {
     }
   }
   const all = plain(company.split(/[|(–]/)[0]).split(/[^a-z0-9]+/).filter((x) => x && !['spain', 'espana', 'sl', 'sa', 'slu', 'sau', 'group', 'grupo'].includes(x));
-  const base = [all.join(''), all.join('-')].filter((x) => x.length > 2);
-  return [...new Set([...own, ...base.flatMap((b) => [b + '.es', b + '.com'])])].slice(0, 5);
+  const sig = all.filter((x) => w.includes(x));
+  const base = [...new Set([all.join(''), all.join('-'), sig.join(''), w[0]])].filter((x) => x.length > 2);
+  return [...new Set([...own, ...base.flatMap((b) => [b + '.es', b + '.com'])])].slice(0, 8);
 }
 
 async function get(url) {
@@ -134,9 +137,13 @@ async function robots(origin) {
 }
 
 async function search(company, descriptions, log) {
+  const seen = new Set();
   for (const host of candidates(company, descriptions)) {
     let home;
-    try { home = await get('https://' + host + '/'); } catch (e) { /* no existe o no responde */ }
+    for (const h of ['www.' + host, host]) {
+      try { home = await get('https://' + h + '/'); } catch (e) { /* no existe o no responde */ }
+      if (home) break;
+    }
     if (!home) { log.push(host + ': sin respuesta'); continue; }
     const origin = new URL(home.url).origin;
     const allowed = await robots(origin);
@@ -147,6 +154,8 @@ async function search(company, descriptions, log) {
     }
     for (const url of new Set([...urls.slice(0, 3), ...(urls.length ? [] : PATHS.map((p) => origin + p))])) {
       if (!url.startsWith('https://') || !allowed(url)) { log.push(url + ': robots.txt no lo permite'); continue; }
+      if (seen.has(url)) continue;
+      seen.add(url);
       let page;
       try { page = await get(url); } catch (e) { continue; }
       const found = page && page.url.startsWith('https://') && parseLegal(toText(page.body), company);
