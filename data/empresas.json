@@ -45,6 +45,15 @@
    "source": "https://infonif.economia3.com/ficha-empresa/aitana-management-sl",
    "found": "2027-01-01"
   },
+  "Alfa New Talent": {
+   "legal": "Alfa New Talent S.L.",
+   "address": "Calle d’Ausias March, 10 – 3º 14",
+   "cp": "46740",
+   "town": "Carcaixent",
+   "province": "València/ Valencia",
+   "source": "https://alfanewtalent.es/aviso-legal",
+   "found": "2027-01-02"
+  },
   "ALTEN": {
    "legal": "Alten Soluciones, Productos, Auditoría e Ingeniería S.A.",
    "address": "Vía de los Poblados 3",
@@ -125,6 +134,24 @@
    "province": "Madrid",
    "source": "https://infonif.economia3.com/ficha-empresa/axpo-iberia-sl",
    "found": "2027-01-01"
+  },
+  "Ayesa Engineering": {
+   "legal": "Ayesa ENGINEERING S.A.U.",
+   "address": "Calle Marie Curie, 2, Isla de la Cartuja",
+   "cp": "41092",
+   "town": "Sevilla",
+   "province": "Sevilla",
+   "source": "https://www.ayesa.com/aviso-legal/",
+   "found": "2027-01-02"
+  },
+  "BASQUEVOLT": {
+   "legal": "BASQUEVOLT S.A.",
+   "address": "Parque Tecnológico de Álava, Albert Einstein 35",
+   "cp": "01510",
+   "town": "Vitoria-Gasteiz",
+   "province": "Araba/ Álava",
+   "source": "https://www.basquevolt.com/legal-notice",
+   "found": "2027-01-02"
   },
   "BME | Bolsas y Mercados Españoles": {
    "legal": "Bolsas y Mercados Españoles S.A.",
@@ -207,6 +234,15 @@
    "source": "https://infonif.economia3.com/ficha-empresa/vacaciones-edreams-sl",
    "found": "2027-01-01"
   },
+  "ENGIE España": {
+   "legal": "ENGIE ESPAÑA S.L.U.",
+   "address": "calle Ribera del Loira, nº28",
+   "cp": "28042",
+   "town": "Madrid",
+   "province": "Madrid",
+   "source": "https://engie.es/aviso-legal-2/",
+   "found": "2027-01-02"
+  },
   "Eurocaja Rural": {
    "legal": "Eurocaja Rural S.C.C.",
    "address": "Calle Méjico 2",
@@ -242,6 +278,15 @@
    "province": "Madrid",
    "source": "https://infonif.economia3.com/ficha-empresa/ernst-young-sl",
    "found": "2027-01-01"
+  },
+  "Factor Energia": {
+   "legal": "FACTOR ENERGIA, SA",
+   "address": "Avda. Diagonal 575 (Edificio la Illa) Módulo II Planta 2",
+   "cp": "08029",
+   "town": "Barcelona",
+   "province": "Barcelona",
+   "source": "https://www.factorenergia.com/es/aviso-legal/",
+   "found": "2027-01-02"
   },
   "GFT Technologies España": {
    "legal": "GFT IT Consulting S.L.",
@@ -396,6 +441,15 @@
    "source": "https://infonif.economia3.com/ficha-empresa/mercedes-benz-group-services-madrid-sa",
    "found": "2027-01-01"
   },
+  "micampus residencias": {
+   "legal": "MICAMPUS LIVING S.L",
+   "address": "Calle Labastida, 9-11",
+   "cp": "28034",
+   "town": "Madrid",
+   "province": "Madrid",
+   "source": "https://micampusresidencias.com/aviso-legal/",
+   "found": "2027-01-02"
+  },
   "Minsait": {
    "legal": "Indra Sistemas S.A.",
    "address": "Av. de Bruselas 33-35",
@@ -422,6 +476,15 @@
    "province": "Barcelona",
    "source": "https://infonif.economia3.com/ficha-empresa/new-relic-spain-sl",
    "found": "2027-01-01"
+  },
+  "Nuclio Talent": {
+   "legal": "Nuclio Talent, S.L.",
+   "address": "Carrer de Mèxic, 3, 3º",
+   "cp": "08004",
+   "town": "Barcelona",
+   "province": "Barcelona",
+   "source": "https://www.nucliotalent.com/politica-de-privacidad/",
+   "found": "2027-01-02"
   },
   "OCA GLOBAL": {
    "legal": "CONTROL, S.L.",
@@ -665,6 +728,15 @@
    "province": "Madrid",
    "source": "https://infonif.economia3.com/ficha-empresa/securitas-direct-espana-sa",
    "found": "2027-01-01"
+  },
+  "We Are Social": {
+   "legal": "WE ARE SOCIAL, S.L.",
+   "address": "Paseo de Eduardo Dato nº 21, Bajo derecha",
+   "cp": "28010",
+   "town": "Madrid Número de Identificación Fiscal",
+   "province": "Madrid",
+   "source": "https://wearesocial.com/es/privacy-policy/",
+   "found": "2027-01-02"
   }
  },
  "tried": {
@@ -674,6 +746,7 @@
   "Aircall": "2027-01-01",
   "Alpaca": "2027-01-01",
   "Alter Domus": "2027-01-02",
+  "Alvatross": "2027-01-02",
   "Anton Paar": "2027-01-02",
   "aRetail": "2027-01-01",
   "ARTISO AI": "2027-01-02",
@@ -685,6 +758,7 @@
   "BIP": "2027-01-01",
   "BIP Spain": "2027-01-02",
   "Bounteous": "2027-01-01",
+  "Canonical": "2027-01-02",
   "CGI": "2027-01-01",
   "Cisco": "2027-01-01",
   "Coniq": "2027-01-01",
@@ -703,7 +777,9 @@
   "Evinova": "2027-01-02",
   "Excelia": "2027-01-02",
   "Fundació Pere Tarrés": "2027-01-02",
+  "Fundamental": "2027-01-02",
   "GamblingCareers.com": "2027-01-02",
+  "Gaming Innovation Group": "2027-01-02",
   "Giesecke+Devrient": "2027-01-02",
   "Grupo Oesía": "2027-01-01",
   "Hays": "2027-01-01",
@@ -712,12 +788,19 @@
   "IFS": "2027-01-01",
   "ING Hubs Spain": "2027-01-02",
   "INSCOR: Institut de Salut Cardiovascular i Rehabilitació Cardíaca": "2027-01-02",
+  "Joppy": "2027-01-02",
   "JOSE LUIS Joyerías": "2027-01-02",
   "Jungle": "2027-01-02",
+  "Keen": "2027-01-02",
   "LHH": "2027-01-01",
   "Logicalis Spain": "2027-01-01",
+  "MAPFRE": "2027-01-02",
   "Materialise": "2027-01-02",
+  "MEDvidi": "2027-01-02",
+  "Mimica": "2027-01-02",
+  "Monzo": "2027-01-02",
   "Nordex Group": "2027-01-01",
+  "NTT DATA Europe & Latam": "2027-01-02",
   "Nueva Andalucía": "2027-01-01",
   "OGA.ai": "2027-01-02",
   "Ohpen": "2027-01-02",
@@ -736,8 +819,14 @@
   "Quirónprevención": "2027-01-02",
   "Retail Academy": "2027-01-02",
   "Ricoh España": "2027-01-01",
+  "Robert Walters": "2027-01-02",
   "Santander Consumer Finance Global Services": "2027-01-01",
+  "Securitas Seguridad España": "2027-01-02",
   "SETESCA": "2027-01-01",
+  "Sezzle": "2027-01-02",
+  "SKLUM": "2027-01-02",
+  "Smadex": "2027-01-02",
+  "SOMOS Experiences | BCorp™": "2027-01-02",
   "SPHERA-TI, S.A": "2027-01-01",
   "Stibo DX": "2027-01-02",
   "Sword Iberia": "2027-01-02",
